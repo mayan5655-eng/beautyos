@@ -61,8 +61,8 @@ export function blockedNoticeText(status: PlanStatus, endedAt?: Date | null): { 
 }
 
 export function blockedClientsNoteText(graceEndsAt?: Date | null, now: Date = new Date()): string {
-  if (!graceEndsAt || graceEndsAt.getTime() <= now.getTime()) return tr('הלקוחות שכבר קבעו תור ממשיכות לקבל תזכורות כרגיל. דף ההזמנות שלך לא מקבל תורים חדשים עד החידוש.');
-  return tr('דף ההזמנות שלך עדיין פתוח ללקוחות עד {0}, כדי שאף לקוחה לא תיתקע. תורים חדשים נשמרים ביומן ומחכים לך כשתחדשי. אחרי התאריך הזה הדף מפסיק לקבל תורים חדשים עד החידוש. הלקוחות שכבר קבעו תור ממשיכות לקבל תזכורות כרגיל.', [trialEndDateHe(graceEndsAt)]);
+  if (!graceEndsAt || graceEndsAt.getTime() <= now.getTime()) return tr('עד החידוש לא נשלחות תזכורות ללקוחות שכבר קבעו תור, ודף ההזמנות שלך לא מקבל תורים חדשים. הכול חוזר לפעול ברגע שתחדשי.');
+  return tr('דף ההזמנות שלך עדיין פתוח ללקוחות עד {0}, כדי שאף לקוחה לא תיתקע. תורים חדשים נשמרים ביומן ומחכים לך כשתחדשי. עד אז גם הלקוחות שכבר קבעו תור ממשיכות לקבל תזכורות. אחרי התאריך הזה הדף מפסיק לקבל תורים חדשים והתזכורות נעצרות, עד החידוש.', [trialEndDateHe(graceEndsAt)]);
 }
 
 export const planPayCtaText = (price: number): string => tr('לתשלום המנוי, {0} לחודש', [priceHe(price)]);

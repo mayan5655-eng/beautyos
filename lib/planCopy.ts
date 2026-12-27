@@ -92,9 +92,13 @@ export function blockedNoticeHe(status: PlanStatus, endedAt?: Date | null): { ti
   }
 }
 
-/** What keeps running and what does not while the system is closed, so nothing about her clients is a surprise. */
+/**
+ * What keeps running and what does not while the system is closed, so nothing about her clients is a surprise.
+ * Reminders follow the public page's grace (lib/reminders/dailyReminders.js, closedTenantIds with grace: true): they keep going
+ * until publicGraceEndsAt and stop after it (2026-12-27 audit HI-15: this note used to promise they continue).
+ */
 export const BLOCKED_CLIENTS_NOTE_HE =
-  'הלקוחות שכבר קבעו תור ממשיכות לקבל תזכורות כרגיל. דף ההזמנות שלך לא מקבל תורים חדשים עד החידוש.'
+  'עד החידוש לא נשלחות תזכורות ללקוחות שכבר קבעו תור, ודף ההזמנות שלך לא מקבל תורים חדשים. הכול חוזר לפעול ברגע שתחדשי.'
 
 /**
  * The same note while her public page is still inside its grace period (lib/planState publicGraceEndsAt): says until
@@ -103,7 +107,7 @@ export const BLOCKED_CLIENTS_NOTE_HE =
 export function blockedClientsNoteHe(graceEndsAt?: Date | null, now: Date = new Date()): string {
   if (!graceEndsAt || graceEndsAt.getTime() <= now.getTime()) return BLOCKED_CLIENTS_NOTE_HE
   const date = trialEndDateHe(graceEndsAt)
-  return `דף ההזמנות שלך עדיין פתוח ללקוחות עד ${date}, כדי שאף לקוחה לא תיתקע. תורים חדשים נשמרים ביומן ומחכים לך כשתחדשי. אחרי התאריך הזה הדף מפסיק לקבל תורים חדשים עד החידוש. הלקוחות שכבר קבעו תור ממשיכות לקבל תזכורות כרגיל.`
+  return `דף ההזמנות שלך עדיין פתוח ללקוחות עד ${date}, כדי שאף לקוחה לא תיתקע. תורים חדשים נשמרים ביומן ומחכים לך כשתחדשי. עד אז גם הלקוחות שכבר קבעו תור ממשיכות לקבל תזכורות. אחרי התאריך הזה הדף מפסיק לקבל תורים חדשים והתזכורות נעצרות, עד החידוש.`
 }
 
 /** The payment-link button (lib/planPay.ts) on her closed screen and her last-week banner. */
