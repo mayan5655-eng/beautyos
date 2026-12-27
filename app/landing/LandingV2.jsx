@@ -29,6 +29,7 @@ import MetaPixel from "../MetaPixel";
 import { FAQ, FAQ_INTL, firstAnswer, DEMOS } from "../LandingPage";
 import { supportWhatsAppUrl } from "@/lib/support";
 import { PLAN_PRICES, priceHe } from "@/lib/pricing";
+import { landingClaims } from "@/lib/landingClaims";
 import { LANGS, LANG_LABELS, dirOf } from "@/lib/i18n/core";
 import { siteTrFor, sitePath } from "@/lib/i18n/siteTr";
 import "./v2.css";
@@ -49,6 +50,10 @@ export default function LandingV2({ signedIn = false, lang = "he" }) {
   const loginHref = sitePath("/login", lang);
   const wa = supportWhatsAppUrl(tr("היי, יש לי שאלה על Kalmea"));
   const price = priceHe(PLAN_PRICES.launch);
+  // MD-18: the price goes inside translated sentences (tr() returns a string, so no <bdi> element there): First Strong Isolate ...
+  // Pop Directional Isolate is <bdi> in text form, and priceHe already glues "349" to "₪" with a no-break space.
+  const priceIso = `\u2068${price}\u2069`;
+  const claims = landingClaims();
   const phone = {
     label: tr("דוגמה לדף הזמנות שנבנה ב-Kalmea"),
     biz: tr("הקליניקה של רונית"), tag: tr("הטיפול המדויק בשבילך."), book: tr("קביעת תור"),
@@ -90,7 +95,10 @@ export default function LandingV2({ signedIn = false, lang = "he" }) {
             {/* Owner, 2026-12-27: the price moves into the payback line below, so it is said once. */}
             <p className="trust" data-testid="hero-trust"><span>{tr("בלי כרטיס אשראי")}</span><span>{tr("חודש ראשון חינם")}</span></p>
             {/* Owner, 2026-12-27, her words. */}
-            <p className="pay" data-testid="hero-payback">{tr("שני ביטולים שנמנעו או לקוחה חוזרת אחת כבר מכסים את המנוי ({0} סופי, 0% עמלה).", [price])}</p>
+            {/* Audit 2026-12-27 MD-11: "0% עמלה" alone read as "no fees at all". Kalmea takes none; card clearing, once she connects
+                Grow, has Grow's own fee, said quietly below only while Grow is really live for every business (lib/landingClaims.ts). */}
+            <p className="pay" data-testid="hero-payback">{tr("שני ביטולים שנמנעו או לקוחה חוזרת אחת כבר מכסים את המנוי ({0} סופי, 0% עמלה ל-Kalmea).", [priceIso])}</p>
+            {claims.deposits && <p className="pay-note" data-testid="hero-clearing-note">{tr("אם תחברי סליקת אשראי, העמלה עליה היא של Grow, לא של Kalmea.")}</p>}
           </div>
           <div className="vis">
             <BookingPhone t={phone} />
@@ -114,7 +122,7 @@ export default function LandingV2({ signedIn = false, lang = "he" }) {
         <div className="in">
           <h2>{tr("שלוש עובדות.")} <em>{tr("אפליקציה אחת.")}</em></h2>
           <Link href={signupHref} className="pill a big">{tr("התחילי חודש בחינם")}</Link>
-          <p className="fine">{tr("{0} לחודש · מחיר סופי · בלי אחוזים מהמכירות", [price])}</p>
+          <p className="fine">{tr("{0} לחודש · מחיר סופי · בלי אחוזים מהמכירות", [priceIso])}</p>
           {he && (
             <p className="demos" data-testid="hero-demos">
               {DEMOS.map((d, i) => <span key={d.field}>{i > 0 && " · "}<a href={d.href}>דמו {d.title}</a></span>)}

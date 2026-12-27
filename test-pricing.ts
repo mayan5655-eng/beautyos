@@ -14,9 +14,9 @@ assert.equal(REGULAR_PRICE, PLAN_PRICES.regular);
 // Owner 2026-11-16: the copy quotes the launch price only.
 assert.ok(TRIAL_URGENT_BODY_HE.includes(priceHe(PLAN_PRICES.launch)) && !TRIAL_URGENT_BODY_HE.includes(priceHe(PLAN_PRICES.regular)));
 assert.ok(nudgeCopy('day23', { appointments: 3, clients: 2 }).body.includes(priceHe(PLAN_PRICES.launch)));
-assert.equal(upgradeCtaHe(349), 'הצטרפות למנוי, 349 ₪ לחודש');
-assert.equal(payToContinueHe(499), 'תשלום וחזרה לעבודה, 499 ₪ לחודש');
-assert.equal(priceHe(349.5), '349.5 ₪');
+assert.equal(upgradeCtaHe(349), 'הצטרפות למנוי, 349 ₪ לחודש');
+assert.equal(payToContinueHe(499), 'תשלום וחזרה לעבודה, 499 ₪ לחודש');
+assert.equal(priceHe(349.5), '349.5 ₪');
 for (const s of [upgradeCtaHe(499), payToContinueHe(499)]) assert.ok(!/[–—]/.test(s), 'no em or en dashes in plan copy');
 
 // the flag: off unless exactly "1"

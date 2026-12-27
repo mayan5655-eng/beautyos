@@ -137,4 +137,5 @@
 .lv .meet .art a{color:var(--paper);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 /* the payback line under the hero button (owner, 2026-12-27) */
 .lv .hero .pay{margin:10px 0 0;font-size:14.5px;line-height:1.5;opacity:.75;max-width:44ch}
-@media (max-width:860px){.lv .hero .pay{margin-inline:auto}}
+.lv .hero .pay-note{margin:4px 0 0;font-size:12.5px;line-height:1.5;opacity:.7;max-width:44ch}
+@media (max-width:860px){.lv .hero .pay,.lv .hero .pay-note{margin-inline:auto}}

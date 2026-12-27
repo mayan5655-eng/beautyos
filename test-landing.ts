@@ -28,7 +28,7 @@ ok('Kalmea price is shown: launch price 349 only (owner 2026-11-16: no struck re
   // The numbers live in lib/pricing.ts (test-pricing.ts); the page reads them from there.
   assert.equal(PLAN_PRICES.regular, 499);
   assert.equal(PLAN_PRICES.launch, 349);
-  assert.match(page, /\{priceHe\(PLAN_PRICES\.launch\)\} <span/);
+  assert.match(page, /<bdi>\{priceHe\(PLAN_PRICES\.launch\)\}<\/bdi> <span/);
   assert.ok(page.includes('>מחיר השקה</p>'));
   assert.doesNotMatch(page, /priceHe\(PLAN_PRICES\.regular\)/, 'no regular price beside it');
   assert.doesNotMatch(page, /20\.10\.2026|LAUNCH_PRICE_CUTOFF_ISO|Date\.now\(\)\s*<=/, 'the launch price has no end date and no automatic expiry');

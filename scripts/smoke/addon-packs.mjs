@@ -73,7 +73,7 @@ try {
   await visible('button:text-is("השבוע")').click().catch(() => {}); await page.waitForTimeout(1500);
   const postsBtn = page.locator('[data-testid="addon-offer-posts"]').filter({ visible: true }).first();
   await postsBtn.waitFor({ timeout: 20000 }).catch(() => {});
-  check((await postsBtn.innerText().catch(() => '')).trim() === 'עוד 10 פוסטים עם AI ב-39 ₪', 'posts at 9 of 9: the box offers "עוד 10 פוסטים עם AI ב-39 ₪"');
+  check((await postsBtn.innerText().catch(() => '')).replace(/\s+/g, ' ').trim() === 'עוד 10 פוסטים עם AI ב-39 ₪', 'posts at 9 of 9: the box offers "עוד 10 פוסטים עם AI ב-39 ₪"');
   await postsBtn.scrollIntoViewIfNeeded().catch(() => {});
   await page.screenshot({ path: `${SHOTS}/smoke-addons-posts.png` });
   await page.goto(`${BASE}/dashboard`, { waitUntil: 'domcontentloaded' }); await page.waitForSelector('button[aria-label="יומן"]', { timeout: 60000 }); await page.waitForTimeout(1500); await skipTour();
@@ -103,7 +103,7 @@ try {
   const btext = (await block.innerText().catch(() => '')).replace(/\s+/g, ' ');
   check(btext.includes('רילסים עם AI: 10 מתוך 10'), 'reels: 10 מתוך 10');
   const buy = visible('[data-testid="addon-buy-reels"]');
-  check((await buy.innerText().catch(() => '')).trim() === 'עוד 10 רילסים עם AI ב-29 ₪', 'the button: עוד 10 רילסים עם AI ב-29 ₪');
+  check((await buy.innerText().catch(() => '')).replace(/\s+/g, ' ').trim() === 'עוד 10 רילסים עם AI ב-29 ₪', 'the button: עוד 10 רילסים עם AI ב-29 ₪');
   const bb = await buy.boundingBox();
   check(!!bb && bb.height >= 40 && bb.x >= 0 && bb.x + bb.width <= 430, `the button is on screen (${bb ? `${Math.round(bb.width)}x${Math.round(bb.height)}` : 'none'})`);
   check(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'no sideways scroll at 430px');

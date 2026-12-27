@@ -263,7 +263,7 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
           {/* Owner, 2026-12-23: a smaller first step than email + password, for someone who just saw an ad. */}
           <WaLeadForm lang={lang} where="home" />
           <div className="trust">
-            {[["gift", tr("חודש ראשון חינם")], ["card", tr("בלי כרטיס אשראי")], ["money", tr("{0} לחודש, מחיר סופי", [priceHe(PLAN_PRICES.launch)])], ["percent", tr("בלי אחוזים מהמכירות")]].map(([i, t]) => (
+            {[["gift", tr("חודש ראשון חינם")], ["card", tr("בלי כרטיס אשראי")], ["money", tr("{0} לחודש, מחיר סופי", [`\u2068${priceHe(PLAN_PRICES.launch)}\u2069`])], ["percent", tr("בלי אחוזים מהמכירות")]].map(([i, t]) => (
               <span key={t}><Icon name={i} size={18} />{t}</span>
             ))}
           </div>
@@ -421,7 +421,7 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
           <div className="plans" style={SHOW_PLAIN_PLAN ? undefined : { gridTemplateColumns: "1fr", maxWidth: 560, marginInline: "auto" }}>
             {SHOW_PLAIN_PLAN && <div className="pl">
               <div className="nm">{tr("מערכת תורים רגילה")}</div>
-              <div className="pr">100-170 <small>{tr("₪ לחודש + מע״מ")}</small></div>
+              <div className="pr">100-170{"\u00a0"}<small>{tr("₪ לחודש + מע״מ")}</small></div>
               <div className="sb">{tr("יומן ותזכורות. השאר בתשלום נפרד.")}</div>
               <ul><li>{tr("יומן תורים")}</li><li>{tr("תזכורות")}</li></ul>
               <p className="note" style={{ marginTop: "auto" }}>{tr("הטווח לפי מחירונים פומביים של מערכות תורים בישראל, נובמבר 2026.")}</p>
@@ -429,11 +429,13 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
             <div className="pl hot">
               {/* Owner's decision 2026-11-16: the launch price only, no struck "regular" price beside it and no end date. */}
               <div className="nm">Kalmea<p className="bd2">{tr("מחיר השקה")}</p></div>
-              <div className="pr">{priceHe(PLAN_PRICES.launch)} <span className="per">{tr("לחודש")}</span></div>
-              {/* True in both of Kalmea's tax modes (lib/kalmeaBusiness.ts): exempt adds no VAT, licensed would include it in the price. */}
-              <p className="sb" data-testid="price-final">{tr("זה המחיר הסופי. אין תוספת מע״מ ואין עלויות נסתרות.")}</p>
+              <div className="pr"><bdi>{priceHe(PLAN_PRICES.launch)}</bdi> <span className="per">{tr("לחודש")}</span></div>
+              {/* True in both of Kalmea's tax modes (lib/kalmeaBusiness.ts): exempt adds no VAT, licensed would include it in the price.
+                  Audit 2026-12-27 MD-11: no "no hidden costs" promise; paid add-ons and Grow's clearing fee exist, so we say only what is exact. */}
+              <p className="sb" data-testid="price-final">{tr("זה המחיר הסופי, בלי תוספת מע״מ.")}</p>
               {/* True: Kalmea charges only the subscription. Card clearing fees, once she connects Grow, go to Grow (lib/growPricing.ts). */}
               <p className="sb" data-testid="price-no-cut">{tr("Kalmea לא לוקחת אחוזים מהמכירות שלך")}</p>
+              {claims.deposits && <p className="sb" data-testid="price-clearing-note" style={{ fontSize: 13, opacity: .8 }}>{tr("אם תחברי סליקת אשראי, העמלה עליה היא של Grow, לא של Kalmea.")}</p>}
               {/* The yearly plan, only with NEXT_PUBLIC_ANNUAL_PLAN=1 (its price is pending the owner's confirmation, lib/pricing.ts). */}
               {annualPlanEnabled() && <p className="sb" data-testid="price-annual">{he ? annualOfferHe(PLAN_PRICES.launch) : tr("תשלום שנתי: {0} לשנה, {1} חודשים מתנה", [priceHe(annualPriceOf(PLAN_PRICES.launch)), 12 - ANNUAL_MONTHS_PAID])}</p>}
               <ul>

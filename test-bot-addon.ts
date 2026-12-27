@@ -1,4 +1,4 @@
-// The WhatsApp bot as a paid monthly add-on, 149 ₪ (owner 2026-12-13: "כן תבנה את מסך הרכישה ב-149"): lib/pricing.ts BOT_ADDON,
+// The WhatsApp bot as a paid monthly add-on, 149 ₪ (owner 2026-12-13: "כן תבנה את מסך הרכישה ב-149"): lib/pricing.ts BOT_ADDON,
 // lib/botAddon.ts, lib/billing/service.ts buyBotAddon / cancelBotAddon / renewBotAddons, lib/botAccess.ts, app/api/billing/bot,
 // app/BotAddon.jsx, the webhook stop and the daily renewal.
 import assert from 'node:assert/strict';
@@ -280,7 +280,7 @@ assert.match(raw('app/BotAddon.jsx'), /st\.releaseOn &&/);
       if (lang === 'ar') assert.ok(/[؀-ۿ]/.test(n.title), `${lang}.${k}: Arabic`);
     }
   }
-  assert.match(botNotice('renew_tomorrow', r0, 'ar').body, /149 ₪/);
+  assert.match(botNotice('renew_tomorrow', r0, 'ar').body, /149 ₪/);
   assert.match(botNotice('release_soon', r0, 'he').body, /15\.12\.2026/, 'the release date is the end + 7 days');
   assert.equal(botNotice('lapsed', r0, 'xx' as never).title, botNotice('lapsed', r0, 'he').title, 'unknown language: Hebrew');
   assert.equal(renewsTomorrow(row('active', '2026-12-14'), today), true);

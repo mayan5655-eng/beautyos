@@ -58,9 +58,14 @@ export function upgradeButtonsEnabled(env: Record<string, string | undefined> = 
   return String(env.NEXT_PUBLIC_UPGRADE_BUTTONS || '').trim() === '1'
 }
 
-/** A price the way the app's copy already writes it: "499 ₪". DOM text only; video and canvas captions have their own rules. */
+/**
+ * A price the way the app's copy already writes it: "499 ₪". DOM text only; video and canvas captions have their own rules.
+ * The space is a no-break space (U+00A0, audit 2026-12-27 MD-18): with a plain space the ₪ wrapped to the next line, away from
+ * its digits, on /ar at phone width. Inside right-to-left text also isolate it (<bdi>, or U+2068/U+2069 inside a tr() string).
+ */
+export const NBSP = '\u00a0'
 export function priceHe(n: number): string {
-  return `${Math.round(Number(n) * 100) / 100} ₪`
+  return `${Math.round(Number(n) * 100) / 100}${NBSP}₪`
 }
 
 // ── Paid add-on packs (decided 2026-10-24 with Shaked) ────────────────────────────────────────────────────────────────────────────

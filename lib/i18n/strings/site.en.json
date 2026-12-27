@@ -100,7 +100,6 @@
  "ואת": "and the",
  "והיא לא הולכת לאיבוד בין ההודעות.": "And she doesn't get lost between messages.",
  "וזו כל ההתקנה.": "That's the whole setup.",
- "זה המחיר הסופי. אין תוספת מע״מ ואין עלויות נסתרות.": "This is the final price. No VAT on top and no hidden costs.",
  "זה מתאים גם למניקוריסטיות?": "Is it for nail technicians too?",
  "חודש ראשון חינם": "First month free",
  "חזרה להרשמה": "Back to sign-up",
@@ -311,6 +310,8 @@
  "Kalmea היא המזכירה, אשת השיווק ומנהלת המכירות שלך.": "Kalmea is your receptionist, your marketer and your sales manager.",
  "שלוש עובדות.": "Three employees.",
  "אפליקציה אחת.": "One app.",
- "שני ביטולים שנמנעו או לקוחה חוזרת אחת כבר מכסים את המנוי ({0} סופי, 0% עמלה).": "Two cancellations avoided, or one client who comes back, already cover the subscription ({0} final, 0% commission).",
- "הכול בתוכנה אחת.": "All in one app."
+ "הכול בתוכנה אחת.": "All in one app.",
+ "שני ביטולים שנמנעו או לקוחה חוזרת אחת כבר מכסים את המנוי ({0} סופי, 0% עמלה ל-Kalmea).": "Two cancellations avoided, or one client who comes back, already cover the subscription ({0} final, 0% commission to Kalmea).",
+ "זה המחיר הסופי, בלי תוספת מע״מ.": "This is the final price, with no VAT on top.",
+ "אם תחברי סליקת אשראי, העמלה עליה היא של Grow, לא של Kalmea.": "If you connect card payments, the clearing fee is Grow's, not Kalmea's."
 }

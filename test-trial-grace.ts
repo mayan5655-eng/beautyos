@@ -106,7 +106,7 @@ await ok('payment link: https only, nothing when unset', () => {
   assert.equal(planPayUrl('javascript:alert(1)'), null);
   assert.equal(planPayUrl('not a url'), null);
   assert.equal(planPayUrl(' https://www.bitpay.co.il/app/me/ABC '), 'https://www.bitpay.co.il/app/me/ABC');
-  assert.equal(planPayCtaHe(349), 'לתשלום המנוי, 349 ₪ לחודש');
+  assert.equal(planPayCtaHe(349), 'לתשלום המנוי, 349 ₪ לחודש');
   assert.match(PLAN_PAY_HINT_HE, /וואטסאפ/);
 });
 
