@@ -33,6 +33,7 @@ export const BOOKING_ERRORS_HE: readonly string[] = [
   'אין טיפולים בתאריך הזה, אפשר לבחור יום אחר?',
   'השעה הזו מחוץ לשעות העבודה. אפשר לבחור מועד אחר.',
   'משהו נתקע אצלנו, לא אצלך. נסי שוב בעוד רגע.',
+  'לא הצלחנו לבדוק את תנאי המקדמה כרגע. אפשר לנסות שוב בעוד רגע?',
   HOLIDAY_CLOSED_HE,
   ...Object.values(PHONE_ERROR_HE),
   LEAD_HOURS_HE, LEAD_MINUTES_HE, MAX_AHEAD_HE, OUTSIDE_HOURS_HE,

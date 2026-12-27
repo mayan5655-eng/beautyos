@@ -9,11 +9,17 @@
 // Stuck refunds (lib/grow/refundFollowups.ts alertStuckRefunds): at the :00 run of each hour, payments still claimed 'refund_in_progress'
 // over an hour after the claim raise moneyAlert('grow:refund-stuck'): an error once when one first crosses the hour, a warning reminder
 // once a day while it stays stuck. No new cron and no new service: this job already runs every 5 minutes.
+//
+// The deposit sweep (lib/grow/cancelFees.ts sweepPaidDeposits, 2026-12-27 audit HI-02 / HI-04): a paid booking deposit whose callback follow-up
+// failed (the booking still held, no confirmation), or whose booking was cancelled in the app while the browser's fee detection never
+// arrived (no refund, no keep decision), is finished here. Every run looks at the deposits paid in the last two hours (a client waiting for
+// her confirmation), the :00 run of each hour at the last 60 days (a cancel can come long after the payment).
 import { NextResponse } from 'next/server';
 import { isAuthorizedCron, cronUnauthorized } from '../../../../lib/cronAuth';
 import { markCronRun, withCronFinish } from '../../../../lib/cronHeartbeat.js';
 import { growUiEnabled } from '@/lib/grow/adapter';
-import { releaseExpiredHolds } from '@/lib/grow/cancelFees';
+import { releaseExpiredHolds, sweepPaidDeposits, sweepWindow } from '@/lib/grow/cancelFees';
+import type { Deps } from '@/lib/grow/cancelFees';
 import { cancelDeps } from '../_cancel';
 import { moneyAlert } from '@/lib/moneyAlert.js';
 import { offerFreedHold } from '@/lib/waitlistRuntime';
@@ -34,13 +40,29 @@ async function cronPost(request: Request) {
     const r = await releaseExpiredHolds(deps, undefined, offerFreedHold);
     if (r.released || r.confirmed || r.errors) console.log(`[grow] holds: ${JSON.stringify(r)}`);
     if (r.errors) await moneyAlert('grow:release-holds', 'some deposit holds could not be released', r, { key: 'errors' });
-    return NextResponse.json({ success: true, ...r, stuckRefunds });
+    const sweep = await runDepositSweep(deps, new Date());
+    return NextResponse.json({ success: true, ...r, stuckRefunds, sweep });
   } catch (e) {
     // The consent table does not exist yet (add_grow_cancellation.sql not run): nothing to release.
     if (/does not exist|schema cache/i.test((e as Error)?.message || '')) return NextResponse.json({ success: true, skipped: 'tables-missing' });
     console.error('[grow] hold release failed:', (e as Error)?.message);
     await moneyAlert('grow:release-holds', 'hold release run failed', null, { key: 'run' });
     return NextResponse.json({ success: false, error: 'internal' }, { status: 500 });
+  }
+}
+
+/** Never throws: a failed sweep is itself alerted, and the run still answers. */
+async function runDepositSweep(deps: Deps, now: Date) {
+  try {
+    const w = sweepWindow(now);
+    const s = await sweepPaidDeposits(deps, { fromIso: w.fromIso, toIso: w.toIso, limit: w.full ? 500 : 100 });
+    if (s.repaired || s.detected || s.alerted || s.errors) console.log(`[grow] deposit sweep: ${JSON.stringify(s)}`);
+    return s;
+  } catch (e) {
+    if (/does not exist|schema cache/i.test((e as Error)?.message || '')) return { skipped: 'tables-missing' };
+    console.error('[grow] deposit sweep failed:', (e as Error)?.message);
+    await moneyAlert('grow:deposit-sweep', 'the paid deposit sweep could not run', null, { key: 'run' });
+    return { error: true };
   }
 }
 

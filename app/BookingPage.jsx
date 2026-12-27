@@ -300,6 +300,12 @@ function cleanTeam(t) {
  * the server. Without it the component falls back to reading ?t= itself, which
  * is exactly what it always did.
  */
+// The booking attempt's id (MD-02). crypto.randomUUID where the browser has it; otherwise a random id of the same shape.
+function newRequestId() {
+  try { if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") return crypto.randomUUID(); } catch { /* below */ }
+  return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (c) => { const r = (Math.random() * 16) | 0; return (c === "x" ? r : (r & 0x3) | 0x8).toString(16); });
+}
+
 export default function BookingPage({ tenantId: tenantIdProp, initialSettings = /** @type {any} */ (null), initialServices = /** @type {any} */ (null) }) {
   const tr = useTr();
   const lang = useLang();
@@ -439,6 +445,12 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   // Saving a card is a second, separate tick (Grow's rule): the client agrees that her card details are kept for future charges. A deposit
   // paid on the wallet page keeps no card (/api/grow/policy/public cardSave: false), so it asks for none.
   const needsCardTick = needsPolicy && (growPolicy.mode === "saved_card" || (growPolicy.mode === "deposit" && growPolicy.cardSave !== false));
+  // The Grow deposit applies to this booking: her manual deposit line (branding.booking_rules.deposit_amount) is not shown next to it, so the
+  // client is never asked for two deposits (2026-12-27 audit MD-04; the server leaves it out of its answer too).
+  const growDeposit = needsPolicy && growPolicy.mode === "deposit";
+  // One id per booking attempt, kept for its retry (2026-12-27 audit MD-02): an answer lost on the way back (the network, a timeout) and a
+  // second tap give the server the same id, and it answers with the booking already made, not "taken" and not a second booking.
+  const requestIdRef = useRef(null);
   // Where this visit came from (?src= / ?ref=, lib/bookingSource.ts): remembered for the visit and sent with the booking.
   useEffect(() => {
     if (tenantId && typeof window !== "undefined") rememberSource(tenantId, window.location.search);
@@ -752,6 +764,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
     if (needsCardTick && !cardOk) { setErrorMsg(tr("כדי לשמור את הכרטיס צריך לאשר את שמירת פרטי האשראי")); return; }
     if (submitting) return;
     setSubmitting(true);
+    if (!requestIdRef.current) requestIdRef.current = newRequestId();
     try {
       // The API saves the appointment AND sends WhatsApp messages to both
       // the client and the business owner. We pass the tenantId so it lands
@@ -779,9 +792,13 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
           acceptedTerms: termsRequired ? termsOk === true : undefined,
           acceptedPolicy: needsPolicy ? policyOk === true : undefined,
           acceptedCardSave: needsCardTick ? cardOk === true : undefined,
+          requestId: requestIdRef.current,
         }),
       });
       const result = await res.json();
+      // A clear answer (booked, or refused) ends this attempt: the next tap is a new booking. A lost answer (the catch below) or a server
+      // error (the booking may have been saved before it failed) keeps the id, so the retry finds that booking.
+      if (res.status < 500) requestIdRef.current = null;
       // Prefer the server's specific message (e.g. "slot taken") when provided,
       // otherwise fall back to the generic error.
       // Someone else took that time a moment ago: back to the times, nothing picked, the grid read again so it shows as taken.
@@ -1658,7 +1675,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                   <label data-testid="booking-terms" style={{ display: "flex", alignItems: "flex-start", gap: 10, padding: "12px 12px", borderRadius: "var(--r-md)", border: `1px solid ${termsOk ? pc : hair}`, background: "var(--brand-surface, #FDFBF9)", marginBottom: 12, cursor: "pointer" }}>
                     <input type="checkbox" checked={termsOk} onChange={(e) => { setTermsOk(e.target.checked); if (e.target.checked) setErrorMsg(""); }} aria-label={tr("אישור תנאי ההזמנה")} style={{ width: 20, height: 20, marginTop: 2, flexShrink: 0, accentColor: pc }} />
                     <span style={{ fontSize: "var(--t-md)", color: ink, lineHeight: 1.6 }}>
-                      {bookingRules.depositAmount > 0 && <>{tr("מקדמה של ₪")}{bookingRules.depositAmount} {tr("לתיאום התור")}{bookingRules.depositNote ? ` (${bookingRules.depositNote})` : ""}. </>}
+                      {bookingRules.depositAmount > 0 && !growDeposit && <>{tr("מקדמה של ₪")}{bookingRules.depositAmount} {tr("לתיאום התור")}{bookingRules.depositNote ? ` (${bookingRules.depositNote})` : ""}. </>}
                       {bookingRules.cancelWindowHours > 0 && <>{tr("אפשר לבטל עד")} {bookingRules.cancelWindowHours} {tr("שעות לפני התור.")} </>}
                       {tr("קראתי ואני מאשרת.")}
                     </span>
@@ -1693,7 +1710,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                   style={{ width: "100%", padding: "16px 0", borderRadius:"var(--r-md)", background: pc, color: "var(--pc-contrast, #FFFFFF)", fontSize:"var(--t-lg)", fontWeight: 600, letterSpacing: "0.8px", boxShadow:"var(--shadow-accent)" }}>
                   {submitting ?<Spinner inline label={tr("קובעת את התור")}/>: (brand?.ctaLabel || tr("קביעת תור"))}
                 </button>
-                <p style={{ ...T_META, color: faint, textAlign: "center", marginTop: 10 }}>{/* No WhatsApp promise: while the central number is off the confirmation waits for her tap. */}{tr("התור נשמר מיד, וכל הפרטים יופיעו כאן. יש שאלה? אפשר לפנות אלינו בוואטסאפ")}</p>
+                <p style={{ ...T_META, color: faint, textAlign: "center", marginTop: 10 }}>{/* No WhatsApp promise: while the central number is off the confirmation waits for her tap. */}{growDeposit ? tr("התור יישמר עבורך ל-30 דקות, עד לתשלום המקדמה. יש שאלה? אפשר לפנות אלינו בוואטסאפ") : tr("התור נשמר מיד, וכל הפרטים יופיעו כאן. יש שאלה? אפשר לפנות אלינו בוואטסאפ")}</p>
               </div>
             )}
 

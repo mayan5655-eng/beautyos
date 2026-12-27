@@ -206,8 +206,13 @@ await ok('releaseExpiredHolds tells the hook about each released appointment, an
       releaseAppointment: async (_t: string, id: string) => id === 'ap1',
       confirmAppointment: async () => true,
       updateConsent: async () => {},
+      // The paid one goes through onDepositPaid (2026-12-27 audit): its consent, compare-and-set moves, and its fee items.
+      getConsent: async (_t: string, id: string) => ({ ...consents.find((c) => c.appointment_id === id), mode: 'deposit', snapshot: {} }),
+      transitionConsent: async () => true,
+      getPayment: async (_t: string, id: string) => ({ id, status: id === 'p2' ? 'paid' : 'created' }),
+      listFees: async () => [],
     },
-    grow: { updatePayment: async () => {} },
+    grow: { updatePayment: async () => {}, updatePaymentIf: async () => true },
   };
   const r = await releaseExpiredHolds(d, undefined, (t: string, id: string) => { told.push(`${t}:${id}`); throw new Error('the hook may fail'); });
   assert.deepEqual(r, { released: 1, confirmed: 1, errors: 0 }, 'a failing hook changes nothing');

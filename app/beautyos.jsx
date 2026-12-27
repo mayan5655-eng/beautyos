@@ -4197,8 +4197,15 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // supabase/migrations/appointment-cancel-audit.sql (live, verified 2026-12-26).
   // Her cancellation policy on top of Grow (app/api/grow/fees/detect): after SHE cancels or marks a no-show, the server decides from what the client
   // agreed to whether a fee question should appear. It only ever creates a question, never a charge, and it is silent when there is no policy.
+  // A failed answer is retried once; if it still fails she is told, with a button to try again (2026-12-27 audit HI-04: it used to fail in
+  // silence, so a deposit was neither returned nor kept). A paid deposit is also finished by the server's sweep (release-holds cron).
   const notifyFeeDetect = (appointmentId, event) => {
-    fetch("/api/grow/fees/detect", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ appointmentId: String(appointmentId), event }) }).then(() => feesChanged()).catch(() => {});
+    const once = () => fetch("/api/grow/fees/detect", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ appointmentId: String(appointmentId), event }) })
+      .then(r => r.json().catch(() => null).then(j => r.ok && j && j.success !== false)).catch(() => false);
+    once().then(ok => ok || new Promise(res => setTimeout(res, 2000)).then(once)).then(ok => {
+      if (ok) { feesChanged(); return; }
+      toast(tr("השינוי בתור נשמר, אבל בדיקת דמי הביטול והמקדמה לא הושלמה."), "error", { label: tr("לנסות שוב"), onClick: () => notifyFeeDetect(appointmentId, event) });
+    });
   };
   // A fee was charged from a question: bring the new receipt into the lists (client card, cashier history, reports).
   const feeCharged = async (receiptId) => {

@@ -12,7 +12,7 @@ import { readCardTokenNotification } from './lib/grow/tokenFlow.ts';
 import type { GrowOps } from './lib/grow/ops.ts';
 import {
   activePolicy, recordConsentAndStart, saveToken, onDepositCardToken, detect, decide, retryRefund, depositForCashier, applyDeposit, feeQuestion, releaseExpiredHolds, onDepositPaid, requestDepositForAppointment,
-  freshDepositLink, pickDeposit, DUPLICATE_VOID_HE,
+  freshDepositLink, pickDeposit, DUPLICATE_VOID_HE, restoreClashes, sweepPaidDeposits, sweepWindow,
 } from './lib/grow/cancelFees.ts';
 import type { CancelRepo, ConsentRow, CardConsentRow, FeeItem, TokenRow, ApptRow, PaymentRow, Deps, FeeStatus } from './lib/grow/cancelFees.ts';
 import type { LedgerRow } from './lib/grow/tokenCharge.ts';
@@ -654,8 +654,14 @@ await ok('the release run confirmed a paid deposit first: its callback afterward
   const p = [...w.payments.values()][0];
   Object.assign(p, { status: 'paid', transaction_id: 'tx1', paid_at: '2026-11-10T06:29:00Z' });
   w.at('2026-11-10T06:31:00Z');
-  assert.deepEqual(await releaseExpiredHolds(w.deps()), { released: 0, confirmed: 1, errors: 0 });
-  assert.deepEqual(await onDepositPaid(w.deps(), { tenantId: TENANT, appointmentId: 'a1', paymentId: p.id }), { outcome: 'confirmed', appointmentId: 'a1' });
+  // 2026-12-27 audit MD-01: the run that confirms it is the one that sends her message (once); the callback after it does nothing twice.
+  const told: string[] = [];
+  const d = { ...w.deps(), notifyConfirmed: async (_t: string, id: string) => { told.push(id); } };
+  assert.deepEqual(await releaseExpiredHolds(d), { released: 0, confirmed: 1, errors: 0 });
+  assert.deepEqual(told, ['a1'], 'the release run sends the confirmation');
+  assert.deepEqual(await onDepositPaid(d, { tenantId: TENANT, appointmentId: 'a1', paymentId: p.id }), { outcome: 'already', appointmentId: 'a1' });
+  assert.deepEqual(told, ['a1'], 'the callback after it sends nothing again');
+  assert.equal(w.consents[0].status, 'deposit_paid');
   assert.equal(w.calls.refund, 0); assert.equal(w.fees.length, 0);
 });
 
@@ -832,7 +838,9 @@ await ok('nothing is charged without her tap: only decide() charges a token, det
 await ok('public booking keeps working for blocked tenants and for mode off: no plan guard, silent fallbacks, the flag', () => {
   const book = read('app/api/book-appointment/route.js');
   assert.ok(!/planGuard|requireActiveTenant|is_tenant_active/.test(book), 'the public booking route has no plan guard');
-  assert.ok(/policy = null;/.test(book) && /booking without it/.test(book), 'an unreadable policy means "no policy"');
+  // 2026-12-27 audit MD-05: an unreadable policy is "no policy" for every service EXCEPT one that requires a deposit, which fails closed.
+  assert.ok(/policy = null;/.test(book) && /policyUnreadable = !\/does not exist\|schema cache\/i\.test\(msg\)/.test(book), 'an unreadable policy means "no policy" (a missing table too)');
+  assert.ok(/if \(policyUnreadable && svcRow\.requires_deposit === true\) \{[\s\S]{0,200}status: 503/.test(book), 'but a deposit service is refused with 503, try again');
   assert.ok(/policy && acceptedPolicy !== true/.test(book), 'a policy requires the tick on the server too');
   assert.ok(/growUiEnabled\(process\.env, activeTenantId\) \? cancelDeps\(\) : null/.test(book), 'behind the Grow flag');
   for (const f of ['policy/public/route.ts', 'mock-token/route.ts']) assert.ok(!/planGuard|requireActiveTenant|is_tenant_active/.test(read(`app/api/grow/${f}`)), `${f} has no plan guard`);
@@ -915,6 +923,167 @@ await ok('the live token calls are the documented ones, checked against Grow san
   for (const call of ['createPaymentProcess', 'createTransactionWithToken', 'getTokenTransactionsByExternalIdentifiers', 'refundTransaction']) assert.ok(live.includes(call), `${call} is called`);
   assert.ok(!/TODO\(grow-docs\)/.test(read('lib/grow/ops.ts')), 'no guessed field is left in the token operations');
   assert.ok(/apiKey/.test(read('lib/grow/tokenFlow.ts')) && !/x-api-key/.test(live), 'the apiKey is a body field, never a header');
+});
+
+
+// ── 2026-12-27 audit: the deposit chain (HI-01..HI-04, MD-01) ───────────────
+await ok('HI-01 restoreClashes: the booking route rules: same practitioner only, each side busy until its end plus its buffer', () => {
+  const none = () => 0;
+  const a = { start_minute: 600, hour: 10, duration: 60, staff_id: null, service: 'פנים' };
+  assert.equal(restoreClashes(a, [{ start_minute: 660, hour: 11, duration: 60, staff_id: null }], none), false, 'back to back is free');
+  assert.equal(restoreClashes(a, [{ start_minute: 660, hour: 11, duration: 60, staff_id: null }], (x) => (x.service === 'פנים' ? 15 : 0)), true, 'her 15-minute buffer after the treatment takes the next start');
+  assert.equal(restoreClashes(a, [{ start_minute: 540, hour: 9, duration: 60, staff_id: null, buffer_minutes: 10 }], (x) => Number(x.buffer_minutes) || 0), true, 'the earlier appointment\'s buffer reaches into it');
+  assert.equal(restoreClashes(a, [{ start_minute: 600, hour: 10, duration: 60, staff_id: 'st-2' }], none), false, 'another practitioner at the same time is no clash');
+  assert.equal(restoreClashes({ ...a, staff_id: 'st-2' }, [{ start_minute: 630, hour: 10, duration: 30, staff_id: 'st-2' }], none), true, 'the same practitioner is');
+  const src = read('lib/grow/cancelFees.ts');
+  const body = src.slice(src.indexOf('async restoreAppointment(tenantId, appointmentId) {'), src.indexOf('async insertCardConsent(row) {'));
+  assert.ok(/e3\.code === '23P01' \|\| e3\.code === '23505'\)\) return 'slot-taken'/.test(body), 'a database overlap on the restore is a taken slot (the deposit goes back), never a thrown error');
+  assert.ok(/bufferLookup\(/.test(body) && /staff_id/.test(body) && /restoreClashes\(a,/.test(body), 'the real repo reads buffers and staff and uses restoreClashes');
+});
+
+await ok('HI-02 a callback whose follow-up failed is finished by Grow\'s next (duplicate) callback, once', async () => {
+  const w = world('2026-11-10T06:00:00Z');
+  const policy = w.setPolicy({ mode: 'deposit', deposit: { type: 'fixed', value: 100 } });
+  await book(w, 'a1', policy);
+  const p = [...w.payments.values()][0];
+  let fail = true; let runs = 0;
+  const afterPaid = async (pay: GrowPayment) => { runs++; if (fail) throw new Error('db blip'); await onDepositPaid(w.deps(), { tenantId: pay.tenant_id, appointmentId: pay.appointment_id, paymentId: pay.id }); };
+  const d = { ...w.deps().chargeDeps, now: w.now, afterPaid };
+  assert.equal((await applyNotificationByProcess(mockNotification(p as never, 'success', 'tx-1'), d)).status, 'paid');
+  assert.equal(w.appts.get('a1')!.confirmation_status, 'pending', 'the follow-up failed: still held');
+  fail = false;
+  w.at('2026-11-10T06:01:00Z');
+  await applyNotificationByProcess(mockNotification(p as never, 'success', 'tx-1'), d);
+  assert.equal(runs, 1, 'a duplicate inside two minutes is the twin delivery: not re-run');
+  w.at('2026-11-10T06:04:00Z');
+  assert.equal((await applyNotificationByProcess(mockNotification(p as never, 'success', 'tx-1'), d)).status, 'already');
+  assert.equal(runs, 2, 'a later duplicate re-runs the follow-up');
+  assert.equal(w.appts.get('a1')!.confirmation_status, 'confirmed'); assert.equal(w.consents[0].status, 'deposit_paid');
+  w.at('2026-11-10T06:10:00Z');
+  await applyNotificationByProcess(mockNotification(p as never, 'success', 'tx-1'), d);
+  assert.equal(w.receipts.length, 1, 'one receipt'); assert.equal(w.calls.refund, 0);
+  assert.deepEqual(await onDepositPaid(w.deps(), { tenantId: TENANT, appointmentId: 'a1', paymentId: p.id }), { outcome: 'already', appointmentId: 'a1' }, 'and a run after that does nothing');
+});
+
+await ok('HI-02 onDepositPaid is idempotent where money moves: a deposit for a gone booking is refunded once, however often it runs', async () => {
+  const w = world('2026-11-10T06:00:00Z');
+  const policy = w.setPolicy({ mode: 'deposit', deposit: { type: 'fixed', value: 100 } });
+  await book(w, 'a1', policy);
+  w.cancel('a1');
+  const p = [...w.payments.values()][0];
+  Object.assign(p, { status: 'paid', transaction_id: 'tx1', paid_at: '2026-11-10T06:05:00Z' });
+  const first = await onDepositPaid(w.deps(), { tenantId: TENANT, appointmentId: 'a1', paymentId: p.id });
+  assert.equal(first.outcome, 'refunded'); assert.equal(w.calls.refund, 1);
+  assert.equal(w.consents[0].status, 'deposit_paid', 'marked only after the refund ran');
+  for (let k = 0; k < 3; k++) await onDepositPaid(w.deps(), { tenantId: TENANT, appointmentId: 'a1', paymentId: p.id });
+  assert.equal(w.calls.refund, 1, 'never refunded twice'); assert.equal(w.fees.length, 1);
+});
+
+await ok('HI-02 a run that died after the refund but before deposit_paid is finished without a second refund', async () => {
+  const w = world('2026-11-10T06:00:00Z');
+  const policy = w.setPolicy({ mode: 'deposit', deposit: { type: 'fixed', value: 100 } });
+  await book(w, 'a1', policy);
+  w.cancel('a1');
+  const p = [...w.payments.values()][0];
+  Object.assign(p, { status: 'paid', transaction_id: 'tx1', paid_at: '2026-11-10T06:05:00Z' });
+  const d0 = w.deps();
+  const dying = { ...d0, repo: { ...d0.repo, updateConsent: async () => { throw new Error('died'); } } };
+  await assert.rejects(onDepositPaid(dying, { tenantId: TENANT, appointmentId: 'a1', paymentId: p.id }));
+  assert.equal(w.calls.refund, 1); assert.equal(w.consents[0].status, 'awaiting_deposit');
+  assert.equal((await onDepositPaid(w.deps(), { tenantId: TENANT, appointmentId: 'a1', paymentId: p.id })).outcome, 'refunded', 'the rerun reports the refund that happened');
+  assert.equal(w.calls.refund, 1, 'and sends nothing to Grow again'); assert.equal(w.consents[0].status, 'deposit_paid');
+});
+
+await ok('HI-03 the hold release never overwrites a payment or a consent the callback changed a moment earlier', async () => {
+  const w = world('2026-11-10T06:00:00Z');
+  const policy = w.setPolicy({ mode: 'deposit', deposit: { type: 'fixed', value: 100 } });
+  await book(w, 'a1', policy);
+  const p = [...w.payments.values()][0];
+  w.at('2026-11-10T06:31:00Z');
+  const d0 = w.deps();
+  // The release reads the deposit as unpaid; the callback marks it paid (and the consent deposit_paid) right after that read.
+  const racing = { ...d0, repo: { ...d0.repo, getDepositPayment: async (t: string, id: string) => {
+    const row = await d0.repo.getDepositPayment(t, id);
+    Object.assign(p, { status: 'paid', transaction_id: 'tx1', paid_at: '2026-11-10T06:30:59Z' });
+    w.consents[0].status = 'deposit_paid';
+    return row;
+  } } };
+  await releaseExpiredHolds(racing);
+  assert.equal(p.status, 'paid', 'the paid payment stays paid (it used to be overwritten to cancelled)');
+  assert.equal(w.consents[0].status, 'deposit_paid', 'and the consent stays deposit_paid');
+  // With the compare-and-set methods of the real repo, the same.
+  const w2 = world('2026-11-10T06:00:00Z');
+  await book(w2, 'a1', w2.setPolicy({ mode: 'deposit', deposit: { type: 'fixed', value: 100 } }));
+  const p2 = [...w2.payments.values()][0];
+  w2.at('2026-11-10T06:31:00Z');
+  const d2 = w2.deps();
+  let casPay = 0, casConsent = 0;
+  const cas = {
+    ...d2,
+    grow: { ...d2.grow, updatePaymentIf: async (id: string, from: string, patch: Record<string, unknown>) => { casPay++; const x = w2.payments.get(id)!; if (x.status !== from) return false; Object.assign(x, patch); return true; } },
+    repo: { ...d2.repo, transitionConsent: async (id: string, from: ConsentRow['status'][], patch: Partial<ConsentRow>) => { casConsent++; const c = w2.consents.find((y) => y.id === id)!; if (!from.includes(c.status)) return false; Object.assign(c, patch); return true; } },
+  };
+  assert.deepEqual(await releaseExpiredHolds(cas), { released: 1, confirmed: 0, errors: 0 });
+  assert.equal(casPay, 1); assert.equal(casConsent, 1);
+  assert.equal(p2.status, 'cancelled'); assert.equal(w2.consents[0].status, 'hold_expired');
+});
+
+const sweepDeps = (w: ReturnType<typeof world>, extra: Partial<CancelRepo> = {}, told: string[] = []): Deps => {
+  const d = w.deps();
+  return {
+    ...d,
+    notifyConfirmed: async (_t: string, id: string) => { told.push(id); },
+    repo: { ...d.repo, listPaidDeposits: async () => [...w.payments.values()].filter((x) => x.kind === 'deposit' && x.status === 'paid').map((x) => ({ ...x, amount: Number(x.amount) } as unknown as PaymentRow)), ...extra },
+  };
+};
+
+await ok('HI-02/MD-01 sweep: a paid deposit whose callback never finished is confirmed and the client gets her message, once', async () => {
+  const w = world('2026-11-10T06:00:00Z');
+  await book(w, 'a1', w.setPolicy({ mode: 'deposit', deposit: { type: 'fixed', value: 100 } }));
+  const p = [...w.payments.values()][0];
+  Object.assign(p, { status: 'paid', transaction_id: 'tx1', paid_at: '2026-11-10T06:05:00Z' });
+  w.at('2026-11-10T06:15:00Z');
+  const told: string[] = [];
+  const r = await sweepPaidDeposits(sweepDeps(w, {}, told), { fromIso: '2026-11-10T04:00:00Z', toIso: '2026-11-10T06:10:00Z' });
+  assert.deepEqual(r, { scanned: 1, repaired: 1, detected: 0, alerted: 0, errors: 0 });
+  assert.equal(w.appts.get('a1')!.confirmation_status, 'confirmed'); assert.equal(w.consents[0].status, 'deposit_paid');
+  assert.deepEqual(told, ['a1']);
+  const again = await sweepPaidDeposits(sweepDeps(w, {}, told), { fromIso: '2026-11-10T04:00:00Z', toIso: '2026-11-10T06:10:00Z' });
+  assert.deepEqual(again, { scanned: 1, repaired: 0, detected: 0, alerted: 0, errors: 0 }, 'a second run finds nothing to do');
+  assert.deepEqual(told, ['a1'], 'no second message');
+});
+
+await ok('HI-04 sweep: her cancel in the app whose detection never arrived: the deposit is returned, judged as of the cancel; unknown canceller is alerted', async () => {
+  const w = world('2026-11-10T06:00:00Z');
+  const policy = w.setPolicy({ mode: 'deposit', deposit: { type: 'fixed', value: 100 } });
+  await payDeposit(w, 'a1', policy);
+  w.at('2026-11-10T08:00:00Z');
+  w.cancel('a1');
+  w.at('2026-11-10T08:02:00Z');
+  const cancelled = { cancelled_at: '2026-11-10T08:00:00Z', cancelled_by: 'business' };
+  const win = { fromIso: '2026-09-10T00:00:00Z', toIso: '2026-11-10T07:57:00Z' };
+  assert.equal((await sweepPaidDeposits(sweepDeps(w, { getCancellation: async () => cancelled }), win)).detected, 0, 'a cancel of the last few minutes is left to the app');
+  assert.equal(w.calls.refund, 0);
+  w.at('2026-11-10T08:20:00Z');
+  const r = await sweepPaidDeposits(sweepDeps(w, { getCancellation: async () => cancelled }), win);
+  assert.deepEqual(r, { scanned: 1, repaired: 0, detected: 1, alerted: 0, errors: 0 });
+  assert.equal(w.calls.refund, 1, 'her cancel returns the deposit'); assert.equal(w.fees[0].kind, 'deposit_return'); assert.equal(w.fees[0].status, 'refunded');
+  const r2 = await sweepPaidDeposits(sweepDeps(w, { getCancellation: async () => cancelled }), win);
+  assert.equal(r2.scanned, 0, 'the refunded payment is no longer a paid deposit'); assert.equal(w.calls.refund, 1);
+
+  const v = world('2026-11-10T06:00:00Z');
+  await payDeposit(v, 'a1', v.setPolicy({ mode: 'deposit', deposit: { type: 'fixed', value: 100 } }));
+  v.cancel('a1');
+  v.at('2026-11-10T09:00:00Z');
+  const rv = await sweepPaidDeposits(sweepDeps(v, { getCancellation: async () => ({ cancelled_at: null, cancelled_by: null }) }), win);
+  assert.equal(rv.alerted, 1); assert.equal(v.calls.refund, 0, 'never guesses who cancelled'); assert.ok(v.alerts.some((a) => a.code === 'grow:deposit-sweep'));
+});
+
+await ok('sweepWindow: two hours every run, 60 days at the :00 run, never the last five minutes', () => {
+  const quick = sweepWindow(new Date('2026-11-10T08:17:00Z'));
+  assert.equal(quick.full, false); assert.equal(quick.fromIso, '2026-11-10T06:17:00.000Z'); assert.equal(quick.toIso, '2026-11-10T08:12:00.000Z');
+  const full = sweepWindow(new Date('2026-11-10T08:02:00Z'));
+  assert.equal(full.full, true); assert.equal(full.fromIso, '2026-09-11T08:02:00.000Z');
 });
 
 console.log(`grow cancel: ${n} ok`);

@@ -27,6 +27,8 @@ import type { CardTokenNotification } from './tokenFlow.ts';
 import { growText } from './payload.ts';
 import { walletLink } from './wallet.ts';
 import { moneyAlert } from '../moneyAlert.js';
+import { bufferLookup, businessBufferDefault } from '../serviceBuffer.ts';
+import { isMissingColumnError } from '../pgError.ts';
 
 export type Account = { user_id: string; enabled: boolean };
 
@@ -108,6 +110,16 @@ export type CancelRepo = LedgerRepo & {
   getConsent(tenantId: string, appointmentId: string): Promise<ConsentRow | null>;
   insertConsent(row: Omit<ConsentRow, 'id' | 'deposit_applied_receipt_id'>): Promise<ConsentRow>;
   updateConsent(id: string, patch: Partial<ConsentRow>): Promise<void>;
+  /**
+   * Compare-and-set on the consent: the patch is written only while its status is one of `from`. True when THIS call changed it. Optional so
+   * older in-memory repos keep working (moveConsent falls back to a read-then-write). The hold release and the deposit callback race on
+   * this row (2026-12-27 audit HI-03); whoever moves it to deposit_paid is the one that sends the confirmation (MD-01).
+   */
+  transitionConsent?(id: string, from: ConsentRow['status'][], patch: Partial<ConsentRow>): Promise<boolean>;
+  /** Paid booking deposits (grow_payments kind 'deposit', status 'paid') whose paid_at is in [fromIso, toIso), oldest first. For the sweep. */
+  listPaidDeposits?(fromIso: string, toIso: string, limit?: number): Promise<PaymentRow[]>;
+  /** Who cancelled an appointment and when (appointments.cancelled_by / cancelled_at). For the sweep, which must judge the cancel as of then. */
+  getCancellation?(tenantId: string, appointmentId: string): Promise<{ cancelled_at: string | null; cancelled_by: string | null } | null>;
   /** Deposit holds that ran out: consents still awaiting the deposit whose hold_expires_at is before `nowIso`. */
   listExpiredHolds(nowIso: string, tenantId?: string): Promise<ConsentRow[]>;
   /** pending -> cancelled (by the system) if the appointment is still pending; true when it was released. */
@@ -173,6 +185,12 @@ export type Deps = {
   /** Refunds of deposits paid on the wallet page: the wallet's own credentials (the token credentials belong to another page). */
   depositRefundOps?: GrowOps;
   now?: () => Date;
+  /**
+   * Sends the client her "you're booked" message for a held deposit booking that just became confirmed (app/api/grow/_cancel.ts
+   * sendDepositConfirmation, which skips a booking whose confirmation_sent is already true). Called by the hold release cron and the deposit
+   * sweep when THEY confirm it (2026-12-27 audit MD-01); the Grow callback sends it through afterPaidHook. Never throws into the caller.
+   */
+  notifyConfirmed?: (tenantId: string, appointmentId: string) => Promise<unknown>;
   /** The operator alert (lib/moneyAlert.js by default). Injected by tests. Never throws. */
   alert?: (code: string, message: string, details: Record<string, unknown>, opts?: { severity?: 'error' | 'warning'; key?: string }) => Promise<unknown>;
 };
@@ -182,6 +200,27 @@ const raise = async (d: Deps, code: string, message: string, details: Record<str
   try { await (d.alert || moneyAlert)(code, message, details, opts); } catch { /* an alert never fails the money path */ }
 };
 const round2 = (n: number) => Math.round(n * 100) / 100;
+/** The consent's status moves only from one of `from` (compare-and-set when the repo can, else read-then-write). True when this call moved it. */
+async function moveConsent(d: Deps, c: ConsentRow, from: ConsentRow['status'][], patch: Partial<ConsentRow>): Promise<boolean> {
+  if (d.repo.transitionConsent) return d.repo.transitionConsent(c.id, from, patch);
+  const fresh = await d.repo.getConsent(c.tenant_id, c.appointment_id);
+  if (!fresh || !from.includes(fresh.status)) return false;
+  await d.repo.updateConsent(c.id, patch);
+  return true;
+}
+/** The payment moves only from `fromStatus` (compare-and-set when the repo can, else read-then-write). True when this call moved it. */
+async function movePayment(d: Deps, tenantId: string, paymentId: string, fromStatus: string, patch: Record<string, unknown>): Promise<boolean> {
+  if (d.grow.updatePaymentIf) return d.grow.updatePaymentIf(paymentId, fromStatus, patch);
+  const fresh = await d.repo.getPayment(tenantId, paymentId);
+  if (!fresh || fresh.status !== fromStatus) return false;
+  await d.grow.updatePayment(paymentId, patch);
+  return true;
+}
+/** The confirmation message after a held booking became confirmed here (not in the callback). Never fails the money path. */
+async function notifyConfirmed(d: Deps, tenantId: string, appointmentId: string): Promise<void> {
+  if (!d.notifyConfirmed) return;
+  try { await d.notifyConfirmed(tenantId, appointmentId); } catch (e) { console.warn('[grow] confirmation after a deposit failed:', (e as Error)?.message); }
+}
 const startOf = (a: ApptRow): number | null => (a.start_minute != null ? Number(a.start_minute) : a.hour != null ? Number(a.hour) * 60 : null);
 const priceOf = (a: ApptRow) => { const p = Number(a.price); return Number.isFinite(p) && p > 0 ? p : 0; };
 
@@ -652,22 +691,28 @@ export async function releaseExpiredHolds(d: Deps, tenantId?: string, onReleased
 }
 
 async function releaseOneHold(d: Deps, c: ConsentRow, out: { released: number; confirmed: number; errors: number }): Promise<boolean> {
-  {
-    const dep = await d.repo.getDepositPayment(c.tenant_id, c.appointment_id);
-    if (dep && dep.status === 'paid') {
-      // Paid just before the hold ran out: the callback may not have been processed yet. Confirm now.
-      await d.repo.confirmAppointment(c.tenant_id, c.appointment_id);
-      await d.repo.updateConsent(c.id, { status: 'deposit_paid', hold_expires_at: null });
+  const dep = await d.repo.getDepositPayment(c.tenant_id, c.appointment_id);
+  if (dep && dep.status === 'paid') {
+    // Paid just before the hold ran out: the callback may not have been processed yet. The same path as the callback (onDepositPaid):
+    // a booking that is still there is confirmed, one that is gone gets its deposit back. Whoever moves the consent to deposit_paid sends
+    // the client her confirmation (2026-12-27 audit MD-01: this branch used to confirm the booking and tell her nothing).
+    const r = await onDepositPaid(d, { tenantId: c.tenant_id, appointmentId: c.appointment_id, paymentId: dep.id });
+    if (r.outcome === 'confirmed' || r.outcome === 'restored') {
       out.confirmed++;
-      return false;
+      await notifyConfirmed(d, c.tenant_id, c.appointment_id);
     }
-    const released = await d.repo.releaseAppointment(c.tenant_id, c.appointment_id);
-    if (released) out.released++;
-    // Whatever happened to the appointment (she may have cancelled it herself), the hold is over and the unpaid page must not take money later.
-    if (dep && dep.status === 'created') await d.grow.updatePayment(dep.id, { status: 'cancelled', error: 'deposit hold expired', updated_at: clock(d).toISOString() });
-    await d.repo.updateConsent(c.id, { status: 'hold_expired', hold_expires_at: null });
-    return released;
+    return false;
   }
+  const released = await d.repo.releaseAppointment(c.tenant_id, c.appointment_id);
+  if (released) out.released++;
+  // Whatever happened to the appointment (she may have cancelled it herself), the hold is over and the unpaid page must not take money later.
+  // Both writes are conditional (2026-12-27 audit HI-03): a payment the callback marked paid since the read above stays paid (it used to be
+  // overwritten to cancelled, so it was never deducted at the till and its refund could not be retried), and a consent the callback already
+  // moved to deposit_paid stays there. A paid deposit whose booking was just released is then restored or refunded by onDepositPaid.
+  const nowIso = clock(d).toISOString();
+  if (dep && dep.status === 'created') await movePayment(d, c.tenant_id, dep.id, 'created', { status: 'cancelled', error: 'deposit hold expired', updated_at: nowIso });
+  await moveConsent(d, c, ['awaiting_deposit'], { status: 'hold_expired', hold_expires_at: null });
+  return released;
 }
 
 export type DepositPaidResult =
@@ -675,6 +720,8 @@ export type DepositPaidResult =
   | { outcome: 'refunded' | 'refund_failed'; appointmentId: string }
   /** A second paid deposit for a booking that already had one: refunded automatically when possible, otherwise flagged. No message. */
   | { outcome: 'duplicate'; appointmentId: string; refunded: boolean }
+  /** Handled before (a repeated callback, the hold cron or the sweep got there first): nothing was done twice, no message. */
+  | { outcome: 'already'; appointmentId: string }
   | { outcome: 'none' };
 
 /** The void reason of the receipt of a duplicate deposit that went back (it leaves her takings). */
@@ -697,25 +744,53 @@ export async function onDepositPaid(d: Deps, i: { tenantId: string; appointmentI
   const kept = await d.repo.getDepositPayment(i.tenantId, i.appointmentId);
   if (kept && kept.status === 'paid' && String(kept.id) !== String(i.paymentId)) {
     const dup = await d.repo.getPayment(i.tenantId, i.paymentId);
-    if (dup && dup.status === 'paid') return refundExtraDeposit(d, i.tenantId, consent, dup, kept.id);
+    if (dup && dup.status === 'paid') {
+      // Re-runnable (2026-12-27 audit HI-02): an extra payment that already has its own item was handled; it is never refunded twice.
+      if (await feeForPayment(d, i.tenantId, i.appointmentId, dup.id)) return { outcome: 'already', appointmentId: i.appointmentId };
+      return refundExtraDeposit(d, i.tenantId, consent, dup, kept.id);
+    }
   }
+
+  // deposit_paid is written only once everything below is done, so a run that failed half way leaves the consent where it was and the
+  // next run (a repeated callback, the hold cron, the sweep) finishes it. Once it is deposit_paid, this is a no-op (2026-12-27 audit HI-02).
+  if (consent.status === 'deposit_paid') return { outcome: 'already', appointmentId: i.appointmentId };
+  const paid = { status: 'deposit_paid' as const, hold_expires_at: null };
 
   if (consent.status === 'hold_expired') {
     const r = await d.repo.restoreAppointment(i.tenantId, i.appointmentId);
     if (r === 'restored') {
-      await d.repo.updateConsent(consent.id, { status: 'deposit_paid', hold_expires_at: null });
-      return { outcome: 'restored', appointmentId: i.appointmentId };
+      const won = await moveConsent(d, consent, ['hold_expired'], paid);
+      return won ? { outcome: 'restored', appointmentId: i.appointmentId } : { outcome: 'already', appointmentId: i.appointmentId };
     }
-    if (r === 'slot-taken') return returnUnwantedDeposit(d, i, consent);
+    if (r === 'slot-taken') {
+      const back = await returnUnwantedDeposit(d, i, consent);
+      await moveConsent(d, consent, ['hold_expired'], paid);
+      return back;
+    }
     return { outcome: 'none' };
   }
 
   const confirmed = await d.repo.confirmAppointment(i.tenantId, i.appointmentId);
-  await d.repo.updateConsent(consent.id, { status: 'deposit_paid', hold_expires_at: null });
   // Paid for a booking that is no longer there (2026-11-18 audit): she cancelled it during the hold, or the hold was being released
   // at that moment, while the client's payment page was still open. No "you're booked" message, and the money goes back.
-  if (!confirmed) return returnUnwantedDeposit(d, i, consent);
-  return { outcome: 'confirmed', appointmentId: i.appointmentId };
+  if (!confirmed) {
+    const back = await returnUnwantedDeposit(d, i, consent);
+    await moveConsent(d, consent, ['awaiting_deposit', 'step_failed', 'hold_expired'], paid);
+    return back;
+  }
+  // Exactly one caller moves it (the callback, the hold cron, the sweep): that one says 'confirmed' and its caller sends the message.
+  const won = await moveConsent(d, consent, ['awaiting_deposit', 'step_failed'], paid);
+  if (won) return { outcome: 'confirmed', appointmentId: i.appointmentId };
+  // Lost the race to the hold cron, which marked it hold_expired after this confirm: the booking stands, so finish it as a restore.
+  const now = await d.repo.getConsent(i.tenantId, i.appointmentId);
+  if (now && now.status === 'hold_expired' && await moveConsent(d, now, ['hold_expired'], paid)) return { outcome: 'restored', appointmentId: i.appointmentId };
+  return { outcome: 'already', appointmentId: i.appointmentId };
+}
+
+/** The fee item that already names this payment, if any (a deposit_return or deposit_duplicate written for it before). */
+async function feeForPayment(d: Deps, tenantId: string, appointmentId: string, paymentId: string): Promise<FeeItem | null> {
+  const items = await d.repo.listFees(tenantId, { appointmentId });
+  return items.find((f) => f.grow_payment_id != null && String(f.grow_payment_id) === String(paymentId)) || null;
 }
 
 /** The slot is not hers (taken, or the booking is gone): this deposit goes back. A deposit_return already used up is handled as an extra one. */
@@ -724,6 +799,10 @@ async function returnUnwantedDeposit(d: Deps, i: { tenantId: string; appointment
   const dep = await d.repo.getPayment(i.tenantId, i.paymentId);
   const appt = await d.repo.getAppointment(i.tenantId, appointmentId);
   if (!dep) return { outcome: 'none' };
+  // Re-runnable (2026-12-27 audit HI-02): this payment already has its return item, so it is never sent back to Grow a second time.
+  const prior = await feeForPayment(d, i.tenantId, appointmentId, dep.id);
+  if (prior) return { outcome: prior.status === 'refunded' ? 'refunded' : 'refund_failed', appointmentId };
+  if (dep.status !== 'paid') return { outcome: 'none' };
   const item = await d.repo.insertFeeIfAbsent({ tenant_id: i.tenantId, appointment_id: appointmentId, client_id: consent.client_id, client_name: consent.client_name, service: appt?.service ?? null, kind: 'deposit_return', amount: round2(Number(dep.amount)), status: 'refund_failed', grow_payment_id: dep.id });
   // This booking's deposit_return is already used (an earlier payment of it went back): this one must not be kept silently either.
   if (!item) return refundExtraDeposit(d, i.tenantId, consent, dep, null);
@@ -764,6 +843,92 @@ async function refundExtraDeposit(d: Deps, tenantId: string, consent: ConsentRow
   return { outcome: 'duplicate', appointmentId, refunded: false };
 }
 
+// ── the deposit sweep ────────────────────────────────────────────────────────
+
+export type SweepResult = { scanned: number; repaired: number; detected: number; alerted: number; errors: number };
+
+/**
+ * The safety net under every paid booking deposit (2026-12-27 audit HI-02 and HI-04), run by the hold release cron. A paid deposit must end in
+ * one of two states, and this finds the ones that did not and finishes them:
+ *   1. its consent is deposit_paid (or, for an extra payment, it has its own deposit_duplicate item). A callback whose follow-up failed, or
+ *      died half way, left it awaiting: onDepositPaid runs again (it is idempotent) and a booking it confirms gets its message.
+ *   2. if the booking was then cancelled or marked no-show, there is a fee item for it (kept, returned or credited). Her cancel in the app
+ *      asks for detection from the browser, which can fail (no network, a closed tab): detect runs here for it, judged as of the moment of
+ *      the cancel (cancelled_at) and by who cancelled (cancelled_by). When that cannot be known, the operator is alerted instead of guessing,
+ *      because the answer decides whether the client's money goes back.
+ * Payments paid in the last few minutes are left to their own callback. Every row is its own try; nothing here ever charges a card.
+ */
+export async function sweepPaidDeposits(d: Deps, o: { fromIso: string; toIso: string; limit?: number }): Promise<SweepResult> {
+  const out: SweepResult = { scanned: 0, repaired: 0, detected: 0, alerted: 0, errors: 0 };
+  if (!d.repo.listPaidDeposits) return out;
+  const paid = await d.repo.listPaidDeposits(o.fromIso, o.toIso, o.limit ?? 300);
+  for (const p of paid) {
+    if (!p.appointment_id) continue;
+    out.scanned++;
+    try {
+      const step = await sweepOne(d, p);
+      if (step === 'repaired') out.repaired++;
+      else if (step === 'detected') out.detected++;
+      else if (step === 'alerted') out.alerted++;
+    } catch (e) {
+      out.errors++;
+      console.error('[grow] deposit sweep failed for payment', p.id, (e as Error)?.message);
+      await raise(d, 'grow:deposit-sweep', 'a paid booking deposit could not be checked or finished by the sweep: check the booking and the deposit by hand', { paymentId: p.id, tenantId: p.tenant_id, appointmentId: p.appointment_id }, { key: `sweep:${p.id}` });
+    }
+  }
+  return out;
+}
+
+/** The window of one cron run's sweep: the last two hours every run, the last 60 days at the :00 run (the hourly full pass). */
+export function sweepWindow(now: Date): { fromIso: string; toIso: string; full: boolean } {
+  const full = now.getUTCMinutes() < 5;
+  const back = full ? 60 * 24 * 60 : 2 * 60;
+  // Five minutes of grace: a deposit paid just now is its own callback's job.
+  return { fromIso: new Date(now.getTime() - back * 60_000).toISOString(), toIso: new Date(now.getTime() - 5 * 60_000).toISOString(), full };
+}
+
+async function sweepOne(d: Deps, p: PaymentRow): Promise<'ok' | 'repaired' | 'detected' | 'alerted'> {
+  const tenantId = p.tenant_id, appointmentId = String(p.appointment_id);
+  const consent = await d.repo.getConsent(tenantId, appointmentId);
+  if (!consent || consent.mode !== 'deposit') return 'ok';
+  const kept = await d.repo.getDepositPayment(tenantId, appointmentId);
+  const isExtra = !!kept && kept.status === 'paid' && String(kept.id) !== String(p.id);
+  if (isExtra) {
+    if (await feeForPayment(d, tenantId, appointmentId, p.id)) return 'ok';
+    await onDepositPaid(d, { tenantId, appointmentId, paymentId: p.id });
+    return 'repaired';
+  }
+  if (consent.status !== 'deposit_paid') {
+    const r = await onDepositPaid(d, { tenantId, appointmentId, paymentId: p.id });
+    if (r.outcome === 'confirmed' || r.outcome === 'restored') await notifyConfirmed(d, tenantId, appointmentId);
+    console.warn('[grow] deposit sweep finished an unprocessed paid deposit', p.id, r.outcome);
+    return 'repaired';
+  }
+  const appt = await d.repo.getAppointment(tenantId, appointmentId);
+  if (!appt) return 'ok';
+  const event: Event | null = appt.confirmation_status === 'cancelled' ? 'cancel' : appt.confirmation_status === 'no_show' ? 'no_show' : null;
+  if (!event) return 'ok';
+  const items = await d.repo.listFees(tenantId, { appointmentId });
+  if (items.length) return 'ok';
+  if (event === 'no_show') {
+    await detect(d, { tenantId, appointmentId, event, actor: 'owner' });
+    return 'detected';
+  }
+  const who = d.repo.getCancellation ? await d.repo.getCancellation(tenantId, appointmentId) : null;
+  const actor = who?.cancelled_by === 'client' ? 'client' : who?.cancelled_by === 'business' ? 'owner' : null;
+  const at = who?.cancelled_at ? new Date(who.cancelled_at) : null;
+  // A cancel of the last few minutes is left to the app's own call (notifyFeeDetect), so the two do not race for the same decision.
+  if (at && Number.isFinite(at.getTime()) && clock(d).getTime() - at.getTime() < 5 * 60_000) return 'ok';
+  if (!actor || !at || !Number.isFinite(at.getTime())) {
+    await raise(d, 'grow:deposit-sweep', 'a cancelled booking has a paid deposit and no refund or keep decision, and who cancelled it (or when) is unknown: decide by hand', { paymentId: p.id, tenantId, appointmentId, cancelledBy: who?.cancelled_by ?? null }, { key: `sweep:${p.id}` });
+    return 'alerted';
+  }
+  // Judged as of the cancel, not of this run: a cancel made in time stays in time even if the sweep reaches it later.
+  await detect({ ...d, now: () => at }, { tenantId, appointmentId, event, actor });
+  console.warn('[grow] deposit sweep ran the missing fee detection for appointment', appointmentId);
+  return 'detected';
+}
+
 // ── cashier: deposit and credit ──────────────────────────────────────────────
 
 /** What the cashier should deduct for this appointment: the deposit she already received, if it was not used yet. */
@@ -799,6 +964,25 @@ const isNum = (v: unknown) => Number(v);
 const fee = (r: Record<string, unknown>): FeeItem => ({ ...(r as unknown as FeeItem), amount: isNum(r.amount) });
 const consentOf = (r: Record<string, unknown>): ConsentRow => r as unknown as ConsentRow;
 const fail = (e: { message?: string } | null, what: string): never => { throw new Error(`${what}: ${e?.message || 'failed'}`); };
+
+export type RestoreAppt = { id?: string; date?: string; start_minute: number | null; hour: number | null; duration: number | null; confirmation_status?: string | null; service?: string | null; kind?: string | null; buffer_minutes?: number | null; staff_id?: string | null };
+
+/**
+ * Whether a released booking can come back: true when another live appointment of the SAME practitioner (staff_id, null = the owner) overlaps
+ * it, each side busy until its end plus its buffer (bufferOf, lib/serviceBuffer.ts bufferLookup, the booking route's rule). Exported for tests.
+ */
+export function restoreClashes(a: RestoreAppt, others: RestoreAppt[], bufferOf: (x: RestoreAppt) => number): boolean {
+  const startOfRow = (x: RestoreAppt) => (x.start_minute != null ? Number(x.start_minute) : Number(x.hour) * 60);
+  const start = startOfRow(a);
+  const end = start + (Number(a.duration) || 60);
+  const mine = a.staff_id ?? null;
+  return others.some((o) => {
+    if ((o.staff_id ?? null) !== mine) return false;
+    const s = startOfRow(o);
+    const e = s + (Number(o.duration) || 60);
+    return s < end + bufferOf(a) && start < e + bufferOf(o);
+  });
+}
 
 /** Of a booking's deposit rows (newest first): the earliest PAID one (the deposit the booking keeps), else the newest. Exported for tests. */
 export function pickDeposit(rowsNewestFirst: PaymentRow[]): PaymentRow | null {
@@ -845,6 +1029,22 @@ export function supabaseCancelRepo(db: SupabaseClient, sanitize: (raw: unknown) 
       const { error } = await db.from('appointment_policy_consents').update(patch).eq('id', id);
       if (error) fail(error, 'updateConsent');
     },
+    async transitionConsent(id, from, patch) {
+      const { data, error } = await db.from('appointment_policy_consents').update(patch).eq('id', id).in('status', from).select('id');
+      if (error) fail(error, 'transitionConsent');
+      return !!(data && data.length);
+    },
+    async listPaidDeposits(fromIso, toIso, limit = 300) {
+      const { data, error } = await db.from('grow_payments').select('id, tenant_id, status, amount, transaction_id, receipt_id, appointment_id, created_at, paid_at')
+        .eq('kind', 'deposit').eq('status', 'paid').not('appointment_id', 'is', null).gte('paid_at', fromIso).lt('paid_at', toIso).order('paid_at', { ascending: true }).limit(limit);
+      if (error) fail(error, 'listPaidDeposits');
+      return (data || []).map((r) => ({ ...r, amount: isNum(r.amount) } as PaymentRow));
+    },
+    async getCancellation(tenantId, appointmentId) {
+      const { data, error } = await db.from('appointments').select('cancelled_at, cancelled_by').eq('id', appointmentId).eq('tenant_id', tenantId).maybeSingle();
+      if (error) fail(error, 'getCancellation');
+      return (data || null) as { cancelled_at: string | null; cancelled_by: string | null } | null;
+    },
     async listExpiredHolds(nowIso, tenantId) {
       let q = db.from('appointment_policy_consents').select('*').eq('status', 'awaiting_deposit').lt('hold_expires_at', nowIso).limit(200);
       if (tenantId) q = q.eq('tenant_id', tenantId);
@@ -856,9 +1056,9 @@ export function supabaseCancelRepo(db: SupabaseClient, sanitize: (raw: unknown) 
       const patch = { confirmation_status: 'cancelled', cancelled_at: new Date().toISOString(), cancelled_by: 'system_hold' };
       let res = await db.from('appointments').update(patch).eq('id', appointmentId).eq('tenant_id', tenantId).eq('confirmation_status', 'pending').select('id');
       if (res.error && /cancelled_at|cancelled_by|schema cache|does not exist/i.test(res.error.message || '')) {
-        // NOT dead code (checked live 2026-12-26): the columns exist, but appointments_cancelled_by_check allows only 'business' and
-        // 'client', so 'system_hold' is refused (23514, the message names cancelled_by) and EVERY hold release lands here, without the
-        // audit pair. Release without them rather than keep the slot blocked; widening the check is a separate migration.
+        // A fallback only: appointments_cancelled_by_check allows 'system_hold' (checked live 2026-12-27: business, client, system_hold),
+        // so a release normally writes the audit pair. Kept for a database where that check or the columns are older: the slot is still
+        // released, without the pair, rather than kept blocked.
         res = await db.from('appointments').update({ confirmation_status: 'cancelled' }).eq('id', appointmentId).eq('tenant_id', tenantId).eq('confirmation_status', 'pending').select('id');
       }
       if (res.error) fail(res.error, 'releaseAppointment');
@@ -875,17 +1075,30 @@ export function supabaseCancelRepo(db: SupabaseClient, sanitize: (raw: unknown) 
       return !!(data && data.length);
     },
     async restoreAppointment(tenantId, appointmentId) {
-      const { data: a, error } = await db.from('appointments').select('id, date, start_minute, hour, duration, confirmation_status').eq('id', appointmentId).eq('tenant_id', tenantId).maybeSingle();
-      if (error) fail(error, 'restoreAppointment');
+      // The same rules as the booking route (2026-12-27 audit HI-01): each appointment is busy until its end PLUS its buffer, and only the
+      // SAME practitioner's appointments clash (staff_id; null = the owner). The optional columns are dropped when their migration has not run.
+      const readOne = (cols: string) => db.from('appointments').select(cols).eq('id', appointmentId).eq('tenant_id', tenantId).maybeSingle();
+      let one = await readOne('id, date, start_minute, hour, duration, confirmation_status, service, kind, buffer_minutes, staff_id');
+      if (one.error && isMissingColumnError(one.error)) one = await readOne('id, date, start_minute, hour, duration, confirmation_status, service');
+      if (one.error) fail(one.error, 'restoreAppointment');
+      const a = one.data as unknown as RestoreAppt | null;
       if (!a) return 'missing';
       if (a.confirmation_status !== 'cancelled') return 'restored';
-      const start = a.start_minute != null ? Number(a.start_minute) : Number(a.hour) * 60;
-      const end = start + (Number(a.duration) || 60);
-      const { data: others, error: e2 } = await db.from('appointments').select('id, start_minute, hour, duration').eq('tenant_id', tenantId).eq('date', a.date).neq('confirmation_status', 'cancelled').neq('id', appointmentId);
-      if (e2) fail(e2, 'restoreAppointment');
-      const clash = (others || []).some((o) => { const s = o.start_minute != null ? Number(o.start_minute) : Number(o.hour) * 60; return s < end && start < s + (Number(o.duration) || 60); });
-      if (clash) return 'slot-taken';
+      const readDay = (cols: string) => db.from('appointments').select(cols).eq('tenant_id', tenantId).eq('date', a.date).neq('confirmation_status', 'cancelled').neq('id', appointmentId);
+      let day = await readDay('id, start_minute, hour, duration, service, kind, buffer_minutes, staff_id');
+      if (day.error && isMissingColumnError(day.error)) day = await readDay('id, start_minute, hour, duration, service');
+      if (day.error) fail(day.error, 'restoreAppointment');
+      // Her buffers, as the booking route reads them: per service, else her business default. A failed read leaves the stored ones.
+      const [{ data: svc }, { data: st }] = await Promise.all([
+        db.from('service_prices').select('name, buffer_minutes, active').eq('tenant_id', tenantId),
+        db.from('settings').select('branding').eq('tenant_id', tenantId).limit(1),
+      ]);
+      const bufferOf = bufferLookup((svc || []) as never[], businessBufferDefault((st && st[0] ? (st[0] as { branding?: unknown }).branding : null)));
+      if (restoreClashes(a, (day.data || []) as unknown as RestoreAppt[], bufferOf)) return 'slot-taken';
       const { error: e3 } = await db.from('appointments').update({ confirmation_status: 'confirmed' }).eq('id', appointmentId).eq('tenant_id', tenantId).eq('confirmation_status', 'cancelled');
+      // The database has the last word: someone booked the slot between the read above and this write (appointments_no_overlap, 23P01, or
+      // uniq_appt_slot_active, 23505). That is a taken slot, so the deposit goes back, never an error that leaves it unprocessed.
+      if (e3 && (e3.code === '23P01' || e3.code === '23505')) return 'slot-taken';
       if (e3) fail(e3, 'restoreAppointment');
       return 'restored';
     },

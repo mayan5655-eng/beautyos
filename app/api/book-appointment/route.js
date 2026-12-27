@@ -56,7 +56,9 @@ import { APP_URL } from "../../../lib/appUrl";
 import { confirmLinks } from "../../../lib/confirmToken";
 import { tenantPublicClosed } from "../../../lib/tenantActive";
 import { growUiEnabled } from "../../../lib/grow/adapter";
-import { activePolicy, recordConsentAndStart, releaseExpiredHolds } from "../../../lib/grow/cancelFees";
+import { activePolicy, recordConsentAndStart, releaseExpiredHolds, freshDepositLink, freshCardLink } from "../../../lib/grow/cancelFees";
+// The booking page's request id (2026-12-27 audit MD-02): a retry after a lost answer gets the booking the first request made.
+import { cleanRequestId, findByRequestId, insertWithRequestId } from "../../../lib/bookingRequestId";
 // A released hold is a freed slot: offered to the waiting list after this booking is in (its own after(); the offer re-checks the slot is free).
 import { offerFreedHold } from "../../../lib/waitlistRuntime.js";
 import { CARD_CONSENT_TEXT_HE } from "../../../lib/grow/tokenFlow";
@@ -96,6 +98,35 @@ const logBlock = (tenantId) => (e) => {
   );
 };
 
+// The answer to a repeated request (MD-02): the booking the first request made, in the same shape as a new one. A payment step still
+// open gets a fresh page (Grow's link of the first answer is not stored); a deposit already paid or a card already saved needs none.
+async function replayAnswer({ prior, policy, policyDeps, tenantId, svcRow, manualDeposit }) {
+  let policyStep = null;
+  if (policy && policyDeps) {
+    const returnUrl = `${APP_URL}/book?t=${tenantId}`;
+    try {
+      const r = policy.mode === "deposit"
+        ? await freshDepositLink(policyDeps, { tenantId, appointmentId: String(prior.id), returnUrl })
+        : await freshCardLink(policyDeps, { tenantId, appointmentId: String(prior.id), returnUrl });
+      if (r.ok) policyStep = { kind: policy.mode, url: r.url };
+      else if (r.code !== "paid" && r.code !== "saved" && r.code !== "none") policyStep = { kind: policy.mode, url: null, error: r.code };
+    } catch (e) {
+      console.warn("[book-appointment] replay payment step failed:", e?.message || String(e));
+      policyStep = { kind: policy.mode, url: null, error: "failed" };
+    }
+  }
+  const stands = prior.confirmation_status === "confirmed";
+  return {
+    success: true,
+    appointmentId: prior.id,
+    policyStep,
+    manageUrl: stands ? confirmLinks(APP_URL, String(prior.id), { date: prior.date }).cancelUrl : null,
+    intake: intakePublicAnswer(resolveIntake(svcRow)),
+    deposit: manualDeposit,
+    replay: true,
+  };
+}
+
 export async function POST(request) {
   try {
     // Abuse cap, per-IP, BEFORE the body is read - a flood should not get as
@@ -106,8 +137,9 @@ export async function POST(request) {
     const ipGlobal = checkIpLimit(request, "book-appointment-ip-global", logBlock(null));
     if (ipGlobal) return ipGlobal;
 
-    const { name: rawName, phone, service, date, hour, startMinute, duration, price, color, tenantId, marketingConsent, acceptedTerms, acceptedPolicy, acceptedCardSave, src: rawSrc, ref: rawRef, staffId: requestedStaff } =
+    const { name: rawName, phone, service, date, hour, startMinute, duration, price, color, tenantId, marketingConsent, acceptedTerms, acceptedPolicy, acceptedCardSave, src: rawSrc, ref: rawRef, staffId: requestedStaff, requestId: rawRequestId } =
       await request.json();
+    const requestId = cleanRequestId(rawRequestId);
 
     // The tight per-address caps are per address AND business (scopeId): two clients behind one carrier address booking at two
     // different businesses do not share a bucket.
@@ -206,17 +238,33 @@ export async function POST(request) {
     // Her cancellation policy on top of Grow (lib/grow/cancelFees.ts). Read HERE, before the calendar is, because a deposit hold that ran out must be released
     // first: otherwise a slot whose 30 minutes are over would still look taken. Any failure (Grow screens off, no table yet, not connected) means "no policy":
     // the booking then works exactly as it always did. Never blocked by plan.
+    // 2026-12-27 audit MD-05: a policy that could not be READ (a passing database error) is not "no policy". A service that requires a
+    // deposit is then refused with "try again" below (fail closed), so it is never booked without its deposit; any other service books as
+    // before. A missing table is "no policy" (the migration has not run, so there can be none). The hold release is its own step: its
+    // failure never changes what the policy is.
     let policy = null;
     let policyDeps = null;
+    let policyUnreadable = false;
     try {
       policyDeps = growUiEnabled(process.env, activeTenantId) ? cancelDeps() : null;
-      if (policyDeps) {
+    } catch (depsErr) {
+      console.warn("[book-appointment] Grow settings unreadable, booking without a policy:", depsErr?.message || String(depsErr));
+      policyDeps = null;
+    }
+    if (policyDeps) {
+      try {
         await releaseExpiredHolds(policyDeps, activeTenantId, offerFreedHold);
-        policy = await activePolicy(policyDeps, activeTenantId);
+      } catch (holdErr) {
+        console.warn("[book-appointment] releasing expired holds failed:", holdErr?.message || String(holdErr));
       }
-    } catch (policyErr) {
-      console.warn("[book-appointment] cancellation policy unreadable, booking without it:", policyErr?.message || String(policyErr));
-      policy = null;
+      try {
+        policy = await activePolicy(policyDeps, activeTenantId);
+      } catch (policyErr) {
+        const msg = policyErr?.message || String(policyErr);
+        policyUnreadable = !/does not exist|schema cache/i.test(msg);
+        console.warn("[book-appointment] cancellation policy unreadable:", msg);
+        policy = null;
+      }
     }
 
     // Her team, only with the flag on and two or more ACTIVE people of THIS business (lib/teamRepo.ts reads by this tenant only, so a
@@ -273,6 +321,13 @@ export async function POST(request) {
       return Response.json(
         { success: false, error: "השירות הזה כבר לא זמין להזמנה. רעננו את העמוד לרשימה העדכנית." },
         { status: 409 }
+      );
+    }
+    // Fail closed (MD-05): this treatment takes a deposit and her policy could not be read just now.
+    if (policyUnreadable && svcRow.requires_deposit === true) {
+      return Response.json(
+        { success: false, code: "policy_unavailable", error: "לא הצלחנו לבדוק את תנאי המקדמה כרגע. אפשר לנסות שוב בעוד רגע?" },
+        { status: 503 }
       );
     }
     // Server-side truth for the booking's numbers. The client's values are
@@ -394,6 +449,13 @@ export async function POST(request) {
       console.error("[book-appointment] settings read failed:", settingsErr.message);
       return Response.json({ success: false, error: "משהו נתקע אצלנו, אפשר לנסות שוב בעוד רגע?" }, { status: 503 });
     }
+
+    // The same request again (MD-02): the page sends the same request id when it retries after a lost answer. Checked before the slot is,
+    // because the slot is now taken by HER OWN booking: she gets that booking back, not "taken" and not a second one.
+    const manualDeposit = (rules.depositAmount > 0 && !(policy && policy.mode === "deposit")) ? { amount: rules.depositAmount, note: rules.depositNote } : null;
+    const replay = (prior) => replayAnswer({ prior, policy, policyDeps, tenantId: activeTenantId, svcRow, manualDeposit });
+    const prior = await findByRequestId(supabase, activeTenantId, requestId, phoneLocal);
+    if (prior) return Response.json(await replay(prior));
 
     // Yom tov is closed to self-booking unless she opens on chag (lib/holidayClosure.ts), for one person or a team.
     if (closedForHoliday(settingsRow?.branding, String(date))) {
@@ -575,7 +637,8 @@ export async function POST(request) {
     const heldForDeposit = !!(policy && policy.mode === "deposit" && feeAmount(policy.deposit, svcPrice) > 0);
     // buffer_minutes is the buffer this booking was just checked with (svcBuffer), so appointments_no_overlap can refuse
     // a concurrent booking that eats it (lib/apptBuffer.ts). Before add_service_buffer_2026-11-05.sql runs the insert is
-    // retried once without that one column.
+    // retried once without that one column. The request id (MD-02), when the page sent one, goes in through insertWithRequestId, which
+    // drops it once if its column (appointments_client_request_id_2026-12-27.sql) is not there yet.
     const { data: appt, error } = await writeWithApptBuffer({
         tenant_id: activeTenantId,
         name: name,
@@ -601,7 +664,7 @@ export async function POST(request) {
         ...apptBufferField(svcBuffer),
         // NULL for the owner, always (lib/team.ts staffIdForWrite). Only in team mode, where the column was just read.
         ...(chosenStaff ? { staff_id: staffIdForWrite(chosenStaff) } : {}),
-      }, (row) => supabase.from("appointments").insert(row).select().single());
+      }, (row) => insertWithRequestId(row, requestId, (r) => supabase.from("appointments").insert(r).select().single()));
 
     if (error) {
       // A concurrent booking race → "slot taken", not a raw 500. Two codes,
@@ -612,6 +675,10 @@ export async function POST(request) {
       //         the case the overlap check above cannot win against a parallel
       //         writer: both requests can read "free" before either inserts.
       if (error.code === "23505" || error.code === "23P01") {
+        // Two copies of the same request at once (a double tap, a retry while the first was still running): the unique request id lost
+        // the race, so the other copy's booking is hers. Otherwise it is a real slot race.
+        const twin = error.code === "23505" ? await findByRequestId(supabase, activeTenantId, requestId, phoneLocal) : null;
+        if (twin) return Response.json(await replay(twin));
         return Response.json(
           { success: false, code: "slot_taken", error: "השעה הזו כבר נתפסה, אפשר לבחור שעה אחרת?" },
           { status: 409 }
@@ -749,8 +816,9 @@ export async function POST(request) {
       // just booked, which already knows every detail on that page.
       manageUrl: heldForDeposit ? null : confirmLinks(APP_URL, String(appt.id), { date }).cancelUrl,
       intake: intakeOut,
-      // What she asked for up front, so the confirmation screen can say how to pay it.
-      deposit: rules.depositAmount > 0 ? { amount: rules.depositAmount, note: rules.depositNote } : null,
+      // What she asked for up front, so the confirmation screen can say how to pay it. Not when the Grow deposit applies to this booking
+      // (2026-12-27 audit MD-04): two deposits on one screen and the client could pay twice.
+      deposit: manualDeposit,
       // Team mode only: who she is booked with, for the confirmation screen.
       ...(chosenStaff ? { staff: { name: chosenStaff.name } } : {}),
     });

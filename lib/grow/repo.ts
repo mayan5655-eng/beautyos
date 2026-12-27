@@ -42,6 +42,11 @@ export function supabaseGrowRepo(db: SupabaseClient): GrowRepo {
       const { error } = await db.from('grow_payments').update(patch).eq('id', id);
       if (error) throw new Error(error.message);
     },
+    async updatePaymentIf(id, fromStatus, patch) {
+      const { data, error } = await db.from('grow_payments').update(patch).eq('id', id).eq('status', fromStatus).select('id');
+      if (error) throw new Error(error.message);
+      return !!(data && data.length);
+    },
     async markPaid(id, patch) {
       let { data, error } = await db.from('grow_payments').update(patch).eq('id', id).eq('status', 'created').select(SELECT);
       if (error && isMissingColumn(error) && 'transaction_token' in patch) {

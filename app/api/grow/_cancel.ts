@@ -43,7 +43,30 @@ export function cancelDeps(): Deps | null {
     depositWallet: grow.depositWallet === true,
     depositRefundOps: grow.depositWallet && grow.wallet ? createLiveOps(grow.wallet) : undefined,
     chargeDeps: { repo: growRepo, creds, fetchImpl: grow.fetchImpl, appUrl: APP_URL, newToken: () => randomBytes(24).toString('hex') },
+    // The hold release cron and the deposit sweep confirm held bookings too; they send the same message, once (2026-12-27 audit MD-01).
+    notifyConfirmed: sendDepositConfirmation,
   };
+}
+
+/**
+ * The client's "you're booked" message for a held deposit booking that has just become confirmed, from whichever path confirmed it (the Grow
+ * callback, the hold release cron, the deposit sweep). Only the caller that moved the consent to deposit_paid calls this (onDepositPaid says
+ * 'confirmed' or 'restored' once), and a booking whose confirmation_sent is already true is skipped, so a repeat never sends it twice.
+ */
+export async function sendDepositConfirmation(tenantId: string, appointmentId: string): Promise<'sent' | 'skipped'> {
+  const db = admin();
+  const [{ data: appt }, { data: st }] = await Promise.all([
+    db.from('appointments').select('id, name, client_phone, service, date, start_minute, hour, duration, confirmation_status, confirmation_sent').eq('id', appointmentId).eq('tenant_id', tenantId).maybeSingle(),
+    db.from('settings').select('*').eq('tenant_id', tenantId).maybeSingle(),
+  ]);
+  if (!appt || appt.confirmation_sent === true || appt.confirmation_status !== 'confirmed') return 'skipped';
+  await sendBookingNotifications({
+    settingsRow: st, tenantId, appointmentId: appt.id, name: appt.name, phone: appt.client_phone, service: appt.service, date: appt.date,
+    startMinute: appt.start_minute != null ? Number(appt.start_minute) : Number(appt.hour) * 60, duration: appt.duration, isReturningClient: false,
+    // A deposit booking was made under her Grow cancellation policy: the link cancels under those terms, not a window.
+    underCancelPolicy: true,
+  });
+  return 'sent';
 }
 
 /**
@@ -51,8 +74,11 @@ export function cancelDeps(): Deps | null {
  * confirmed (lib/grow/cancelFees.onDepositPaid), and only then does the client get her confirmation message: while the hold was open the booking
  * was not confirmed, so none was sent. Every failure is logged and never undoes the payment.
  */
-export function afterPaidHook(): (p: GrowPayment, raw?: Record<string, unknown>) => Promise<void> {
-  return async (p, raw) => {
+// Idempotent (2026-12-27 audit HI-02): lib/grow/service.ts runs it again, with opts.retry, on a later duplicate callback. Every step is keyed
+// by the payment (the membership credit, the voucher, the deposit-request credit's unique grow_payment_id) or guarded by the consent
+// (onDepositPaid does nothing twice), so a repeat finishes what a failed run left and changes nothing else.
+export function afterPaidHook(): (p: GrowPayment, raw?: Record<string, unknown>, opts?: { retry?: boolean }) => Promise<void> {
+  return async (p, raw, opts) => {
     // A client membership credit held by this (discounted) link: used now, keyed by the payment, so the browser's onPaid, a retried
     // callback and the daily run are one redemption, once (lib/memberships.ts consumeReservation). Never stops what follows.
     const md = membershipDeps();
@@ -87,7 +113,8 @@ export function afterPaidHook(): (p: GrowPayment, raw?: Record<string, unknown>)
       // Names the payment (grow_money_hardening_2026-11-03.sql), so one payment makes at most one credit and a retry is safe.
       // Before that migration runs the column is missing and the credit is written exactly as before.
       let { error } = await admin().from('client_credits').insert({ ...row, grow_payment_id: p.id });
-      if (error && (error.code === 'PGRST204' || error.code === '42703')) ({ error } = await admin().from('client_credits').insert(row));
+      // On a retry without that column there is nothing to tell this payment's credit apart from another, so none is added twice.
+      if (error && (error.code === 'PGRST204' || error.code === '42703')) { if (opts?.retry) return; ({ error } = await admin().from('client_credits').insert(row)); }
       if (error && error.code === '23505') error = null; // this payment's credit is already there
       if (error) { console.error('[grow] deposit request credit failed for payment', p.id, error.message); await moneyAlert('grow:credit', 'client paid a deposit request but the credit was not recorded: add it by hand', { paymentId: p.id, tenantId: p.tenant_id }, { key: String(p.id) }); }
       return;
@@ -98,22 +125,13 @@ export function afterPaidHook(): (p: GrowPayment, raw?: Record<string, unknown>)
     // The deposit page also saved the card (the client gave the card-save tick): store the sealed token for this booking's business and client.
     const ct = raw ? readCardTokenNotification(raw) : null;
     if (ct) { try { await onDepositCardToken(deps, ct, p); } catch (e) { console.error('[grow] deposit card token failed:', (e as Error)?.message); await moneyAlert('grow:deposit-token', 'saving the card token after a deposit failed', { paymentId: p.id }, { key: String(p.id) }); } }
+    // Thrown on purpose when it fails: lib/grow/service.ts alerts it, and the next duplicate callback or the deposit sweep runs it again.
     const r = await onDepositPaid(deps, { tenantId: p.tenant_id, appointmentId: p.appointment_id, paymentId: p.id });
     if (r.outcome !== 'confirmed' && r.outcome !== 'restored') return;
+    const appointmentId = r.appointmentId;
     after(async () => {
       try {
-        const db = admin();
-        const [{ data: appt }, { data: st }] = await Promise.all([
-          db.from('appointments').select('id, name, client_phone, service, date, start_minute, hour, duration').eq('id', r.appointmentId).eq('tenant_id', p.tenant_id).maybeSingle(),
-          db.from('settings').select('*').eq('tenant_id', p.tenant_id).maybeSingle(),
-        ]);
-        if (!appt) return;
-        await sendBookingNotifications({
-          settingsRow: st, tenantId: p.tenant_id, appointmentId: appt.id, name: appt.name, phone: appt.client_phone, service: appt.service, date: appt.date,
-          startMinute: appt.start_minute != null ? Number(appt.start_minute) : Number(appt.hour) * 60, duration: appt.duration, isReturningClient: false,
-          // A deposit booking was made under her Grow cancellation policy: the link cancels under those terms, not a window.
-          underCancelPolicy: true,
-        });
+        await sendDepositConfirmation(p.tenant_id, appointmentId);
       } catch (e) {
         console.error('[grow] confirmation after the deposit failed:', (e as Error)?.message);
       }
