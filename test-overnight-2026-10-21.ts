@@ -15,6 +15,7 @@ await ok('an in-app appointment (client_id, no client_phone) takes the phone fro
     { id: 'a3', tenant_id: 't1', client_id: 'c3', client_phone: '0501112222' },
     { id: 'a4', tenant_id: 't1', client_id: 'cX', client_phone: null }, // client of ANOTHER tenant: never borrowed
     { id: 'a5', tenant_id: 't1', client_id: null, client_phone: null },
+    { id: 'a6', tenant_id: 't1', client_id: 'c6', client_phone: '0501110000' }, // moved to another card: the card wins (HI-05)
   ];
   const asked: string[][] = [];
   const db = { from: (t: string) => ({ select: () => ({ in: async (_c: string, ids: string[]) => {
@@ -23,15 +24,17 @@ await ok('an in-app appointment (client_id, no client_phone) takes the phone fro
       { id: 'c1', tenant_id: 't1', phone: '0523334444' },
       { id: 'c2', tenant_id: 't1', phone: '' },
       { id: 'cX', tenant_id: 't2', phone: '0549999999' },
+      { id: 'c6', tenant_id: 't1', phone: '0527776666' },
     ], error: null };
   } }) }) };
   const filled = await fillPhonesFromClients(db, rows);
-  assert.equal(filled, 1);
+  assert.equal(filled, 2);
   assert.equal(rows[0].client_phone, '0523334444');
   assert.equal(rows[1].client_phone, '', 'a card with no phone leaves it empty (still reported as no phone)');
-  assert.equal(rows[2].client_phone, '0501112222', 'the appointment\'s own phone wins');
+  assert.equal(rows[2].client_phone, '0501112222', 'a card the read does not return leaves the appointment\'s own phone');
+  assert.equal(rows[5].client_phone, '0527776666', 'the linked card\'s phone wins over a stale client_phone (cl?.phone || appt.client_phone)');
   assert.equal(rows[3].client_phone, null, 'another business\'s client is never used');
-  assert.deepEqual(asked, [['c1', 'c2', 'cX']]);
+  assert.deepEqual(asked, [['c1', 'c2', 'c3', 'cX', 'c6']]);
 });
 
 await ok('a failed client read changes nothing and never throws (the old "no phone" skip, not a wrong number)', async () => {

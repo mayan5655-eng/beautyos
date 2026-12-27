@@ -3866,6 +3866,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         // does not move it leaves buffer_minutes alone, so it is never refused over a buffer.
         const patch={...apptStaffWrite(),date:newAppt.date,...startFields(apptEffectiveStart),name:newAppt.name,service:newAppt.service,duration:Number(newAppt.duration),color:svcColor,client_id:clientId,note:apptNote,price:Number(newAppt.price)||0,...(moved?{confirmation_status:"pending",confirmation_sent:false}:{}),...(apptBuffersApply?apptBufferField(newApptBuffer):{})};
         const prevAppt=appointments.find(a=>a.id===editingAppointmentId)||null;
+        // Another client card on this visit: the stored phone follows the new card, so no reminder goes to the previous client.
+        if(prevAppt&&String(prevAppt.client_id||"")!==String(clientId||"")) patch.client_phone=String(clients.find(c=>c.id===clientId)?.phone||"").trim()||null;
         const {data,error}=await writeWithApptBuffer(patch, (r) => supabase.from("appointments").update(r).eq("id",editingAppointmentId).select());
         if(error){handleDbError(error, "update appointment"); return;}
         // Zero rows back means nothing was saved (deleted on another device, or not hers): say so instead of "updated", and never put

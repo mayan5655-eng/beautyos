@@ -11,6 +11,7 @@
 import { pick, localeOf, normalizeLang, type Lang } from './i18n/core.ts';
 import { hebrewDate, durationHe, moveLine as moveLineHe } from './messages.js';
 import { cancelLinesHe, isInsideCancelWindow, type BookingRules } from './bookingPolicy.ts';
+import { toWhatsAppNumber } from './phone.ts';
 
 export type { Lang };
 export const langOr = (lang: unknown): Lang => normalizeLang(lang);
@@ -93,6 +94,9 @@ export const CM = {
   reminder: { he: 'תזכורת לתור שלך ב{biz}.', ar: 'تذكير بموعدك في {biz}.', en: 'A reminder of your appointment at {biz}.' },
   toConfirm: { he: 'לאישור: {url}', ar: 'للتأكيد: {url}', en: 'To confirm: {url}' },
   writeDirect: { he: 'אם משהו משתנה, אפשר לכתוב ישירות ל{biz}.', ar: 'إذا تغيّر شيء، يمكنك الكتابة مباشرة إلى {biz}.', en: 'If anything changes, you can message {biz} directly.' },
+  // The same line with her own WhatsApp (settings.business_phone), so the client reaches HER, not the shared sending number.
+  writeDirectLink: { he: 'אם משהו משתנה, אפשר לכתוב ישירות ל{biz} כאן: {url}', ar: 'إذا تغيّر شيء، يمكنك الكتابة مباشرة إلى {biz} هنا: {url}', en: 'If anything changes, you can message {biz} directly here: {url}' },
+  askDirect: { he: 'לכל שאלה, אפשר לכתוב ישירות ל{biz}: {url}', ar: 'لأي سؤال، يمكنك الكتابة مباشرة إلى {biz}: {url}', en: 'Any questions? You can message {biz} directly: {url}' },
   cancelHere: { he: 'אם צריך לבטל, אפשר כאן: {url}', ar: 'إذا احتجتِ إلى الإلغاء، يمكنك ذلك هنا: {url}', en: 'If you need to cancel, you can do it here: {url}' },
   reminderTomorrow: { he: 'תזכורת לתור שלך מחר ב{biz}:', ar: 'تذكير بموعدك غدًا في {biz}:', en: 'A reminder of your appointment tomorrow at {biz}:' },
   reminderToday: { he: 'תזכורת לתור שלך היום ב{biz}:', ar: 'تذكير بموعدك اليوم في {biz}:', en: 'A reminder of your appointment today at {biz}:' },
@@ -104,3 +108,25 @@ export const CM = {
 } as const;
 
 export const say = (key: keyof typeof CM, lang: Lang, vars?: Record<string, string | number>): string => pick(CM[key], lang, vars);
+
+/**
+ * Her own WhatsApp, as a wa.me link, from settings.business_phone; null when there is no usable number. Every automatic message
+ * goes out from the ONE central number, so without this the client has no way to answer the business itself (2026-12-27 audit
+ * BL-01: "אפשר לכתוב ישירות ל{biz}" with no number).
+ */
+export function businessWaLink(phone: unknown): string | null {
+  const digits = toWhatsAppNumber(typeof phone === 'string' ? phone : phone == null ? '' : String(phone));
+  return digits ? `https://wa.me/${digits}` : null;
+}
+
+/** "If anything changes, write to {biz}" - with her own wa.me link when she has a business phone, the plain line otherwise. */
+export function writeDirectFor(biz: string, businessPhone: unknown, lang: Lang): string {
+  const url = businessWaLink(businessPhone);
+  return url ? say('writeDirectLink', lang, { biz, url }) : say('writeDirect', lang, { biz });
+}
+
+/** "Any questions? write to {biz}: wa.me/..." - null when she has no business phone (nothing is said then). */
+export function askDirectFor(biz: string, businessPhone: unknown, lang: Lang): string | null {
+  const url = businessWaLink(businessPhone);
+  return url ? say('askDirect', lang, { biz, url }) : null;
+}
