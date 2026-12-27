@@ -11,7 +11,7 @@ import { sendWhatsApp } from "../../../../lib/whatsapp";
 import { notifyOwner } from "../../../../lib/ownerNotify.js";
 import { upsertScanLead } from "../../../../lib/leads";
 import { checkIpLimit, checkTenantLimit } from "../../../../lib/rateLimit";
-import { verifyScanReport } from "../../../../lib/scanToken";
+import { verifyScanReport, bindingFromCookieHeader } from "../../../../lib/scanToken";
 import { checkSendPayload, INVALID_LINK_HE } from "../../../../lib/skinScanGuard";
 import { skinReportMessage } from "../../../../lib/clientTexts.ts";
 import { langOfSettings } from "../../../../lib/i18n/core.ts";
@@ -63,9 +63,11 @@ export async function POST(request) {
     // have the Kalmea WhatsApp number send text of their choosing, labelled with any business's name.
     // Now the message below can only ever be built from what the model wrote for a real scan.
     // (lib/skinScanGuard.ts; tested in test-skin-scan-guard.ts)
+    // Since 2026-12-26 the token is also bound to the browser that ran the scan: /api/skin-scan set an HttpOnly cookie
+    // and signed it into the token, so a report + token copied out of this browser cannot be sent from anywhere else.
     const checked = checkSendPayload(
-      { report, clientPhone: body.clientPhone, tenantId, reportToken },
-      verifyScanReport
+      { report, clientPhone: body.clientPhone, tenantId, reportToken, binding: bindingFromCookieHeader(request.headers.get("cookie")) },
+      (t, r, tok, b) => verifyScanReport(t, r, tok, Date.now(), b)
     );
     if (!checked.ok) {
       return Response.json({ success: false, error: checked.error }, { status: checked.status });

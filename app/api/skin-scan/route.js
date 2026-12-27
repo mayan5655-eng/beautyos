@@ -12,7 +12,7 @@ import { tenantIsBlocked } from "@/lib/tenantActive";
 import Anthropic from "@anthropic-ai/sdk";
 import { trackedCreate } from "@/lib/ai/usage";
 import { checkIpLimit, checkTenantLimit } from "@/lib/rateLimit";
-import { verifyScanLink, signScanReport } from "@/lib/scanToken";
+import { verifyScanLink, signScanReport, bindingFromCookieHeader, newScanBinding, scanBindingSetCookie } from "@/lib/scanToken";
 import { checkScanPayload, hasForeignScript, admitScan } from "@/lib/skinScanGuard";
 import { createClient as createSessionClient } from "@/lib/supabase/server";
 import { getQuotaStatus } from "@/lib/skinScanQuota";
@@ -318,7 +318,14 @@ score = ציון עור כללי 0-100 (גבוה = מצב טוב). היי הוג
     report.summary = SCAN_CLOSING;
 
     // Signed, so /api/skin-scan/send builds its WhatsApp from THIS report and nothing a caller typed.
-    return Response.json({ success: true, report, reportToken: signScanReport(tenantId, report) });
+    // ...and bound to THIS browser: a random value in an HttpOnly cookie scoped to /api/skin-scan, folded into the MAC.
+    // /send verifies the token only together with that cookie, so the token is useless anywhere but here (2026-12-26).
+    // A browser that already holds a valid binding keeps it, so a second scan in the same visit does not orphan the first.
+    const binding = bindingFromCookieHeader(request.headers.get("cookie")) || newScanBinding();
+    return Response.json(
+      { success: true, report, reportToken: signScanReport(tenantId, report, Date.now(), binding) },
+      { headers: { "Set-Cookie": scanBindingSetCookie(binding) } }
+    );
   } catch (err) {
     console.error("Skin-scan error:", err);
     // Hebrew messages we wrote ourselves (provider down, caps) reach her as they are; anything else is a friendly line, never a raw error.

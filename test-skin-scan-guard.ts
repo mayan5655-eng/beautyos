@@ -86,7 +86,10 @@ assert.equal(verifyScanReport(T1, null, token), false, 'no report: no');
 assert.equal(verifyScanReport(T1, report, signScanLink(T1)), false, 'a link signature cannot be replayed as a report token (purposes are separate)');
 
 // ── /send: the phone must be a mobile, the report must be one we signed ─────────────────────────
-const send = (over: Record<string, unknown> = {}) => checkSendPayload({ report, clientPhone: '050-123-4567', tenantId: T1, reportToken: token, ...over }, verifyScanReport);
+// Since 2026-12-26 /send also needs the browser binding (test-security-2026-12-26.ts covers that part).
+const BIND = 'b'.repeat(32);
+const bound = signScanReport(T1, report, Date.now(), BIND);
+const send = (over: Record<string, unknown> = {}) => checkSendPayload({ report, clientPhone: '050-123-4567', tenantId: T1, reportToken: bound, binding: BIND, ...over }, (t, r, tok, b) => verifyScanReport(t, r, tok, Date.now(), b));
 {
   const v: any = send();
   assert.equal(v.ok, true); assert.equal(v.phone, '972501234567', 'the number is normalised once, here, and that is what is messaged');
