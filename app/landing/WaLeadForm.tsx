@@ -46,9 +46,10 @@ export default function WaLeadForm({ lang = "he", where = "home", tone = "light"
           type="button"
           data-testid={`walead-open-${where}`}
           onClick={() => { setOpen(true); trackFunnel("wa_lead_open", { lang, detail: where }); }}
-          style={{ background: "none", border: 0, padding: 0, color: ink, textDecoration: "underline", textUnderlineOffset: 3, fontSize: 15, cursor: "pointer", fontFamily: "inherit" }}
+          // A real button, not an underlined line (owner, 2026-12-27): in its first four days 78 visitors and not one opened it.
+          style={{ display: "inline-flex", alignItems: "center", gap: 8, background: tone === "dark" ? "#FBF8F1" : "rgba(251,248,241,.14)", border: `1.5px solid ${tone === "dark" ? "rgba(31,58,48,.35)" : "rgba(251,248,241,.75)"}`, borderRadius: 999, padding: "11px 20px", color: ink, fontSize: 15.5, fontWeight: 600, lineHeight: 1.35, cursor: "pointer", fontFamily: "inherit", textAlign: "start" }}
         >
-          {tr("מעדיפה שנדבר? השאירי מספר ואחזור אלייך בוואטסאפ")}
+          <span aria-hidden="true">💬</span>{tr("מעדיפה שנדבר? השאירי מספר ואחזור אלייך בוואטסאפ")}
         </button>
       </p>
     );
