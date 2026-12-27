@@ -9,7 +9,7 @@
 
 import { FacebookClient, parseLeadFields, extractStandardFields } from './facebook/client'
 import { decryptToken } from './facebook/encryption'
-import { saveLead, sendFirst, MISSING_TABLE_LOG, type IncomingLead } from './kalmeaLeads.ts'
+import { saveLead, sendFirst, type IncomingLead } from './kalmeaLeads.ts'
 
 type Db = { from: (t: string) => any }
 type Change = { field: string; value: { leadgen_id: string; page_id: string; form_id: string; ad_id?: string; created_time: number } }
@@ -68,7 +68,6 @@ export async function handleKalmeaLeads(db: Db, pageId: string, changes: Change[
     const now = new Date()
     const saved = await saveLead(db, incoming, { now })
     if (saved.status === 'duplicate') { console.log('[kalmea-leads] lead already saved, skipping:', leadgenId); continue }
-    if (saved.status === 'table-missing') { console.error(MISSING_TABLE_LOG); await fail(change, 'table kalmea_leads missing', true); continue }
     if (saved.status === 'error') { await fail(change, `save failed: ${saved.error}`, true); continue }
     console.log('[kalmea-leads] lead saved:', leadgenId, 'status', saved.row.first_status, 'lang', saved.row.lang)
 

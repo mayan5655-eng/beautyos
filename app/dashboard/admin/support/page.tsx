@@ -35,19 +35,12 @@ export default async function AdminSupportPage() {
     .limit(MAX_ROWS)
 
   if (error) {
-    // Degrade rather than break (the standing rule in the migrations
-    // README): a tenant not yet applied reads as an empty, explained inbox,
-    // not a 500.
-    const missingTable =
-      /support_messages/i.test(error.message) &&
-      /does not exist|schema cache|relation/i.test(error.message)
+    // Degrade rather than break: a failed read is an explained page, not a 500.
     return (
       <div style={{ direction: 'rtl', fontFamily: "'Heebo','Assistant',sans-serif" }}>
         <h1 style={{ fontSize:"var(--t-3xl)", fontWeight: 600, marginBottom: 12 }}>פניות תמיכה</h1>
         <p style={{ color: '#8A6A2F', fontSize:"var(--t-md)", lineHeight: 1.6 }}>
-          {missingTable
-            ? 'טבלת support_messages עדיין לא נוצרה - יש להריץ את המיגרציה supabase/migrations/support-messages.sql.'
-            : `שגיאה בטעינת הפניות: ${error.message}`}
+          {`שגיאה בטעינת הפניות: ${error.message}`}
         </p>
       </div>
     )

@@ -15,7 +15,7 @@ assert.equal(waStatusLabel({ status: 'dismissed' }).text, 'הוסרה מהרשי
 
 const wa = read('./lib/whatsapp.js');
 assert.match(wa, /\.select\("id"\)\.maybeSingle\(\);/, 'logMessage reads back the new row');
-assert.match(wa, /const \{ data \} = res;\s*return data\?\.id \|\| null;/, 'logMessage returns the row id');
+assert.match(wa, /const \{ data \} = await supabaseLog\.from\("whatsapp_messages"\)\.insert\([^\n]*\.select\("id"\)\.maybeSingle\(\);\s*return data\?\.id \|\| null;/, 'logMessage returns the row id');
 assert.match(wa, /queued\.messageId = await logMessage\(/, 'a manual-mode queue result carries it');
 assert.match(wa, /fellBackFromAuto: true, messageId \}/, 'so does a fallback');
 for (const f of ['./app/api/send-receipt/route.js', './app/api/send-reminder-manual/route.js']) {

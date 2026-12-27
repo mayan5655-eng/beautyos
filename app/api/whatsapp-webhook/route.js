@@ -82,9 +82,7 @@ async function recordDeliveryStatus(body) {
     .eq("green_api_id", idMessage)
     .select("id");
   if (error) {
-    const missingColumn = /delivery_status|delivered_at|read_at|undelivered_at/i.test(error.message);
-    console.error(`[whatsapp-webhook] delivery status update failed for ${idMessage}:`, error.message,
-      missingColumn ? "- whatsapp-delivery-status.sql may not be applied yet" : "");
+    console.error(`[whatsapp-webhook] delivery status update failed for ${idMessage}:`, error.message);
     return;
   }
   if (!data || data.length === 0) {

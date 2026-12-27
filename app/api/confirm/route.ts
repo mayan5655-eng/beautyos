@@ -222,17 +222,13 @@ export async function POST(request: NextRequest) {
     const newStatus = action === 'confirm' ? 'confirmed' : 'cancelled';
     // A cancellation carries WHEN it happened: that is what separates a late
     // cancellation from an on-time one on the client's card. The audit columns
-    // are added by hand (add_till_and_calendar_small_things.sql); until they
-    // exist the update is retried without them, as the app's own cancel does.
+    // are live (appointment-cancel-audit.sql, verified 2026-12-26).
     const patch: Record<string, unknown> = { confirmation_status: newStatus };
     if (newStatus === 'cancelled') { patch.cancelled_at = new Date().toISOString(); patch.cancelled_by = 'client'; }
     // Only from the status this request read (competitor audit 2026-11-16): if she cancelled in the app meanwhile, the
     // client's late "confirm" must not bring the appointment back.
     const fromRead = (q: any) => (appt.confirmation_status == null ? q.is('confirmation_status', null) : q.eq('confirmation_status', appt.confirmation_status)); // eslint-disable-line @typescript-eslint/no-explicit-any
-    let { data: changed, error } = await fromRead(supabase.from('appointments').update(patch).eq('id', appointmentId)).select('id');
-    if (error && /cancelled_at|cancelled_by|schema cache|does not exist/i.test(String(error.message || ''))) {
-      ({ data: changed, error } = await fromRead(supabase.from('appointments').update({ confirmation_status: newStatus }).eq('id', appointmentId)).select('id'));
-    }
+    const { data: changed, error } = await fromRead(supabase.from('appointments').update(patch).eq('id', appointmentId)).select('id');
 
     if (error) {
       console.error('confirm: update failed', error.message);

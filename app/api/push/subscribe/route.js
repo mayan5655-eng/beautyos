@@ -42,7 +42,8 @@ export async function POST(request) {
       .from("push_subscriptions")
       .upsert({ tenant_id: tenantId, endpoint, p256dh, auth }, { onConflict: "endpoint" });
     if (error) {
-      return Response.json({ success: false, error: "השמירה נכשלה - ודאי שמיגרציית whatsapp-manual-mode.sql רצה" }, { status: 500 });
+      console.error("[push/subscribe] save failed:", error.message);
+      return Response.json({ success: false, error: "השמירה נכשלה, אפשר לנסות שוב בעוד רגע" }, { status: 500 });
     }
     return Response.json({ success: true });
   } catch (err) {

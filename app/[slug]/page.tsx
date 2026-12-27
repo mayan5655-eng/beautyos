@@ -26,12 +26,11 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { cache } from 'react';
 import { createClient } from '@supabase/supabase-js';
-import { fetchPublicSettings, resolveBranding } from '@/lib/branding';
+import { resolveBranding } from '@/lib/branding';
 import { langOfSettings, normalizeLang, ogLocaleOf } from '@/lib/i18n/core';
 import { LangProvider, DocumentLang } from '@/lib/i18n/react';
 import { trFor } from '@/lib/i18n/publicTr';
 import { APP_URL } from '@/lib/appUrl';
-import { fetchPublicServices } from '@/lib/publicServices';
 import { fetchPublicPage } from '@/lib/publicPage';
 import BookingPage from '../BookingPage';
 import TenantPixels from '../TenantPixels';
@@ -64,10 +63,9 @@ const publicClient = () =>
   );
 
 /**
- * Everything this page needs, in ONE database call when get_public_page is installed
+ * Everything this page needs, in ONE database call: get_public_page
  * (supabase/migrations/public-page-one-call.sql; lib/publicPage.js has the reasoning and the timings:
- * three calls in two serial stages cost 1.5-2.1 s of server time). 'unavailable' means the function is not
- * there yet and the three loaders below use the old reads. Throws on a real failure.
+ * three calls in two serial stages cost 1.5-2.1 s of server time). Throws on a real failure.
  */
 // The page receives a Hebrew slug still percent-encoded ("%D7%A1..."), while generateMetadata gets it decoded, so a business
 // whose slug came from a Hebrew name had a working title and a 404 page (found 2026-10-20 on the preview). Both decode here.
@@ -90,13 +88,7 @@ const loadPage = cache((slug: string) => timed('page', fetchPublicPage(publicCli
 const resolveTenant = cache(async (slug: string): Promise<{ id: string; name: string } | null> => {
   try {
     const page = await loadPage(slug);
-    if (page.kind === 'found') return page.tenant as { id: string; name: string };
-    if (page.kind === 'none') return null;
-    // not installed yet: the separate lookup, as before
-    const { data, error } = await timed('tenant-by-slug', publicClient().rpc('get_public_tenant_by_slug', { p_slug: slug }));
-    if (error) throw new Error(`tenant lookup failed: ${error.message}`);
-    const row = Array.isArray(data) ? data[0] : data;
-    return row || null;
+    return page.kind === 'found' ? (page.tenant as { id: string; name: string }) : null;
   } catch (err) {
     console.error('[slug] tenant lookup failed:', err instanceof Error ? err.message : String(err));
     throw err instanceof Error ? err : new Error('tenant lookup failed');
@@ -105,20 +97,17 @@ const resolveTenant = cache(async (slug: string): Promise<{ id: string; name: st
 
 // One read of her public settings per request, shared by generateMetadata and the page itself (React's cache()
 // dedupes within a render).
-const loadPublicSettings = cache(async (slug: string, tenantId: string) => {
+const loadPublicSettings = cache(async (slug: string, _tenantId: string) => {
   const page = await loadPage(slug);
-  if (page.kind === 'found') return page.settings;
-  return timed('settings', fetchPublicSettings(publicClient(), tenantId));
+  return page.kind === 'found' ? page.settings : null;
 });
 
 // Her active treatments. Null on a failed read, so the client falls back to loading them itself instead of
 // showing a business with an empty menu.
-const loadServices = cache(async (slug: string, tenantId: string) => {
+const loadServices = cache(async (slug: string, _tenantId: string) => {
   try {
     const page = await loadPage(slug);
-    if (page.kind === 'found') return page.services;
-    const { data, error } = await timed('services', fetchPublicServices(publicClient(), tenantId));
-    return error ? null : data || [];
+    return page.kind === 'found' ? page.services : [];
   } catch {
     return null;
   }

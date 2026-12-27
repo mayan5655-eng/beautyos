@@ -2797,8 +2797,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         // exists no receipt can be voided, which the void button says.
         ["receipt_voids",  readAllRows(supabase, "receipt_voids")],
         ["packages",       readAllRows(supabase, "packages")],
-        // Manual WhatsApp queue: not core, same reasoning as receipt_voids -
-        // whatsapp-manual-mode.sql is handed over by hand. Capped at 100 and
+        // Manual WhatsApp queue: not core, so a failed read must not stop the boot. Capped at 100 and
         // newest-first: a queue is something she works through, not an
         // archive, and this card groups/caps display further on its own.
         // Through /api/messages, not a browser read: the table has no SELECT
@@ -2990,8 +2989,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       // A failed voids read (table not migrated yet) is an empty set, logged.
       if (rv?.error) console.warn("[BeautyOS] receipt_voids not readable yet:", rv.error.code || "", rv.error.message || "");
       setReceiptVoids(rv?.error ? [] : (rv?.data || []));
-      // Same "missing table is an empty queue, not an error" rule, for the
-      // two whatsapp-manual-mode.sql tables.
+      // Same "a failed read is an empty queue, not a stopped boot" rule, for the
+      // queue and owner_notifications (whatsapp-manual-mode.sql, live).
       if (wap?.error) console.warn("[BeautyOS] whatsapp_messages (pending_manual) not readable yet:", wap.error.code || "", wap.error.message || "");
       setWhatsappPending(wap?.error ? [] : (wap?.data || []));
       if (onf?.error) console.warn("[BeautyOS] owner_notifications not readable yet:", onf.error.code || "", onf.error.message || "");
@@ -3780,13 +3779,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       const row = Array.isArray(hit) ? hit[0] : hit;
       if (row && String(row.id) !== String(tid)) { setSlugNote(tr("הכתובת הזו כבר תפוסה")); return; }
 
-      // Through claim_tenant_slug (supabase/migrations/add_slug_claim_rpc.sql): the browser holds no UPDATE on
-      // tenants.slug, so the direct update below was refused. While that function has not been run, fall back to
-      // the direct write, which is what this did before.
-      let { data, error } = await supabase.rpc("claim_tenant_slug", { p_slug: want });
-      if (error && (error.code === "PGRST202" || error.code === "42883" || /claim_tenant_slug/.test(String(error.message||"")) && /find|exist|function/i.test(String(error.message||"")))) {
-        ({ data, error } = await supabase.from("tenants").update({ slug: want }).eq("id", tid).select());
-      }
+      // Through claim_tenant_slug (supabase/migrations/add_slug_claim_rpc.sql, live, verified 2026-12-26): the
+      // browser holds no UPDATE on tenants.slug, so a direct update would be refused.
+      const { data, error } = await supabase.rpc("claim_tenant_slug", { p_slug: want });
       if (error) {
         // 23505: someone claimed it between the check above and this write.
         // 23514: the shape or reserved-word constraint refused it - the
@@ -3796,7 +3791,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         handleDbError(error, "save slug"); return;
       }
       if (!data || !data[0]) { toast(tr("אין הרשאה לעדכן את כתובת העמוד"),"error"); return; }
-      // the function returns { id, slug }; the direct update returned the whole row. Merge, never replace.
+      // the function returns { id, slug }. Merge, never replace.
       setPlanRow(prev=>({...(prev||{}),...data[0]}));
       setSlugDraft(null);
       toast(tr("הכתובת נשמרה"));
@@ -4198,11 +4193,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // dashboard's cancelled count all key off confirmation_status. They simply
   // never saw one of hers.
   //
-  // cancelled_at / cancelled_by are added by
-  // supabase/migrations/appointment-cancel-audit.sql. Until that runs
-  // the columns do not exist, so a write naming them fails - and refusing to
-  // cancel because an audit column is missing would be the worse failure. So
-  // the write is retried without them, and the cancel still happens.
+  // cancelled_at / cancelled_by come from
+  // supabase/migrations/appointment-cancel-audit.sql (live, verified 2026-12-26).
   // Her cancellation policy on top of Grow (app/api/grow/fees/detect): after SHE cancels or marks a no-show, the server decides from what the client
   // agreed to whether a fee question should appear. It only ever creates a question, never a charge, and it is silent when there is no policy.
   const notifyFeeDetect = (appointmentId, event) => {
@@ -4223,14 +4215,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       cancelled_at: new Date().toISOString(),
       cancelled_by: by,
     };
-    let res = await supabase.from("appointments").update(withAudit).eq("id", appt.id).select();
-    if (isMissingColumnError(res.error)) {
-      res = await supabase
-        .from("appointments")
-        .update({ confirmation_status: "cancelled" })
-        .eq("id", appt.id)
-        .select();
-    }
+    const res = await supabase.from("appointments").update(withAudit).eq("id", appt.id).select();
     if (!res.error) notifyFeeDetect(appt.id, "cancel");
     return res;
   }, []);
@@ -4299,20 +4284,14 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const handleStartTreatment = async (appt) => {
     if (guardWrite()) return;
     const { data, error } = await supabase.from("appointments").update({ actual_start_at: new Date().toISOString() }).eq("id", appt.id).select();
-    if (error) {
-      if (isMissingColumnError(error)) { console.error("[handleStartTreatment] migration missing: appointment-actual-duration.sql", error); toast(tr("האפשרות הזו עדיין לא זמינה אצלך. אפשר לכתוב לנו ב'תקועה?' למטה ונפעיל אותה."), "error"); return; }
-      handleDbError(error, "start treatment"); return;
-    }
+    if (error) { handleDbError(error, "start treatment"); return; }
     if (data && data[0]) setAppointments(prev => prev.map(a => a.id === appt.id ? data[0] : a));
   };
 
   const handleFinishTreatment = async (appt) => {
     if (guardWrite()) return;
     const { data, error } = await supabase.from("appointments").update({ actual_end_at: new Date().toISOString() }).eq("id", appt.id).select();
-    if (error) {
-      if (isMissingColumnError(error)) { console.error("[handleFinishTreatment] migration missing: appointment-actual-duration.sql", error); toast(tr("האפשרות הזו עדיין לא זמינה אצלך. אפשר לכתוב לנו ב'תקועה?' למטה ונפעיל אותה."), "error"); return; }
-      handleDbError(error, "finish treatment"); return;
-    }
+    if (error) { handleDbError(error, "finish treatment"); return; }
     const updated = data && data[0];
     if (updated) setAppointments(prev => prev.map(a => a.id === appt.id ? updated : a));
     const outcome = updated ? durationOutcome(updated.actual_start_at, updated.actual_end_at, Number(updated.duration) || 0) : null;
@@ -4339,15 +4318,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         let restored = false;
         const restore = async () => {
           restored = true;
-          let r = await supabase.from("appointments")
+          const r = await supabase.from("appointments")
             .update({ confirmation_status: previousStatus, cancelled_at: null, cancelled_by: null })
             .eq("id", appt.id).select();
-          if (r.error && (r.error.code === "42703" || r.error.code === "PGRST204" ||
-              /column .* does not exist|could not find the '.*' column/i.test(String(r.error.message || "")))) {
-            r = await supabase.from("appointments")
-              .update({ confirmation_status: previousStatus })
-              .eq("id", appt.id).select();
-          }
           if (r.error) { handleDbError(r.error, "restore appointment"); return; }
           if (r.data && r.data[0]) setAppointments(prev=>prev.map(a=>a.id===appt.id?r.data[0]:a));
           toast(tr("התור שוחזר"));

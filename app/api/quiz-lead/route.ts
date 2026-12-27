@@ -75,8 +75,7 @@ export async function POST(request: Request) {
 
   const saved = !error;
   if (error) {
-    const missing = /quiz_leads/i.test(error.message) && /does not exist|schema cache|relation/i.test(error.message);
-    console.error(`[quiz-lead] insert failed (${missing ? 'table missing: run add_quiz_leads_2026-12-21.sql' : error.code}):`, error.message);
+    console.error(`[quiz-lead] insert failed (${error.code}):`, error.message);
   } else {
     console.log('[quiz-lead] saved', (row as { id?: string } | null)?.id, 'result', result, 'lang', lang);
   }

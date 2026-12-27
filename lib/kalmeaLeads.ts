@@ -163,12 +163,6 @@ export async function sendViaLeadsInstance(cfg: Extract<SenderConfig, { ok: true
 
 type Db = { from: (t: string) => any }
 
-export function isMissingTable(err: any): boolean {
-  return !!err && (err.code === '42P01' || err.code === 'PGRST205' || /relation .* does not exist|Could not find the table/i.test(String(err.message || '')))
-}
-
-export const MISSING_TABLE_LOG = '[kalmea-leads] table kalmea_leads missing - run supabase/migrations/add_kalmea_leads_2026-12-21.sql'
-
 /** How many messages (first + reminder) went out since the start of today, Israel time. */
 export async function sentToday(db: Db, now: Date): Promise<number> {
   const since = israelDayStartIso(now)
@@ -212,7 +206,7 @@ export type IncomingLead = {
   platform: string | null
 }
 
-export type SaveResult = { status: 'saved'; row: LeadRow } | { status: 'duplicate' } | { status: 'table-missing' } | { status: 'error'; error: string }
+export type SaveResult = { status: 'saved'; row: LeadRow } | { status: 'duplicate' } | { status: 'error'; error: string }
 
 export async function saveLead(db: Db, lead: IncomingLead, o: { now: Date; env?: Env }): Promise<SaveResult> {
   const env = o.env || process.env
@@ -237,7 +231,6 @@ export async function saveLead(db: Db, lead: IncomingLead, o: { now: Date; env?:
   const r = await db.from(TABLE).insert(row).select('id, leadgen_id, first_name, phone_e164, lang, received_at, first_status, first_attempts, first_sent_at, reminder_status').maybeSingle()
   if (r.error) {
     if (r.error.code === '23505') return { status: 'duplicate' }
-    if (isMissingTable(r.error)) return { status: 'table-missing' }
     return { status: 'error', error: `${r.error.code || ''} ${r.error.message}`.trim() }
   }
   return { status: 'saved', row: r.data as LeadRow }
@@ -325,10 +318,7 @@ export async function runDue(db: Db, o: { now: Date; env?: Env; fetchImpl?: Fetc
   if (!sender.ok) { out.note = sender.reason; console.log('[kalmea-leads] run: nothing sent -', sender.reason); return out }
   const oldest = new Date(o.now.getTime() - MAX_AGE_MS - 24 * 60 * 60 * 1000).toISOString()
   const firsts = await db.from(TABLE).select(ROW_COLS).in('first_status', ['pending', 'failed']).gte('received_at', oldest).order('received_at', { ascending: true }).limit(50)
-  if (firsts.error) {
-    if (isMissingTable(firsts.error)) { console.error(MISSING_TABLE_LOG); out.note = 'table-missing'; return out }
-    throw new Error(firsts.error.message)
-  }
+  if (firsts.error) throw new Error(firsts.error.message)
   for (const row of firsts.data || []) {
     const r = await sendFirst(db, row as LeadRow, o)
     out.first[r] = (out.first[r] || 0) + 1

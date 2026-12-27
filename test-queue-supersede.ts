@@ -5,7 +5,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
-  appointmentIdOf, offerTokenOf, slotTexts, bodyMatchesSlot, staleReason, supersedeQueuedForAppointment, pruneStaleQueue, _resetColumnProbe,
+  appointmentIdOf, offerTokenOf, slotTexts, bodyMatchesSlot, staleReason, supersedeQueuedForAppointment, pruneStaleQueue,
 } from './lib/queueSupersede.js';
 import { chatKind } from './lib/greenApi/chatKind.js';
 import { dayIsFree, afterWaitlistWin } from './lib/waitlistOffers.js';
@@ -98,7 +98,6 @@ const queue = () => [
 ];
 
 await ok('a cancel or a move takes that visit\'s reminder and confirmation off her queue, nothing else', async () => {
-  _resetColumnProbe();
   const db = makeDb({ whatsapp_messages: queue() });
   const r = await supersedeQueuedForAppointment(db, { tenantId: T, appointmentId: A, reason: 'client cancelled', before: appt });
   const st = Object.fromEntries(db.tables.whatsapp_messages.map((m: any) => [m.id, m.status]));
@@ -108,14 +107,12 @@ await ok('a cancel or a move takes that visit\'s reminder and confirmation off h
   assert.equal((await supersedeQueuedForAppointment(db, { tenantId: T, appointmentId: 'not-a-uuid' })).dismissed, 0);
 });
 
-await ok('before the appointment_id column exists: the link and the slot text still find them', async () => {
-  _resetColumnProbe();
-  const db = makeDb({ whatsapp_messages: queue().filter((m) => m.id !== 'm3') }, { missingColumn: 'appointment_id' });
+await ok('rows with no appointment_id (written before the column, or by a path that does not pass it): the link and the slot text still find them', async () => {
+  const db = makeDb({ whatsapp_messages: queue().filter((m) => m.id !== 'm3') });
   const r = await supersedeQueuedForAppointment(db, { tenantId: T, appointmentId: A, reason: 'client moved', before: appt });
   assert.equal(r.dismissed, 2);
   // Without `before` only the linked one: no guessing.
-  _resetColumnProbe();
-  const db2 = makeDb({ whatsapp_messages: queue().filter((m) => m.id !== 'm3') }, { missingColumn: 'appointment_id' });
+  const db2 = makeDb({ whatsapp_messages: queue().filter((m) => m.id !== 'm3') });
   assert.equal((await supersedeQueuedForAppointment(db2, { tenantId: T, appointmentId: A })).dismissed, 1);
 });
 
@@ -164,7 +161,7 @@ await ok('every cancel / move / hold-release path calls it, and new rows carry t
   assert.match(msgs, /pruneStaleQueue\(admin, tenantId, data \|\| \[\]\)/);
   const wa = raw('./lib/whatsapp.js');
   assert.match(wa, /appointment_id: String\(appointmentId\)/);
-  assert.match(wa, /isMissingColumnError\(res\.error\)/, 'written without it until the SQL runs');
+  assert.doesNotMatch(wa, /appointmentIdColumnMissing/, 'the column is live (2026-12-26): no write-without-it fallback');
   assert.match(raw('./lib/reminders/dailyReminders.js'), /type: 'reminder', tenantId, cloudParams, appointmentId: appt\.id/);
   assert.match(raw('./lib/bookingNotify.js'), /appointmentId: p\.appointmentId,/);
   assert.match(raw('./supabase/migrations/whatsapp-messages-appointment-id.sql'), /add column if not exists appointment_id uuid/);

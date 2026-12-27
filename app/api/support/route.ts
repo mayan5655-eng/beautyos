@@ -76,14 +76,11 @@ export async function POST(request: Request) {
       // "we got your message" that reached nobody is worse than an error,
       // because she stops asking and waits for a reply that is never coming.
       console.error('[support] insert failed:', error.code, error.message);
-      const missingTable =
-        /support_messages/i.test(error.message) &&
-        /does not exist|schema cache|relation/i.test(error.message);
       return NextResponse.json(
         {
           success: false,
           error: 'לא הצלחנו לשלוח את ההודעה',
-          reason: missingTable ? 'table-missing' : 'insert-failed',
+          reason: 'insert-failed',
         },
         { status: 500 }
       );

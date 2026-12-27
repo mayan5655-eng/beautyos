@@ -87,7 +87,7 @@ await ok('stored with the payment, re-read bound to the payment\'s own client an
   assert.equal(readTillAdjustments({ credit: { client_id: 'OTHER', amount: 50 } }, { client_id: 'c1', appointment_id: null }), null, 'another client\'s credit is never used');
   assert.equal(readTillAdjustments({ deposit: { appointment_id: 'a2', used: 50 } }, { client_id: 'c1', appointment_id: 'a1' }), null);
   assert.equal(readTillAdjustments(null, { client_id: 'c1', appointment_id: 'a1' }), null);
-  assert.ok(rd('lib/grow/repo.ts').includes("'till_adjustments'"), 'the column is optional on insert until the SQL runs');
+  assert.ok(!/OPTIONAL_INSERT_COLUMNS[^\n]*'till_adjustments'/.test(rd('lib/grow/repo.ts')), 'the column is live (2026-12-26): no longer dropped from an insert');
 });
 
 await ok('when the link is paid the server uses them for the receipt BEFORE receipt_id is on the payment (the till fires only after it)', async () => {
@@ -250,16 +250,16 @@ await ok('the daily sweep closes only lapsed manual plans, conditionally; a live
   const r = await expireLapsedManualPlans(db, now);
   assert.deepEqual(r, { checked: 3, expired: 1 });
   assert.deepEqual(updates, ['t-lapsed:expired']);
-  const noCol = { from: () => q(() => ({ data: null, error: { code: '42703', message: 'column tenants.paid_until does not exist' } })) };
-  assert.deepEqual(await expireLapsedManualPlans(noCol, now), { checked: 0, expired: 0, skipped: 'no-column' });
+  const failing = { from: () => q(() => ({ data: null, error: { code: '42703', message: 'column tenants.paid_until does not exist' } })) };
+  await assert.rejects(() => expireLapsedManualPlans(failing, now), /paid_until/, 'the column is live (2026-12-26): a read error is an error, never a silent skip');
   const src = rd('lib/manualPlans.ts');
   assert.ok(src.includes(".eq('plan_status', 'active').eq('paid_until', t.paid_until)"), 'conditional: a renewal written a moment before wins');
   assert.ok(rd('app/api/billing/charge-due/route.ts').indexOf('expireLapsedManualPlans(admin())') < rd('app/api/billing/charge-due/route.ts').indexOf("skipped: 'billing-off'"), 'runs even while billing is off');
 });
 
-await ok('admin activate writes a paid-through date (months 1..12), founder clears it, both degrade without the column; billing activation clears it', () => {
+await ok('admin activate writes a paid-through date (months 1..12), founder clears it, a failed write is a 500; billing activation clears it', () => {
   const r = rd('app/api/admin/tenants/route.ts');
-  assert.ok(r.includes('nextPaidUntil(') && r.includes('MAX_ACTIVATE_MONTHS = 12') && r.includes('missingPaidUntil(w.error)') && r.includes('paidUntilSaved'));
+  assert.ok(r.includes('nextPaidUntil(') && r.includes('MAX_ACTIVATE_MONTHS = 12') && !r.includes('missingPaidUntil') && r.includes('paidUntilSaved: true'));
   assert.ok(/action === 'founder'[\s\S]{0,400}paidUntil = null/.test(r));
   assert.ok(rd('lib/billing/repo.ts').includes("update({ plan_status: status, paid_until: null })"));
   assert.ok(rd('app/dashboard/admin/AdminClient.tsx').includes('admin-paid-until'));

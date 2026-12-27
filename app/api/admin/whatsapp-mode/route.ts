@@ -29,11 +29,11 @@ export async function GET() {
     .maybeSingle()
 
   if (error) {
-    // Most likely the migration hasn't been run yet - tell the panel plainly
-    // rather than a raw Postgres error, since this is the first thing the
-    // admin panel will hit after this feature ships.
+    // The table is live (whatsapp-manual-mode.sql, verified 2026-12-26), so a failure here is a real read error:
+    // say so plainly, and show the safe state (manual).
+    console.error('[admin/whatsapp-mode] read failed:', error.message)
     return NextResponse.json(
-      { error: 'הטבלה platform_settings לא קיימת עדיין - יש להריץ את whatsapp-manual-mode.sql', enabled: false },
+      { error: 'לא הצלחנו לקרוא את מצב השליחה, אפשר לרענן', enabled: false },
       { status: 200 }
     )
   }
@@ -58,7 +58,7 @@ export async function POST(request: Request) {
 
   if (error) {
     console.error('[admin/whatsapp-mode] write failed:', error.message)
-    return NextResponse.json({ error: 'העדכון נכשל - יש להריץ את whatsapp-manual-mode.sql' }, { status: 500 })
+    return NextResponse.json({ error: 'העדכון נכשל, אפשר לנסות שוב' }, { status: 500 })
   }
 
   invalidatePlatformSettingsCache()

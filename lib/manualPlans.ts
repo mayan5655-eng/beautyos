@@ -1,7 +1,7 @@
 // lib/manualPlans.ts
 //
 // A plan the platform admin activated by hand (payment by WhatsApp, app/api/admin/tenants 'activate') is paid through tenants.paid_until
-// (pending SQL money-server-2026-12-15.sql). Before 2026-12-15 'activate' wrote no date and nothing ever closed such a plan: every business
+// (money-server-2026-12-15.sql, live). Before 2026-12-15 'activate' wrote no date and nothing ever closed such a plan: every business
 // marked paid kept full access indefinitely (money audit finding 5).
 //
 // The daily run (app/api/billing/charge-due, which calls this BEFORE its "billing is off" stop, since manual payments do not depend on the
@@ -17,18 +17,14 @@
 import { PAID_UNTIL_GRACE_DAYS, paidUntilLapsed } from './planState.ts';
 
 const DAY = 24 * 60 * 60 * 1000;
-const missingColumn = (e: { code?: string; message?: string } | null) => !!e && (e.code === '42703' || e.code === 'PGRST204' || /paid_until|schema cache|does not exist/i.test(e.message || ''));
 
-export type ManualPlanSweep = { checked: number; expired: number; skipped?: 'no-column' };
+export type ManualPlanSweep = { checked: number; expired: number };
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export async function expireLapsedManualPlans(db: any, now: Date = new Date()): Promise<ManualPlanSweep> {
   const cutoff = new Date(now.getTime() - PAID_UNTIL_GRACE_DAYS * DAY).toISOString();
   const { data, error } = await db.from('tenants').select('id, plan_status, plan_price, paid_until').eq('plan_status', 'active').not('paid_until', 'is', null).lt('paid_until', cutoff).limit(500);
-  if (error) {
-    if (missingColumn(error)) return { checked: 0, expired: 0, skipped: 'no-column' };
-    throw new Error(error.message);
-  }
+  if (error) throw new Error(error.message);
   const out: ManualPlanSweep = { checked: (data || []).length, expired: 0 };
   for (const t of data || []) {
     if (!paidUntilLapsed(t, now)) continue; // founders, and anything the read and the rule disagree on, stay open

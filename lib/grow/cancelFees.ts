@@ -68,9 +68,9 @@ export type CardConsentRow = {
 /**
  * deposit_duplicate (2026-12-15 audit): a SECOND paid deposit for a booking whose deposit was already paid (two payment pages, both
  * completed). It is refunded automatically, like a deposit_return, but has its own kind so the real deposit's own return (a timely
- * cancel later) is never blocked by it (cancellation_fee_items is unique on appointment_id + kind). Needs the pending SQL
- * supabase/migrations/money-server-2026-12-15.sql to widen the kind check; until it runs the insert is refused and the extra
- * payment is flagged for her and the operator instead.
+ * cancel later) is never blocked by it (cancellation_fee_items is unique on appointment_id + kind). The kind check allows it
+ * (supabase/migrations/money-server-2026-12-15.sql, live). If the insert still fails (any reason), the extra payment is flagged
+ * for her and the operator instead.
  */
 export type FeeKind = 'late_cancel' | 'no_show' | 'deposit_return' | 'deposit_duplicate';
 export type FeeStatus = 'pending' | 'charging' | 'charged' | 'waived' | 'retained' | 'refunded' | 'credited' | 'refund_failed' | 'voided';
@@ -856,7 +856,9 @@ export function supabaseCancelRepo(db: SupabaseClient, sanitize: (raw: unknown) 
       const patch = { confirmation_status: 'cancelled', cancelled_at: new Date().toISOString(), cancelled_by: 'system_hold' };
       let res = await db.from('appointments').update(patch).eq('id', appointmentId).eq('tenant_id', tenantId).eq('confirmation_status', 'pending').select('id');
       if (res.error && /cancelled_at|cancelled_by|schema cache|does not exist/i.test(res.error.message || '')) {
-        // The audit columns come from a hand-run migration: release without them rather than keep the slot blocked.
+        // NOT dead code (checked live 2026-12-26): the columns exist, but appointments_cancelled_by_check allows only 'business' and
+        // 'client', so 'system_hold' is refused (23514, the message names cancelled_by) and EVERY hold release lands here, without the
+        // audit pair. Release without them rather than keep the slot blocked; widening the check is a separate migration.
         res = await db.from('appointments').update({ confirmation_status: 'cancelled' }).eq('id', appointmentId).eq('tenant_id', tenantId).eq('confirmation_status', 'pending').select('id');
       }
       if (res.error) fail(res.error, 'releaseAppointment');

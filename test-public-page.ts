@@ -5,16 +5,13 @@
 // The rules that matter, run against fake clients:
 //   * "no such business" (the call worked, nothing there) is different from a FAILED call - the second must
 //     never read as the first, or a hiccup becomes a 404 a crawler keeps;
-//   * until the migration is applied the page keeps working on the old reads, and does not pay a wasted
-//     failing call on every view.
+//   * the migration is live (2026-12-26), so the old three-read fallback is gone.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { fetchPublicPage, resetPublicPageMemo } from './lib/publicPage.js';
+import { fetchPublicPage } from './lib/publicPage.js';
 
 const TENANT = { id: '11111111-1111-1111-1111-111111111111', name: 'סטודיו' };
 const fake = (rpc: () => any) => { const calls: string[] = []; return { calls, client: { rpc: async (name: string, args: any) => { calls.push(`${name}:${args.p_slug}`); return rpc(); } } as any }; };
-const warn = console.warn; const quiet = () => { console.warn = () => {}; return () => { console.warn = warn; }; };
-resetPublicPageMemo();
 
 // ── found: tenant, settings and services come back together ───────────────────────────────
 {
@@ -47,33 +44,14 @@ await assert.rejects(() => fetchPublicPage(fake(() => ({ data: null, error: { co
 await assert.rejects(() => fetchPublicPage(fake(() => ({ data: null, error: { code: '42501', message: 'permission denied for function get_public_page' } })).client, 's'), /permission denied/, 'so is a permission error');
 await assert.rejects(() => fetchPublicPage({ rpc: async () => { throw new Error('network down'); } } as any, 's'), /network down/, 'and a thrown error');
 
-// ── not installed yet: 'unavailable', and the miss is remembered ─────────────────────────────
-{
-  resetPublicPageMemo();
-  let clock = 5_000_000; const now = () => clock;
-  const restore = quiet();
-  const missing = () => ({ data: null, error: { code: 'PGRST202', message: 'Could not find the function public.get_public_page(p_slug) in the schema cache' } });
-  const a = fake(missing);
-  assert.equal(((await fetchPublicPage(a.client, 's', { now })) as any).kind, 'unavailable', 'function missing: the page uses the old reads');
-  assert.equal(a.calls.length, 1);
-  const b = fake(missing);
-  assert.equal(((await fetchPublicPage(b.client, 's', { now: () => clock + 60_000 })) as any).kind, 'unavailable');
-  assert.equal(b.calls.length, 0, 'a minute later it does NOT ask again: no wasted failing call on every view');
-  const c = fake(() => ({ data: { tenant: TENANT, settings: null, services: [] }, error: null }));
-  assert.equal(((await fetchPublicPage(c.client, 's', { now: () => clock + 11 * 60_000 })) as any).kind, 'found', 'after ten minutes it asks again: a freshly installed function is picked up without a redeploy');
-  restore();
-  resetPublicPageMemo();
-  const r = quiet();
-  assert.equal(((await fetchPublicPage(fake(() => ({ data: null, error: { code: '42883', message: 'function get_public_page(text) does not exist' } })).client, 's')) as any).kind, 'unavailable', 'the Postgres code for a missing function means the same');
-  r();
-  resetPublicPageMemo();
-}
+// ── a missing function is an error like any other (it is live since 2026-12-26; no fallback path) ──
+await assert.rejects(() => fetchPublicPage(fake(() => ({ data: null, error: { code: 'PGRST202', message: 'Could not find the function public.get_public_page(p_slug) in the schema cache' } })).client, 's'), /public page lookup failed/, 'no silent "unavailable" any more');
 
-// ── the page is wired to it, with the old reads as the fallback ────────────────────────────
+// ── the page is wired to it ────────────────────────────
 const page = fs.readFileSync('app/[slug]/page.tsx', 'utf8');
 assert.ok(page.includes("fetchPublicPage(publicClient(), slug)"), 'the page loads through get_public_page');
-assert.ok(/page\.kind === 'found'\) return page\.settings/.test(page) && /page\.kind === 'found'\) return page\.services/.test(page), 'settings and services come from that one call');
-assert.ok(page.includes("get_public_tenant_by_slug") && page.includes('fetchPublicSettings(publicClient(), tenantId)'), 'and the three separate reads remain for before the migration');
+assert.ok(/page\.kind === 'found' \? page\.settings/.test(page) && /page\.kind === 'found' \? page\.services/.test(page), 'settings and services come from that one call');
+assert.ok(!page.includes("rpc('get_public_tenant_by_slug'") && !page.includes('fetchPublicSettings(') && !page.includes('fetchPublicServices('), 'the three separate reads are gone: the migration is live');
 assert.ok(fs.existsSync('supabase/migrations/public-page-one-call.sql'), 'the migration is handed over');
 
 console.log('public page: ok');

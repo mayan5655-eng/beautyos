@@ -70,8 +70,8 @@ export type GrowRepo = {
    */
   insertLoyaltyRedemption?(row: LoyaltyRedemptionRow): Promise<'inserted' | 'already' | 'missing'>;
   /**
-   * The client credit and booking deposit the till took off this link (grow_payments.till_adjustments, pending SQL
-   * money-server-2026-12-15.sql), or null: none, or the column is not there yet. Read on its own, like loyaltyIntentOf.
+   * The client credit and booking deposit the till took off this link (grow_payments.till_adjustments,
+   * money-server-2026-12-15.sql, live), or null: none. Read on its own, like loyaltyIntentOf.
    */
   tillAdjustmentsOf?(paymentId: string): Promise<unknown>;
 };

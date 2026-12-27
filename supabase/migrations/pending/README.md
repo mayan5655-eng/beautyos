@@ -90,10 +90,17 @@ after that. Found decayed 2026-12-26 on `billing_recurring_addons`.
 
 ## The standing rule
 
-Schema changes here are applied by hand, and a migration can sit finished for
-weeks. So: **code that depends on a new database object must degrade rather than
-break.** Two paths already do it correctly and are the pattern to copy —
-`softCancelAppointment` in `app/beautyos.jsx` retries without the audit columns,
-and the settings insert in `app/onboarding/page.tsx` retries with the seed
-stripped. An insert or select naming one column that does not exist fails the
+Until a migration is verified live, **code that depends on a new database
+object must degrade rather than break** (the settings insert in
+`app/onboarding/page.tsx`, which retries with the seed stripped, is the
+pattern). An insert or select naming one column that does not exist fails the
 whole statement, and on a signup path that means nobody can create an account.
+
+Once the migration is verified live and moved out of this folder, remove the
+fallback branch (as was done 2026-12-26 for the cancel audit columns,
+`get_public_page`, `get_public_services`, `claim_tenant_slug`,
+`whatsapp_messages.appointment_id` and `tenants.paid_until`). Keep any branch
+that also answers a transient error, and check that the branch is really dead:
+the hold release in `lib/grow/cancelFees.ts` looked like a missing-column
+fallback but is taken on every call, because `cancelled_by = 'system_hold'` is
+refused by `appointments_cancelled_by_check`.

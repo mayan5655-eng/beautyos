@@ -44,7 +44,7 @@ export interface TenantPlanRow {
   plan_price?: number | string | null
   signup_source?: string | null
   /**
-   * Paid through (pending SQL money-server-2026-12-15.sql). Set by the admin's manual "activate" (payment by WhatsApp): a month from
+   * Paid through (money-server-2026-12-15.sql, live). Set by the admin's manual "activate" (payment by WhatsApp): a month from
    * then, extended by activating again. NULL = no end (every business active before this column, founders, billing-managed ones).
    */
   paid_until?: string | null

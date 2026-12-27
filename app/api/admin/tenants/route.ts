@@ -34,11 +34,8 @@ const MAX_EXTEND_DAYS = 365
 const MAX_ACTIVATE_MONTHS = 12
 
 /**
- * tenants.paid_until (pending SQL money-server-2026-12-15.sql). Read and written on its own, with a fallback: until the column exists the
- * panel works exactly as before (activate writes no date) and says so in the answer (paidUntilSaved: false).
+ * tenants.paid_until (money-server-2026-12-15.sql, live, verified 2026-12-26). Written on its own before the panel's read-back.
  */
-const missingPaidUntil = (e: { code?: string; message?: string } | null) =>
-  !!e && (e.code === '42703' || e.code === 'PGRST204' || /paid_until/i.test(e.message || ''))
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
 
@@ -143,11 +140,9 @@ export async function POST(request: Request) {
 
   // 5. Write, and read the row back so the panel shows what actually landed
   //    rather than what it hoped for.
-  let paidUntilSaved = false
   if (paidUntil !== undefined) {
     const w = await db.from('tenants').update({ ...patch, paid_until: paidUntil }).eq('id', tenantId).select('id').maybeSingle()
-    if (!w.error) paidUntilSaved = true
-    else if (!missingPaidUntil(w.error)) {
+    if (w.error) {
       console.error('[admin/tenants] write failed:', w.error.message)
       return NextResponse.json({ error: 'העדכון נכשל' }, { status: 500 })
     }
@@ -179,9 +174,9 @@ export async function POST(request: Request) {
     `[admin/tenants] ${admin.userId} performed "${action}" on tenant ${tenantId} -> ${updated.plan_status}`
   )
 
-  // The panel shows "paid until" from this; null when the column is not there yet (or the action does not set it).
+  // The panel shows "paid until" from this; null when the action does not set it (or the read-back failed).
   let savedUntil: string | null = null
   const pu = await db.from('tenants').select('paid_until').eq('id', tenantId).maybeSingle()
   if (!pu.error) savedUntil = ((pu.data as { paid_until?: string | null } | null)?.paid_until ?? null)
-  return NextResponse.json({ tenant: { ...updated, paid_until: savedUntil }, ...(paidUntil !== undefined ? { paidUntilSaved } : {}) })
+  return NextResponse.json({ tenant: { ...updated, paid_until: savedUntil }, ...(paidUntil !== undefined ? { paidUntilSaved: true } : {}) })
 }
