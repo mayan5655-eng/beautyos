@@ -11,7 +11,7 @@
 import { createClient } from "@supabase/supabase-js";
 import { notifyOwner } from "../../../lib/ownerNotify.js";
 import { isAuthorizedCron, cronUnauthorized } from "../../../lib/cronAuth";
-import { markCronRun } from "../../../lib/cronHeartbeat.js";
+import { markCronRun, withCronFinish } from "../../../lib/cronHeartbeat.js";
 import { fanOut } from "../../../lib/cronFanout.js";
 import { readAllRows } from "../../../lib/pagedRead.js";
 import { isYomTov } from "../../../lib/greetings/calendar.ts";
@@ -33,7 +33,7 @@ async function alreadySent(tenantId, now) {
   return !error && (data || []).length > 0;
 }
 
-export async function POST(request) {
+async function cronPost(request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('send-monthly-report');
   try {
@@ -66,6 +66,10 @@ export async function POST(request) {
   }
 }
 
-export async function GET(request) {
+async function cronGet(request) {
   return POST(request);
 }
+
+// Each run's outcome (finished, ok, counts) goes to cron_runs for the hourly watchdog (lib/cronHeartbeat.js withCronFinish).
+export const GET = withCronFinish('send-monthly-report', cronGet);
+export const POST = withCronFinish('send-monthly-report', cronPost);

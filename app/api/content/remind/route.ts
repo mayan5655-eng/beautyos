@@ -12,7 +12,7 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
 import { isAuthorizedCron, cronUnauthorized } from '@/lib/cronAuth';
-import { markCronRun } from '@/lib/cronHeartbeat';
+import { markCronRun, withCronFinish } from '@/lib/cronHeartbeat';
 import { notifyOwner } from '@/lib/ownerNotify';
 import { tenantIsBlocked } from '@/lib/tenantActive';
 import { isDemoTenantId } from '@/lib/demoTenants';
@@ -28,13 +28,13 @@ export const maxDuration = 60;
 const admin = () =>
   createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, { auth: { persistSession: false, autoRefreshToken: false } });
 
-export async function GET(request: Request) {
+async function cronGet(request: Request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('content-remind');
   return run();
 }
 
-export async function POST(request: Request) {
+async function cronPost(request: Request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('content-remind');
   return run();
@@ -90,3 +90,7 @@ async function run() {
   if (missed) console.error(`[content/remind] INCOMPLETE ${missed.split('\n').join(' | ')}`);
   return NextResponse.json({ day: today, businesses: byTenant.size, sent, skipped, fanout: summary });
 }
+
+// Each run's outcome (finished, ok, counts) goes to cron_runs for the hourly watchdog (lib/cronHeartbeat.js withCronFinish).
+export const GET = withCronFinish('content-remind', cronGet);
+export const POST = withCronFinish('content-remind', cronPost);

@@ -11,7 +11,7 @@
 // once a day while it stays stuck. No new cron and no new service: this job already runs every 5 minutes.
 import { NextResponse } from 'next/server';
 import { isAuthorizedCron, cronUnauthorized } from '../../../../lib/cronAuth';
-import { markCronRun } from '../../../../lib/cronHeartbeat.js';
+import { markCronRun, withCronFinish } from '../../../../lib/cronHeartbeat.js';
 import { growUiEnabled } from '@/lib/grow/adapter';
 import { releaseExpiredHolds } from '@/lib/grow/cancelFees';
 import { cancelDeps } from '../_cancel';
@@ -22,7 +22,7 @@ import { admin } from '../_shared';
 
 export const maxDuration = 60;
 
-export async function POST(request: Request) {
+async function cronPost(request: Request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('grow-release-holds');
   const stuckRefunds = await checkStuckRefunds();
@@ -56,6 +56,10 @@ async function checkStuckRefunds() {
   }
 }
 
-export async function GET(request: Request) {
+async function cronGet(request: Request) {
   return POST(request);
 }
+
+// Each run's outcome (finished, ok, counts) goes to cron_runs for the hourly watchdog (lib/cronHeartbeat.js withCronFinish).
+export const GET = withCronFinish('grow-release-holds', cronGet);
+export const POST = withCronFinish('grow-release-holds', cronPost);

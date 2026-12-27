@@ -12,7 +12,7 @@
 
 import { createClient } from "@supabase/supabase-js";
 import { isAuthorizedCron, cronUnauthorized } from "../../../lib/cronAuth";
-import { markCronRun } from '../../../lib/cronHeartbeat.js';
+import { markCronRun, withCronFinish } from '../../../lib/cronHeartbeat.js';
 import { sendWhatsApp } from "../../../lib/whatsapp";
 import { raiseOpsAlert } from "../../../lib/opsAlert.js";
 import { opsPush } from "../../../lib/opsPush.js";
@@ -27,7 +27,7 @@ const admin = createClient(
   process.env.SUPABASE_SERVICE_ROLE_KEY
 );
 
-export async function POST(request) {
+async function cronPost(request) {
   // Same gate as the other crons: this reads across every tenant on the
   // service key, so it is not something an anonymous caller gets to trigger.
   if (!isAuthorizedCron(request)) return cronUnauthorized();
@@ -36,7 +36,7 @@ export async function POST(request) {
 }
 
 // GET so it can be opened by hand while investigating, behind the same gate.
-export async function GET(request) {
+async function cronGet(request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('invariants');
   return run();
@@ -107,3 +107,7 @@ async function run() {
     return Response.json({ success: false, error: err?.message || String(err) }, { status: 500 });
   }
 }
+
+// Each run's outcome (finished, ok, counts) goes to cron_runs for the hourly watchdog (lib/cronHeartbeat.js withCronFinish).
+export const GET = withCronFinish('invariants', cronGet);
+export const POST = withCronFinish('invariants', cronPost);

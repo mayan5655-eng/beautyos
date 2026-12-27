@@ -15,7 +15,7 @@
 import { createClient } from "@supabase/supabase-js";
 import { sendWhatsApp } from "../../../lib/whatsapp";
 import { isAuthorizedCron, cronUnauthorized } from "../../../lib/cronAuth";
-import { markCronRun } from '../../../lib/cronHeartbeat.js';
+import { markCronRun, withCronFinish } from '../../../lib/cronHeartbeat.js';
 import { checkInstanceState } from "../../../lib/greenApi/health.ts";
 import { opsPush } from "../../../lib/opsPush.js";
 import { confirmLinks } from "../../../lib/confirmToken";
@@ -57,7 +57,7 @@ function getTomorrowDate() {
   return `${year}-${month}-${day}`;
 }
 
-export async function POST(request) {
+async function cronPost(request) {
   // Guard: only Vercel Cron (or a caller holding CRON_SECRET) may trigger this
   // all-tenant WhatsApp blast.
   if (!isAuthorizedCron(request)) return cronUnauthorized();
@@ -161,6 +161,10 @@ export async function POST(request) {
 
 // Allow Vercel Cron (which uses GET) to trigger the same logic. The request is
 // passed through so the same authorization guard runs on GET too.
-export async function GET(request) {
+async function cronGet(request) {
   return POST(request);
 }
+
+// Each run's outcome (finished, ok, counts) goes to cron_runs for the hourly watchdog (lib/cronHeartbeat.js withCronFinish).
+export const GET = withCronFinish('send-reminders', cronGet);
+export const POST = withCronFinish('send-reminders', cronPost);

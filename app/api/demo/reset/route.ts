@@ -8,7 +8,7 @@
 
 import { createClient } from '@supabase/supabase-js';
 import { isAuthorizedCron, cronUnauthorized } from '@/lib/cronAuth';
-import { markCronRun } from '../../../../lib/cronHeartbeat.js';
+import { markCronRun, withCronFinish } from '../../../../lib/cronHeartbeat.js';
 import { resetDemoTenant } from '@/lib/demoSeed';
 import type { DemoField } from '@/lib/demoTenants';
 
@@ -34,14 +34,18 @@ async function run() {
   return Response.json({ success: ok, results }, { status: ok ? 200 : 500 });
 }
 
-export async function POST(request: Request) {
+async function cronPost(request: Request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('demo-reset');
   return run();
 }
 
-export async function GET(request: Request) {
+async function cronGet(request: Request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('demo-reset');
   return run();
 }
+
+// Each run's outcome (finished, ok, counts) goes to cron_runs for the hourly watchdog (lib/cronHeartbeat.js withCronFinish).
+export const GET = withCronFinish('demo-reset', cronGet);
+export const POST = withCronFinish('demo-reset', cronPost);

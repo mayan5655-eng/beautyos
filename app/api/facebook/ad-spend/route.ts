@@ -13,7 +13,7 @@
 
 import { createClient } from '@supabase/supabase-js';
 import { isAuthorizedCron, cronUnauthorized } from '@/lib/cronAuth';
-import { markCronRun } from '../../../../lib/cronHeartbeat.js';
+import { markCronRun, withCronFinish } from '../../../../lib/cronHeartbeat.js';
 import { decryptToken } from '@/lib/facebook/encryption';
 import { getAdAccounts } from '@/lib/facebook/insights';
 import { getDailyAccountSpend } from '@/lib/facebook/dailySpend';
@@ -24,7 +24,7 @@ import { fanOut, describeMissed } from '../../../../lib/cronFanout.js';
 // plus the upsert), so the run ends by 110 s and says whom it did not reach (2026-12-26 scale audit: this was a serial loop).
 export const maxDuration = 120;
 
-export async function GET(request: Request) {
+async function cronGet(request: Request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('facebook-ad-spend');
   const db = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, { auth: { persistSession: false, autoRefreshToken: false } });
@@ -81,3 +81,6 @@ export async function GET(request: Request) {
     return Response.json({ success: false, error: 'internal' }, { status: 500 });
   }
 }
+
+// Each run's outcome (finished, ok, counts) goes to cron_runs for the hourly watchdog (lib/cronHeartbeat.js withCronFinish).
+export const GET = withCronFinish('facebook-ad-spend', cronGet);

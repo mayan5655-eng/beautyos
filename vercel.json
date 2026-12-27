@@ -110,6 +110,10 @@
     {
       "path": "/api/kalmea-leads/run",
       "schedule": "17 * * * *"
+    },
+    {
+      "path": "/api/watchdog",
+      "schedule": "47 * * * *"
     }
   ]
 }

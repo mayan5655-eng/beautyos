@@ -70,7 +70,9 @@ ok('the message: Hebrew, names only (no phone, no email), the link, overdue days
 
 ok('the cron route: secret first, once a day, only to the operator, never to a business; push is read-only', () => {
   const r = strip(rd('app/api/owner-digest/route.ts'));
-  for (const fn of ['GET', 'POST']) assert.match(r, new RegExp(`export async function ${fn}\\(request: Request\\) \\{\\n  if \\(!isAuthorizedCron\\(request\\)\\) return cronUnauthorized\\(\\)`));
+  // Since 2026-12-26 the handlers are wrapped (withCronFinish records how each run ended); the secret is still their first line.
+  for (const fn of ['cronGet', 'cronPost']) assert.match(r, new RegExp(`async function ${fn}\\(request: Request\\) \\{\\n  if \\(!isAuthorizedCron\\(request\\)\\) return cronUnauthorized\\(\\)`));
+  for (const fn of ['GET', 'POST']) assert.match(r, new RegExp(`export const ${fn} = withCronFinish\\('owner-digest'`));
   assert.match(r, /\.eq\('source', DIGEST_SOURCE\)\.gte\('created_at', since\)/);
   assert.match(r, /to: String\(process\.env\.NEXT_PUBLIC_SUPPORT_WHATSAPP \|\| ''\)\.trim\(\)/);
   assert.match(r, /platformOwnerTenantIds\(db\)/);
