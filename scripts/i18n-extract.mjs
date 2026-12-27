@@ -117,6 +117,8 @@ const OWNER_FILES = [
 const OWNER_TR_FILES = [
   'lib/planCopyOwner.ts', 'lib/trialNudges.ts', 'lib/waStatusLabel.js', 'lib/upgradesStore.ts', 'lib/academy.ts', 'lib/membershipText.ts',
   'lib/weeklyDigest.ts', 'lib/monthlyFull.ts',
+  // 2026-12-27 (audit BL-01): her notification when a client answers a message from the central WhatsApp number.
+  'lib/clientReplyNotice.ts',
 ];
 
 // Every Hebrew literal here is a text she sees, whatever its length (constants shown through trv()).

@@ -149,15 +149,18 @@ await ok('a client of two businesses gets both confirmations; one phone is still
   assert.match(raw('lib/whatsapp.js'), /enforceRecipientCap\(\{ db: supabaseLog, digits, type: options\.type, tenantId: options\.tenantId \|\| null \}\)/);
 });
 
-// ── 9. the central number: several businesses -> the most recent within 48 hours; "הסר" unchanged ───────────────────────────
-await ok('central-number replies go to the business that wrote last (48h); an opt-out still reaches every business', () => {
+// ── 9. the central number: several businesses -> the most recent within 48 hours; "הסר" only for that one (2026-12-27 LO-08) ──
+await ok('central-number replies go to the business that wrote last (48h); an opt-out is for the business she answers only', async () => {
   const s = raw('app/api/whatsapp-webhook/route.js');
   assert.match(s, /\.order\("created_at", \{ ascending: false \}\)\.limit\(200\)/);
-  assert.match(s, /const RECENT_MS = 48 \* 3600 \* 1000;/);
-  const optOut = s.indexOf('for (const t of centralTenants) await recordOptOut(t');
-  const latest = s.indexOf('if (!tenantId && centralTenants.length > 1 && centralLatest) tenantId = centralLatest;');
-  assert.ok(optOut > 0 && latest > optOut, 'the multi-business opt-out runs first, untouched');
-  assert.ok(latest < s.indexOf('ignored: "unknown tenant"'));
+  const { CENTRAL_RECENT_MS, routeCentralReply } = await import('./lib/waInbound.js');
+  assert.equal(CENTRAL_RECENT_MS, 48 * 3600 * 1000);
+  assert.ok(!s.includes('for (const t of centralTenants) await recordOptOut(t'), 'no longer removed from every business');
+  const routed = s.indexOf('routeCentralReply(');
+  assert.ok(routed > 0 && routed < s.indexOf('if (isOptOutReply(text)) {') && routed < s.indexOf('ignored: "unknown tenant"'));
+  const now = Date.parse('2026-12-27T10:00:00Z');
+  const r = routeCentralReply([{ tenant_id: 'b', created_at: '2026-12-27T08:00:00Z' }, { tenant_id: 'a', created_at: '2026-12-20T08:00:00Z' }], { now });
+  assert.equal(r.tenantId, 'b');
 });
 
 console.log(`scale data 2026-12-26: ${n} checks ok`);

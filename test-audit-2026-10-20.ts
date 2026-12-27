@@ -29,13 +29,14 @@ const src = (p: string) => readFileSync(new URL(p, import.meta.url), 'utf8');
 assert.equal(findInvoiceNumber({ data: { number: '42' } }), '');
 assert.equal(findInvoiceNumber({ data: { documentNumber: 'A-9' } }), 'A-9');
 
-// X6: replies to the central number find their business from our own outbound log; a multi-business "הסר" is honoured for each.
+// X6: replies to the central number find their business from our own outbound log. Since 2026-12-27 (audit LO-08) a "הסר" is for
+// the business she is answering only, never all of them (lib/waInbound.js routeCentralReply, test-wa-central-inbound.ts).
 {
   const s = src('./app/api/whatsapp-webhook/route.js');
   assert.match(s, /GREENAPI_ID_INSTANCE/);
   assert.match(s, /from\("whatsapp_messages"\)\.select\("tenant_id, created_at"\)\.in\("recipient_phone", variants\)/);
-  assert.match(s, /for \(const t of centralTenants\) await recordOptOut\(t/);
-  assert.ok(s.indexOf('centralTenants.length === 1') < s.indexOf('ignored: "unknown tenant"'));
+  assert.ok(!/for \(const t of centralTenants\) await recordOptOut\(t/.test(s), 'no opt-out loop over every business');
+  assert.ok(s.indexOf('routeCentralReply(') > 0 && s.indexOf('routeCentralReply(') < s.indexOf('ignored: "unknown tenant"'));
 }
 
 // X1: the end-of-package offer is marketing.
