@@ -15,6 +15,9 @@ import DocLang from "./DocLang";
 import DemoVideo from "./DemoVideo";
 import AvatarPop from "./AvatarPop";
 import { AVATAR_POP } from "@/lib/landingVersion";
+
+// The same article the previous page links (app/LandingPage.jsx ARTICLE_URL).
+const ARTICLE_URL = "https://40under40globe.com/kalmea";
 import FunnelTracker from "./FunnelTracker";
 import WaLeadForm from "./WaLeadForm";
 import Testimonials from "./Testimonials";
@@ -79,11 +82,15 @@ export default function LandingV2({ signedIn = false, lang = "he" }) {
             {/* Owner, 2026-12-26: the previous page's opening stays ("I love how the sentence opens"). */}
             <span className="kick">{tr("נבנתה על ידי קוסמטיקאית, בשביל קוסמטיקאיות ומניקוריסטיות שעובדות לבד")}</span>
             <h1>{tr("עובדת לבד?")} <em>{tr("העסק לא חייב לעבוד רק עלייך.")}</em></h1>
-            <p className="sub">{tr("Kalmea היא המזכירה, אשת השיווק ומנהלת המכירות שלך.")}</p>
+            {/* Owner, 2026-12-27: "ניהול, שיווק ומכירות, הכל תוכנה אחת". */}
+            <p className="sub">{tr("Kalmea היא המזכירה, אשת השיווק ומנהלת המכירות שלך.")} {tr("הכול בתוכנה אחת.")}</p>
             <div className="acts">
               <Link href={signupHref} className="pill a big">{tr("התחילי חודש בחינם")}</Link>
             </div>
-            <p className="trust" data-testid="hero-trust"><span>{tr("בלי כרטיס אשראי")}</span><span>{tr("{0} לחודש, מחיר סופי", [price])}</span></p>
+            {/* Owner, 2026-12-27: the price moves into the payback line below, so it is said once. */}
+            <p className="trust" data-testid="hero-trust"><span>{tr("בלי כרטיס אשראי")}</span><span>{tr("חודש ראשון חינם")}</span></p>
+            {/* Owner, 2026-12-27, her words. */}
+            <p className="pay" data-testid="hero-payback">{tr("שני ביטולים שנמנעו או לקוחה חוזרת אחת כבר מכסים את המנוי ({0} סופי, 0% עמלה).", [price])}</p>
           </div>
           <div className="vis">
             <BookingPhone t={phone} />
@@ -136,6 +143,8 @@ export default function LandingV2({ signedIn = false, lang = "he" }) {
               ]}
             />
             <Link href={signupHref} className="pill a big">{tr("התחילי חודש בחינם")}</Link>
+            {/* Owner, 2026-12-27: the article about her and Kalmea, as on the previous page (app/LandingPage.jsx). */}
+            <p className="art" data-testid="article-link"><a href={ARTICLE_URL} target="_blank" rel="noopener noreferrer">{tr("הכתבה על Kalmea ב-40 Under 40 International")}</a></p>
           </div>
         </section>
       )}

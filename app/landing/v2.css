@@ -131,3 +131,10 @@
   .lv .turn,.lv .last{padding:64px 20px}
 }
 @media(prefers-reduced-motion:reduce){.lv .feed,.lv .chip{animation:none}.lv .ph{transition:none}}
+
+/* the article line under her avatar (owner, 2026-12-27) */
+.lv .meet .art{margin:-8px 0 0;font-size:15px;text-align:center}
+.lv .meet .art a{color:var(--paper);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+/* the payback line under the hero button (owner, 2026-12-27) */
+.lv .hero .pay{margin:10px 0 0;font-size:14.5px;line-height:1.5;opacity:.75;max-width:44ch}
+@media (max-width:860px){.lv .hero .pay{margin-inline:auto}}
