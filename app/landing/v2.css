@@ -138,3 +138,8 @@
 /* the payback line under the hero button (owner, 2026-12-27) */
 .lv .hero .pay{margin:10px 0 0;font-size:14.5px;line-height:1.5;opacity:.75;max-width:44ch}
 @media (max-width:860px){.lv .hero .pay{margin-inline:auto}}
+/* cost table (owner, 2026-12-27) */
+.lv .costs{padding:70px 0;background:var(--paper)}
+.lv .costs .in{max-width:620px}
+.lv .costs h2{font-size:clamp(26px,3vw,40px);color:var(--green);text-align:center;margin:0 0 26px}
+.lv .costs .note{margin:14px 0 0;font-size:13px;text-align:center;opacity:.65}
