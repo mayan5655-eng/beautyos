@@ -1,4 +1,4 @@
--- STATUS: WRITTEN, NOT RUN (2026-12-26). Do not trust this line as proof either way: run VERIFY below.
+-- STATUS: APPLIED 2026-12-27 (owner approved). Verified live: all 13 functions have a fixed search_path.
 
 -- security_search_path_2026-12-26.sql
 --

@@ -1,6 +1,6 @@
 -- supabase/migrations/cancelled_by_system_hold_2026-12-27.sql
 --
--- STATUS: pending (needs the owner's go-ahead: it replaces a check constraint on appointments).
+-- STATUS: APPLIED 2026-12-27 (owner approved). Verified live: the check now allows system_hold.
 --
 -- lib/grow/cancelFees.ts releaseAppointment writes cancelled_by = 'system_hold' when an unpaid deposit hold expires, but the
 -- live check only allows 'business' | 'client', so every hold release fell back to saving no cancelled_at / cancelled_by

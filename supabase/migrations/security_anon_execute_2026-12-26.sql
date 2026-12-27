@@ -1,4 +1,4 @@
--- STATUS: WRITTEN, NOT RUN (2026-12-26). Do not trust this line as proof either way: run VERIFY below.
+-- STATUS: APPLIED 2026-12-27 (owner approved). Verified live: anon can execute exactly the 7 public get_* functions; authenticated kept every grant.
 
 -- security_anon_execute_2026-12-26.sql
 --
