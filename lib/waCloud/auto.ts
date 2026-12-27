@@ -317,6 +317,8 @@ export async function sendAutoMessage(p: SendAutoInput): Promise<AutoOutcome> {
     const { error } = await db.from('whatsapp_messages').insert({
       tenant_id: p.tenantId, recipient_name: p.name || null, recipient_phone: p.phone, message_body: built.preview,
       message_type: p.kind, status: 'sent', green_api_id: res.messageId,
+      // The appointment it is about, so the hourly watchdog sees this reminder as handled (2026-12-27 audit HI-14).
+      ...(p.appointmentId ? { appointment_id: p.appointmentId } : {}),
     });
     if (error) console.error('[waAuto] message log insert failed:', error.message);
   } catch (e) { console.error('[waAuto] message log insert threw:', (e as Error)?.message || String(e)); }

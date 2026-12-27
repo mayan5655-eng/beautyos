@@ -23,6 +23,7 @@ import { isPersonal } from '@/lib/calendarKind';
 import { isDemoTenantId } from '@/lib/demoTenants';
 import { isYomTov } from '@/lib/greetings/calendar';
 import { closedTenantIds } from '@/lib/tenantActive';
+import { isUtilityAutoSendEnabled } from '@/lib/platformSettings.js';
 import { APP_URL } from '@/lib/appUrl';
 
 export const dynamic = 'force-dynamic';
@@ -36,7 +37,7 @@ async function cronGet(request: Request) {
     const now = new Date();
     const { problems, checks } = await runWatchdog({
       db, baseUrl: APP_URL, now,
-      deps: { isPersonal, isDemoTenantId, isYomTov, closedTenantIds, checkInstanceState, fetch: (u: RequestInfo | URL, o?: RequestInit) => fetch(u, o) },
+      deps: { isPersonal, isDemoTenantId, isYomTov, closedTenantIds, checkInstanceState, autoSendOn: () => isUtilityAutoSendEnabled(db), fetch: (u: RequestInfo | URL, o?: RequestInit) => fetch(u, o) },
     });
     console.log('[watchdog]', JSON.stringify({ problems: problems.map((p) => p.key), checks }));
 

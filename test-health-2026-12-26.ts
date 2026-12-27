@@ -183,6 +183,7 @@ await ok('runWatchdog: names a missed reminder, a down page and a logged-out ses
     cron_runs: healthyRows(),
     appointments: [appt('a1'), appt('a2')],
     settings: [{ tenant_id: T }, { tenant_id: '00000000-0000-0000-0000-000000000001', business_name: 'קליניקת דמו' }],
+    // A bare claim is no longer "handled" (2026-12-27 audit HI-14): only a reminder row or an automatic claim marked sent.
     reminder_claims: [{ appointment_id: 'a2', kind: 'day_before:2026-12-27' }],
     whatsapp_messages: [],
     wa_auto_claims: [],
@@ -198,7 +199,7 @@ await ok('runWatchdog: names a missed reminder, a down page and a logged-out ses
   assert.deepEqual(fetched, ['https://kalmea.example/demo-cosmetics']);
   assert.equal(writes.length, 0, 'the watchdog reads only');
   const text = r.problems.find((p) => p.key.startsWith('reminders'))!.text;
-  assert.match(text, /1 תורים להיום \(2026-12-27\) לא קיבלו תזכורת/);
+  assert.match(text, /2 תורים להיום \(2026-12-27\) לא קיבלו תזכורת/, 'a2 has only a bare claim: missed too');
   assert.ok(text.includes(T.slice(0, 8)) && !text.includes(T), 'a short business id only');
 });
 
