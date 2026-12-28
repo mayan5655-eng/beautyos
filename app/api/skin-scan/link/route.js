@@ -25,6 +25,8 @@
 import { createClient as createServerClient } from "../../../../lib/supabase/server";
 import { buildScanUrl } from "../../../../lib/scanToken";
 import { getQuotaStatus } from "../../../../lib/skinScanQuota";
+import { skinScanVisible } from "../../../../lib/featureFlags";
+import { loadFlagSettings } from "../../../../lib/flagSettings";
 
 function appBase() {
   return (
@@ -46,6 +48,12 @@ export async function GET() {
     }
 
     console.log(`[skin-scan/link] TENANT FILTER: tenant_id = ${tenantId} (read only)`);
+
+    // No link for a business whose scanner is off: the scanner itself would refuse it (app/api/skin-scan, step 3c).
+    const flags = await loadFlagSettings(supabase, tenantId);
+    if (flags.ok && !skinScanVisible(flags.settings)) {
+      return Response.json({ success: false, hidden: true, error: "סריקת העור כבויה בחשבון" }, { status: 404 });
+    }
 
     const quota = await getQuotaStatus(tenantId);
 

@@ -186,6 +186,7 @@ import MyDayCard from "./MyDayCard";
 import HomeShortcuts from "./HomeShortcuts";
 import { toastDurationMs, UNDO_SETTLE_MS } from "@/lib/toastDuration";
 import { apptStatus, APPT_STATUS_TONE_COLOR } from "@/lib/apptStatus";
+import { countBooked, bookedInMonth } from "@/lib/apptCounts";
 import { buildMyDay, myDayEnabled } from "@/lib/myDay";
 import { feesChanged } from "./useFees";
 import { resolveGoals } from "@/lib/goals";
@@ -3080,7 +3081,11 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // Tuesday while the columns showed Sunday to Saturday - two different weeks,
   // one screen. Deriving both from getWeekDates removes the possibility.
   const weekAppts     = useMemo(() => { const ws=formatDate(weekSundayOf(weekStart)); const weEnd=new Date(weekSundayOf(weekStart)); weEnd.setDate(weEnd.getDate()+6); const we=formatDate(weEnd); return clientAppts.filter(a=>a.date&&a.date>=ws&&a.date<=we); }, [clientAppts, weekStart]);
-  const thisMonthAppts = useMemo(() => clientAppts.filter(a=>{if(!a.date)return false;const d=new Date(a.date);return d.getMonth()===thisMonth&&d.getFullYear()===thisYear;}), [clientAppts, thisMonth, thisYear]);
+  // Booked visits this month (lib/apptCounts.ts: client appointments, cancelled left out, month read from the date string).
+  const thisMonthAppts = useMemo(() => bookedInMonth(clientAppts, thisMonth, thisYear), [clientAppts, thisMonth, thisYear]);
+  const todayBooked = useMemo(() => countBooked(todayAppts), [todayAppts]);
+  const tomorrowBooked = useMemo(() => countBooked(tomorrowAppts), [tomorrowAppts]);
+  const weekBooked = useMemo(() => countBooked(weekAppts), [weekAppts]);
 
   // ── Last-visit index ──────────────────────────────────────────────────────
   // getDaysSince used to call getLastAppt, which filtered AND sorted the whole
@@ -3188,7 +3193,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     return [...byName.values()]
       .map(s => ({
         ...s,
-        count: appointments.filter(a => a.service === s.name).length,
+        count: countBooked(appointments.filter(a => a.service === s.name)),
         revenue: liveRcpts.filter(r => r.service === s.name).reduce((sum,r)=>sum+(Number(r.amount)||0),0),
       }))
       .sort((a,b)=>b.count-a.count);
@@ -3198,7 +3203,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const monthlyData = useMemo(() => Array.from({length:6},(_,i)=>{
     const d=new Date(now.getFullYear(),now.getMonth()-(5-i),1);   // day 1: setMonth on the 29th to 31st rolled into the next month and doubled one month in the chart
     const m=d.getMonth(),y=d.getFullYear();
-    const appts=appointments.filter(a=>{if(!a.date)return false;const ad=new Date(a.date);return ad.getMonth()===m&&ad.getFullYear()===y;});
+    const appts=bookedInMonth(appointments,m,y);
     const rev=liveRcpts.filter(r=>{if(!r.created_at)return false;const rd=parseDb(r.created_at);return rd.getMonth()===m&&rd.getFullYear()===y;}).reduce((s,r)=>s+(Number(r.amount)||0),0);
     return {month:monthNameOf(m,true),count:appts.length,revenue:rev};
   /* now is derived from thisMonth/thisYear, which gate this memo */ }), [appointments, liveRcpts, thisMonth, thisYear, getActiveLang()]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -9630,7 +9635,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <aside className="sidebar-aside desktop-only" style={{order:2,width:195,background:"linear-gradient(0deg, var(--pc-chrome), var(--pc-chrome)), rgba(252,250,254,0.6)",borderRight:"1px solid var(--line)",padding:"14px 11px",display:"flex",flexDirection:"column",gap:11,flexShrink:0,overflowY:"auto"}}>
  <div>
  <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:7}}>
- <p className="serif" style={{fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{tr("היום (")}{todayAppts.length})</p>
+ <p className="serif" style={{fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{tr("היום (")}{todayBooked})</p>
  <button className="mobile-only" onClick={()=>setShowMobileSidebar(false)} style={{display:"none",background:"none",border:"none",fontSize:"var(--t-md)",cursor:"pointer",color:"var(--ink-3)"}}>✕</button>
  </div>
             {todayEntries.length===0?<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}>{tr("אין תורים")}</p>
@@ -9656,7 +9661,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           {tomorrowEntries.length>0&&(
  <div>
  <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:7}}>
- <p className="serif" style={{fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{tr("מחר (")}{tomorrowAppts.length})</p>
+ <p className="serif" style={{fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{tr("מחר (")}{tomorrowBooked})</p>
  <button onClick={handleSendAllConfirmations} style={{background:"rgba(212,175,55,0.12)",color:pc,border:"none",borderRadius:"var(--r-md)",padding:"3px 8px",fontSize:"var(--t-xs)",cursor:"pointer",fontFamily:"inherit"}}>{tr("שליחה מרוכזת")}</button>
  </div>
  <div style={{background:pcTint,borderRadius:"var(--r-sm)",padding:"6px 9px",marginBottom:6,fontSize:"var(--t-sm)"}}>
@@ -9839,7 +9844,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               )}
  </div>}
  {fbView!=="active"&&<MonthlyReportCard embedded report={monthlyReportData} needsStatus={!settings?.business_tax_status} onChooseStatus={()=>openSettings("general")} accent={herAccent} businessName={settings?.business_name} toast={toast} onOpenIncome={()=>setActiveTab("tax")} fullHref={monthlyPageOn(settings)?"/dashboard/monthly":null}/>}
- <GoalsCard embedded goals={resolveGoals(settings?.automations)} revenue={monthTotals.total} bookings={thisMonthAppts.filter(a=>a.confirmation_status!=="cancelled").length} hasActivity={monthTotals.total>0||thisMonthAppts.length>0} now={now} accent={pc} onSetGoals={()=>{setSettingsGroup("business");openSettings();}}/>
+ <GoalsCard embedded goals={resolveGoals(settings?.automations)} revenue={monthTotals.total} bookings={thisMonthAppts.length} hasActivity={monthTotals.total>0||thisMonthAppts.length>0} now={now} accent={pc} onSetGoals={()=>{setSettingsGroup("business");openSettings();}}/>
  <MonthValueCard embedded appointments={appointments} receipts={liveRcpts} clients={clients} ready={historyReady}/>
  </section>
  {/* What the WhatsApp bot did this month (app/BotResultsCard.jsx): only with her number connected and the bot on; the card itself
@@ -9936,12 +9941,12 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               const greeting=hour<12?"בוקר טוב":hour<17?"צהריים טובים":hour<21?"ערב טוב":"לילה טוב";
               // Warm, adaptive one-liner from today's existing data — no new sources.
               // Priority: full day → new leads → a lighter day → calm/empty.
-              const warmMsg = todayAppts.length>=5
-                ? `יום מלא היום, ${todayAppts.length} תורים. את מוכנה 💪`
+              const warmMsg = todayBooked>=5
+                ? `יום מלא היום, ${todayBooked} תורים. את מוכנה 💪`
                 : newLeadsCount>0
                 ? `${newLeadsCount} ${newLeadsCount===1?"פנייה חדשה מחכה":"פניות חדשות מחכות"} לך`
-                : todayAppts.length>0
-                ? `${todayAppts.length} ${todayAppts.length===1?"תור היום":"תורים היום"}, שיהיה יום נהדר`
+                : todayBooked>0
+                ? `${todayBooked} ${todayBooked===1?"תור היום":"תורים היום"}, שיהיה יום נהדר`
                 : `${hour<12?"בוקר רגוע":hour<17?"צהריים רגועים":hour<21?"ערב רגוע":"לילה רגוע"} ☕ יום טוב לפנות ללקוחות ותיקות`;
               const bdToday=upcomingBirthdays.filter(c=>birthdayDays(c.birthday,now)===0);
               // Revenue stats + chart moved to the "תובנות" (insights) tab.
@@ -10284,7 +10289,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               const stats=[
                 {label:tr("הכנסות החודש"),value:`₪${thisMonthRevenue.toLocaleString("en-US")}`,icon:"₪",accent:pc,trend:revTrend,
                   sub:revTrend!==null?(revTrend>=0?tr("עלייה של {0}% מהחודש שעבר", [revTrend]):tr("ירידה של {0}% מהחודש שעבר", [Math.abs(revTrend)])):tr("החודש הראשון שלך")},
-                {label:tr("תורים השבוע"),value:weekAppts.length,icon:"◴",accent:pc,trend:null,sub:tr("{0} מהם היום", [todayAppts.length])},
+                {label:tr("תורים השבוע"),value:weekBooked,icon:"◴",accent:pc,trend:null,sub:tr("{0} מהם היום", [todayBooked])},
                 {label:tr("לקוחות פעילות"),value:activeClients.length,icon:"♥",accent:"var(--success)",trend:null,sub:thisMonthLeads.length>0?tr("{0} פניות חדשות החודש", [thisMonthLeads.length]):tr("אין פניות חדשות")},
                 {label:tr("להתחדשות"),value:coldClients.length,icon:"•",accent:"var(--warning)",trend:null,onClick:coldClients.length>0?()=>setShowLapsed(true):null,sub:coldClients.length>0?tr("שווה לשלוח הודעה"):tr("כל הלקוחות פעילות ")},
               ];

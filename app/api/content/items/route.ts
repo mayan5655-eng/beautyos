@@ -25,7 +25,8 @@ import { requireActiveTenant } from '@/lib/planGuard';
 import { checkIpLimit } from '@/lib/rateLimit';
 import { CAPTION_LIMITS, PLATFORMS, slotLabelHe, weekStartOf, type Platform } from '@/lib/content/pack';
 import { isMissingContentTable, CONTENT_NOT_AVAILABLE_HE } from '@/lib/content/db';
-import { contentPublishVisible } from '@/lib/featureFlags';
+import { contentPublishVisible, contentPlanVisible } from '@/lib/featureFlags';
+import { loadFlagSettings } from '@/lib/flagSettings';
 import { isMissingColumnError } from '@/lib/pgError';
 import { enqueueApproved, cancelJobs, rescheduleJobs } from '@/lib/content/publisher';
 import { createClient as createServiceRoleClient } from '@supabase/supabase-js';
@@ -39,6 +40,16 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const STATUSES = ['planned', 'approved', 'posted', 'skipped'] as const;
 const json = (body: unknown, status = 200) => NextResponse.json(body, { status });
 
+// The content plan is behind her content_plan flag (lib/featureFlags.ts). The screen hides it; this makes the route agree, so a
+// direct call cannot write posts for a business that does not have the feature. Same 404 and words as /api/content/plan.
+async function contentPlanOff(supabase: Awaited<ReturnType<typeof createClient>>, knownTenantId?: string) {
+  const tenantId = knownTenantId || (await supabase.rpc('get_user_tenant_id')).data;
+  if (!tenantId) return json({ success: false, error: 'לא זוהה עסק' }, 400);
+  const { ok, settings } = await loadFlagSettings(supabase, String(tenantId));
+  if (!ok) return json({ success: false, error: 'לא הצלחנו לקרוא את ההגדרות, נסי שוב' }, 500);
+  return contentPlanVisible(settings as never) ? null : json({ success: false, error: 'לוח התוכן לא פעיל בחשבון' }, 404);
+}
+
 export async function PATCH(request: NextRequest) {
   const limited = checkIpLimit(request, 'creatives');
   if (limited) return limited;
@@ -47,6 +58,8 @@ export async function PATCH(request: NextRequest) {
   if (!user) return json({ success: false, error: 'לא מחוברת' }, 401);
   const guard = await requireActiveTenant(supabase);
   if (!guard.ok) return guard.response;
+  const off = await contentPlanOff(supabase);
+  if (off) return off;
 
   const b = (await request.json().catch(() => ({}))) as Record<string, unknown>;
   const id = typeof b.id === 'string' ? b.id : '';
@@ -165,6 +178,8 @@ export async function POST(request: NextRequest) {
   if (!guard.ok) return guard.response;
   const { data: tenantId } = await supabase.rpc('get_user_tenant_id');
   if (!tenantId) return json({ success: false, error: 'לא זוהה עסק' }, 400);
+  const off = await contentPlanOff(supabase, String(tenantId));
+  if (off) return off;
 
   const b = (await request.json().catch(() => ({}))) as Record<string, unknown>;
   const t = Date.parse(String(b.planned_for || ''));

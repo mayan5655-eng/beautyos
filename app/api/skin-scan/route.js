@@ -9,6 +9,8 @@
 
 import { createClient } from "@supabase/supabase-js";
 import { tenantIsBlocked } from "@/lib/tenantActive";
+import { skinScanVisible } from "@/lib/featureFlags";
+import { loadFlagSettings } from "@/lib/flagSettings";
 import Anthropic from "@anthropic-ai/sdk";
 import { trackedCreate } from "@/lib/ai/usage";
 import { checkIpLimit, checkTenantLimit } from "@/lib/rateLimit";
@@ -112,6 +114,16 @@ export async function POST(request) {
     //     spend. Fails open like every billing check (lib/tenantActive).
     if (await tenantIsBlocked(supabase, tenantId)) {
       return Response.json({ success: false, code: "business_paused", error: "הסורק לא זמין כרגע. אפשר לפנות לעסק ישירות בוואטסאפ או בטלפון." }, { status: 403 });
+    }
+
+    // 3c. She switched the scanner off (Settings, or a nails-only business that never had it): a link she shared before
+    //     keeps working on paper only, so it is refused here, before any spend. The screen reads the same rule
+    //     (lib/featureFlags.ts skinScanVisible). An unreadable settings row fails open, like 3b: the quota below still caps spend.
+    {
+      const { ok, settings } = await loadFlagSettings(supabase, tenantId);
+      if (ok && !skinScanVisible(settings)) {
+        return Response.json({ success: false, code: "scanner_off", error: "הסורק לא זמין כרגע. אפשר לפנות לעסק ישירות בוואטסאפ או בטלפון." }, { status: 403 });
+      }
     }
 
     // 4. The monthly ceiling — the only hard cap on spend. One indexed count.
