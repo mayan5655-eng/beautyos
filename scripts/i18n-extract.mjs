@@ -41,6 +41,7 @@ const OWNER_FILES = [
       'app/GrowRegistration.jsx',
       'app/CancelPolicyCard.jsx',
       'app/ClientPrivacyPanel.jsx',
+      'app/HealthAccessLogPanel.jsx',
       'app/MarketingToday.jsx',
 
       'app/HomeShortcuts.jsx',

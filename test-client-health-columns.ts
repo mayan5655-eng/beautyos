@@ -66,6 +66,6 @@ assert.match(app, /const openEditClient = async \(client\) => \{[\s\S]{0,200}con
 assert.match(app, /allergies:h\.allergies\|\|"",medical:h\.medical\|\|""/); ok();
 assert.match(app, /const c=cHealth\?\.status==="ok"\?\{\.\.\.selectedClient,allergies:cHealth\.allergies,medical:cHealth\.medical\}:selectedClient;/); ok();
 assert.match(app, /data-testid="client-health-error"/); ok();
-assert.match(app, /<HealthPrefetch id=\{client\.id\} onNeed=\{ensureClientHealth\}\/>/); ok();
+assert.match(app, /<HealthPrefetch id=\{client\.id\} onNeed=\{ensureNextClientAllergies\}\/>/); ok();
 
 console.log(`${n} checks passed`);

@@ -4571,5 +4571,12 @@
  "החל מ-{0}": "From {0}",
  "לא הצלחנו לבדוק אם יש לה אלרגיות. אפשר לראות בכרטיס שלה.": "We couldn't check whether she has allergies. You can see it on her card.",
  "לא הצלחנו לטעון את האלרגיות והמידע הרפואי שלה, אז אי אפשר לדעת מכאן אם יש.": "We couldn't load her allergies and medical information, so you can't tell from here whether there are any.",
- "לא הצלחנו לטעון את פרטי הלקוחה לעריכה. אפשר לנסות שוב בעוד רגע.": "We couldn't load the client's details for editing. You can try again in a moment."
+ "לא הצלחנו לטעון את פרטי הלקוחה לעריכה. אפשר לנסות שוב בעוד רגע.": "We couldn't load the client's details for editing. You can try again in a moment.",
+ "אלרגיות ומידע רפואי": "Allergies and medical information",
+ "אלרגיות, בכרטיס הלקוחה הבאה": "Allergies, on the next-client card",
+ "מי צפה במידע הרפואי שלה": "Who viewed her medical information",
+ "מידע רפואי": "Medical information",
+ "משתמשת לא ידועה": "Unknown user",
+ "נרשם אוטומטית בכל צפייה באלרגיות, במידע רפואי ובתשובות לטפסים, כפי שהחוק מבקש.": "Recorded automatically every time allergies, medical information or form answers are viewed, as the law requires.",
+ "תשובות בטופס": "Form answers"
 }

@@ -85,7 +85,8 @@ function dayWordFor(dateStr) {
 }
 import { resizeImage, IMAGE_PRESETS, MAX_SOURCE_BYTES, TOO_LARGE_SOURCE_HE, COULD_NOT_SHRINK_HE, notUploadable } from "@/lib/imageResize";
 import { readAllRows, CEILING as READ_CEILING } from "@/lib/pagedRead";
-import { CLIENT_LIST_COLUMNS, CLIENT_CORE_COLUMNS, stripHealth, healthOf, fetchClientHealth } from "@/lib/clientColumns";
+import { CLIENT_LIST_COLUMNS, CLIENT_CORE_COLUMNS, stripHealth, healthOf, hasHealthData, fetchClientHealth } from "@/lib/clientColumns";
+import { logHealthAccess } from "@/lib/healthAccessLog";
 import { historyCutoff, mergeById } from "@/lib/historyWindow";
 import { advisorWaitLine } from "@/lib/advisorWait";
 import { defaultHowIWork, defaultHeroHeadline, defaultValueProps } from "@/lib/branding";
@@ -127,6 +128,8 @@ const PaymentsSettings = dynamic(() => import("./PaymentsSettings"), { ssr: fals
 // Panels that open only inside Settings, the till or a sheet: loaded when first shown, not in the dashboard's first download (2026-11-02
 // audit; the app chunk was ~311 KB gzipped). Same pattern as GrowCard.
 const ClientPrivacyPanel = dynamic(() => import("./ClientPrivacyPanel"), { ssr: false });
+// "מי צפה במידע הרפואי שלה" (Amendment 13 access log). Renders nothing until the migration has run and a view is recorded.
+const HealthAccessLogPanel = dynamic(() => import("./HealthAccessLogPanel"), { ssr: false });
 const ImportChooser = dynamic(() => import("./ImportChooser"), { ssr: false });
 // "מעבר מתוכנה אחרת": a CSV / Excel export from any system. Renders nothing unless NEXT_PUBLIC_IMPORT_TOOL is on.
 const ImportFromSystem = dynamic(() => import("./ImportFromSystem"), { ssr: false });
@@ -4559,11 +4562,14 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     if (id == null) return;
     setClientHealth(prev => ({ ...prev, [String(id)]: { status: "ok", ...healthOf(h) } }));
   }, []);
-  const ensureClientHealth = useCallback((id, { force = false } = {}) => {
+  // `kind` says what is about to be shown; when the client HAS health data, the view is recorded (lib/healthAccessLog.js,
+  // Amendment 13: who, which client, what, when). Debounced there, never awaited, never blocks what she sees.
+  const ensureClientHealth = useCallback((id, { force = false, kind = "health_fields" } = {}) => {
     if (id == null || id === "") return Promise.resolve(null);
     const key = String(id);
-    if (!force && clientHealthRef.current[key]?.status === "ok") return Promise.resolve(clientHealthRef.current[key]);
-    if (healthInFlight.current.has(key)) return healthInFlight.current.get(key);
+    const recordView = (h) => { if (h && kind && (kind === "allergies" ? String(h.allergies || "").trim() : hasHealthData(h))) logHealthAccess(supabase, id, kind); return h; };
+    if (!force && clientHealthRef.current[key]?.status === "ok") return Promise.resolve(recordView(clientHealthRef.current[key]));
+    if (healthInFlight.current.has(key)) return healthInFlight.current.get(key).then(recordView);
     const p = fetchClientHealth(supabase, id).then((r) => {
       healthInFlight.current.delete(key);
       if (!r.ok) {
@@ -4576,8 +4582,10 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       return h;
     });
     healthInFlight.current.set(key, p);
-    return p;
+    return p.then(recordView);
   }, []);
+  // The "next client" card shows only her allergies, and records that as its own kind of view.
+  const ensureNextClientAllergies = useCallback((id) => ensureClientHealth(id, { kind: "allergies" }), [ensureClientHealth]);
   const clientHealthRef = useRef(clientHealth);
   clientHealthRef.current = clientHealth;
   // Her card is open: read that one client's health fields, fresh each time the card opens.
@@ -10051,7 +10059,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{display:"flex",flexDirection:"column",gap:4}}>
                         {isNew&&<p style={{fontSize:"var(--t-md)",color:"var(--ink-2)",margin:0}}>{tr("ביקור ראשון שלה אצלך.")}</p>}
                         {lastVisit&&<p style={{fontSize:"var(--t-md)",color:"var(--ink-2)",margin:0}}>{tr("פעם שעברה")}{lastVisit.service?": "+lastVisit.service:""}, {lastVisit.ago}.</p>}
-                        {client&&<HealthPrefetch id={client.id} onNeed={ensureClientHealth}/>}
+                        {client&&<HealthPrefetch id={client.id} onNeed={ensureNextClientAllergies}/>}
                         {allergies&&<p style={{fontSize:"var(--t-md)",color:"var(--ink)",margin:0,background:"rgba(240,180,41,0.16)",borderRadius:"var(--r-xs)",padding:"4px 10px",alignSelf:"flex-start"}}>{tr("אלרגיות:")} {allergies}</p>}
                         {nh?.status==="error"&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",margin:0}}>{tr("לא הצלחנו לבדוק אם יש לה אלרגיות. אפשר לראות בכרטיס שלה.")}</p>}
                         {note&&<p style={{fontSize:"var(--t-md)",color:"var(--ink)",margin:0}}>{trv(note)}</p>}
@@ -14806,6 +14814,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                       {c.allergies&&<div style={{padding:"8px 10px",background:"var(--surface-2)",borderRadius:"var(--r-sm)",border:"1px solid rgba(242,184,75,0.16)"}}><p style={{color:"var(--warning)",fontWeight:700,fontSize:"var(--t-sm)",marginBottom:2}}>{tr("אלרגיות")}</p><p>{c.allergies}</p></div>}
                       {c.medical&&<div style={{padding:"8px 10px",background:"var(--surface-2)",borderRadius:"var(--r-sm)",border:"1px solid #A7C4F4"}}><p style={{color:"#5580C4",fontWeight:700,fontSize:"var(--t-sm)",marginBottom:2}}>{tr("רפואי")}</p><p>{c.medical}</p></div>}
                       {c.notes&&<div style={{padding:"8px 10px",background:pcTint,borderRadius:"var(--r-sm)"}}><p style={{color:"var(--ink-2)",fontWeight:700,fontSize:"var(--t-sm)",marginBottom:2}}>{tr("הערות")}</p><p>{c.notes}</p></div>}
+                      <HealthAccessLogPanel clientId={c.id}/>
                       <ClientPrivacyPanel client={c} toast={toast} historyReady={historyReady} upcomingCount={appts.filter(a=>a.date>=today&&a.confirmation_status!=="cancelled").length} onErased={handleClientErased}/>
  </div>
                   )}
