@@ -13,6 +13,8 @@ assert.equal(await tenantIsBlocked(expired, '11111111-1111-1111-1111-11111111111
 for (const id of Object.values(DEMO_TENANT_IDS)) assert.equal(await tenantIsBlocked(expired, id), false, `demo ${id} is never blocked`);
 
 const seed = fs.readFileSync(new URL('./lib/demoSeed.ts', import.meta.url), 'utf8');
-assert.match(seed, /from\('tenants'\)\s*\.update\(\{ trial_ends_at: new Date\(now\.getTime\(\) \+ 30 \* 86_400_000\)\.toISOString\(\) \}\)\s*\.eq\('id', tenantId\)/, 'the reset rolls the trial forward');
+// Since 2026-12-27 (HI-06) the reset upserts the whole demo tenants row, with the trial 30 days ahead.
+assert.match(seed, /trial_ends_at: new Date\(now\.getTime\(\) \+ 30 \* 86_400_000\)\.toISOString\(\),/, 'the reset rolls the trial forward');
+assert.match(seed, /from\('tenants'\)\.upsert\(tenantRow, \{ onConflict: 'id' \}\)/, 'on the demo tenants row');
 
 console.log('test-demo-trial-rolls: ok');

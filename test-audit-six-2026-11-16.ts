@@ -21,7 +21,7 @@ await ok('demo: reset every hour, and what a visitor added (results, files) goes
   const crons = JSON.parse(fs.readFileSync('vercel.json', 'utf8')).crons as Array<{ path: string; schedule: string }>;
   assert.equal(crons.find((c) => c.path === '/api/demo/reset')?.schedule, '37 * * * *');
   const seed = raw('lib/demoSeed.ts');
-  assert.ok(seed.includes("await db.from('treatment_results').delete().eq('tenant_id', tenantId);"));
+  assert.ok(seed.includes("'treatment_results'") && seed.includes("await db.from(table).delete().eq('tenant_id', tenantId);"), 'results are in the wipe list (DEMO_WIPE_STAGES, test-demo-reset-2026-12-27.ts)');
   assert.ok(seed.includes('await wipeDemoFiles(db, tenantId);'));
 
   // Files: every level of the demo folder, in both buckets; never another business's folder.
