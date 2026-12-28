@@ -126,3 +126,13 @@ ok('the screen renders nothing when the flag is off, and says plainly that auto-
 });
 
 console.log(`${n} passed`);
+
+// 2026-12-28: the platform switch turns the plan on for everyone; an explicit false still hides it; publishing stays separate.
+{
+  const { contentPlanVisible: v, contentPublishVisible: pub } = await import('./lib/featureFlags.ts');
+  assert.equal(v({}, '1'), true);
+  assert.equal(v({}, ''), false);
+  assert.equal(v({ automations: { feature_flags: { content_plan: false } } } as never, '1'), false);
+  assert.equal(pub({} as never), false);
+  console.log('ok   CONTENT_PLAN_ENABLED switch');
+}

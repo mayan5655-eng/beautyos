@@ -190,8 +190,12 @@ export function skinScanVisible(
  * The weekly content plan in the Content tab (docs/specs/content-publishing.md, stage 1). Off by default: an explicit
  * stored `true` under automations.feature_flags.content_plan (or screens, or the settings.feature_flags column) shows it.
  */
-export function contentPlanVisible(settings: SettingsLike): boolean {
-  return tenantFlags(settings).content_plan === true;
+export function contentPlanVisible(settings: SettingsLike, env: string | undefined = process.env.CONTENT_PLAN_ENABLED): boolean {
+  // Platform switch (owner decision 2026-12-28): CONTENT_PLAN_ENABLED = "1" turns the weekly plan on for every business, with no
+  // write to any business's settings. A business's own explicit false still hides it.
+  const own = tenantFlags(settings).content_plan;
+  if (own === false) return false;
+  return own === true || String(env ?? '').trim() === '1';
 }
 
 /** Automatic publishing of approved posts to Instagram and Facebook (stage 2). Off unless explicitly true; also needs content_plan. */
