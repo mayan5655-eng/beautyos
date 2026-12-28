@@ -1747,8 +1747,11 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         try {
           setBusyKey("logout", true);
           clearUpgrades(); // the upgrades cache (usage, card last four) never outlives her session in this tab
-          await supabase.auth.signOut();
-          router.push("/login");
+          // scope 'local': only THIS browser. The default ('global') revokes every session of the user, and the demo is one
+          // shared user, so one visitor pressing "התנתקי" logged out every other visitor (audit 2026-12-27, HI-12). In the demo
+          // it just leaves the demo, back to its chooser page.
+          await supabase.auth.signOut({ scope: "local" });
+          router.push(isDemoTenantId(settings?.tenant_id) ? "/demo" : "/login");
           router.refresh();
         } catch (err) {
           handleDbError(err, "logout");
@@ -1756,7 +1759,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         }
       },
     });
-  }, [askConfirm, handleDbError, router, setBusyKey, authEmail]);
+  }, [askConfirm, handleDbError, router, setBusyKey, authEmail, settings?.tenant_id]);
 
   // === COMPUTED ===
   const weekDates = getWeekDates(weekStart);
@@ -8394,7 +8397,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         {!loadError.offline && (
           <button
             type="button"
-            onClick={()=>{ supabase.auth.signOut().finally(()=>router.replace("/login")); }}
+            onClick={()=>{ supabase.auth.signOut({ scope: "local" }).finally(()=>router.replace(isDemoTenantId(settings?.tenant_id) ? "/demo" : "/login")); }}
             style={{width:"100%",padding:"12px 20px",borderRadius:"var(--r-full)",border:"1px solid var(--line,#E2D6EA)",background:"transparent",color:"var(--ink-2,#6B6275)",fontSize:"var(--t-md)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}
           >
             {tr("יציאה והתחברות מחדש")}
@@ -8511,7 +8514,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       businessName={planRow?.name || ""}
       isDemo={false}
       toast={toast}
-      onSignOut={()=>{ supabase.auth.signOut().finally(()=>router.replace("/login")); }}
+      onSignOut={()=>{ supabase.auth.signOut({ scope: "local" }).finally(()=>router.replace("/login")); }}
       // After she pays (card page, or by arrangement), the dashboard reopens by itself: the plan is read again and, once it is
       // active, loadAll runs from the start (the same path as the retry button). Answers whether it reopened.
       recheck={async()=>{

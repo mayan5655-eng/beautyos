@@ -34,7 +34,7 @@ export default function Reader({ lang, bookOnly }: { lang: Lang; bookOnly: boole
     window.location.assign('/onboarding');
   }
   async function signOut() {
-    try { const { supabase } = await import('../../supabase'); await supabase.auth.signOut(); } catch { /* still leave */ }
+    try { const { supabase } = await import('../../supabase'); await supabase.auth.signOut({ scope: 'local' }); } catch { /* still leave */ }
     window.location.assign(sitePath('/login', lang));
   }
 

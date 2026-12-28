@@ -746,7 +746,7 @@ await ok('wiring: the app sets the identity from supabase auth and clears at sig
   const app = read('app/beautyos.jsx');
   assert.match(app, /supabase\.auth\.onAuthStateChange\(\(event, session\) => \{\s*if \(event === "SIGNED_OUT"\) clearUpgrades\(\);\s*else setUpgradesIdentity\(session\?\.user\?\.id \|\| null\);/, 'only an explicit sign-out clears; no session yet is "unknown"');
   assert.match(app, /supabase\.auth\.getSession\(\)\.then\(\(\{ data \}\) => \{ if \(alive\) setUpgradesIdentity\(data\?\.session\?\.user\?\.id \|\| null\); \}\)/);
-  assert.ok(app.indexOf('clearUpgrades();') > 0 && app.indexOf('clearUpgrades();') < app.indexOf('await supabase.auth.signOut();'), 'cleared before signing out');
+  assert.ok(app.indexOf('clearUpgrades();') > 0 && app.indexOf('clearUpgrades();') < app.indexOf('await supabase.auth.signOut({ scope: "local" });'), 'cleared before signing out');
   assert.match(read('app/api/billing/upgrades/route.ts'), /identity: \{ userId: user\.id, tenantId \},/);
   const ui = read('app/UpgradesStore.jsx');
   assert.match(ui, /if \(mine !== seq \|\| asked !== identity\) return null;/);
