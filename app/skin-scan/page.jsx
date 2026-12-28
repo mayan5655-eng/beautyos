@@ -264,7 +264,7 @@ export default function SkinScanPage() {
     // The scan view replaces the capture card, which is much taller: bring her back up to her photo.
     try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch {}
     try {
-      const res = await fetch("/api/skin-scan", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ image: imageData, mediaType, tenantId, s: scanSig }) });
+      const res = await fetch("/api/skin-scan", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ image: imageData, mediaType, tenantId, s: scanSig, consent: photoConsent === true, adult: isAdult === true }) });
       const data = await res.json();
       if (data.success) { setReport(data.report); setReportToken(data.reportToken || ""); try { window.scrollTo({ top: 0, behavior: "smooth" }); } catch {} }
       else {

@@ -17,9 +17,29 @@ const s = accountantSheets({
   expenses: [{ expense_date: '2026-10-05', category: 'חומרים', description: 'ג׳ל', amount: 50 }],
 });
 assert.equal(s.profit, 250);
-assert.equal(s.receipts.length, 3);
+assert.equal(s.receipts.length, 5, 'header, two payments, a blank line and the tips total');
 assert.equal(s.receipts[1][0], '2026-10-03', 'Israel date, sorted: 21:30Z on the 2nd is the 3rd in Israel');
 assert.equal(s.receipts[2][5], 10);
 assert.equal(s.expenses[1][3], 50);
 assert.ok(!s.summary.some((row) => String(row[0] || '').includes('מס תשומות')), 'no VAT rows for an exempt dealer');
 console.log('accountant pack: ok');
+
+// Map 2026-12-28 round 2: a note column, a voucher-paid sale labelled as such, and a tips total.
+{
+  const v = accountantSheets({
+    businessName: 'ס', statusLabel: 'עוסק פטור', rangeLabel: 'x', status: 'exempt',
+    totals: { gross: 100, net: 100, vatDue: 0, count: 2 }, expensesTotal: 0, inputVat: 0, expenses: [],
+    receipts: [
+      { created_at: '2026-10-01T09:00:00Z', client_name: 'א', service: 'לק', payment_method: 'אשראי', amount: 0, note: 'שובר מתנה K7M4-X9Q2: ₪100 נוכה', tip: 20 },
+      { created_at: '2026-10-02T09:00:00Z', client_name: 'ב', service: 'לק', payment_method: 'מזומן', amount: 100, tip: 5, note: 'מקדמה' },
+    ],
+  });
+  assert.equal(v.receipts[0][6], 'הערה');
+  assert.equal(v.receipts[1][3], 'שובר מתנה', 'a sale the voucher paid in full is not "credit card"');
+  assert.equal(v.receipts[2][3], 'מזומן');
+  assert.equal(v.receipts[2][6], 'מקדמה');
+  const last = v.receipts[v.receipts.length - 1];
+  assert.equal(last[0], 'סה"כ טיפים');
+  assert.equal(last[5], 25);
+  console.log('accountant pack round 2: ok');
+}

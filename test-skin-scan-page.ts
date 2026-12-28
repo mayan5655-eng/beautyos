@@ -66,7 +66,7 @@ assert.equal(refusalOf({ success: false, error: 'לא זוהו פנים ברור
 const page = fs.readFileSync('app/skin-scan/page.jsx', 'utf8');
 const code = page.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/.*$/gm, '$1');
 assert.ok(page.includes('params.get("t")') && page.includes('params.get("s")'), 'the signed link (t, s)');
-assert.ok(page.includes('body: JSON.stringify({ image: imageData, mediaType, tenantId, s: scanSig })'), 'the scan call sends the signature');
+assert.ok(page.includes('body: JSON.stringify({ image: imageData, mediaType, tenantId, s: scanSig, consent: photoConsent === true, adult: isAdult === true })'), 'the scan call sends the signature and her consent (map 2026-12-28 round 2)');
 assert.ok(page.includes('const gateOk = isAdult && photoConsent;'), 'adult + consent gate');
 assert.ok(page.includes('onClick={gateOk ? a.onPick : pickBlocked}') && page.includes('preview && gateOk &&'), 'pickers and analyse refuse until both are ticked');
 assert.ok(page.includes('body: JSON.stringify({ report, reportToken, clientName: clientName.trim(), clientPhone: clientPhone.trim(), tenantId })'), '/send gets the signed report');

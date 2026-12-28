@@ -1236,6 +1236,12 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [activeTab,         setActiveTab]          = useState("dashboard");
   const [clientTab,         setClientTab]          = useState("info");
   const [scanLoading,       setScanLoading]        = useState(false);
+  // The consent step before an in-app scan (map 2026-12-28 round 2): which client it is open for, her agreement (required:
+  // 18+, a cosmetic analysis, not medical), and whether to keep the photo on her card (optional, off by default: only the report
+  // is saved unless she asks). The server refuses a scan without consent and adult (app/api/skin-scan/route.js).
+  const [scanAskFor,        setScanAskFor]         = useState(null);
+  const [scanAgree,         setScanAgree]          = useState(false);
+  const [scanKeepPhoto,     setScanKeepPhoto]      = useState(false);
   const [scanStep,          setScanStep]           = useState(0);
   const [scanReport,        setScanReport]         = useState(null);
   const [clientScans,       setClientScans]        = useState([]);
@@ -7765,7 +7771,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
 
   // Scan a client's skin: analyze with AI, store the image, and save the full
   // report to skin_scans so it builds a history per client.
-  const scanClientSkin = async (client, file) => {
+  const scanClientSkin = async (client, file, { keepPhoto = false } = {}) => {
     if (!file || scanLoading) return;
     setScanLoading(true); setScanReport(null);
     try {
@@ -7774,17 +7780,18 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       const res = await fetch("/api/skin-scan", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ image: base64, mediaType, tenantId: settings.tenant_id }),
+        body: JSON.stringify({ image: base64, mediaType, tenantId: settings.tenant_id, consent: true, adult: true }),
       });
       const data = await res.json().catch(() => ({}));
       if (!data.success) { toast(data.error || tr("לא הצלחנו לנתח את התמונה, אפשר לנסות שוב"), "error"); setScanLoading(false); return; }
       setScanReport(data.report);
 
-      // Upload the scan image to storage (best-effort)
+      // The photo is kept on her card ONLY when the client agreed to that (the optional tick in the consent step). Otherwise only
+      // the report is saved, and the photo is never uploaded (map 2026-12-28 round 2: it used to be stored every time).
       let imageUrl = null;
       try {
         const tid = settings?.tenant_id;
-        if (tid) {
+        if (tid && keepPhoto) {
           // Tenant-scoped PATH in the private bucket; signed on display.
           const fileName = clientImagePath(tid, client.id, `scan_${Date.now()}.jpg`);
           const { error: ue } = await supabase.storage.from(PRIVATE_BUCKET).upload(fileName, blob, { contentType: "image/jpeg" });
@@ -7800,7 +7807,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         const { error: se } = await supabase.from("skin_scans").insert({
           client_id: client.id,
           image_url: imageUrl,
-          report: data.report,
+          // When and what she agreed to, on the report itself (no schema change): consent to the scan, and whether the photo is kept.
+          report: { ...data.report, consent: { at: new Date().toISOString(), scan: true, adult: true, photo_kept: !!imageUrl } },
           score: data.report.score,
           skin_type: data.report.skin_type,
         });
@@ -11628,7 +11636,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   XLSX.utils.book_append_sheet(wb, ws, name);
                 }
                 wb.Workbook = { Views: [{ RTL: true }] };
-                const o = await deliverFile(workbookBlob(XLSX, wb), `kalmea-accountant-${taxYear}${mode==="annual"?"":"-"+(taxPeriodIdx+1)}.xlsx`);
+                const o = await deliverFile(workbookBlob(XLSX, wb), `kalmea-accountant-${taxYear}${mode==="annual"?"-annual":taxPeriodMode==="monthly"?"-month-"+String(taxPeriodIdx+1).padStart(2,"0"):"-months-"+String(taxPeriodIdx*2+1).padStart(2,"0")+"-"+String(taxPeriodIdx*2+2).padStart(2,"0")}.xlsx`);
                 const t = deliveryToast(o, { downloaded: "הקובץ ירד" });
                 if (t) toast(t.text, t.kind);
               } catch (e) {
@@ -14660,10 +14668,30 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
      take a NEW scan, never past data. */}
  <button type="button" onClick={()=>{if(guardWrite())return;setSelectedClient(null);setPhotoPost({clientName:c.name||""});}} data-testid="photo-to-post-client" style={{display:"block",width:"100%",marginTop:8,background:"rgba(255,255,255,0.95)",color:pc,border:"none",borderRadius:"var(--r-lg)",padding:"9px 0",fontSize:"var(--t-xs)",fontWeight:700,textAlign:"center",cursor:"pointer",fontFamily:"inherit"}}>{tr("צילום אחרי טיפול")}</button>
  {skinScanVisible(settings)&&(
- <label style={{display:"block",marginTop:8,background:"rgba(255,255,255,0.95)",color:pc,borderRadius:"var(--r-lg)",padding:"9px 0",fontSize:"var(--t-xs)",fontWeight:700,textAlign:"center",cursor:scanLoading?"not-allowed":"pointer",opacity:scanLoading?0.6:1,pointerEvents:scanLoading?"none":"auto"}}>
+ scanAskFor!==c.id ? (
+ <button type="button" data-testid="skin-scan-start" disabled={scanLoading} onClick={()=>{if(guardWrite())return;setScanAskFor(c.id);setScanAgree(false);setScanKeepPhoto(false);}} style={{display:"block",width:"100%",marginTop:8,background:"rgba(255,255,255,0.95)",color:pc,border:"none",borderRadius:"var(--r-lg)",padding:"9px 0",fontSize:"var(--t-xs)",fontWeight:700,textAlign:"center",cursor:scanLoading?"not-allowed":"pointer",opacity:scanLoading?0.6:1,fontFamily:"inherit"}}>
  {scanLoading?<Spinner inline label={tr("סורקת")}/>:tr("סריקת עור AI")}
- <input type="file" accept="image/*" disabled={scanLoading} onChange={e=>{const f=e.target.files?.[0]; if(f) scanClientSkin(c,f); e.target.value="";}} style={{display:"none"}}/>
+ </button>
+ ) : (
+ <div data-testid="skin-scan-consent" style={{marginTop:8,background:"rgba(255,255,255,0.97)",borderRadius:"var(--r-lg)",padding:"10px 12px",textAlign:"right",color:"var(--ink)"}}>
+ <p style={{fontSize:"var(--t-xs)",fontWeight:700,margin:"0 0 6px"}}>{tr("לפני הסריקה")}</p>
+ <label style={{display:"flex",gap:8,alignItems:"flex-start",fontSize:"var(--t-xs)",lineHeight:1.5,cursor:"pointer",marginBottom:6}}>
+ <input type="checkbox" data-testid="skin-scan-agree" checked={scanAgree} onChange={e=>setScanAgree(e.target.checked)} style={{width:18,height:18,flexShrink:0,marginTop:1}}/>
+ <span><b>{tr("חובה:")}</b> {tr("הלקוחה בת 18 ומעלה והסכימה לניתוח התמונה. זו סריקה קוסמטית בלבד, לא אבחנה רפואית.")}</span>
  </label>
+ <label style={{display:"flex",gap:8,alignItems:"flex-start",fontSize:"var(--t-xs)",lineHeight:1.5,cursor:"pointer",marginBottom:8,color:"var(--ink-2)"}}>
+ <input type="checkbox" data-testid="skin-scan-keep-photo" checked={scanKeepPhoto} onChange={e=>setScanKeepPhoto(e.target.checked)} style={{width:18,height:18,flexShrink:0,marginTop:1}}/>
+ <span><b>{tr("לא חובה:")}</b> {tr("לשמור את התמונה בכרטיס שלה. בלי הסימון נשמר רק הדוח, והתמונה לא נשמרת.")}</span>
+ </label>
+ <div style={{display:"flex",gap:8}}>
+ <label style={{flex:1,display:"block",background:scanAgree?pc:"var(--surface-2)",color:scanAgree?"var(--pc-contrast)":"var(--ink-3)",borderRadius:"var(--r-sm)",padding:"9px 0",fontSize:"var(--t-xs)",fontWeight:700,textAlign:"center",cursor:scanAgree&&!scanLoading?"pointer":"not-allowed",pointerEvents:scanAgree&&!scanLoading?"auto":"none"}}>
+ {tr("צילום או בחירת תמונה")}
+ <input type="file" accept="image/*" data-testid="skin-scan-file" disabled={!scanAgree||scanLoading} onChange={e=>{const f=e.target.files?.[0]; if(f&&scanAgree){const keep=scanKeepPhoto;setScanAskFor(null);scanClientSkin(c,f,{keepPhoto:keep});} e.target.value="";}} style={{display:"none"}}/>
+ </label>
+ <button type="button" onClick={()=>setScanAskFor(null)} style={{background:"transparent",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",padding:"9px 12px",fontSize:"var(--t-xs)",color:"var(--ink-2)",cursor:"pointer",fontFamily:"inherit"}}>{tr("ביטול")}</button>
+ </div>
+ </div>
+ )
  )}
  </>)}
  </div>

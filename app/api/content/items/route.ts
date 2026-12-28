@@ -137,15 +137,17 @@ export async function PATCH(request: NextRequest) {
   let publish: { queued: string[]; reason: string | null } | null = null;
   try {
     const flags = (await supabase.from('settings').select('automations').eq('tenant_id', cur.data.tenant_id).maybeSingle()).data;
-    if (contentPublishVisible(flags as never)) {
-      const db = admin();
-      if (patch.status === 'approved') {
+    const db = admin();
+    // Only NEW publishing needs her flag. Cancelling or moving a job that already exists always runs (map 2026-12-28 round 2):
+    // with the flag off, un-approving a post used to leave its job queued, and the cron published it anyway.
+    if (patch.status === 'approved') {
+      if (contentPublishVisible(flags as never)) {
         publish = await enqueueApproved(db, { tenantId: cur.data.tenant_id, itemId: id, plannedFor: data.planned_for, approvedAt: String(data.approved_at), mediaPath });
-      } else if (patch.status === 'planned' || patch.status === 'skipped' || patch.status === 'posted') {
-        await cancelJobs(db, id, patch.status === 'posted' ? 'marked posted by hand' : `status ${patch.status}`);
-      } else if (patch.planned_for) {
-        await rescheduleJobs(db, id, String(patch.planned_for));
       }
+    } else if (patch.status === 'planned' || patch.status === 'skipped' || patch.status === 'posted') {
+      await cancelJobs(db, id, patch.status === 'posted' ? 'marked posted by hand' : `status ${patch.status}`);
+    } else if (patch.planned_for) {
+      await rescheduleJobs(db, id, String(patch.planned_for));
     }
   } catch (e) {
     console.error('[content/items] publish queue step failed:', e instanceof Error ? e.message : 'unknown');

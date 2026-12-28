@@ -4580,5 +4580,11 @@
  "תזכורות ואישורי תורים יוצאים אוטומטית מהמספר המרכזי של קלמיה, עם שם העסק שלך בגוף ההודעה. הודעה שלא יצאה מחכה בתור השליחה שלך, ולא נעלמת. אישור תשלום ללקוחה יוצא לבד רק אם הפעלת למטה \"שליחת אישור תשלום ללקוחה מיד אחרי הרישום\".": "Reminders and booking confirmations go out automatically from Kalmea's central number, with your business name in the message. A message that did not go out waits in your send queue, and is never lost. A payment confirmation to the client goes out by itself only if you turned on \"Send the client a payment confirmation right after recording\" below.",
  "תזכורות ואישורי תורים מחכים לך מוכנים ב\"הודעות מוכנות לשליחה\", לחיצה אחת לכל הודעה מהוואטסאפ שלך. התזכורות לתורים של מחר מוכנות כל יום אחר הצהריים, ובמוצאי שבת בערב.": "Reminders and booking confirmations wait for you, ready, in \"Messages ready to send\": one tap per message, from your own WhatsApp. Reminders for tomorrow's appointments are ready every afternoon, and on Saturday evening.",
  "תשלום שנתי": "Annual payment",
- "✓ המספר המרכזי מחובר: תזכורות ואישורי תורים יוצאים אוטומטית.": "✓ The central number is connected: reminders and booking confirmations go out automatically."
+ "✓ המספר המרכזי מחובר: תזכורות ואישורי תורים יוצאים אוטומטית.": "✓ The central number is connected: reminders and booking confirmations go out automatically.",
+ "הלקוחה בת 18 ומעלה והסכימה לניתוח התמונה. זו סריקה קוסמטית בלבד, לא אבחנה רפואית.": "The client is 18 or older and agreed to the photo being analysed. This is a cosmetic scan only, not a medical diagnosis.",
+ "חובה:": "Required:",
+ "לא חובה:": "Optional:",
+ "לפני הסריקה": "Before the scan",
+ "לשמור את התמונה בכרטיס שלה. בלי הסימון נשמר רק הדוח, והתמונה לא נשמרת.": "Keep the photo on her card. Without this tick only the report is saved, and the photo is not kept.",
+ "צילום או בחירת תמונה": "Take or choose a photo"
 }
