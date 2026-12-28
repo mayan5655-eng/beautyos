@@ -20,6 +20,10 @@ import { phoneVariants } from "../../../../lib/clientData";
 import { IMPORT_SOURCE } from "../../../../lib/leads/buildRows";
 import { readAllRows } from "../../../../lib/pagedRead";
 
+// One batch at most this many leads: the run then always ends well inside the time limit.
+const MAX_BULK = 200;
+export const maxDuration = 60;
+
 // Service-role client for reading the tenant's leads (bypasses RLS; always
 // filtered by the session-derived tenant_id below).
 const admin = createClient(
@@ -123,6 +127,20 @@ export async function POST(request) {
     const leadList = (leads || []).filter((l) => !optedOutLeadIds.has(l.id) && !phoneVariants(l.phone).some((v) => optedOutPhones.has(v)));
     const optedOutCount = (leads || []).length - leadList.length;
 
+    // A double tap, or a second device, must not fill her queue twice (2026-12-27 audit): a lead whose bulk message is already
+    // waiting in her queue from the last 15 minutes is skipped. And one batch is at most MAX_BULK, so a run always finishes.
+    if (leadList.length > MAX_BULK) {
+      return Response.json({ success: false, error: "אפשר לשלוח עד 200 מתעניינות בפעם אחת. כדאי לסנן ולשלוח בכמה פעמים." }, { status: 400 });
+    }
+    const alreadyQueued = new Set();
+    {
+      const since = new Date(Date.now() - 15 * 60_000).toISOString();
+      const { data: recent, error: recentErr } = await admin.from("whatsapp_messages").select("recipient_phone")
+        .eq("tenant_id", tenantId).eq("message_type", "lead_bulk").eq("status", "pending_manual").gte("created_at", since).limit(1000);
+      if (recentErr) console.error("[leads/send-bulk] recent queue read failed:", recentErr.message);
+      for (const r of recent || []) for (const v of phoneVariants(r.recipient_phone)) alreadyQueued.add(v);
+    }
+
     // The business name, for {clinic}. One read for the whole batch; a missing
     // row just means the neutral fallback, which is what renderLeadTemplate
     // does with an empty settings object anyway.
@@ -155,12 +173,18 @@ export async function POST(request) {
     let failed = 0;
     let skipped_no_phone = 0;
     let skipped_no_consent = 0;
+    let skipped_already_queued = 0;
     const results = [];
 
     for (const lead of leadList) {
       if (!lead.phone) {
         skipped_no_phone++;
         results.push({ name: lead.name || null, status: "אין טלפון" });
+        continue;
+      }
+      if (phoneVariants(lead.phone).some((v) => alreadyQueued.has(v))) {
+        skipped_already_queued++;
+        results.push({ name: lead.name || null, status: "כבר בתור השליחה" });
         continue;
       }
       if (lead.source === IMPORT_SOURCE && !confirmedConsent) {
@@ -198,6 +222,7 @@ export async function POST(request) {
       queued: queued_count,
       failed,
       skipped_no_phone,
+      skipped_already_queued,
       skipped_no_consent,
       skipped_opted_out: optedOutCount,
       results,

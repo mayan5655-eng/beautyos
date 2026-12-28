@@ -25,6 +25,7 @@ const COLUMNS: Record<string, string[]> = {
   visit_feedback: ['id', 'tenant_id', 'appointment_id', 'client_id', 'client_name', 'mood', 'body'],
   whatsapp_messages: ['id', 'tenant_id', 'recipient_phone', 'recipient_name', 'message_body'],
   waitlist: ['id', 'tenant_id', 'phone', 'client_name'],
+  whatsapp_inbound: ['id', 'tenant_id', 'phone', 'body', 'source', 'created_at'],
   grow_payments: ['id', 'tenant_id', 'client_id', 'client_name'],
   client_memberships: ['id', 'tenant_id', 'client_id', 'client_name', 'client_phone', 'status', 'cancelled_by', 'cancelled_at', 'token_id', 'process_id', 'next_retry_on', 'charge_lock_at', 'link_id'],
   grow_card_tokens: ['id', 'tenant_id', 'client_id', 'revoked_at', 'token_ref'],
@@ -131,6 +132,8 @@ const seed = () => ({
     { id: 'm4', tenant_id: T, recipient_phone: '972500000000', recipient_name: 'הבעלים', message_body: 'תור חדש · דנה · 0501234567' }, // the owner's copy: addressed to HER
   ],
   waitlist: [{ id: 'w1', tenant_id: T, phone: '0501234567', client_name: 'דנה' }],
+  // what she wrote on WhatsApp goes with her (2026-12-27 audit); another client's message stays
+  whatsapp_inbound: [{ id: 'in1', tenant_id: T, phone: '0501234567', body: 'אני בהריון, זה בסדר?', source: 'greenapi', created_at: '2026-12-01' }, { id: 'in2', tenant_id: T, phone: '0529999999', body: 'שלום', source: 'greenapi', created_at: '2026-12-01' }],
   grow_payments: [{ id: 'g1', tenant_id: T, client_id: 'c1', client_name: 'דנה' }],
   // her before/after results (MD-13): one still private, one published (public URL); another client's; one never linked
   treatment_results: [
@@ -198,6 +201,7 @@ assert.ok(isColumnMissing({ code: '42703' }) && isColumnMissing({ code: 'PGRST20
   assert.equal(data.skin_scans.length, 0); assert.equal(data.client_photos.length, 0); assert.equal(data.auto_reminders_log.length, 0);
   assert.deepEqual(data.whatsapp_messages.map((m) => m.id).sort(), ['m2', 'm3'], 'her messages AND the owner\'s copy quoting her are gone; another client\'s and another business\'s stay');
   assert.equal(data.waitlist.length, 0);
+  assert.deepEqual(data.whatsapp_inbound.map((m) => m.id), ['in2'], 'her WhatsApp messages are erased, another client\'s stay');
   assert.deepEqual(data.leads.map((l) => l.id), ['ld3'], 'her lead (linked and by phone) is gone; an unrelated lead stays');
   assert.equal(data.slot_offers.length, 0);
   assert.deepEqual(data.owner_notifications.map((n) => n.id), ['n2'], 'the owner notifications about her bookings are gone');
