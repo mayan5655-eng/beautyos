@@ -151,7 +151,7 @@ await ok('every reminder copy and the booking confirmation carry the move link',
     const s = read(f);
     assert.match(s, /rescheduleUrl: moveLink/, f);
     // The daily reminder leaves both links out inside her cancellation window (2026-11-18 audit): there they would only refuse.
-    if (f.includes('dailyReminders')) assert.match(s, /lateForLinks \? null : moveLineFor\(moveLink, brandJson, lang\),\n\s*lateForLinks \? say\('writeDirect', lang, \{ biz: bizName \}\) : say\('cancelHere', lang, \{ url: cancelLink \}\)/, f);
+    if (f.includes('dailyReminders')) assert.match(s, /lateForLinks \? null : moveLineFor\(moveLink, brandJson, lang\),\n\s*\s*\/\/ [^\n]*\n\s*lateForLinks \? \(bizPhone \? say\('writeDirectPhone', lang, \{ biz: bizName, phone: bizPhone \}\) : say\('writeDirect', lang, \{ biz: bizName \}\)\) : say\('cancelHere', lang, \{ url: cancelLink \}\)/, f);
     else assert.match(s, /moveLine\(moveLink, brandJson\),\n\s*`אם צריך לבטל, אפשר כאן: \$\{cancelLink\}`/, f);
   }
   const app = read('app/beautyos.jsx');

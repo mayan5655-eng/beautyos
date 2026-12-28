@@ -93,6 +93,7 @@ export const CM = {
   reminder: { he: 'תזכורת לתור שלך ב{biz}.', ar: 'تذكير بموعدك في {biz}.', en: 'A reminder of your appointment at {biz}.' },
   toConfirm: { he: 'לאישור: {url}', ar: 'للتأكيد: {url}', en: 'To confirm: {url}' },
   writeDirect: { he: 'אם משהו משתנה, אפשר לכתוב ישירות ל{biz}.', ar: 'إذا تغيّر شيء، يمكنك الكتابة مباشرة إلى {biz}.', en: 'If anything changes, you can message {biz} directly.' },
+  writeDirectPhone: { he: 'אם משהו משתנה, אפשר לכתוב ישירות ל{biz}: {phone}', ar: 'إذا تغيّر شيء، يمكنك الكتابة مباشرة إلى {biz}: {phone}', en: 'If anything changes, you can message {biz} directly: {phone}' },
   cancelHere: { he: 'אם צריך לבטל, אפשר כאן: {url}', ar: 'إذا احتجتِ إلى الإلغاء، يمكنك ذلك هنا: {url}', en: 'If you need to cancel, you can do it here: {url}' },
   reminderTomorrow: { he: 'תזכורת לתור שלך מחר ב{biz}:', ar: 'تذكير بموعدك غدًا في {biz}:', en: 'A reminder of your appointment tomorrow at {biz}:' },
   reminderToday: { he: 'תזכורת לתור שלך היום ב{biz}:', ar: 'تذكير بموعدك اليوم في {biz}:', en: 'A reminder of your appointment today at {biz}:' },

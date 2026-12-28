@@ -37,6 +37,12 @@ import { storageHostOf } from '@/lib/giftVoucherDesign';
 import { sanitizeProductAutomations } from '@/lib/products';
 import { googleReviewUrlOf, GOOGLE_LINK_INVALID_HE } from '@/lib/reviewRequests';
 import { PIXEL_FIELDS, checkPixelId } from '@/lib/pixels/ids';
+import { isDemoTenantId } from '@/lib/demoTenants';
+
+// The demo is a real signed-in session anyone can open (app/demo/[field]). What a stranger could point the PUBLIC demo page at stays
+// locked there: her phone, the review link and the tracking tags (2026-12-27 audit HI-04). Everything else can still be tried.
+const DEMO_LOCKED = ['business_phone', 'review_url', ...PIXEL_FIELDS] as const;
+const DEMO_LOCKED_HE = 'בחשבון הדמו אי אפשר לשנות את הטלפון, את קישור הביקורות או את קודי המעקב. בחשבון שלך זה עובד.';
 
 function admin() {
   return createClient(
@@ -112,12 +118,24 @@ export async function POST(request: Request) {
   // though the client's copy of them is never trusted.
   const { data: existing, error: readErr } = await db
     .from('settings')
-    .select('id, automations, branding, review_url')
+    .select('id, automations, branding, review_url, business_phone, meta_pixel_id, tiktok_pixel_id, google_tag_id')
     .eq('tenant_id', tenantId)
     .maybeSingle();
   if (readErr) {
     console.error('[settings/save] read failed:', readErr.message);
     return NextResponse.json({ success: false, error: 'שגיאה בקריאת ההגדרות' }, { status: 500 });
+  }
+
+  if (isDemoTenantId(tenantId)) {
+    const stored = (existing || {}) as Record<string, unknown>;
+    const norm = (v: unknown) => String(v ?? '').trim();
+    for (const k of DEMO_LOCKED) {
+      if (!(k in payload)) continue;
+      if (norm((payload as Record<string, unknown>)[k]) !== norm(stored[k])) {
+        return NextResponse.json({ success: false, error: DEMO_LOCKED_HE, field: k }, { status: 403 });
+      }
+      delete (payload as Record<string, unknown>)[k];
+    }
   }
 
   // Her Google review link (lib/reviewRequests googleReviewUrlOf): /api/reviews/go redirects clients to it, so only https on a

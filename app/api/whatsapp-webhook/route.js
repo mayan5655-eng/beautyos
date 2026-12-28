@@ -22,6 +22,7 @@ import { trackedCreate } from "@/lib/ai/usage";
 import { MODELS, EFFORT } from "@/lib/ai/models";
 import { buildBotMessages, loadRecentTurns, recordInbound } from "../../../lib/waConversation";
 import { sendWhatsApp } from "../../../lib/whatsapp";
+import { notifyOwner } from "../../../lib/ownerNotify";
 import { dayHoursFrom } from "@/lib/businessHours";
 import { buildSystemPrompt } from "@/lib/botPrompt";
 import { botSlotsBlock } from "@/lib/botSlotsServer";
@@ -383,7 +384,11 @@ export async function POST(request) {
     // replies cannot go out on their own anyway (ai_agent_reply waits in her manual queue), and every client "תודה" cost a Claude
     // call. The client's conversation is with her cosmetician, on her own WhatsApp. CENTRAL_BOT_ENABLED=1 brings it back.
     if (centralId && String(idInstance) === centralId && process.env.CENTRAL_BOT_ENABLED !== "1") {
-      return Response.json({ ok: true, botOff: "central" });
+      // No bot answer, but the message is not dropped (2026-12-27 audit HI-01): a client answering a reminder with "I can't make it"
+      // used to vanish here, and the slot stayed booked. It is kept with her conversation and she is told, at most 3 times per client
+      // in 30 minutes so a chatty client is not a stream of pushes.
+      await relayCentralReply(supabase, { tenantId, phone: senderToPhone(senderChatId), name: senderName, text });
+      return Response.json({ ok: true, botOff: "central", relayed: true });
     }
 
     // The bot is a paid monthly add-on (lib/pricing.ts BOT_ADDON). A business that bought it and whose month ran out (a declined renewal,
@@ -471,6 +476,28 @@ export async function POST(request) {
   } catch (err) {
     console.error("whatsapp-webhook error:", err);
     return Response.json({ ok: false, error: "internal" });
+  }
+}
+
+/** A client's reply on the central number: stored with her conversation, and the business is told (in-app + push). Never throws. */
+async function relayCentralReply(db, { tenantId, phone, name, text }) {
+  if (!tenantId || !phone || !text) return;
+  try {
+    await recordInbound(db, { tenantId, phone, body: text, source: "greenapi" });
+    if (!hit(`wa-central-relay:${tenantId}:${phone}`, { limit: 3, windowMs: 30 * 60_000 }).ok) return;
+    let who = String(name || "").trim();
+    try {
+      const { data } = await db.from("clients").select("name").eq("tenant_id", tenantId).in("phone", phoneVariants(phone)).limit(1);
+      if (data?.[0]?.name) who = String(data[0].name);
+    } catch { /* the WhatsApp name, as sent */ }
+    const body = String(text).replace(/\s+/g, " ").trim().slice(0, 180);
+    await notifyOwner({
+      tenantId,
+      kind: "client_reply",
+      build: (t) => ({ title: t("לקוחה ענתה בוואטסאפ"), body: `${who || phone}: ${body}` }),
+    });
+  } catch (e) {
+    console.error("[whatsapp-webhook] central reply relay failed:", e?.message);
   }
 }
 

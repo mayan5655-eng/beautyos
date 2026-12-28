@@ -50,6 +50,9 @@ import { closedForHoliday, HOLIDAY_CLOSED_HE } from "../../../lib/holidayClosure
 import { LEAD_HOURS_HE, LEAD_MINUTES_HE, MAX_AHEAD_HE, OUTSIDE_HOURS_HE, fillHe } from "../../../lib/bookingErrors";
 import { checkIpLimit, checkTenantBudget, recordTenantHit, checkPhoneLimit, maskPhone } from "../../../lib/rateLimit";
 import { raiseOpsAlert } from "../../../lib/opsAlert";
+import { checkBookingFlood } from "../../../lib/bookingFlood";
+import { notifyOwner } from "../../../lib/ownerNotify";
+import { hit } from "../../../lib/rateLimit";
 import { consentFields } from "../../../lib/marketingConsent.js";
 import { suppressionHash } from "../../../lib/clientData";
 import { APP_URL } from "../../../lib/appUrl";
@@ -569,6 +572,26 @@ export async function POST(request) {
       }
     } catch (linkErr) {
       console.error("[book-appointment] client link threw:", linkErr?.message || String(linkErr));
+    }
+
+    // The cap every server instance shares, counted in the database (lib/bookingFlood.js, 2026-12-27 audit HI-07).
+    const flood = await checkBookingFlood(supabase, {
+      tenantId: activeTenantId,
+      phone: phoneLocal,
+      today: new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Jerusalem" }),
+    });
+    if (!flood.ok) {
+      console.warn(`[book-appointment] flood cap (${flood.reason}) for tenant ${activeTenantId}`);
+      if (flood.reason === "business" && hit(`book-flood-notice:${activeTenantId}`, { limit: 1, windowMs: 60 * 60_000 }).ok) {
+        after(() => notifyOwner({
+          tenantId: activeTenantId,
+          kind: "booking_flood",
+          title: "הרבה הזמנות בזמן קצר",
+          body: "נכנסו לפחות 20 הזמנות דרך הקישור שלך בשעה האחרונה, אז ההזמנה דרכו נעצרה לשעה. כדאי לבדוק ביומן שהן אמיתיות.",
+          whatsapp: false,
+        }).catch(() => {}));
+      }
+      return Response.json({ success: false, code: `flood_${flood.reason}`, error: flood.error }, { status: 429 });
     }
 
     // 1. Save the appointment to Supabase

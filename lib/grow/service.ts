@@ -52,6 +52,8 @@ export type GrowPayment = {
 export type GrowRepo = {
   insertPayment(row: Record<string, unknown>): Promise<GrowPayment>;
   updatePayment(id: string, patch: Record<string, unknown>): Promise<void>;
+  /** created -> `patch` only while it is still 'created'; true when THIS call changed it (a paid callback in between makes it false). */
+  cancelIfCreated?(id: string, patch: Record<string, unknown>): Promise<boolean>;
   /** Flip created -> paid atomically; null when it was not 'created' any more (a duplicate callback). */
   markPaid(id: string, patch: Record<string, unknown>): Promise<GrowPayment | null>;
   findByToken(token: string): Promise<GrowPayment | null>;

@@ -529,6 +529,28 @@ await ok('deposit hold: paid just before the end but not yet processed -> confir
   assert.equal(w.appts.get('a1')!.confirmation_status, 'confirmed');
 });
 
+await ok('deposit hold: paid in the LAST SECONDS, between the release run reading it and closing it -> stays paid and confirmed (2026-12-27 audit HI-06)', async () => {
+  const w = world('2026-11-10T06:00:00Z');
+  const policy = w.setPolicy({ mode: 'deposit' });
+  await book(w, 'a1', policy);
+  const p = [...w.payments.values()][0];
+  w.at('2026-11-10T06:31:00Z');
+  const d = w.deps();
+  // the conditional writes the real repos have (lib/grow/repo.ts cancelIfCreated, cancelFees.ts updateConsentIf)
+  d.grow = { ...d.grow, async cancelIfCreated(id: string, patch: Record<string, unknown>) {
+    // the paid callback lands right here, after the release read 'created'
+    Object.assign(p, { status: 'paid', transaction_id: 'tx-late' });
+    const row = w.payments.get(id)!; if (row.status !== 'created') return false; Object.assign(row, patch); return true;
+  } };
+  d.repo = { ...d.repo, async updateConsentIf(id: string, from: string, patch: Record<string, unknown>) {
+    const c = w.consents.find((x) => x.id === id)!; if (c.status !== from) return false; Object.assign(c, patch); return true;
+  } };
+  assert.deepEqual(await releaseExpiredHolds(d), { released: 0, confirmed: 1, errors: 0 });
+  assert.equal(p.status, 'paid', 'the paid deposit is never overwritten with cancelled');
+  assert.equal(w.appts.get('a1')!.confirmation_status, 'confirmed', 'the booking is kept');
+  assert.equal(w.consents[0].status, 'deposit_paid');
+});
+
 await ok('deposit hold: paid AFTER the release -> the booking is restored if the slot is still free; if it was taken the deposit is refunded automatically', async () => {
   const w = world('2026-11-10T06:00:00Z');
   const policy = w.setPolicy({ mode: 'deposit' });

@@ -108,6 +108,8 @@ export type CancelRepo = LedgerRepo & {
   getConsent(tenantId: string, appointmentId: string): Promise<ConsentRow | null>;
   insertConsent(row: Omit<ConsentRow, 'id' | 'deposit_applied_receipt_id'>): Promise<ConsentRow>;
   updateConsent(id: string, patch: Partial<ConsentRow>): Promise<void>;
+  /** `patch` only while the consent is still in `from`; true when THIS call changed it. Optional: older in-memory repos fall back to updateConsent. */
+  updateConsentIf?(id: string, from: ConsentRow['status'], patch: Partial<ConsentRow>): Promise<boolean>;
   /** Deposit holds that ran out: consents still awaiting the deposit whose hold_expires_at is before `nowIso`. */
   listExpiredHolds(nowIso: string, tenantId?: string): Promise<ConsentRow[]>;
   /** pending -> cancelled (by the system) if the appointment is still pending; true when it was released. */
@@ -661,11 +663,29 @@ async function releaseOneHold(d: Deps, c: ConsentRow, out: { released: number; c
       out.confirmed++;
       return false;
     }
+    // The open page is closed FIRST, and only while it is still open (2026-12-27 audit HI-06): a client paying in the last seconds can
+    // be marked paid by the callback between the read above and this write. The old plain update then overwrote 'paid' with
+    // 'cancelled' and the consent with 'hold_expired': the money taken, the till charging again, the deposit out of the books.
+    // A page paid after it is closed here goes through markPaid's late path (restore, or refund when the slot is gone), as before.
+    if (dep && dep.status === 'created') {
+      const patch = { status: 'cancelled', error: 'deposit hold expired', updated_at: clock(d).toISOString() };
+      const closed = d.grow.cancelIfCreated ? await d.grow.cancelIfCreated(dep.id, patch) : (await d.grow.updatePayment(dep.id, patch), true);
+      if (!closed) {
+        // Paid in between: the callback confirms it; nothing is released here.
+        const now = await d.repo.getDepositPayment(c.tenant_id, c.appointment_id);
+        if (now && now.status === 'paid') {
+          await d.repo.confirmAppointment(c.tenant_id, c.appointment_id);
+          if (d.repo.updateConsentIf) await d.repo.updateConsentIf(c.id, 'awaiting_deposit', { status: 'deposit_paid', hold_expires_at: null });
+          out.confirmed++;
+        }
+        return false;
+      }
+    }
     const released = await d.repo.releaseAppointment(c.tenant_id, c.appointment_id);
     if (released) out.released++;
-    // Whatever happened to the appointment (she may have cancelled it herself), the hold is over and the unpaid page must not take money later.
-    if (dep && dep.status === 'created') await d.grow.updatePayment(dep.id, { status: 'cancelled', error: 'deposit hold expired', updated_at: clock(d).toISOString() });
-    await d.repo.updateConsent(c.id, { status: 'hold_expired', hold_expires_at: null });
+    // Only a consent still waiting for the deposit expires: one the paid callback already moved on is left as it is.
+    if (d.repo.updateConsentIf) await d.repo.updateConsentIf(c.id, 'awaiting_deposit', { status: 'hold_expired', hold_expires_at: null });
+    else await d.repo.updateConsent(c.id, { status: 'hold_expired', hold_expires_at: null });
     return released;
   }
 }
@@ -844,6 +864,11 @@ export function supabaseCancelRepo(db: SupabaseClient, sanitize: (raw: unknown) 
     async updateConsent(id, patch) {
       const { error } = await db.from('appointment_policy_consents').update(patch).eq('id', id);
       if (error) fail(error, 'updateConsent');
+    },
+    async updateConsentIf(id, from, patch) {
+      const { data, error } = await db.from('appointment_policy_consents').update(patch).eq('id', id).eq('status', from).select('id');
+      if (error) fail(error, 'updateConsentIf');
+      return !!(data && data.length);
     },
     async listExpiredHolds(nowIso, tenantId) {
       let q = db.from('appointment_policy_consents').select('*').eq('status', 'awaiting_deposit').lt('hold_expires_at', nowIso).limit(200);

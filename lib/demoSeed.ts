@@ -148,6 +148,12 @@ export async function resetDemoTenant(db: Db, field: DemoField, now: Date = new 
       // A new signup gets a full free-trial month with full access, so the demo shows a licensed clinic: the income summary then
       // has its month picker and a month-by-month view (an "עוסק פטור" gets only the annual figure).
       business_tax_status: 'licensed',
+      // What the public demo page shows to strangers, back to the canonical values (2026-12-27 audit HI-04).
+      business_phone: '050-0000000',
+      review_url: null,
+      meta_pixel_id: null,
+      tiktok_pixel_id: null,
+      google_tag_id: null,
       branding: {
         reviews: REVIEW_BODIES.slice(0, 3).map((text, i) => ({
           name: fakeClientName(i),
@@ -156,6 +162,10 @@ export async function resetDemoTenant(db: Db, field: DemoField, now: Date = new 
         })),
       },
     }).eq('tenant_id', tenantId);
+
+    // Its public address too: the canonical demo-<field> (2026-12-27 audit HI-04).
+    const { error: slugErr } = await db.from('tenants').update({ slug: `demo-${field}` }).eq('id', tenantId);
+    if (slugErr) console.error(`[demoSeed] ${field}: slug not restored:`, slugErr.message);
 
     // ── A trial that never runs out. The demo rows were provisioned with a 30-day trial
     // (2026-09-30 → 2026-10-30) that nothing extended: past it the public demo

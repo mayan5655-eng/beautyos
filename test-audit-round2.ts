@@ -28,7 +28,9 @@ const { releaseStalePending } = await import('./lib/legalReceipts/service.js');
   const missing = { from: () => ({ insert: async () => ({ error: { code: 'PGRST205', message: 'no table' } }) }) };
   assert.equal(await claimReminder(missing, 'a1', 'k'), 'none', 'before the SQL runs: send as before');
   const throws = { from: () => ({ insert: async () => { throw new Error('network'); } }) };
-  assert.equal(await claimReminder(throws, 'a1', 'k'), 'none');
+  assert.equal(await claimReminder(throws, 'a1', 'k'), 'error', 'a network failure is not a missing table: no unguarded send');
+  const other = { from: () => ({ insert: async () => ({ error: { code: '57014', message: 'canceling statement due to statement timeout' } }) }) };
+  assert.equal(await claimReminder(other, 'a1', 'k'), 'error', 'a database error does not send unguarded (2026-12-27 audit HI-02)');
 }
 
 // ── loadSentSet: only the candidates' rows, in chunks ───────────────────────

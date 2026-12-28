@@ -7,11 +7,13 @@
 //   eraseClientData   -> removes her personal data; keeps what the business is legally bound to keep, without her identity
 //
 // What "erase" means here, table by table (the reasoning is the point, so it is written down):
-//   deleted outright   health declarations, skin scans, photos (rows and files), her personal results-page links (client_pages), reviews, reminder log, her WhatsApp messages, waitlist,
+//   deleted outright   health declarations, skin scans, photos (rows and files), her before/after results linked to her card (rows, and the
+//                      files in both the private and the public bucket), her personal results-page links (client_pages), reviews, reminder log, her WhatsApp messages, waitlist,
 //                      her leads and slot offers, the owner's notifications about her bookings, then the client card itself
 //   anonymised         appointments and payment records (receipts, packages, client memberships: billing stopped, link revoked): a business must keep its accounting records for years,
 //                      so the amounts and dates stay, but the name, phone, note and the link to her card are removed
-//   NOT covered        published before/after results (treatment_results has no link to a client in the database): the result says so
+//   NOT covered        before/after results saved WITHOUT a link to her card (older ones): the result says so (2026-12-27 audit HI-05:
+//                      treatment_results.client_id exists since add_client_pages_2026-10-25.sql, so linked ones are erased)
 //
 // The business is always the one named by the caller (taken from the signed-in session by the route, never from the request body), and
 // every query carries tenant_id. Nothing here talks to another business's rows.
@@ -30,6 +32,8 @@ export type Db = { from: (table: string) => any; storage: { from: (bucket: strin
 
 export const ANONYMOUS_NAME_HE = 'לקוחה שנמחקה'
 const PRIVATE_BUCKET = 'client-images'
+// Published before/after photos move here (app/api/results/photo publish).
+const PUBLIC_RESULTS_BUCKET = 'community-images'
 
 type Step = { table: string; action: 'deleted' | 'anonymised' | 'skipped' | 'none' | 'failed'; count?: number; note?: string }
 export type EraseResult = { ok: boolean; steps: Step[]; error?: string }
@@ -114,8 +118,48 @@ export async function exportClientData(db: Db, tenantId: string, clientId: strin
   if (apptIds.length) await read('owner_notifications', db.from('owner_notifications').select('*').eq('tenant_id', tenantId).in('appointment_id', apptIds))
   const receiptIds = (sections.payments || []).map((r) => r.id).filter(Boolean)
   if (receiptIds.length) await read('payment_cancellations', db.from('receipt_voids').select('*').eq('tenant_id', tenantId).in('receipt_id', receiptIds))
-  notes.push('treatment_results: published before/after results are not linked to a client in the database, so they are not included')
+  {
+    const { data, error: e } = await db.from('treatment_results').select('*').eq('tenant_id', tenantId).eq('client_id', clientId)
+    if (!e) sections.before_after_results = (data || []).map(scrub)
+    else if (!isTableMissing(e) && !isColumnMissing(e)) notes.push('before_after_results: could not be read')
+  }
+  notes.push('treatment_results: before/after results saved without a link to her card are not included')
   return { ok: true, data: { exportedAt: new Date().toISOString(), businessId: tenantId, client: scrub(client as Record<string, unknown>), sections, notes } }
+}
+
+/** The file path inside `${tenantId}/results/` a stored before/after value points at (a path, or a public URL ending in one). */
+export function resultPathOf(tenantId: string, v: unknown): string | null {
+  const t = String(v ?? '').split('?')[0]
+  const at = t.indexOf(`${tenantId}/results/`)
+  if (at < 0) return null
+  const p = t.slice(at)
+  return /^[A-Za-z0-9-]+\/results\/[A-Za-z0-9_.-]+$/.test(p) && !p.includes('..') ? p : null
+}
+
+/** Her before/after results linked to her card: the files (private and public bucket), then the rows. Files first, so a failure keeps
+ *  the rows and a retry finds them again. */
+async function eraseResults(db: Db, tenantId: string, clientId: string): Promise<Step> {
+  const table = 'treatment_results'
+  const read = await db.from(table).select('id, before_url, after_url').eq('tenant_id', tenantId).eq('client_id', clientId)
+  if (read.error) {
+    if (isTableMissing(read.error)) return { table, action: 'skipped', note: 'table not on this install' }
+    if (isColumnMissing(read.error)) return { table, action: 'skipped', note: 'results are not linked to clients on this install' }
+    return { table, action: 'failed', note: 'read' }
+  }
+  const rows: Array<{ id: string; before_url?: string | null; after_url?: string | null }> = read.data || []
+  if (!rows.length) return { table, action: 'none', count: 0 }
+  const paths = [...new Set(rows.flatMap((r) => [resultPathOf(tenantId, r.before_url), resultPathOf(tenantId, r.after_url)]).filter(Boolean) as string[])]
+  if (paths.length) {
+    for (const bucket of [PRIVATE_BUCKET, PUBLIC_RESULTS_BUCKET]) {
+      try {
+        const { error } = await db.storage.from(bucket).remove(paths)
+        if (error) return { table, action: 'failed', note: `files (${bucket})` }
+      } catch { return { table, action: 'failed', note: `files (${bucket})` } }
+    }
+  }
+  const del = await db.from(table).delete().eq('tenant_id', tenantId).eq('client_id', clientId).select('id')
+  if (del.error) return { table, action: 'failed', note: 'rows' }
+  return { table, action: 'deleted', count: Array.isArray(del.data) ? del.data.length : rows.length, note: `${paths.length} files` }
 }
 
 // ── CSV: one file a person can open in Excel. Sections one after another, each with its own header row. ──
@@ -317,7 +361,8 @@ export async function eraseClientData(db: Db, tenantId: string, clientId: string
   if (membershipSteps.some((x) => x.action === 'failed')) failed = true
   steps.push(...(await Promise.all(jobs)), ...membershipSteps)
   // the database cannot link published before/after results to a client, so they are not touched: said plainly in the result
-  steps.push({ table: 'treatment_results', action: 'skipped', note: 'not linked to a client in the database; remove published results in the results screen' })
+  steps.push(await eraseResults(db, tenantId, clientId))
+  if (steps[steps.length - 1].action === 'failed') failed = true
 
   // 3b. someone who asked to stop messages must not become messageable again because her card is gone: keep a hash of the number, not the number
   try {
