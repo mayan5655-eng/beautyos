@@ -673,6 +673,16 @@ export const RATE_POLICIES = {
     tenantMessage: (m: string) => `הדמו עמוס כרגע. אפשר לנסות שוב ${m}.`,
   },
 
+  // Converting a reel the browser recorded as webm into an Instagram mp4 (app/api/marketing/reel/convert): each call runs
+  // ffmpeg for up to a few minutes of function time. She makes one reel and maybe re-renders it a few times; this stops a loop.
+  // The panel words its own refusal (app/design/ReelMp4Convert.jsx), so these sentences are only a fallback.
+  'reel-convert': {
+    perIp: { limit: 10, windowMs: 10 * MINUTE },
+    perTenant: { limit: 10, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `נשלחו יותר מדי סרטונים להמרה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `נשלחו יותר מדי סרטונים להמרה. אפשר לנסות שוב ${m}.`,
+  },
+
   // The public pages' step counter (app/api/funnel): a visit is a handful of steps; this only stops a script flooding the table.
   'funnel': {
     perIp: { limit: 60, windowMs: 10 * MINUTE },
