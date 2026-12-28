@@ -4567,5 +4567,6 @@
  "כבר בתור השליחה": "Already in the send queue",
  "אפשר לשלוח עד 200 מתעניינות בפעם אחת. כדאי לסנן ולשלוח בכמה פעמים.": "You can send to up to 200 leads at once. Filter and send in a few rounds.",
  "בדמו אפשר להסתכל, במערכת שלך זה נשמר באמת": "In the demo you can look around. In your own system this is really saved",
- "לא הצלחנו לטעון את זה כרגע.": "We couldn't load this right now."
+ "לא הצלחנו לטעון את זה כרגע.": "We couldn't load this right now.",
+ "החל מ-{0}": "From {0}"
 }
