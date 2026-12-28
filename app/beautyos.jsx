@@ -38,6 +38,8 @@ import PlanBlockedScreen from "./PlanBlockedScreen";
 const BillingCard = dynamic(() => import("./BillingCard"), { ssr: false });
 const BusinessReferralCard = dynamic(() => import("./BusinessReferralCard"), { ssr: false });
 const OnboardingTour = dynamic(() => import("./OnboardingTour"), { ssr: false });
+const AdvisorActionCards = dynamic(() => import("./AdvisorActionCards"), { ssr: false });
+const GapAutopilotCard = dynamic(() => import("./GapAutopilotCard"), { ssr: false });
 import { isDemoTenantId } from "@/lib/demoTenants";
 import { installDemoOutboundGuard } from "@/lib/demoOutbound";
 import { CESDK_POC } from "./cesdk-poc/flag"; // cesdk-poc: dev-only proof of concept, see app/cesdk-poc/README.md
@@ -2556,6 +2558,13 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // topics the advisor already covers and routes to the relevant existing module.
   // Returns {label, run} or null. First match wins (priority order); idempotent
   // navigation (no entity mutation, no duplicates, safe to click repeatedly).
+  // Advisor action cards (lib/advisor/actionCards.ts): a card only OPENS the screen where she approves; nothing is sent from here.
+  const openAdvisorCard = (kind, card) => {
+    const t = card?.target || {};
+    if (kind === "winback") { setShowLapsed(true); return; }
+    if (kind === "rebook") { setSettingsGroup("messages"); openSettings(); return; }
+    if (t.tab) setActiveTab(t.tab);
+  };
   const advisorAction = (text) => {
     const t = String(text||"");
     const has = (...ws)=>ws.some(w=>t.includes(w));
@@ -8249,7 +8258,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
           let ev;
           try { ev = JSON.parse(raw); } catch { continue; }
           if (ev.t === "d") { shown += ev.x; show(shown.trimStart(), true); }
-          else if (ev.t === "done") { show(shown.trim(), false); if (ev.capNotice) toast(ev.capNotice); }
+          else if (ev.t === "done") { show(shown.trim(), false); if (Array.isArray(ev.cards) && ev.cards.length) setAdvisorMessages(prev => (prev || []).map(m => m.id === aid ? { ...m, cards: ev.cards } : m)); if (ev.capNotice) toast(ev.capNotice); }
           else if (ev.t === "error") failed = ev.error || "היועץ לא הצליח לענות";
         }
       }
@@ -9929,6 +9938,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <GoalsCard embedded goals={resolveGoals(settings?.automations)} revenue={monthTotals.total} bookings={thisMonthAppts.filter(a=>a.confirmation_status!=="cancelled").length} hasActivity={monthTotals.total>0||thisMonthAppts.length>0} now={now} accent={pc} onSetGoals={()=>{setSettingsGroup("business");openSettings();}}/>
  <MonthValueCard embedded appointments={appointments} receipts={liveRcpts} clients={clients} ready={historyReady}/>
  </section>
+ {/* Smart Gap (app/GapAutopilotCard.jsx): only when her switch is on; the server also checks the platform flag and answers on:false otherwise. */}
+ {settings?.automations?.gap_autopilot===true&&<GapAutopilotCard/>}
  {/* What the WhatsApp bot did this month (app/BotResultsCard.jsx): only with her number connected and the bot on; the card itself
      stays hidden with no reply yet this month. Real counts only, no guessed bookings. */}
  {fbView!=="active"&&!!(settings.green_api_instance&&String(settings.green_api_instance).trim())&&(settings.bot_active===true||settings.bot_active==="true")&&<BotResultsCard style={{order:HOME_ORDER.shortcuts}} onOpenQueue={()=>setShowWaQueue(true)}/>}
@@ -11832,7 +11843,10 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               ):advisorMessages.map(m=>(
  <div key={m.id} style={{alignSelf:m.role==="user"?"flex-start":"flex-end",maxWidth:"82%",background:m.role==="user"?pcGrad:"var(--surface-2)",color:m.role==="user"?"var(--pc-contrast)":"var(--ink)",border:m.role==="user"?"none":"1px solid var(--line)",borderRadius:m.role==="user"?"16px 16px 16px 4px":"16px 16px 4px 16px",padding:"12px 15px",fontSize:"var(--t-sm)",lineHeight:1.65,whiteSpace:"pre-wrap",boxShadow:m.role==="user"?"var(--shadow-accent)":"var(--shadow-xs)"}}>
                     {m.content}
-                    {m.role!=="user"&&(()=>{const a=advisorAction(m.content);return a?(
+                    {m.role!=="user"&&!m.streaming&&Array.isArray(m.cards)&&m.cards.length>0&&(
+ <AdvisorActionCards cards={m.cards} onOpen={openAdvisorCard} isDemo={isDemoTenantId(settings?.tenant_id)} canOpenTab={t=>t==="settings"||(isTabVisible(settings,t)&&viewAllowsTab(settings,t))}/>
+                    )}
+                    {m.role!=="user"&&!(Array.isArray(m.cards)&&m.cards.length)&&(()=>{const a=advisorAction(m.content);return a?(
  <button onClick={a.run} className="primary-btn" style={{display:"inline-block",marginTop:10,background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-xs)",fontWeight:600,padding:"8px 15px",borderRadius:"var(--r-sm)"}}>← {trv(a.label)}</button>
                     ):null;})()}
  </div>
