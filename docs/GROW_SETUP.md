@@ -208,3 +208,12 @@ Open questions for Grow before turning it on:
 2. The production base for `CreatePaymentLink`.
 3. Whether a platform sends `apiKey` in this call (the parameter list omits it; it is sent when set).
 4. Whether the callback also reaches the fixed webhook URL set at Grow (the platform webhook matches only stored process ids, so a payment request is recorded through `notifyUrl` only).
+
+Checked against the Grow mail thread on 2026-12-28:
+- The test apiKey is not a gap: `GROW_TOKEN_API_KEY_TEST` has been on Vercel since the token proof run. A preview test of the payment
+  request also needs `GROW_MODE=live` and `GROW_WALLET_PAGE_CODE_TEST` on Preview (the `/pay` route answers "closed" without the wallet).
+- Apple Pay: Grow's `production_domain_verification.txt` (2026-11-23 mail) is byte-identical to
+  `public/.well-known/apple-developer-merchantid-domain-association`, and kalmea.app serves that same file (200).
+- Kalmea's own billing: Grow sent the private account's live userId on 2026-12-13. It belongs in Vercel as `GROW_BILLING_USER_ID` only.
+- Allocation numbers (מספר הקצאה): never asked or answered in the thread. The documented invoice webhook carries no such field.
+- The four questions above are still unanswered in the thread.
