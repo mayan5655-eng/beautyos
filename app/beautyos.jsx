@@ -85,6 +85,7 @@ function dayWordFor(dateStr) {
 }
 import { resizeImage, IMAGE_PRESETS, MAX_SOURCE_BYTES, TOO_LARGE_SOURCE_HE, COULD_NOT_SHRINK_HE, notUploadable } from "@/lib/imageResize";
 import { readAllRows, CEILING as READ_CEILING } from "@/lib/pagedRead";
+import { planPersonalReplace } from "@/lib/personalReplace";
 import { WK_ROW_H, groupByDate, layLanes, weekAxisRange, firstStartInWeek, sameRows } from "@/lib/weekLayout";
 // The week calendar's grid, memoized: a dashboard render that changes nothing in the week does not redraw it.
 import WeekGrid from "./WeekGrid";
@@ -3727,10 +3728,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     const dur    = allDay ? ALL_DAY_DURATION : Math.max(15, Number(d.duration) || 60);
     const ownIds = new Set((d.ids||[]).map(String));
 
-    // Checked before anything is written, because the replace path below has to
-    // delete the old rows before inserting the new ones - the constraint would
-    // otherwise see the event overlapping itself - and a delete followed by a
-    // rejected insert would lose the event outright.
+    // Checked before anything is written, so a clash with someone else's booking is
+    // said up front instead of half-way through the writes below.
     const clash = personalClashDate(dates, start, dur, ownIds);
     if (clash) { toast(tr("{0}: כבר יש משהו ביומן בשעה הזו", [clash]), "error"); return; }
 
@@ -3754,42 +3753,36 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       });
 
       const existing = (d.ids||[]).length ? appointments.filter(a => ownIds.has(String(a.id))) : [];
-      const oldDates = existing.map(a => a.date).sort();
-      const sameSpan = existing.length > 0
-        && oldDates.length === dates.length
-        && oldDates.every((x,i) => x === dates[i]);
 
-      if (sameSpan) {
-        // The common edit - a rename, a new time, a note - moves no dates, so it
-        // updates in place and never deletes anything.
-        const byDate = new Map(existing.map(a => [a.date, a]));
-        for (const dd of dates) {
-          const prevRow = byDate.get(dd);
-          if (!prevRow) continue;
-          const { data, error } = await writeWithApptBuffer(row(dd), (r) => supabase.from("appointments").update(r).eq("id", prevRow.id).select());
-          if (error) { handleDbError(error, "update personal event"); return; }
-          if (data && data[0]) setAppointments(prev => prev.map(a => a.id===prevRow.id ? data[0] : a));
-          if (Number(prevRow.start_minute ?? -1) !== start) supersedeQueued(prevRow, "moved");
-        }
-      } else {
-        if (existing.length) {
-          const { error: delErr } = await supabase.from("appointments").delete().in("id", existing.map(a=>a.id));
-          if (delErr) { handleDbError(delErr, "replace personal event"); return; }
-          setAppointments(prev => prev.filter(a => !ownIds.has(String(a.id))));
-          supersedeQueued(existing, "deleted");
-        }
-        const { data, error } = await writeWithApptBuffer(dates.map(row), (r) => supabase.from("appointments").insert(r).select());
-        if (error) {
-          // The old rows are already gone: put them back, or the block disappears and the time opens on her booking page
-          // (2026-10-20 audit: an insert refused by a booking made meanwhile left nothing blocked).
-          if (existing.length) {
-            const { data: back, error: backErr } = await supabase.from("appointments").insert(existing).select();
-            if (!backErr && back) setAppointments(prev => [...prev, ...back]);
-            else if (backErr) console.error("[personal event] restore failed:", backErr.message);
-          }
-          handleDbError(error, "create personal event"); return;
-        }
+      // NEVER delete-then-insert (2026-12-28): moving the block to another date used to delete the old row and insert a
+      // new one, and a refused insert (a booking made meanwhile, a dropped connection) lost the block and opened the time
+      // on her booking page. Now every existing row is UPDATED in place onto a wanted date, extra dates are inserted, and
+      // only then are leftover rows deleted (lib/personalReplace.js). A failure at any step leaves the event in place.
+      const plan = planPersonalReplace(existing, dates);
+      for (const { row: prevRow, date: dd, moved } of plan.updates) {
+        const { data, error } = await writeWithApptBuffer(row(dd), (r) => supabase.from("appointments").update(r).eq("id", prevRow.id).select());
+        if (error) { handleDbError(error, "move personal event"); return; }
+        if (data && data[0]) setAppointments(prev => prev.map(a => a.id===prevRow.id ? data[0] : a));
+        if (moved || Number(prevRow.start_minute ?? -1) !== start) supersedeQueued(prevRow, "moved");
+      }
+      if (plan.inserts.length) {
+        const { data, error } = await writeWithApptBuffer(plan.inserts.map(row), (r) => supabase.from("appointments").insert(r).select());
+        if (error) { handleDbError(error, "create personal event"); return; }
         if (data) setAppointments(prev => [...prev, ...data]);
+      }
+      if (plan.deletes.length) {
+        const goneIds = plan.deletes.map(a => a.id);
+        const { error: delErr } = await supabase.from("appointments").delete().in("id", goneIds);
+        if (delErr) {
+          // The event is already on its new dates; only the days it left still show it. Said plainly, nothing hidden.
+          console.error("[personal event] leftover rows not removed:", delErr.message);
+          closePersonalEditor();
+          toast(tr("האירוע נשמר בתאריך החדש, אבל לא הצלחנו להסיר אותו מ-{0} ימים קודמים. אפשר למחוק אותם מהיומן.", [plan.deletes.length]), "error");
+          return;
+        }
+        const gone = new Set(goneIds.map(String));
+        setAppointments(prev => prev.filter(a => !gone.has(String(a.id))));
+        supersedeQueued(plan.deletes, "deleted");
       }
       closePersonalEditor();
       toast(dates.length > 1 ? tr("האירוע נשמר ({0} ימים)", [dates.length]) : tr("האירוע נשמר"));

@@ -4578,5 +4578,6 @@
  "מידע רפואי": "Medical information",
  "משתמשת לא ידועה": "Unknown user",
  "נרשם אוטומטית בכל צפייה באלרגיות, במידע רפואי ובתשובות לטפסים, כפי שהחוק מבקש.": "Recorded automatically every time allergies, medical information or form answers are viewed, as the law requires.",
- "תשובות בטופס": "Form answers"
+ "תשובות בטופס": "Form answers",
+ "האירוע נשמר בתאריך החדש, אבל לא הצלחנו להסיר אותו מ-{0} ימים קודמים. אפשר למחוק אותם מהיומן.": "The event was saved on its new date, but we couldn't remove it from {0} earlier days. You can delete them from the calendar."
 }
