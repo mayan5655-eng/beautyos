@@ -8,7 +8,15 @@ import { hebrewPageMeta } from '@/lib/pageMeta';
 
 export const metadata = hebrewPageMeta('נסי את קלמיה · דמו', 'עסק אמיתי, נתונים לדוגמה. אפשר ללחוץ על הכל, ושום הודעה לא יוצאת באמת.');
 
-export default function DemoChooserPage() {
+// ?error=1: the session could not be minted (app/demo/[field]/route.ts); ?error=busy: too many demo openings from this address.
+const ERROR_NOTE: Record<string, string> = {
+  '1': 'משהו נתקע בפתיחת הדמו. אפשר לנסות שוב בעוד רגע.',
+  busy: 'הדמו נפתח הרבה פעמים מהמכשיר הזה. אפשר לנסות שוב בעוד כמה דקות.',
+};
+
+export default async function DemoChooserPage({ searchParams }: { searchParams: Promise<{ error?: string | string[] }> }) {
+  const raw = (await searchParams)?.error;
+  const note = ERROR_NOTE[String(Array.isArray(raw) ? raw[0] : raw ?? '')] || '';
   return (
     <div
       dir="rtl"
@@ -26,6 +34,11 @@ export default function DemoChooserPage() {
       <p style={{ fontSize: 17, color: 'var(--brand-muted, #7D8D87)', lineHeight: 1.7, maxWidth: 420, margin: 0 }}>
         עסק אמיתי, נתונים לדוגמה. אפשר ללחוץ על הכל - שום הודעה לא יוצאת באמת.
       </p>
+      {note && (
+        <p role="status" style={{ fontSize: 'var(--t-md)', color: 'var(--ink, #1F3A30)', background: '#FBEDE9', borderRadius: 'var(--r-md)', padding: '10px 16px', maxWidth: 420, margin: 0 }}>
+          {note}
+        </p>
+      )}
       <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap', justifyContent: 'center', marginTop: 8 }}>
         <a
           href="/demo/cosmetics"

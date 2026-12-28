@@ -22,22 +22,29 @@
 //              protects her WhatsApp balance - that bill is per tenant, not per
 //              attacker.
 //
-// ── What this is NOT ─────────────────────────────────────────────────────────
-// Deliberately in-memory and dependency-free, per the brief. On Vercel each
-// serverless instance has its own memory, so the real ceiling is
-// `limit x number of warm instances`, not `limit`. That is a genuine weakening
-// under a distributed flood and it is stated here rather than hidden: this
-// stops the casual script and the accidental retry loop, which is the actual
-// beta threat, and it costs nothing - no Redis, no extra table, no round trip
-// on the happy path.
+// ── Shared across instances (audit 2026-12-27, MD-03) ─────────────────────────
+// On Vercel each serverless instance has its own memory, so an in-memory Map alone caps at `limit x warm instances`.
+// Every hit is now ALSO counted in Postgres (public.rate_limit_counters, atomic increment in rate_limit_hit(),
+// supabase/migrations/rate_limit_counters_2026-12-27.sql, service role only), and the total every instance has counted
+// is folded back into this instance's bucket.
 //
-// The upgrade path when it is needed is a `rate_limits` table with an atomic
-// increment RPC, keyed the same way. The policy table below is the part worth
-// keeping; only the counter underneath it would change.
+// The API stays synchronous (dozens of routes call it before reading a body, and none of them await it), so the shared
+// count is write-behind: the request that hits is decided on the local bucket at once, the RPC runs after it (kept
+// alive past the response with next/server after()), and its answer raises the local count for the NEXT request on this
+// instance. So a distributed flood is refused one request later than a local one, never missed for a whole window.
+//
+// Fails toward the old behaviour, never toward an outage: no service key / a test environment -> memory only; an RPC
+// that errors (the migration not run yet, the database busy) switches the shared counter off for a few minutes and the
+// Map keeps counting alone. Keys are hashed before they leave the process, so no IP or phone is stored.
+
+import { createHash } from 'node:crypto';
+// next/server.js, not next/server: the test runner loads this file in plain Node, which needs the file name (no exports map).
+import { after } from 'next/server.js';
+import { createClient } from '@supabase/supabase-js';
 
 export type RateRule = { limit: number; windowMs: number };
 
-type Bucket = { count: number; resetAt: number };
+type Bucket = { count: number; resetAt: number; blocked?: boolean };
 
 const MINUTE = 60_000;
 const HOUR = 60 * MINUTE;
@@ -647,6 +654,16 @@ export const RATE_POLICIES = {
     tenantMessage: (m: string) => `נשלחו כבר כמה פעמים. אפשר לנסות שוב ${m}.`,
   },
 
+  // The shareable demo link (app/demo/[field]/route.ts, audit 2026-12-27 MD-15): each press mints a real auth session for the
+  // shared demo user. A prospect opens it a few times; a campaign sends many prospects, each from her own address. A script
+  // minting sessions from one address is what this stops. The route redirects to /demo?error=busy instead of showing this text.
+  'demo-session': {
+    perIp: { limit: 12, windowMs: 10 * MINUTE },
+    perTenant: { limit: 1000, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `נפתחו הרבה דמואים מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `הדמו עמוס כרגע. אפשר לנסות שוב ${m}.`,
+  },
+
   // The public pages' step counter (app/api/funnel): a visit is a handful of steps; this only stops a script flooding the table.
   'funnel': {
     perIp: { limit: 60, windowMs: 10 * MINUTE },
@@ -726,6 +743,9 @@ export function hit(key: string, rule: RateRule): { ok: boolean; retryAfterSec: 
     sweep(now);
   }
 
+  // Counted in the shared store too (write-behind, see the header): its answer raises this bucket for the next request.
+  countShared(key, rule);
+
   const existing = buckets.get(key);
   if (!existing || existing.resetAt <= now) {
     buckets.set(key, { count: 1, resetAt: now + rule.windowMs });
@@ -735,10 +755,86 @@ export function hit(key: string, rule: RateRule): { ok: boolean; retryAfterSec: 
   existing.count += 1;
   if (existing.count > rule.limit) {
     // `first`: this is the request that tipped the key over, so a caller that logs blocks writes ONE row per window instead of one
-    // per refused request (a flood must not become a flood of database writes).
-    return { ok: false, retryAfterSec: Math.max(1, Math.ceil((existing.resetAt - now) / 1000)), first: existing.count === rule.limit + 1 };
+    // per refused request (a flood must not become a flood of database writes). A flag rather than count === limit + 1: the
+    // shared count can lift the bucket past that number in one step.
+    const first = !existing.blocked;
+    existing.blocked = true;
+    return { ok: false, retryAfterSec: Math.max(1, Math.ceil((existing.resetAt - now) / 1000)), first };
   }
   return { ok: true, retryAfterSec: 0 };
+}
+
+// ── The shared counter (MD-03) ───────────────────────────────────────────────
+
+/** One atomic increment in the shared store: the total for this key's current window, or null when there is none. */
+export type SharedCounter = (key: string, windowMs: number) => Promise<{ count: number; resetAt: number } | null>;
+
+let sharedCounter: SharedCounter | null | undefined; // undefined: not built yet
+let sharedOffUntil = 0;
+const SHARED_OFF_MS = 5 * MINUTE;
+
+function defaultSharedCounter(): SharedCounter | null {
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  // No real database (tests run with placeholder values) or switched off by hand: memory only, exactly as before.
+  if (!url || !serviceKey || /placeholder/i.test(url) || process.env.RATE_LIMIT_SHARED === 'off') return null;
+  let client: ReturnType<typeof createClient> | null = null;
+  return async (key, windowMs) => {
+    client ??= createClient(url, serviceKey, { auth: { persistSession: false, autoRefreshToken: false } });
+    type Rpc = (fn: string, args: Record<string, unknown>) => PromiseLike<{ data: unknown; error: { message?: string; code?: string } | null }>;
+    const rpc = client.rpc.bind(client) as unknown as Rpc;
+    const { data, error } = await rpc('rate_limit_hit', { p_key: key, p_window_ms: windowMs });
+    if (error) throw new Error(error.message || String(error.code || 'rpc failed'));
+    const row = (Array.isArray(data) ? data[0] : data) as { hits?: unknown; reset_at?: unknown } | null;
+    if (!row) return null;
+    const resetAt = Date.parse(String(row.reset_at));
+    return { count: Number(row.hits) || 0, resetAt: Number.isFinite(resetAt) ? resetAt : Date.now() + windowMs };
+  };
+}
+
+/** Tests only: put a fake shared store in (or null for memory only, or undefined to go back to the real one). */
+export function __setSharedCounterForTests(counter: SharedCounter | null | undefined): void {
+  sharedCounter = counter;
+  sharedOffUntil = 0;
+}
+
+/** The key as stored: the policy name readable, the rest (an IP, a phone, an id) hashed. */
+export function sharedKeyOf(key: string): string {
+  const i = key.indexOf(':');
+  const policy = i > 0 ? key.slice(0, Math.min(i, 60)) : 'k';
+  return `${policy}:${createHash('sha256').update(key).digest('base64url').slice(0, 32)}`;
+}
+
+/** Fold another instance's hits into this one's bucket: never lowers a count, never extends a window. */
+function mergeShared(key: string, shared: { count: number; resetAt: number }): void {
+  const now = Date.now();
+  if (shared.resetAt <= now) return;
+  const b = buckets.get(key);
+  if (!b || b.resetAt <= now) {
+    buckets.set(key, { count: shared.count, resetAt: shared.resetAt });
+    return;
+  }
+  if (shared.count > b.count) b.count = shared.count;
+}
+
+function countShared(key: string, rule: RateRule): void {
+  if (sharedCounter === undefined) sharedCounter = defaultSharedCounter();
+  const counter = sharedCounter;
+  if (!counter || Date.now() < sharedOffUntil) return;
+  const work = counter(sharedKeyOf(key), rule.windowMs)
+    .then((r) => { if (r) mergeShared(key, r); })
+    .catch((e) => {
+      sharedOffUntil = Date.now() + SHARED_OFF_MS;
+      console.error('[rateLimit] shared counter unavailable, counting in memory for a few minutes:', e instanceof Error ? e.message : e);
+    });
+  // Keep the serverless function alive until the increment is written. Outside a request (a script, a test) after() throws:
+  // the promise then simply runs on its own.
+  try { after(() => work); } catch { /* not in a request scope */ }
+}
+
+/** Tests only: wait for the write-behind increments started so far. */
+export async function __flushSharedForTests(): Promise<void> {
+  await new Promise((r) => setTimeout(r, 0));
 }
 
 /**
