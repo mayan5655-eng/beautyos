@@ -207,7 +207,7 @@ const countHe = (n, one, many, none) => {
   if (k === 1) return trv(one);
   return getActiveLang() === "he" ? countHeRaw(n, one, many, none) : `${k} ${trv(many)}`;
 };
-import { waStatusLabel, WA_TYPE_LABELS as WA_TYPE_LABELS_BASE } from "@/lib/waStatusLabel";
+import { waStatusLabel, isMaybeSent, WA_TYPE_LABELS as WA_TYPE_LABELS_BASE } from "@/lib/waStatusLabel";
 import { birthdayMessage, birthdayOfferOf } from "@/lib/birthdayOffer";
 import { withSource } from "@/lib/bookingSource";
 import { googleKitEnabled } from "@/lib/googleKit";
@@ -9300,6 +9300,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink)",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{m.recipient_name||tr("(ללא שם)")}</p>
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{m.message_body}</p>
  {ageHe&&<p style={{fontSize:"var(--t-xs)",color:"var(--warning)",marginTop:2}}>{tr("ממתינה ·")} {ageHe}</p>}
+ {/* The automatic send got no clear answer: it may already be on her client's phone (2026-12-28 dashboard report). */}
+ {isMaybeSent(m)&&<p data-testid="wa-queue-maybe-sent" style={{fontSize:"var(--t-xs)",color:"var(--danger)",marginTop:2,lineHeight:1.5}}>{tr("⚠ ייתכן שכבר נשלחה. כדאי לבדוק בוואטסאפ לפני ששולחים שוב.")}</p>}
  </div>
                 {link?(
  <a href={link} target="_blank" rel="noreferrer" onClick={()=>{setWaQueueDone(prev=>({...prev,[m.id]:true}));fetch("/api/messages",{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:m.id})}).then(r=>{if(!r.ok)throw new Error(String(r.status));}).catch(()=>{setWaQueueDone(prev=>({...prev,[m.id]:false}));toast(tr("לא הצלחנו לשמור שההודעה נפתחה"),"error");});}} className="primary-btn" style={{background:done?"var(--surface-2)":"#25D366",color:done?"var(--ink-3)":"#fff",padding:"8px 14px",fontSize:"var(--t-sm)",textDecoration:"none",whiteSpace:"nowrap",borderRadius:"var(--r-sm)"}}>{done?tr("✓ נפתח"):tr("שליחה")}</a>
@@ -10399,7 +10401,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               const revTrend=lastMonthRevenue>0?Math.round(((thisMonthRevenue-lastMonthRevenue)/lastMonthRevenue)*100):null;
               const stats=[
                 {label:tr("הכנסות החודש"),value:`₪${thisMonthRevenue.toLocaleString("en-US")}`,icon:"₪",accent:pc,trend:revTrend,
-                  sub:revTrend!==null?(revTrend>=0?tr("עלייה של {0}% מהחודש שעבר", [revTrend]):tr("ירידה של {0}% מהחודש שעבר", [Math.abs(revTrend)])):tr("החודש הראשון שלך")},
+                  // Gross, as paid. "סיכום הכנסות" shows it before VAT for a licensed dealer / company, so the tile says which one it is.
+                  sub:(settings?.business_tax_status&&settings.business_tax_status!=="exempt"?tr("כולל מע״מ")+" · ":"")+(revTrend!==null?(revTrend>=0?tr("עלייה של {0}% מהחודש שעבר", [revTrend]):tr("ירידה של {0}% מהחודש שעבר", [Math.abs(revTrend)])):tr("החודש הראשון שלך"))},
                 {label:tr("תורים השבוע"),value:weekActive.length,icon:"◴",accent:pc,trend:null,sub:tr("{0} מהם היום", [todayActive.length])},
                 {label:tr("לקוחות פעילות"),value:activeClients.length,icon:"♥",accent:"var(--success)",trend:null,sub:thisMonthLeads.length===1?tr("פנייה אחת הגיעה החודש"):thisMonthLeads.length>1?tr("{0} פניות הגיעו החודש", [thisMonthLeads.length]):tr("לא הגיעו פניות החודש")},
                 {label:tr("להתחדשות"),value:coldClients.length,icon:"•",accent:"var(--warning)",trend:null,onClick:coldClients.length>0?()=>setShowLapsed(true):null,sub:coldClients.length>0?tr("שווה לשלוח הודעה"):tr("כל הלקוחות פעילות ")},
@@ -11253,7 +11256,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                       {waMessages.map((m,i)=>(
  <tr key={m.id||i} style={{borderTop:"1px solid var(--line)",background:i%2===0?"var(--surface)":"var(--surface-2)"}}>
  <td style={{padding:"10px 13px",fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink)"}}>{m.recipient_name||"—"}</td>
- <td style={{padding:"10px 13px",fontSize:"var(--t-xs)",color:"var(--ink-2)",whiteSpace:"nowrap"}}>{m.recipient_phone}</td>
+ <td style={{padding:"10px 13px",fontSize:"var(--t-xs)",color:"var(--ink-2)",whiteSpace:"nowrap"}}><bdi dir="ltr">{m.recipient_phone}</bdi></td>
  <td style={{padding:"10px 13px",fontSize:"var(--t-sm)"}}><span className="pill" style={{background:"var(--pc-tint)",color:pc,padding:"3px 9px",fontWeight:600}}>{WA_TYPE_LABELS[m.message_type]||m.message_type}</span></td>
  <td style={{padding:"10px 13px",fontSize:"var(--t-sm)",fontWeight:700,whiteSpace:"nowrap",color:waDeliveryLabel(m).color}}>{trv(waDeliveryLabel(m).text)}</td>
  <td style={{padding:"10px 13px",fontSize:"var(--t-xs)",color:"var(--ink-2)",maxWidth:300}}>{m.message_body}</td>
@@ -12729,7 +12732,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{position:"absolute",top:"100%",right:0,left:0,background:"var(--surface)",borderRadius:"var(--r-sm)",boxShadow:"var(--shadow-md)",zIndex:99,overflow:"hidden",marginTop:3,maxHeight:160,overflowY:"auto"}}>
                   {clients.filter(c=>c.name?.includes(cashierSearch)||c.phone?.includes(cashierSearch)).slice(0,6).map(c=>(
  <button type="button" key={c.id} onClick={()=>{setCashierClient(c);setCashierSearch(c.name);}} className="client-row" style={{display:"block",width:"100%",minHeight:44,textAlign:"right",background:"none",border:"none",padding:"9px 12px",borderBottom:"1px solid var(--surface-2)",cursor:"pointer",fontFamily:"inherit"}}>
- <span style={{display:"block",fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{c.name}</span><span style={{display:"block",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{c.phone||tr("אין טלפון")}</span>
+ <span style={{display:"block",fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{c.name}</span><span style={{display:"block",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{c.phone?<bdi dir="ltr">{c.phone}</bdi>:tr("אין טלפון")}</span>
  </button>
                   ))}
  </div>
@@ -12885,7 +12888,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {settings?.branding?.logo_url&&<img data-testid="receipt-logo" src={settings.branding.logo_url} alt={settings.business_name||""} style={{maxWidth:160,maxHeight:72,objectFit:"contain",margin:"0 auto 10px",display:"block"}}/>}
  <p className="serif" style={{fontSize:"var(--t-2xl)",fontWeight:600,color:"var(--ink)",letterSpacing:"-0.01em"}}>{settings.business_name}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginTop:2}}>{showReceipt.legal_status==="issued"&&showReceipt.legal_doc_number?tr("{0} מספר {1}", [trv(docLabelHe(showReceipt)), showReceipt.legal_doc_number]):trv(docLabelHe(showReceipt))}</p>
-                {settings.business_phone&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}>{settings.business_phone}</p>}
+                {settings.business_phone&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}><bdi dir="ltr">{settings.business_phone}</bdi></p>}
  </div>
  <div style={{fontSize:"var(--t-xs)",color:"var(--ink)",lineHeight:1.9}}>
  <div style={{display:"flex",justifyContent:"space-between"}}><span style={{color:"var(--ink-3)"}}>{tr("לקוחה:")}</span><span style={{fontWeight:600}}>{showReceipt.client_name}</span></div>
@@ -14643,7 +14646,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{width:60,height:60,borderRadius:"50%",background:c.images?.[0]?"transparent":"rgba(255,255,255,0.25)",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-2xl)",fontWeight:700,overflow:"hidden",flexShrink:0}}>{c.images?.[0]?<SignedImage value={c.images[0]} alt={c.name} style={{width:"100%",height:"100%",objectFit:"cover"}} fallback={c.name[0]}/>:c.name[0]}</div>
  <div style={{flex:1}}>
  <h3 className="serif" style={{fontSize:"var(--t-2xl)",fontWeight:600}}>{c.name}</h3>
- <p style={{fontSize:"var(--t-xs)",opacity:0.9}}>{c.phone||tr("אין טלפון")}</p>
+ <p style={{fontSize:"var(--t-xs)",opacity:0.9}}>{c.phone?<bdi dir="ltr">{c.phone}</bdi>:tr("אין טלפון")}</p>
  <div style={{display:"flex",gap:5,marginTop:5,flexWrap:"wrap"}}>
  <span style={{fontSize:"var(--t-xs)",background:"rgba(255,255,255,0.25)",padding:"2px 8px",borderRadius:"var(--r-lg)",fontWeight:600}}>{STATUS_LABELS[c.status]||tr("פעילה")}</span>
                         {c.skinType&&<span style={{fontSize:"var(--t-xs)",background:"rgba(255,255,255,0.25)",padding:"2px 8px",borderRadius:"var(--r-lg)"}}>{c.skinType}</span>}
@@ -15023,7 +15026,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{width:54,height:54,borderRadius:"50%",background:"rgba(255,255,255,0.25)",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-2xl)",flexShrink:0}}>{SOURCE_ICONS[l.source]||""}</div>
  <div style={{flex:1}}>
  <h3 className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600}}>{l.name}</h3>
- <p style={{fontSize:"var(--t-xs)",opacity:0.9}}>{l.phone||tr("אין טלפון")}</p>
+ <p style={{fontSize:"var(--t-xs)",opacity:0.9}}>{l.phone?<bdi dir="ltr">{l.phone}</bdi>:tr("אין טלפון")}</p>
  <span style={{fontSize:"var(--t-xs)",background:"rgba(255,255,255,0.25)",padding:"2px 8px",borderRadius:"var(--r-lg)",marginTop:4,display:"inline-block"}}>{SOURCE_ICONS[l.source]} {trv(l.source)}</span>
  </div>
  </div>

@@ -28,3 +28,12 @@ const v = unpaidVisits({ appointments: [
 ], receipts: [], now, endMinute: (a: { start_minute: number; duration: number }) => a.start_minute + a.duration });
 assert.deepEqual(v.map((a: { id: string }) => a.id), ['b']);
 console.log('8 checks passed');
+
+// dashboard (app/beautyos.jsx): the queue warns on a maybe-sent message; revenue says when it includes VAT; phones keep their direction
+{
+  const app = readFileSync('app/beautyos.jsx', 'utf8');
+  assert.match(app, /isMaybeSent\(m\)&&<p data-testid="wa-queue-maybe-sent"/);
+  assert.match(app, /business_tax_status!=="exempt"\?tr\("כולל מע״מ"\)/);
+  assert.match(app, /<bdi dir="ltr">\{m\.recipient_phone\}<\/bdi>/);
+  console.log('3 dashboard checks passed');
+}
