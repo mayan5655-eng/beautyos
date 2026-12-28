@@ -297,7 +297,10 @@ score = ציון עור כללי 0-100 (גבוה = מצב טוב). היי הוג
         parseErr && parseErr.message,
         "| stop_reason:", aiResponse.stop_reason,
         "| usage:", JSON.stringify(aiResponse.usage || {}),
-        "| RAW_FULL:", raw
+        // Length and the last characters only: enough to see a truncation or a stray fence, without writing a person's
+        // skin analysis into the server logs (stage 2 privacy pass, 2026-12-28). The photo itself is never logged or stored.
+        "| raw_length:", String(raw || "").length,
+        "| raw_tail:", String(raw || "").slice(-120)
       );
       return Response.json(
         {
@@ -339,7 +342,8 @@ score = ציון עור כללי 0-100 (גבוה = מצב טוב). היי הוג
       { headers: { "Set-Cookie": scanBindingSetCookie(binding) } }
     );
   } catch (err) {
-    console.error("Skin-scan error:", err);
+    // Name, status and message only: never the whole error object, which can carry the provider's request details.
+    console.error("Skin-scan error:", err && err.name, err && err.status, err && typeof err.message === "string" ? err.message.slice(0, 300) : "");
     // Hebrew messages we wrote ourselves (provider down, caps) reach her as they are; anything else is a friendly line, never a raw error.
     const msg = err && typeof err.message === "string" && /[֐-׿]/.test(err.message) ? err.message : "משהו השתבש בסריקה. נסי שוב בעוד רגע.";
     return Response.json({ success: false, error: msg }, { status: 500 });

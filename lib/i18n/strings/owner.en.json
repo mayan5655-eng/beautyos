@@ -759,6 +759,7 @@
  "הודעה על הביטול יצאה ל{0} מהמספר המרכזי": "A cancellation message went out to {0} from the main number",
  "הודעות": "Messages",
  "הודעות אוטומטיות שלא נשלחו": "Automatic messages that weren't sent",
+ "הודעות אוטומטיות שלא הגיעו ללקוחה": "Automatic messages that didn't reach the client",
  "הודעות וואטסאפ": "WhatsApp messages",
  "הודעות מוכנות לפי סטטוס פנייה": "Ready messages by lead status",
  "הודעות מוכנות לשליחה": "Messages ready to send",

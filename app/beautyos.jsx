@@ -200,7 +200,7 @@ const countHe = (n, one, many, none) => {
   if (k === 1) return trv(one);
   return getActiveLang() === "he" ? countHeRaw(n, one, many, none) : `${k} ${trv(many)}`;
 };
-import { waStatusLabel, WA_TYPE_LABELS as WA_TYPE_LABELS_BASE } from "@/lib/waStatusLabel";
+import { waStatusLabel, didNotReachClient, WA_TYPE_LABELS as WA_TYPE_LABELS_BASE } from "@/lib/waStatusLabel";
 import { birthdayMessage, birthdayOfferOf } from "@/lib/birthdayOffer";
 import { withSource } from "@/lib/bookingSource";
 import { googleKitEnabled } from "@/lib/googleKit";
@@ -10164,11 +10164,12 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                       {
                         const AUTO_TYPES=new Set(["reminder","booking_confirm","cancel_notice","slot_offer","comeback","receipt","auto_winback","auto_package_done","auto_review","auto_birthday","auto_greeting_birthday","auto_greeting_anniversary","auto_greeting_holiday","auto_rebook","auto_package_expiring","reminder_failure"]);
                         const dayAgo=Date.now()-24*60*60*1000;
-                        const failedAuto=(waMessages||[]).filter(m=>m&&m.status==="failed"&&AUTO_TYPES.has(m.message_type)&&parseDb(m.created_at).getTime()>dayAgo);
+                        // Failed to send, or sent and then reported undelivered by GreenAPI (lib/waStatusLabel.js didNotReachClient). Newest first, so the key below moves with each new one.
+                        const failedAuto=(waMessages||[]).filter(m=>didNotReachClient(m)&&AUTO_TYPES.has(m.message_type)&&parseDb(m.created_at).getTime()>dayAgo).sort((a,b)=>parseDb(b.created_at).getTime()-parseDb(a.created_at).getTime());
                         if(failedAuto.length>0){
                           const names=[...new Set(failedAuto.map(m=>m.recipient_name).filter(Boolean))];
                           const shown=names.slice(0,4).join(", ")+(names.length>4?" "+tr("ועוד {0}", [names.length-4]):"");
-                          q.push({key:`failed-auto:${failedAuto[0].created_at}`,icon:"⚠",accent:"var(--danger)",source:"וואטסאפ",what:tr("הודעות אוטומטיות שלא נשלחו"),who:failedAuto.length===1?tr("הודעה אחת ב-24 השעות האחרונות"):tr("{0} הודעות ב-24 השעות האחרונות", [failedAuto.length]),why:shown?tr("אל: {0}", [shown]):"",primaryLabel:"פתחי את יומן ההודעות",run:()=>{setWaView("log");setActiveTab("whatsapp");}});
+                          q.push({key:`failed-auto:${failedAuto[0].created_at}`,icon:"⚠",accent:"var(--danger)",source:"וואטסאפ",what:tr("הודעות אוטומטיות שלא הגיעו ללקוחה"),who:failedAuto.length===1?tr("הודעה אחת ב-24 השעות האחרונות"):tr("{0} הודעות ב-24 השעות האחרונות", [failedAuto.length]),why:shown?tr("אל: {0}", [shown]):"",primaryLabel:"פתחי את יומן ההודעות",run:()=>{setWaView("log");setActiveTab("whatsapp");}});
                         }
                       }
                       // ── Manual WhatsApp queue ───────────────────────────
