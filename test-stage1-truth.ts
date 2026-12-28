@@ -112,7 +112,7 @@ ok('content plan items refuse when content_plan is off', () => {
   const src = read('app/api/content/items/route.ts');
   assert.match(src, /contentPlanVisible\(settings as never\)/);
   assert.equal((src.match(/const off = await contentPlanOff\(/g) || []).length, 2, 'PATCH and POST');
-  assert.equal(contentPlanVisible({ automations: {} }), false);
+  assert.equal(contentPlanVisible({ automations: {} }, ''), false); // env passed: Vercel builds with CONTENT_PLAN_ENABLED=1
   assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: true } } }), true);
 });
 

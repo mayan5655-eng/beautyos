@@ -71,16 +71,16 @@ ok('labels and the morning reminder in Hebrew', () => {
 });
 
 ok('flag: off unless explicitly true', () => {
-  assert.equal(contentPlanVisible({}), false);
+  assert.equal(contentPlanVisible({}, ''), false); // env passed: Vercel builds with CONTENT_PLAN_ENABLED=1
   assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: true } } } as never), true);
-  assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: 'yes' } } } as never), false);
+  assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: 'yes' } } } as never, ''), false);
   // Stage 7 (2026-12-28): CONTENT_PLAN_ENABLED = "1" opens it for everyone; a business's stored false still hides it;
   // publishing is never opened by the switch alone.
   assert.equal(contentPlanVisible({}, '1'), true);
   assert.equal(contentPlanVisible({}, '0'), false);
   assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: false } } } as never, '1'), false);
   assert.equal(contentPlanVisible({ automations: { screens: { content_plan: false } } } as never, '1'), false, 'she may hide it');
-  assert.equal(contentPlanVisible({ automations: { screens: { content_plan: true } } } as never, undefined), false, 'she may not open it');
+  assert.equal(contentPlanVisible({ automations: { screens: { content_plan: true } } } as never, ''), false, 'she may not open it');
   const was = process.env.CONTENT_PLAN_ENABLED;
   process.env.CONTENT_PLAN_ENABLED = '1';
   try {

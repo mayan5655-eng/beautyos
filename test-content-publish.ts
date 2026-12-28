@@ -231,7 +231,12 @@ await ok('on hold -> paused (not lost); no longer approved -> cancelled; demo ->
 });
 
 await ok('routes and the cron: flag-gated, her tenant only, cron secret, fails closed on plan state; scopes only on ?publish=1', () => {
-  assert.equal(contentPublishVisible({ automations: { feature_flags: { content_publish_meta: true } } } as never), false, 'needs content_plan too');
+  // Without the platform switch (Vercel builds with CONTENT_PLAN_ENABLED=1, so it is cleared here for the check).
+  const was = process.env.CONTENT_PLAN_ENABLED;
+  delete process.env.CONTENT_PLAN_ENABLED;
+  try {
+    assert.equal(contentPublishVisible({ automations: { feature_flags: { content_publish_meta: true } } } as never), false, 'needs content_plan too');
+  } finally { if (was !== undefined) process.env.CONTENT_PLAN_ENABLED = was; }
   assert.equal(contentPublishVisible({ automations: { feature_flags: { content_plan: true, content_publish_meta: true } } } as never), true);
   const cron = strip(rd('app/api/content/publish-due/route.ts'));
   assert.match(cron, /isAuthorizedCron\(request\)/);
