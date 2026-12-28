@@ -351,8 +351,8 @@ function VoiceCommandList() {
 
 // Reads one client's health fields when the card that shows them mounts (the "next client" card). A component and not a
 // call in the render, so the read is an effect and runs once per client, not on every minute's re-render.
-function HealthPrefetch({ id, onNeed }) {
-  useEffect(() => { if (id != null) onNeed(id); }, [id, onNeed]);
+function HealthPrefetch({ healthPrefetchId, onNeed }) {
+  useEffect(() => { if (healthPrefetchId != null) onNeed(healthPrefetchId); }, [healthPrefetchId, onNeed]);
   return null;
 }
 // Every hour of the day, indexed BY THE HOUR: HOURS_ALL[9] === "09:00".
@@ -10083,7 +10083,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{display:"flex",flexDirection:"column",gap:4}}>
                         {isNew&&<p style={{fontSize:"var(--t-md)",color:"var(--ink-2)",margin:0}}>{tr("ביקור ראשון שלה אצלך.")}</p>}
                         {lastVisit&&<p style={{fontSize:"var(--t-md)",color:"var(--ink-2)",margin:0}}>{tr("פעם שעברה")}{lastVisit.service?": "+lastVisit.service:""}, {lastVisit.ago}.</p>}
-                        {client&&<HealthPrefetch id={client.id} onNeed={ensureNextClientAllergies}/>}
+                        {client&&<HealthPrefetch healthPrefetchId={client.id} onNeed={ensureNextClientAllergies}/>}
                         {allergies&&<p style={{fontSize:"var(--t-md)",color:"var(--ink)",margin:0,background:"rgba(240,180,41,0.16)",borderRadius:"var(--r-xs)",padding:"4px 10px",alignSelf:"flex-start"}}>{tr("אלרגיות:")} {allergies}</p>}
                         {nh?.status==="error"&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",margin:0}}>{tr("לא הצלחנו לבדוק אם יש לה אלרגיות. אפשר לראות בכרטיס שלה.")}</p>}
                         {note&&<p style={{fontSize:"var(--t-md)",color:"var(--ink)",margin:0}}>{trv(note)}</p>}
