@@ -25,6 +25,8 @@ import Icon from "./Icon";
 import { PoweredBy } from "./PublicChrome";
 import PublicFooterLinks from "./PublicFooterLinks";
 import GiftVoucherLink from "./GiftVoucherLink";
+import { NextSlot, TreatmentQuiz } from "./PublicWow";
+import { quizAvailable } from "@/lib/treatmentQuiz";
 import { accentStyle } from "@/lib/theme";
 import { resolveBranding } from "@/lib/branding";
 import { logoSrc } from "@/lib/logoSrc";
@@ -319,6 +321,9 @@ export default function PublicLandingPage({
   const reviewsAvg = reviews.length ? reviews.reduce((a, r) => a + Number(r.rating || 0), 0) / reviews.length : 0;
 
   const bookBase = `/book?t=${encodeURIComponent(tenantId)}`;
+  // The treatment the "next free slot" is for: the first line of her menu, or what the quiz just recommended (app/PublicWow.tsx).
+  const [slotService, setSlotService] = useState<Service | null>(null);
+  const onQuizPick = useCallback((x: unknown) => setSlotService(x as Service), []);
   const canBook = services.length > 0;
   // A single picked treatment is carried into the booking flow (BookingPage
   // preselects it from ?service= and opens straight on the date step).
@@ -434,6 +439,7 @@ export default function PublicLandingPage({
                 {waBase && <a href={waBase} target="_blank" rel="noreferrer" className="lp-btn lp-ghost" style={{ flex: "1 1 140px", maxWidth: 220 }}><Icon name="whatsapp" size={18} /> {tr("וואטסאפ")}</a>}
               </div>
             )}
+            {canBook && <NextSlot tenantId={tenantId} settings={settings as Record<string, unknown>} service={slotService || services[0] || null} bookBase={bookBase} />}
           </div>
         </header>
 
@@ -451,6 +457,13 @@ export default function PublicLandingPage({
               {google.url && <a href={google.url} target="_blank" rel="noreferrer" className="lp-link" style={{ fontSize: "var(--t-sm, 15px)", flexShrink: 0 }}>{tr("לביקורות")}</a>}
             </div>
           </section>
+        )}
+
+        {/* 2b. FIND YOUR TREATMENT - three taps, a result from her own menu (app/PublicWow.tsx). Hidden on a short menu. */}
+        {canBook && quizAvailable(services) && (
+          <Section id="quiz" title={tr("תאמי לי טיפול ב-15 שניות")}>
+            <TreatmentQuiz services={services} onPick={onQuizPick} bookBase={bookBase} />
+          </Section>
         )}
 
         {/* 3. PLAN YOUR TREATMENT - chips from her real menu build a WhatsApp message. */}
@@ -566,6 +579,22 @@ export default function PublicLandingPage({
         {/* RESULTS - real client photos she published with consent. Tap to compare before and after. */}
         {results.length > 0 && (
           <Section title={tr("תוצאות אמיתיות")}>
+            {/* The first result that has a before photo, as a live slider right on the page: drag to compare. Every result here was
+                published with a consent record (get_public_results serves nothing else), which the line under it says. */}
+            {(() => {
+              const lead = results.find((r) => r.before);
+              if (!lead || !lead.before) return null;
+              return (
+                <figure data-testid="inline-before-after" style={{ margin: "0 auto 12px", maxWidth: 420 }}>
+                  <div style={{ borderRadius: "var(--r-card, 18px)", overflow: "hidden", aspectRatio: "1 / 1", position: "relative" }}>
+                    <BeforeAfter before={lead.before} after={lead.after} />
+                  </div>
+                  <figcaption style={{ marginTop: 6, textAlign: "center", fontSize: "var(--t-xs, 13px)", color: ink2 }}>
+                    {[lead.serviceName, tr("גררי לראות לפני ואחרי"), tr("פורסם בהסכמת הלקוחה")].filter(Boolean).join(" · ")}
+                  </figcaption>
+                </figure>
+              );
+            })()}
             <div style={{ display: "grid", gridTemplateColumns: `repeat(${Math.min(results.length, 2)}, minmax(0, 1fr))`, gap: 8, maxWidth: results.length === 1 ? 280 : undefined, margin: "0 auto" }}>
               {resultsShown.map((r, i) => (
                 <button key={r.id || i} type="button" onClick={() => setViewer({ kind: "results", index: i })}
