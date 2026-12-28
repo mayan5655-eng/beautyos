@@ -4611,5 +4611,14 @@
  "לחורים ביומן": "To the open slots",
  "למי מגיעה תזכורת היום": "Who is due a reminder today",
  "לרשימת הלקוחות": "To the client list",
- "פתיחת המסך": "Open the screen"
+ "פתיחת המסך": "Open the screen",
+ "בדמו הסרטון נשאר בפורמט של הדפדפן. בחשבון שלך הוא מומר אוטומטית ל-MP4 לאינסטגרם.": "In the demo the video stays in the browser's format. In your own account it is converted to MP4 for Instagram automatically.",
+ "הדפדפן הזה שומר את הסרטון בפורמט שאינסטגרם לא מקבלת. כדי לקבל קובץ שאפשר להעלות, הכיני את הרילס בכרום מעודכן או בספארי.": "This browser saves the video in a format Instagram does not accept. To get a file you can upload, make the reel in an up-to-date Chrome or in Safari.",
+ "החשבון בהמתנה, ולכן אי אפשר להמיר את הסרטון ל-MP4 כרגע.": "Your account is on hold, so the video cannot be converted to MP4 right now.",
+ "היו הרבה המרות ברצף. אפשר לנסות שוב בעוד כמה דקות.": "There were many conversions in a row. You can try again in a few minutes.",
+ "הסרטון ארוך מדקה, ולכן לא הומר ל-MP4. הקובץ נשאר בפורמט {0}, וייתכן שאינסטגרם לא תקבל אותו.": "The video is longer than a minute, so it was not converted to MP4. The file stays in {0} format, and Instagram may not accept it.",
+ "הסרטון גדול מדי להמרה (עד 100MB). הקובץ נשאר בפורמט {0}, וייתכן שאינסטגרם לא תקבל אותו.": "The video is too large to convert (up to 100MB). The file stays in {0} format, and Instagram may not accept it.",
+ "הסרטון מוכן ב-MP4 לאינסטגרם": "The video is ready as MP4 for Instagram",
+ "לא הצלחנו להמיר את הסרטון ל-MP4. הקובץ נשאר בפורמט {0}, וייתכן שאינסטגרם לא תקבל אותו. אפשר לנסות שוב, או ליצור את הרילס בכרום מעודכן או בספארי.": "We could not convert the video to MP4. The file stays in {0} format, and Instagram may not accept it. You can try again, or make the reel in an up-to-date Chrome or in Safari.",
+ "ממירה ל-MP4 לאינסטגרם…": "Converting to MP4 for Instagram…"
 }

@@ -116,6 +116,8 @@ const OWNER_FILES = [
       'app/MembershipsPanel.jsx', 'app/MembershipClientCard.jsx', 'app/MembershipTill.jsx',
       'app/PhoneGate.tsx', 'app/PhoneVerifyForm.tsx',
       'app/dashboard/academy/AcademyViews.tsx', 'app/dashboard/academy/FinishButton.tsx', 'app/dashboard/academy/PrintButton.tsx',
+      // 2026-12-28: the webm -> mp4 line under a finished reel.
+      'app/design/ReelMp4Convert.jsx',
     ];
 
 // lib modules that build her words with tr() (in her language on her screens, Hebrew on the server unless a route passes one):

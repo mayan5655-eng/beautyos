@@ -167,7 +167,7 @@ export default function ReelEditor({ design, reel, settings, readOnly, previousI
         </div>
 
         <div style={{ flex: '0 0 auto', width: 'min(100%, 320px)' }}>
-          <ReelRender reel={reel} fills={fill.scenes} name={name} onVideo={onVideo} toast={toast} />
+          <ReelRender reel={reel} fills={fill.scenes} name={name} onVideo={onVideo} toast={toast} tenantId={settings?.tenant_id || null} readOnly={!!readOnly} />
         </div>
       </div>
 
