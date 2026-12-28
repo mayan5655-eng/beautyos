@@ -1,0 +1,27 @@
+# .github/workflows/smoke.yml
+#
+# The live site, checked from outside (scripts/smoke.mjs): after every successful Vercel production deploy, every hour, and
+# by hand. Read-only and anonymous: pages load, the dashboard sends a stranger to /login, and the GreenAPI and Grow
+# webhooks REFUSE an unsigned call. A red run here means the live site is broken now, not that a test is.
+
+name: Smoke
+
+on:
+  deployment_status:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    # Only a finished production deploy (Vercel reports one deployment_status per environment).
+    if: github.event_name != 'deployment_status' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Smoke check kalmea.app
+        run: node scripts/smoke.mjs https://kalmea.app
