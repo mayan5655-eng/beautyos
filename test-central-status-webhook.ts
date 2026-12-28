@@ -166,3 +166,12 @@ await ok('webhook: an outgoingMessageStatus from the central instance passes wit
 });
 
 console.log(`central status webhook: ${n} ok`);
+
+await ok('2026-12-28: the project\'s own Vercel alias counts as ours, and an earlier "not ours" report does not block enabling', async () => {
+  assert.ok(isOurWebhookUrl('https://beautyos-theta.vercel.app/api/whatsapp-webhook?token=x', APP));
+  assert.ok(!isOurWebhookUrl('https://beautyos-theta.evil.app/api/whatsapp-webhook', APP));
+  const { triedRecently } = await import('./lib/greenApi/centralWebhook.ts');
+  const db = { from: () => ({ select: () => ({ eq: () => ({ gte: () => ({ limit: async () => ({ data: [{ id: 1, details: { action: 'not_ours' } }], error: null }) }) }) }) }) };
+  assert.equal(await triedRecently(db, new Date(), true), false);
+  assert.equal(await triedRecently(db, new Date(), false), true);
+});

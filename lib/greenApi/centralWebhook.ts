@@ -31,25 +31,34 @@ export type CentralWebhookResult =
   | { action: 'enabled' }
   | { action: 'enable_failed'; reason: string };
 
+/** Production aliases of this same Vercel project (not other apps). */
+export const OWN_ALIASES: readonly string[] = ['beautyos-theta.vercel.app'];
+
 /** Is `webhookUrl` our own webhook (same host as the app, or its www twin, and the webhook path)? A token in the query is ignored. */
 export function isOurWebhookUrl(webhookUrl: unknown, appUrl: string): boolean {
   try {
     const w = new URL(String(webhookUrl || ''));
     const a = new URL(appUrl);
     const bare = (h: string) => h.toLowerCase().replace(/^www\./, '');
-    return w.protocol === 'https:' && bare(w.hostname) === bare(a.hostname) && w.pathname.replace(/\/+$/, '') === WEBHOOK_PATH;
+    // The project's own Vercel production alias serves the same deployment as kalmea.app (checked 2026-12-28: the central
+    // instance's webhook still points there and /api/health there answers with the production build).
+    const hosts = new Set([bare(a.hostname), ...OWN_ALIASES]);
+    return w.protocol === 'https:' && hosts.has(bare(w.hostname)) && w.pathname.replace(/\/+$/, '') === WEBHOOK_PATH;
   } catch {
     return false;
   }
 }
 
 /** Was something already done (or reported) in the last 24 hours? null = the log could not be read. */
-export async function triedRecently(db: any, now: Date): Promise<boolean | null> {
+export async function triedRecently(db: any, now: Date, ignoreNotOurs = false): Promise<boolean | null> {
   try {
     const since = new Date(now.getTime() - RETRY_MS).toISOString();
-    const { data, error } = await db.from('ops_events').select('id').eq('source', SOURCE).gte('created_at', since).limit(1);
+    const { data, error } = await db.from('ops_events').select('id, details').eq('source', SOURCE).gte('created_at', since).limit(20);
     if (error) return null;
-    return Array.isArray(data) && data.length > 0;
+    // A "not ours" report does not block a real attempt once the URL is recognised as ours (2026-12-28: our own Vercel
+    // alias was first reported as foreign).
+    const rows = Array.isArray(data) ? data : [];
+    return rows.some((r: any) => !(ignoreNotOurs && r?.details?.action === 'not_ours'));
   } catch {
     return null;
   }
@@ -80,7 +89,7 @@ export async function ensureCentralStatusWebhook(o: { db: any; env?: Env; appUrl
   const ours = isOurWebhookUrl(settings.webhookUrl, o.appUrl);
 
   // 2. Once a day at most, whatever happens next.
-  const tried = await triedRecently(o.db, now);
+  const tried = await triedRecently(o.db, now, ours);
   if (tried === null) return { action: 'skipped', reason: 'log_unreadable' };
   if (tried) return { action: 'skipped', reason: 'tried_today' };
 
