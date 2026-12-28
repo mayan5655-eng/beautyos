@@ -1,4 +1,4 @@
--- STATUS: WRITTEN, NOT RUN
+-- STATUS: APPLIED 2026-12-28. Verified: columns exist, anon has no access, authenticated cannot insert the queue, decide_gap_offer not executable by anon.
 -- add_gap_autopilot_2026-12-28.sql
 --
 -- The header is not proof of anything: check the live database with the verify queries at the bottom.

@@ -1,4 +1,4 @@
--- STATUS: WRITTEN, NOT RUN
+-- STATUS: APPLIED 2026-12-28 (together with add_gap_autopilot). Verified: column exists and is readable by authenticated.
 
 -- advisor_messages_cards_2026-12-28.sql  (advisor action cards)
 --

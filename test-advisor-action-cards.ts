@@ -165,7 +165,7 @@ await ok('the route: filter on the stream, cards stripped before saving, cards i
   assert.match(src, /insertAssistantMessage\(supabase, tenantId, reply, cards\)/);
   assert.match(src, /t: 'done', \.\.\.\(cards\.length \? \{ cards \} : \{\}\)/);
   assert.match(src, /\$\{CARDS_INSTRUCTION\}`/, 'the instruction is in the cached system text');
-  assert.match(fs.readFileSync('supabase/migrations/advisor_messages_cards_2026-12-28.sql', 'utf8'), /^-- STATUS: WRITTEN, NOT RUN\n[\s\S]*add column if not exists cards jsonb/);
+  assert.match(fs.readFileSync('supabase/migrations/advisor_messages_cards_2026-12-28.sql', 'utf8'), /^-- STATUS: (WRITTEN, NOT RUN|APPLIED [^\n]*)\n[\s\S]*add column if not exists cards jsonb/);
 });
 
 await ok('the component never sends, only opens through onOpen, and is not wired into beautyos.jsx here', () => {
