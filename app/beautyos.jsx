@@ -55,7 +55,7 @@ import DeferredGate from "./DeferredGate";
 import Icon from "./Icon";
 import { startMinute, endMinute, fmtTime, fmtApptTime, startFields, toMinutes, clashesWith, slotsBetween } from "@/lib/apptTime";
 import { eveningSummaryOn, withEveningSummary } from "@/lib/eveningSummarySetting";
-import { exemptCeilingWarning, vatExemptCeilingFor } from "@/lib/vatExemptCeiling";
+import { exemptCeilingWarning } from "@/lib/vatExemptCeiling";
 import { bufferLookup, businessBufferDefault, cleanBufferMinutes, bufferedRange, clashesWithBuffer, BUFFER_OPTIONS, SERVICE_BUFFER_PENDING_HE } from "@/lib/serviceBuffer";
 import { suggestedRebookDays, cleanRebookDays, typedRebookDays, rebookVisible } from "@/lib/reminders/rebookPlan.js";
 import { waitlistOffersOn, waitlistOffersVisible, waitlistOfferToast } from "@/lib/waitlistFlag.js";
@@ -91,7 +91,7 @@ import { defaultHowIWork, defaultHeroHeadline, defaultValueProps } from "@/lib/b
 import { STUCK_HE, SAVE_FAILED_HE, couldNotHe } from "@/lib/errorCopy";
 import { LUNCH_DEFAULT } from "@/lib/lunchBreak";
 import { buildClosingList, ALL_CLEAR_HE } from "@/lib/closingList";
-import { buildNextClientBrief, untilHe } from "@/lib/nextClient";
+import { buildNextClientBrief, untilHe, LATE_CHOICES, lateMessageHe } from "@/lib/nextClient";
 import { serviceImage, defaultImageUrl } from "@/lib/defaultImages";
 const ResultsManager = dynamic(() => import("./ResultsManager"), { ssr: false });
 import { quietStatus } from "@/lib/quiet";
@@ -10013,6 +10013,14 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                         {note&&<p style={{fontSize:"var(--t-md)",color:"var(--ink)",margin:0}}>{trv(note)}</p>}
                         {client&&!allergies&&!note&&!isNew&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",margin:0}}>{tr("אין הערות עליה. אפשר להוסיף בכרטיס שלה.")}</p>}
  </div>
+                      {/* Running late: tell HER before she leaves home (lib/nextClient.js lateMessageHe). From her own WhatsApp, one tap. */}
+                      {(()=>{const ph=appt.phone||client?.phone;const st=startMinute(appt);if(!ph||st==null) return null;return(
+ <div data-testid="running-late" style={{display:"flex",alignItems:"center",gap:6,flexWrap:"wrap",marginTop:10}}>
+ <span style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600}}>{tr("מתעכבת? לעדכן אותה:")}</span>
+                        {LATE_CHOICES.map(m=>(
+ <a key={m} href={waMsg(ph,lateMessageHe({clientName:appt.name||client?.name,businessName:settings?.business_name,minutes:m,startMinute:st}))} target="_blank" rel="noreferrer" className="wa-btn" style={{padding:"6px 11px",fontSize:"var(--t-sm)",minHeight:44,display:"inline-flex",alignItems:"center"}}>{tr("{0} דק׳",[m])}</a>
+                        ))}
+ </div>);})()}
  </div>
                   );
                 })()}
@@ -11611,7 +11619,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
             const yearGross = incomeTotals(inYear.map(r=>r.amount), status, vatRate).gross;
             // תקרת עוסק פטור (lib/vatExemptCeiling.ts): this year so far, an exempt dealer only, from about 80%. An
             // estimate from the payments recorded here; the ceiling is one constant there, checked every year.
-            const ceilingWarning = taxYear===new Date().getFullYear() ? exemptCeilingWarning({ status, yearToDate: yearGross, ceiling: vatExemptCeilingFor(taxYear) }) : null;
+            const ceilingWarning = taxYear===new Date().getFullYear() ? exemptCeilingWarning({ status, yearToDate: yearGross }) : null;
             // Expenses filtered to the SAME period (by expense_date) — used for the
             // list below and for input VAT (step C). expense_date is "YYYY-MM-DD".
             const exYear=(e)=>Number((e.expense_date||"").slice(0,4));
