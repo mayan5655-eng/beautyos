@@ -52,4 +52,8 @@ const page = readFileSync('app/PublicLandingPage.tsx', 'utf8');
 assert.match(page, /canBook && quizAvailable\(services\)/);
 assert.match(page, /<NextSlot /);
 assert.match(page, /פורסם בהסכמת הלקוחה/);
-console.log('23 checks passed');
+// the confirmation card shows her own prep words only when she wrote some
+const booking = readFileSync('app/BookingPage.jsx', 'utf8');
+assert.match(booking, /String\(selectedService\?\.prep_note \|\| ""\)\.trim\(\) !== "" &&/);
+assert.match(readFileSync('supabase/migrations/add_service_prep_note_2026-12-28.sql', 'utf8'), /STATUS: APPLIED/);
+console.log('25 checks passed');
