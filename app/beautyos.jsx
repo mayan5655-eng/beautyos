@@ -85,6 +85,9 @@ function dayWordFor(dateStr) {
 }
 import { resizeImage, IMAGE_PRESETS, MAX_SOURCE_BYTES, TOO_LARGE_SOURCE_HE, COULD_NOT_SHRINK_HE, notUploadable } from "@/lib/imageResize";
 import { readAllRows, CEILING as READ_CEILING } from "@/lib/pagedRead";
+import { WK_ROW_H, groupByDate, layLanes, weekAxisRange, firstStartInWeek, sameRows } from "@/lib/weekLayout";
+// The week calendar's grid, memoized: a dashboard render that changes nothing in the week does not redraw it.
+import WeekGrid from "./WeekGrid";
 import { CLIENT_LIST_COLUMNS, CLIENT_CORE_COLUMNS, stripHealth, healthOf, hasHealthData, fetchClientHealth } from "@/lib/clientColumns";
 import { logHealthAccess } from "@/lib/healthAccessLog";
 import { historyCutoff, mergeById } from "@/lib/historyWindow";
@@ -343,9 +346,7 @@ function VoiceCommandList() {
 // No default/demo services: a new cosmetician starts with an empty list and is
 // guided (empty state + first-run checklist) to add her own real services.
 
-// Pixels per 30-minute row in the week grid. 28 gives a 60-minute
-// appointment 56px - enough for a name plus one detail line at 62px wide.
-const WK_ROW_H = 28;
+// WK_ROW_H (pixels per 30-minute row in the week grid) lives in lib/weekLayout.js with the rest of the week's geometry.
 
 // Reads one client's health fields when the card that shows them mounts (the "next client" card). A component and not a
 // call in the render, so the read is an effect and runs once per client, not on every minute's re-render.
@@ -1007,7 +1008,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // Her language (settings.branding.language, lib/i18n): the whole app, its direction, and every page her clients open.
   // uiLang is the language whose words are on screen now; it follows the saved setting once its table has loaded, and
   // starts from the one this browser last used so a non-Hebrew business does not see Hebrew flash first.
-  const [, setUiLang] = useState("he");
+  const [uiLang, setUiLang] = useState("he");
   useEffect(() => {
     const cached = cachedOwnerLang();
     if (cached === "he") return;
@@ -1777,7 +1778,11 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   }, [askConfirm, handleDbError, router, setBusyKey, authEmail, settings?.tenant_id]);
 
   // === COMPUTED ===
-  const weekDates = getWeekDates(weekStart);
+  // One array per WEEK, not per render: a new array every render made every memo that depends on the week miss, and
+  // re-ran the scroll-to-first-appointment effect on every render (it jumped back each minute). 2026-12-28.
+  const weekStartKey = formatDate(weekStart);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const weekDates = useMemo(() => getWeekDates(weekStart), [weekStartKey]);
   const now    = new Date();
   const today  = formatDate(now);
   // One CALENDAR day, not 24 hours: on the night before Israel's spring clock change, now+24h lands on the day after tomorrow.
@@ -3429,23 +3434,14 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // appointment in the displayed week that falls outside those hours. Clamping
   // an out-of-hours appointment to the edge would hide it, which is the same
   // class of bug: if it exists, it has to be on screen.
-  const weekAxis = useMemo(() => {
-    let lo = (settings?.working_hours_start ?? 8) * 60;
-    let hi = (settings?.working_hours_end ?? 19) * 60;
-    const inWeek = new Set(weekDates.map(formatDate));
-    for (const a of appointments) {
-      if (!inWeek.has(a.date)) continue;
-      const s = startMinute(a);
-      if (s === null) continue;
-      const e = endMinute(a) ?? s + 60;
-      if (s < lo) lo = s;
-      if (e > hi) hi = e;
-    }
-    lo = Math.floor(lo / 30) * 30;
-    hi = Math.ceil(hi / 30) * 30;
-    if (hi <= lo) hi = lo + 30;
-    return { lo, hi, rows: (hi - lo) / 30 };
-  }, [weekDates, appointments, settings]);
+  //
+  // Every reader below works from apptsByDate - ONE pass over the appointments per change of them - instead of each
+  // day header and each day column filtering every appointment on every render (lib/weekLayout.js).
+  const apptsByDate = useMemo(() => groupByDate(appointments), [appointments]);
+  const weekDayKeys = useMemo(() => weekDates.map(formatDate), [weekDates]);
+  const weekAxis = useMemo(
+    () => weekAxisRange(weekDayKeys, apptsByDate, settings?.working_hours_start, settings?.working_hours_end, startMinute, endMinute),
+    [weekDayKeys, apptsByDate, settings?.working_hours_start, settings?.working_hours_end]);
 
   /**
    * One day's appointments, each with a lane so overlaps sit side by side.
@@ -3454,21 +3450,11 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
    * previous occupant has already ended. Non-overlapping appointments all reuse
    * lane 0 and get the full column; only genuine overlaps split it.
    */
-  const dayLanes = (date) => {
-    const ds = formatDate(date);
+  // The day's rows that get a block: a start time, and (team calendar) the person the filter shows.
+  const dayRowsFor = (ds) => (apptsByDate.get(ds) || []).filter(a => startMinute(a) !== null && staffShown(a));
+  const dayLanes = (date, rows = dayRowsFor(formatDate(date))) => {
     // The team calendar's filter (staffShown): only that person's appointments. Without the team every appointment is shown.
-    const list = appointments
-      .filter(a => a.date === ds && startMinute(a) !== null && staffShown(a))
-      .sort((a, b) => startMinute(a) - startMinute(b));
-    const laid = [];
-    for (const appt of list) {
-      const s = startMinute(appt);
-      const e = Math.max(endMinute(appt) ?? s + 30, s + 30); // never zero-height
-      let lane = 0;
-      while (laid.some(x => x.lane === lane && x.e > s)) lane += 1;
-      laid.push({ appt, s, e, lane });
-    }
-    const lanes = laid.reduce((m, x) => Math.max(m, x.lane + 1), 1);
+    const { list, laid, lanes } = layLanes(rows, startMinute, endMinute);
     // Tight-turnover warning: which of today's appointments start with less
     // than TIGHT_GAP_MINUTES after the previous real occupant ends. Cancelled
     // and no-show rows free their slot the same way the clash check does -
@@ -3510,16 +3496,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     if(calView!=="week") return;
     const el=weekScrollRef.current;
     if(!el) return;
-    const inWeek=new Set(weekDates.map(formatDate));
-    let first=null;
-    for(const a of appointments){
-      if(!inWeek.has(a.date)) continue;
-      const s=startMinute(a);
-      if(s===null) continue;
-      if(first===null||s<first) first=s;
-    }
+    const first=firstStartInWeek(weekDayKeys,apptsByDate,startMinute);
     el.scrollTop = first===null ? 0 : Math.max(0,((first-weekAxis.lo)/30)*WK_ROW_H - WK_ROW_H);
-  },[calView,weekStart,weekDates,appointments,weekAxis.lo]);
+  },[calView,weekDayKeys,apptsByDate,weekAxis.lo]);
 
   // getAppts (every appointment in an hour, for side-by-side rendering in a
   // cell) is gone with the hour-cell grid it existed for. Positioned blocks
@@ -3563,6 +3542,58 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     setTimeout(() => { try { document.getElementById("waitlist-card")?.scrollIntoView({ behavior: "smooth", block: "start" }); } catch { /* old browser: the screen still opened */ } }, 250);
   };
   const entrySubtitle = (a) => isPersonal(a) ? (String(a.note||"").trim() || "אירוע אישי") : a.service;
+
+  // ── The week grid's data, computed once per change (app/WeekGrid.jsx, lib/weekLayout.js) ──────────────────────────
+  // Each day carries everything its column draws: lanes, card colours, staff, subtitle, the tight-turnover flag. A day
+  // whose rows, hours and labels did not change keeps its previous object, so its memoized column is not redrawn when
+  // another day changes. The cache is keyed by date; anything that changes how EVERY card reads (language, the team,
+  // the staff filter) is in `sig`.
+  const weekDayCache = useRef(new Map());
+  const weekDays = useMemo(() => {
+    const prev = weekDayCache.current;
+    const next = new Map();
+    const sig = `${uiLang}|${teamCal}|${calStaffFilter}`;
+    const days = weekDates.map((date) => {
+      const ds = formatDate(date);
+      const rows = dayRowsFor(ds);
+      const dh = dayHoursFrom(settings, date.getDay());
+      const dhKey = dh ? `${dh.open}-${dh.close}` : "";
+      const isToday = ds === today;
+      const hasCancel = (apptsByDate.get(ds) || []).some(a => a.confirmation_status === "cancelled");
+      const old = prev.get(ds);
+      if (old && old.sig === sig && old.staff === team.staff && old.dhKey === dhKey && old.isToday === isToday && old.hasCancel === hasCancel && sameRows(old.rows, rows)) {
+        next.set(ds, old);
+        return old;
+      }
+      const { laid, lanes, tightGapIds } = dayLanes(date, rows);
+      const day = {
+        key: ds, date, rows, sig, staff: team.staff, dh, dhKey, isToday, hasCancel, isClosed: !dh, lanes,
+        dayShort: trv(DAYS_HE[date.getDay()]), dayName: dayNameOf(date.getDay()),
+        cards: laid.map(({ appt, s, e, lane }) => ({
+          appt, s, e, lane,
+          color: getApptColor(appt), staffColor: staffColorOf(appt), staffName: staffNameOf(appt),
+          subtitle: entrySubtitle(appt), tightGap: tightGapIds.has(appt.id),
+        })),
+      };
+      next.set(ds, day);
+      return day;
+    });
+    weekDayCache.current = next;
+    return days;
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- dayRowsFor/dayLanes/getApptColor read exactly these
+  }, [weekDates, apptsByDate, settings, today, uiLang, teamCal, calStaffFilter, team.staff]);
+  // Stable callbacks for the memoized grid: the same function objects on every render, each calling the CURRENT
+  // handler (assigned below on every render), so the grid never sees a stale closure and never re-renders for a new one.
+  const weekLatest = useRef(null);
+  weekLatest.current = {
+    appt: (a) => handleApptClick(a),
+    slot: (d, m) => handleSlotAtMinute(d, m),
+    newOn: (d) => handleNewApptOnDate(d),
+  };
+  const weekOnOpenDay   = useCallback((d) => { setCalDay(d); setCalView("day"); }, []);
+  const weekOnNewOnDate = useCallback((d) => weekLatest.current.newOn(d), []);
+  const weekOnSlot      = useCallback((d, m) => weekLatest.current.slot(d, m), []);
+  const weekOnAppt      = useCallback((a) => weekLatest.current.appt(a), []);
 
   // ============================================================
   // HANDLERS
@@ -10522,102 +10553,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                     column wider.
                     In RTL the first grid column renders on the RIGHT, which is
                     where the hour axis belongs. */}
- <div ref={weekScrollRef} style={{maxHeight:"72vh",overflowY:"auto",overflowX:"hidden",WebkitOverflowScrolling:"touch",paddingBottom:64}}>
-
-                  {/* Day headers. Sticky, so they stay readable while the hours
-                      scroll under them. */}
- <div style={{display:"grid",gridTemplateColumns:"34px repeat(7,1fr)",position:"sticky",top:0,zIndex:3,borderBottom:"1px solid var(--line)",background:"linear-gradient(100deg,var(--lavender-100),var(--surface))"}}>
- <div/>
-                    {weekDates.map((d,i)=>{
-                      const isToday=formatDate(d)===today;
-                      const dayAppts=appointments.filter(a=>a.date===formatDate(d));
-                      const hasCancel=dayAppts.some(a=>a.confirmation_status==="cancelled");
-                      const isClosed=!dayHoursFrom(settings,d.getDay());
-                      return(
- <div key={i} onClick={()=>{setCalDay(d);setCalView("day");}} title={tr("יום {0}", [dayNameOf(d.getDay())])}
-                          style={{padding:"7px 2px",textAlign:"center",cursor:"pointer",borderRight:i<6?"1px solid var(--line)":"none",background:isToday?"var(--pc-tint)":undefined,boxShadow:isToday?`inset 0 -2px 0 ${pc}`:undefined}}>
- <p style={{fontSize:"var(--t-sm)",color:isToday?pcDeep:"var(--ink-3)",fontWeight:isToday?700:600}}>{trv(DAYS_HE[d.getDay()])}</p>
- <p style={{fontFamily:"var(--font-frank),'Frank Ruhl Libre',serif",fontSize:"var(--t-lg)",fontWeight:700,color:isToday?pc:"var(--ink)",lineHeight:1.25}}>{d.getDate()}</p>
-                          {isClosed&&<p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",fontWeight:700}}>{tr("סגור")}</p>}
-                          {hasCancel&&<p style={{fontSize:"var(--t-xs)",color:"var(--danger)",fontWeight:600}}>{tr("ביטול")}</p>}
-                          {/* Booking without hunting for empty space, and the
-                              only booking affordance on a phone. */}
- <button aria-label={tr("תור חדש ליום {0}", [dayNameOf(d.getDay())])} title={tr("תור חדש")}
-                            onClick={e=>{e.stopPropagation();handleNewApptOnDate(d);}}
-                            className="tap44" style={{marginTop:2,width:20,height:20,borderRadius:"50%",border:"none",background:"var(--pc-tint)",color:pcDeep,fontSize:"var(--t-sm)",lineHeight:1,cursor:"pointer",fontFamily:"inherit",display:"inline-flex",alignItems:"center",justifyContent:"center"}}>+</button>
- </div>
-                      );
-                    })}
- </div>
-
-                  {/* Axis + seven day columns. Same template as the header, so
-                      the columns line up. */}
- <div style={{display:"grid",gridTemplateColumns:"34px repeat(7,1fr)"}}>
-
-                    {/* Hour axis. A label on each full hour only; the half-hour
-                        rows are still there, just unlabelled. */}
- <div style={{position:"relative",height:weekAxis.rows*WK_ROW_H,borderLeft:"1px solid var(--line)"}}>
-                      {Array.from({length:weekAxis.rows}).map((_,r)=>{
-                        const m=weekAxis.lo+r*30;
-                        if(m%60!==0) return null;
-                        return(
- <div key={r} style={{position:"absolute",top:r*WK_ROW_H-1,insetInlineStart:0,insetInlineEnd:2,textAlign:"center",fontFamily:"var(--font-frank),'Frank Ruhl Libre',serif",fontSize:"var(--t-xs)",color:"var(--ink-3)",fontWeight:600}}>{fmtTime(m)}</div>
-                        );
-                      })}
- </div>
-
-                    {weekDates.map((date,di)=>{
-                      const {laid,lanes,tightGapIds}=dayLanes(date);
-                      const dh=dayHoursFrom(settings,date.getDay());
-                      return(
- <div key={di}
-                          onClick={e=>{
-                            // Empty space books at the half hour under the tap.
-                            const rect=e.currentTarget.getBoundingClientRect();
-                            const row=Math.floor((e.clientY-rect.top)/WK_ROW_H);
-                            handleSlotAtMinute(date,weekAxis.lo+Math.max(0,row)*30);
-                          }}
-                          style={{position:"relative",height:weekAxis.rows*WK_ROW_H,borderRight:di<6?"1px solid var(--line)":"none",cursor:"pointer"}}>
-
-                          {/* Half-hour rules, and shading for the hours this
-                              day is not open. The shading is informational: the
-                              slot is still bookable, because she does take the
-                              occasional appointment outside her posted hours. */}
-                          {Array.from({length:weekAxis.rows}).map((_,r)=>{
-                            const m=weekAxis.lo+r*30;
-                            const open=!!dh&&m>=dh.open*60&&m<dh.close*60;
-                            return(
- <div key={r} style={{position:"absolute",top:r*WK_ROW_H,insetInlineStart:0,insetInlineEnd:0,height:WK_ROW_H,boxSizing:"border-box",borderBottom:m%60===30?"1px dashed var(--surface-2)":"1px solid var(--line)",background:open?undefined:"repeating-linear-gradient(45deg,transparent,transparent 5px,rgba(122,90,136,0.05) 5px,rgba(122,90,136,0.05) 10px)"}}/>
-                            );
-                          })}
-
-                          {laid.map(({appt,s,e,lane})=>{
-                            const top=(s-weekAxis.lo)/30*WK_ROW_H;
-                            const h=Math.max(WK_ROW_H-2,(e-s)/30*WK_ROW_H-2);
-                            // Below ~46px there is only room for the name; the
-                            // rest would clip mid-word, which reads worse than
-                            // being absent.
-                            const compact=h<46;
-                            const cancelled=appt.confirmation_status==="cancelled";
-                            const tightGap=tightGapIds.has(appt.id);
-                            return(
- <div key={appt.id} className="appt-card" title={`${appt.name}${entrySubtitle(appt)?" · "+entrySubtitle(appt):""}${staffNameOf(appt)?" · "+staffNameOf(appt):""} · ${isAllDay(appt)?tr("כל היום"):`${fmtTime(s)}–${fmtTime(e)}`}${tightGap?" · "+tr("אין רווח מהתור הקודם"):""}`}
-                                onClick={ev=>{ev.stopPropagation();handleApptClick(appt);}}
-                                style={{position:"absolute",top,height:h,insetInlineStart:`${(lane/lanes)*100}%`,width:`calc(${100/lanes}% - 2px)`,background:getApptColor(appt),borderRadius:"var(--r-xs)",padding:"2px 4px",boxSizing:"border-box",overflow:"hidden",cursor:"pointer",opacity:cancelled?0.55:1,boxShadow:"var(--shadow-sm)",border:appt.confirmation_status==="confirmed"?"1.5px solid var(--success)":cancelled?"1.5px solid var(--danger)":"1.5px solid rgba(255,255,255,0.35)",...(staffColorOf(appt)?{borderInlineStart:`5px solid ${staffColorOf(appt)}`}:{})}}>
-                                {tightGap&&<span aria-hidden style={{position:"absolute",top:2,insetInlineEnd:2,fontSize:10,lineHeight:1,filter:"drop-shadow(0 1px 1px rgba(0,0,0,0.5))"}}>⏱</span>}
- <p style={{fontSize:"var(--t-sm)",fontWeight:700,color:"var(--surface)",textShadow:"0 1px 2px rgba(0,0,0,0.35)",lineHeight:1.2,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{appt.name}</p>
-                                {!compact&&(<>
- <p style={{fontSize:"var(--t-xs)",color:"rgba(255,255,255,0.92)",lineHeight:1.2,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{entrySubtitle(appt)}</p>
- <p style={{fontSize:"var(--t-xs)",color:"rgba(255,255,255,0.85)",lineHeight:1.2,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{isAllDay(appt)?tr("כל היום"):tr("עד {0}", [fmtTime(e)])}</p>
-                                </>)}
- </div>
-                            );
-                          })}
- </div>
-                      );
-                    })}
- </div>
- </div>
+ <WeekGrid days={weekDays} axis={weekAxis} pc={pc} pcDeep={pcDeep} scrollRef={weekScrollRef} lang={uiLang}
+                  onOpenDay={weekOnOpenDay} onNewOnDate={weekOnNewOnDate} onSlot={weekOnSlot} onAppt={weekOnAppt}/>
  </div>
               {/* MOBILE single-day agenda — mobile-only + rendered only in day view.
                   Desktop never shows this (calView stays "day" but .mobile-only hides it),
