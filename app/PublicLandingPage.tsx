@@ -572,8 +572,9 @@ export default function PublicLandingPage({
                   aria-label={tr("תוצאה {0} מתוך {1}{2}", [i + 1, results.length, r.serviceName ? ": " + r.serviceName : ""])}
                   style={{ position: "relative", display: "block", width: "100%", padding: 0, border: "none", cursor: "zoom-in", aspectRatio: "1 / 1", borderRadius: "var(--r-sm, 10px)", overflow: "hidden", background: "none" }}>
                   <Photo src={r.after} sizes="(max-width: 560px) 50vw, 280px" style={{ position: "absolute", inset: 0 }} />
-                  <span aria-hidden="true" style={{ position: "absolute", insetInline: 0, bottom: 0, padding: "18px 8px 6px", background: "linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.55))", color: "#fff", fontSize: 13, fontWeight: 700, textAlign: "start" }}>
-                    {[r.serviceName, r.before ? tr("לפני") + " · " + tr("אחרי") : ""].filter(Boolean).join(" · ")}
+                  <span aria-hidden="true" style={{ position: "absolute", insetInline: 0, bottom: 0, padding: "18px 8px 6px", background: "linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.55))", color: "#fff", fontSize: "var(--t-xs, 13px)", fontWeight: 700, textAlign: "start" }}>
+                    {/* One translatable phrase (map 2026-12-28 round 4), each part in its own bidi run so a service name in Latin never reorders the line. */}
+                    {r.serviceName && <bdi>{r.serviceName}</bdi>}{r.serviceName && r.before ? " · " : ""}{r.before && <bdi>{tr("לפני ואחרי")}</bdi>}
                   </span>
                 </button>
               ))}

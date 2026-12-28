@@ -1809,6 +1809,10 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // Flat since the 2026-12-03 design pass: professional tools use one solid brand colour for the primary action.
   const pcGrad = pc;
   const pcShadow = `rgba(${pcRgb.r},${pcRgb.g},${pcRgb.b},0.28)`;
+  // The ACTION colour (owner decision 2026-12-28, map round 4): plum for the main call to action, the active tab and the
+  // focus ring; green stays the identity (text, headings). Tokens in app/globals.css (--action-*). Dashboard only.
+  const actionBg = "var(--action)";
+  const actionFg = "var(--action-contrast)";
 
   // ── TRIAL / SUBSCRIPTION STATE ──────────────────────────────────────────
   //    Derived from the tenants row loaded in loadAll, and rendered by
@@ -2097,7 +2101,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
             {open&&(
               <div style={{padding:"0 11px 10px 11px",display:"flex",alignItems:"center",gap:9,flexWrap:"wrap"}}>
                 <p style={{flex:1,minWidth:110,fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.5}}>{trv(s.hint)}</p>
-                <button onClick={s.onClick} style={{background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-lg)",padding:"6px 16px",minHeight:44,fontSize:"var(--t-sm)",fontWeight:600,flexShrink:0,whiteSpace:"nowrap",cursor:"pointer",fontFamily:"inherit"}}>{s.cta||tr("הגדרה ←")}</button>
+                <button onClick={s.onClick} style={{background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-lg)",padding:"6px 16px",minHeight:44,fontSize:"var(--t-sm)",fontWeight:600,flexShrink:0,whiteSpace:"nowrap",cursor:"pointer",fontFamily:"inherit"}}>{s.cta||tr("הגדרה ←")}</button>
               </div>
             )}
           </div>
@@ -8491,7 +8495,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     return (
  <div style={{display:"inline-flex",gap:3,marginBottom:14,background:"var(--surface)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",padding:4,boxShadow:"var(--shadow-xs)"}}>
         {segs.map(([id,label])=>(
- <button key={id} onClick={()=>setActiveTab(id)} className="primary-btn" style={{padding:"8px 16px",minHeight:44,fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:activeTab===id?pcGrad:"transparent",color:activeTab===id?"var(--pc-contrast)":"var(--ink-2)",fontWeight:600,display:"flex",gap:6,alignItems:"center"}}>
+ <button key={id} onClick={()=>setActiveTab(id)} className="primary-btn" style={{padding:"8px 16px",minHeight:44,fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:activeTab===id?actionBg:"transparent",color:activeTab===id?actionFg:"var(--ink-2)",fontWeight:600,display:"flex",gap:6,alignItems:"center"}}>
             {trv(label)}{id==="leads"&&newLeadsCount>0&&<span style={{background:activeTab===id?"rgba(255,255,255,0.35)":pcGrad,color:activeTab===id?"inherit":"var(--pc-contrast)",fontSize:"var(--t-xs)",fontWeight:700,padding:"1px 7px",borderRadius:"var(--r-full)"}}>{newLeadsCount}</span>}
  </button>
         ))}
@@ -8586,7 +8590,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         @keyframes sheetUp{from{transform:translateY(14px);opacity:0}to{transform:translateY(0);opacity:1}}
         /* Keyboard focus indicator (only for keyboard nav, not mouse). The
            !important overrides the many inline outline:none declarations. */
-        button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[role="button"]:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--pc)!important;outline-offset:2px;border-radius:10px}
+        button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[role="button"]:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--focus-ring)!important;outline-offset:2px;border-radius:10px}
         .slot:hover{background:var(--pc-tint)!important;cursor:pointer}
         .appt-card{transition:transform 0.2s cubic-bezier(.2,.7,.3,1),box-shadow 0.2s}.appt-card:hover{transform:translateY(-2px) scale(1.01);box-shadow:var(--shadow-md)}
         .client-row{transition:box-shadow 0.2s,transform 0.2s,border-color 0.2s}
@@ -8599,9 +8603,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         .nav-item:hover{background:var(--pc-tint);color:var(--ink)}
         .nav-item:active{transform:scale(0.98)}
         .nav-item .nav-ico{width:19px;height:19px;flex-shrink:0;display:flex;align-items:center;justify-content:center;opacity:0.7;transition:opacity 0.2s,color 0.2s}
-        .nav-item.active{background:linear-gradient(100deg,var(--pc-tint),var(--pc-tint-2));color:var(--pc-deep);font-weight:700}
-        .nav-item.active .nav-ico{opacity:1;color:var(--pc)}
-        .nav-item.active::before{content:"";position:absolute;right:0;top:50%;transform:translateY(-50%);width:3.5px;height:20px;border-radius:4px;background:var(--pc);box-shadow:0 0 10px var(--pc-shadow)}
+        .nav-item.active{background:linear-gradient(100deg,var(--action-tint),var(--action-tint-2));color:var(--action-text);font-weight:700}
+        .nav-item.active .nav-ico{opacity:1;color:var(--action)}
+        .nav-item.active::before{content:"";position:absolute;right:0;top:50%;transform:translateY(-50%);width:3.5px;height:20px;border-radius:4px;background:var(--action)}
         /* 2026-10-20 design pass: WhatsApp buttons in the brand's calm language (white, WhatsApp-green text and hairline,
            AA on white) instead of a saturated green pill repeated down every list. */
         .wa-btn{background:var(--surface);color:#0F7A3E;border:1px solid rgba(18,140,74,0.45);border-radius:var(--r-full);padding:6px 12px;font-size:11px;font-weight:600;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:4px;text-decoration:none;transition:transform 0.12s,box-shadow 0.2s}
@@ -8987,7 +8991,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         onFinish={handleTourFinish}
         pc={pc}
         pcDeep={pcDeep}
-        pcGrad={pcGrad}
+        pcGrad={actionBg}
       />
       )}
 
@@ -9021,7 +9025,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
                 <p style={{fontSize:"var(--t-md)",color:"var(--ink-3)",lineHeight:1.7,marginBottom:18}}>
                   {tr("קיבלנו.")} {SUPPORT_TEAM_HE} {tr("יחזרו אלייך בוואטסאפ, בדרך כלל עד סוף היום הבא. אפשר להמשיך לעבוד בינתיים.")}
                 </p>
-                <button type="button" onClick={()=>{setShowHelp(false);setHelpText("");setHelpState("idle");}} className="primary-btn" style={{width:"100%",padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",borderRadius:"var(--r-xl)",fontSize:"var(--t-md)"}}>{tr("סגירה")}</button>
+                <button type="button" onClick={()=>{setShowHelp(false);setHelpText("");setHelpState("idle");}} className="primary-btn" style={{width:"100%",padding:"12px 0",background:actionBg,color:actionFg,borderRadius:"var(--r-xl)",fontSize:"var(--t-md)"}}>{tr("סגירה")}</button>
               </div>
             ) : (
               <>
@@ -9029,7 +9033,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
                   <BrandImage width={48} height={48} aria-hidden alt="" src={ICON_QUESTION} style={{width:48,height:48,objectFit:"contain",flexShrink:0}}/>
                   <h3 className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,margin:0,color:"var(--ink)"}}>{tr("תקועה?")}</h3>
                 </div>
-                <HelpChat messages={helpChat} setMessages={setHelpChat} activeTab={activeTab} onAskHuman={askHumanFromChat} pcGrad={pcGrad} pcDeep={pcDeep}/>
+                <HelpChat messages={helpChat} setMessages={setHelpChat} activeTab={activeTab} onAskHuman={askHumanFromChat} pcGrad={actionBg} pcDeep={pcDeep}/>
                 <div role="separator" aria-hidden style={{height:1,background:"var(--line-2)",margin:"16px 0 14px"}}/>
                 <h4 className="serif" data-testid="help-human-title" style={{fontSize:"var(--t-lg)",fontWeight:600,margin:"0 0 4px",color:"var(--ink)"}}>{tr("לא מצאת תשובה? שלחי לנו הודעה")}</h4>
                 <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",lineHeight:1.6,marginBottom:12}}>
@@ -9065,7 +9069,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
                 )}
                 <div style={{display:"flex",gap:8,marginTop:12}}>
                   <button type="button" onClick={()=>setShowHelp(false)} className="primary-btn" style={{flex:1,minHeight:44,padding:"11px 0",border:"1.5px solid var(--line-2)",borderRadius:"var(--r-xl)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
-                  <button type="button" onClick={sendHelp} disabled={!helpText.trim()||helpState==="sending"} className="primary-btn" style={{flex:2,minHeight:44,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",borderRadius:"var(--r-xl)",fontSize:"var(--t-sm)",opacity:(!helpText.trim()||helpState==="sending")?0.55:1}}>
+                  <button type="button" onClick={sendHelp} disabled={!helpText.trim()||helpState==="sending"} className="primary-btn" style={{flex:2,minHeight:44,padding:"11px 0",background:actionBg,color:actionFg,borderRadius:"var(--r-xl)",fontSize:"var(--t-sm)",opacity:(!helpText.trim()||helpState==="sending")?0.55:1}}>
                     {helpState==="sending"?<Spinner inline label={tr("שולחת")}/>:helpState==="failed"?tr("נסי לשלוח שוב"):tr("שליחה")}
                   </button>
                 </div>
@@ -9083,7 +9087,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         open={showLapsed}
         onClose={()=>setShowLapsed(false)}
         pc={pc}
-        pcGrad={pcGrad}
+        pcGrad={actionBg}
         pcShadow={pcShadow}
         initialDays={winbackDays}
       />
@@ -9095,7 +9099,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         onClose={()=>setShowLeadImport(false)}
         onImported={()=>{ loadAll(); }}
         pc={pc}
-        pcGrad={pcGrad}
+        pcGrad={actionBg}
         pcShadow={pcShadow}
       />
       )}
@@ -9166,7 +9170,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
      WhatsApp only. A personal number connected to an API got restricted;
      wa.me carries no such risk, so it is the only marketing path. */}
  <div style={{flex:1}}/>
- <button onClick={()=>setComposeSend(null)} className="primary-btn" style={{background:pcGrad,color:"var(--pc-contrast)",padding:"9px 18px",fontSize:"var(--t-sm)"}}>{tr("סיימתי")}</button>
+ <button onClick={()=>setComposeSend(null)} className="primary-btn" style={{background:actionBg,color:actionFg,padding:"9px 18px",fontSize:"var(--t-sm)"}}>{tr("סיימתי")}</button>
  </div>
  </Sheet>
         );
@@ -9223,7 +9227,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           }))}
  <div style={{display:"flex",gap:8,marginTop:14}}>
  <div style={{flex:1}}/>
- <button onClick={()=>{setShowWaQueue(false);setWhatsappPending(prev=>prev.filter(m=>!waQueueDone[m.id]));}} className="primary-btn" style={{background:pcGrad,color:"var(--pc-contrast)",padding:"9px 18px",fontSize:"var(--t-sm)"}}>{tr("סיימתי")}</button>
+ <button onClick={()=>{setShowWaQueue(false);setWhatsappPending(prev=>prev.filter(m=>!waQueueDone[m.id]));}} className="primary-btn" style={{background:actionBg,color:actionFg,padding:"9px 18px",fontSize:"var(--t-sm)"}}>{tr("סיימתי")}</button>
  </div>
  </Sheet>
       )}
@@ -9234,7 +9238,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.5,marginBottom:18}}>{trv(confirmDialog.message)}</p>
  <div style={{display:"flex",gap:7}}>
  <button onClick={()=>setConfirmDialog(null)} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1.5px solid var(--line-2)",borderRadius:"var(--r-xl)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{trv(confirmDialog.cancelText)}</button>
- <button onClick={()=>{const fn=confirmDialog.onConfirm;setConfirmDialog(null);if(fn)fn();}} className="primary-btn" style={{flex:2,padding:"11px 0",background:confirmDialog.danger?"var(--danger)":pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",boxShadow:confirmDialog.danger?"var(--shadow-md)":"var(--shadow-accent)"}}>{trv(confirmDialog.confirmText)}</button>
+ <button onClick={()=>{const fn=confirmDialog.onConfirm;setConfirmDialog(null);if(fn)fn();}} className="primary-btn" style={{flex:2,padding:"11px 0",background:confirmDialog.danger?"var(--danger)":actionBg,color:actionFg,fontSize:"var(--t-sm)",boxShadow:confirmDialog.danger?"var(--shadow-md)":"var(--shadow-accent)"}}>{trv(confirmDialog.confirmText)}</button>
  </div>
  </Sheet>
       )}
@@ -9242,7 +9246,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
       {/* BEAUTY VOICE: floating mic button. Hidden unless automations.feature_flags.voice_booking is true
           (UX pass 2026-11-08): it cannot book yet, so it only confused her. Hidden, not deleted. */}
  {voiceBookingVisible(settings)&&<button onClick={()=>{ showVoice ? closeVoice() : startVoice(); }} aria-label={tr("שליטה קולית")} title={tr("שליטה קולית")} className="fab-voice"
-        style={{position:"fixed",bottom:22,left:22,zIndex:3500,width:56,height:56,borderRadius:"50%",border:"none",cursor:"pointer",background:pcGrad,color:"var(--pc-contrast)",boxShadow:"var(--shadow-accent)",display:"flex",alignItems:"center",justifyContent:"center",fontFamily:"inherit"}}>
+        style={{position:"fixed",bottom:22,left:22,zIndex:3500,width:56,height:56,borderRadius:"50%",border:"none",cursor:"pointer",background:actionBg,color:actionFg,boxShadow:"var(--shadow-accent)",display:"flex",alignItems:"center",justifyContent:"center",fontFamily:"inherit"}}>
  <svg viewBox="0 0 24 24" width="24" height="24" style={{fill:"none",stroke:"currentColor",strokeWidth:1.7,strokeLinecap:"round",strokeLinejoin:"round"}}><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>
  </button>}
 
@@ -9295,7 +9299,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginTop:12,textAlign:"center"}}>{tr("התור עוד לא נקבע. כדי לקבוע אותו, פתחי \"תור חדש\" ביומן.")}</p>
  <div style={{display:"flex",gap:8,marginTop:14}}>
  <button onClick={startVoice} className="primary-btn" style={{flex:1,padding:"10px 0",border:"1px solid var(--line)",background:"var(--surface)",color:"var(--ink-2)",fontSize:"var(--t-sm)"}}><Icon name="mic" size={14}/> {tr("נסי שוב")}</button>
- <button onClick={closeVoice} className="primary-btn" style={{flex:1,padding:"10px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("סגירה")}</button>
+ <button onClick={closeVoice} className="primary-btn" style={{flex:1,padding:"10px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("סגירה")}</button>
  </div>
  </div>
             )}
@@ -9343,7 +9347,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
 
  <div style={{display:"flex",gap:8,marginTop:8}}>
  <button onClick={closeVoice} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",color:"var(--ink-2)",fontSize:"var(--t-sm)"}}>{tr("ביטול")}</button>
- <button onClick={handleVoiceBook} disabled={!ready||isBusy("voiceBook")} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{isBusy("voiceBook")?<Spinner inline label={tr("קובעת")}/>:tr("אישור וקביעת תור")}</button>
+ <button onClick={handleVoiceBook} disabled={!ready||isBusy("voiceBook")} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{isBusy("voiceBook")?<Spinner inline label={tr("קובעת")}/>:tr("אישור וקביעת תור")}</button>
  </div>
  </div>
               );
@@ -9375,7 +9379,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-xs)",color:pc,marginTop:8,fontWeight:500}}>{voiceInfo.count} {tr("עסקאות")}</p>
  </div>
                 )}
- <button onClick={closeVoice} className="primary-btn" style={{width:"100%",marginTop:14,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("סגירה")}</button>
+ <button onClick={closeVoice} className="primary-btn" style={{width:"100%",marginTop:14,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("סגירה")}</button>
  </div>
             )}
 
@@ -9434,7 +9438,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{display:"flex",gap:8}}>
  <button onClick={closeVoice} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",color:"var(--ink-2)",fontSize:"var(--t-sm)"}}>{tr("סגירה")}</button>
                       {voiceCall.selected.phone&&(
- <button onClick={()=>{ window.location.href = `tel:${(voiceCall.selected.phone||"").replace(/[^\d+]/g,"")}`; }} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}><Icon name="phone" size={14}/> {tr("חיוג")}</button>
+ <button onClick={()=>{ window.location.href = `tel:${(voiceCall.selected.phone||"").replace(/[^\d+]/g,"")}`; }} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}><Icon name="phone" size={14}/> {tr("חיוג")}</button>
                       )}
  </div>
  </div>
@@ -9476,7 +9480,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
 
  <div style={{display:"flex",gap:8}}>
  <button onClick={closeVoice} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",color:"var(--ink-2)",fontSize:"var(--t-sm)"}}>{tr("ביטול")}</button>
- <button onClick={handleVoiceReceipt} disabled={!ready||isBusy("voiceReceipt")} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{isBusy("voiceReceipt")?<Spinner inline label={tr("רושמת")}/>:tr("אישור ורישום תשלום")}</button>
+ <button onClick={handleVoiceReceipt} disabled={!ready||isBusy("voiceReceipt")} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{isBusy("voiceReceipt")?<Spinner inline label={tr("רושמת")}/>:tr("אישור ורישום תשלום")}</button>
  </div>
  </div>
               );
@@ -9486,7 +9490,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{padding:"14px 0"}}>
  <div style={{textAlign:"center"}}>
  <p style={{fontSize:"var(--t-md)",color:"var(--danger)",marginBottom:12,lineHeight:1.5}}>{voiceErr||tr("לא נקלט דיבור. נסי שוב.")}</p>
- <button onClick={startVoice} className="primary-btn" style={{padding:"10px 22px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}><Icon name="mic" size={14}/> {tr("נסי שוב")}</button>
+ <button onClick={startVoice} className="primary-btn" style={{padding:"10px 22px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}><Icon name="mic" size={14}/> {tr("נסי שוב")}</button>
  </div>
  <VoiceCommandList/>
  </div>
@@ -9543,7 +9547,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <BrandImage src={LOGO_COMPACT} alt="Kalmea" width={116} height={34} style={{width:"auto",height:34,display:"block"}}/>
  </div>
           {/* UX pass 2026-11-18: was a bare number nobody could read ("4" what?). Now a real button that says what it is. */}
-          {newLeadsCount>0&&viewAllowsTab(settings,"leads")&&<button type="button" className="hit44" data-testid="header-leads-badge" onClick={()=>setActiveTab("leads")} aria-label={newLeadsCount===1?tr("פנייה חדשה אחת"):tr("{0} פניות חדשות",[newLeadsCount])} style={{background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",fontWeight:700,padding:"3px 10px",border:"none",borderRadius:"var(--r-lg)",cursor:"pointer",boxShadow:"var(--shadow-accent)",fontFamily:"inherit",whiteSpace:"nowrap"}}>{newLeadsCount===1?tr("פנייה חדשה"):tr("{0} פניות",[newLeadsCount])}</button>}
+          {newLeadsCount>0&&viewAllowsTab(settings,"leads")&&<button type="button" className="hit44" data-testid="header-leads-badge" onClick={()=>setActiveTab("leads")} aria-label={newLeadsCount===1?tr("פנייה חדשה אחת"):tr("{0} פניות חדשות",[newLeadsCount])} style={{background:actionBg,color:actionFg,fontSize:"var(--t-sm)",fontWeight:700,padding:"3px 10px",border:"none",borderRadius:"var(--r-lg)",cursor:"pointer",boxShadow:"var(--shadow-accent)",fontFamily:"inherit",whiteSpace:"nowrap"}}>{newLeadsCount===1?tr("פנייה חדשה"):tr("{0} פניות",[newLeadsCount])}</button>}
           {tomorrowCancelled>0&&!tillOnly&&<span className="desktop-only" style={{background:"var(--danger)",color:"var(--surface)",fontSize:"var(--t-sm)",fontWeight:700,padding:"3px 8px",borderRadius:"var(--r-lg)"}}>{tomorrowCancelled}</span>}
  </div>
  <div className="header-search" style={{position:"relative",flex:1,maxWidth:280,minWidth:80}}>
@@ -9660,7 +9664,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   <HoldBadge appointmentId={a.id}/>
                   <IntakeBadge appointmentId={a.id}/>
                   {!isPersonal(a)&&(()=>{const s0=apptStatus(a);return s0.key==="pending"?null:<span style={{fontSize:"var(--t-sm)",color:s0.key==="cancelled"?"var(--danger)":APPT_STATUS_TONE_COLOR[s0.tone],fontWeight:700}}>{trv(s0.label)}</span>;})()}
- <button onClick={()=>handleOpenCashier(a)} style={{background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-md)",padding:"3px 9px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",marginTop:3,display:"block"}}>{tr("גבי")}</button>
+ <button onClick={()=>handleOpenCashier(a)} style={{background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-md)",padding:"3px 9px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",marginTop:3,display:"block"}}>{tr("גבי")}</button>
  </div>
               ))}
  </div>
@@ -9718,7 +9722,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           )}
 
  <button onClick={openNewAppt}
-            style={{background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-xl)",padding:"11px 10px",minHeight:44,fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",marginTop:"auto",boxShadow:"var(--shadow-accent)"}}>
+            style={{background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-xl)",padding:"11px 10px",minHeight:44,fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",marginTop:"auto",boxShadow:"var(--shadow-accent)"}}>
             {tr("+ קביעת תור")}
  </button>
  </aside>
@@ -9731,7 +9735,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               property of the account, not of a screen, so it stays put and does
               not replay its entrance animation on every tab change. Renders
               nothing at all for an active tenant. */}
- <BillingNotices plan={planInfo} toast={toast} hideGentle={activeTab!=="dashboard"} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} pcShadow={pcShadow} isDemo={isDemoTenantId(settings?.tenant_id)} onOpenBilling={()=>{setSettingsGroup("account");openSettings();}} onWant={reportBanner} blockCard={bannerBlocked(bannerWants,"billing")} blockLine={bannerBlocked(bannerWants,"trialLine")}/>
+ <BillingNotices plan={planInfo} toast={toast} hideGentle={activeTab!=="dashboard"} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={actionBg} pcShadow={pcShadow} isDemo={isDemoTenantId(settings?.tenant_id)} onOpenBilling={()=>{setSettingsGroup("account");openSettings();}} onWant={reportBanner} blockCard={bannerBlocked(bannerWants,"billing")} blockLine={bannerBlocked(bannerWants,"trialLine")}/>
  {((deferred.history==="loading"&&histSlow)||deferred.history==="error"||deferred.leads==="error")&&(
  <div role="status" data-testid="history-strip" style={{maxWidth:1180,margin:"0 auto 12px",display:"flex",alignItems:"center",gap:10,flexWrap:"wrap",background:"var(--surface-2)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",padding:"8px 14px",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>
  {(deferred.history==="error"||deferred.leads==="error")
@@ -9739,8 +9743,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
    :<><Spinner inline label={tr("טוענת את ההיסטוריה המלאה")}/><span>{tr("חלק מהמספרים (ביקורים וסכומים של לקוחות) יתעדכנו בעוד רגע.")}</span></>}
  </div>
  )}
- <TrialNudge plan={planInfo} tenantId={settings.tenant_id} counts={{appointments:clientAppts.filter(a=>a.confirmation_status!=="cancelled").length,clients:clients.length}} suppress={tourStep!==null&&tourStep!==undefined} quietKeys={fbShowing||tillOnly?["day1","day10"]:null} onCopyLink={()=>copyPublicLink("book")} onOpenCashier={()=>setActiveTab("cashier")} onContact={()=>setShowHelp(true)} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} onWant={reportBanner} blocked={bannerBlocked(bannerWants,"trialNudge")}/>
- <BookCountdownCard plan={planInfo} tenantId={settings.tenant_id} suppress={tillOnly||(tourStep!==null&&tourStep!==undefined)} onOpenBook={()=>setShowBook(true)} onContact={()=>setShowHelp(true)} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} onWant={reportBanner} blocked={bannerBlocked(bannerWants,"bookCountdown")}/>
+ <TrialNudge plan={planInfo} tenantId={settings.tenant_id} counts={{appointments:clientAppts.filter(a=>a.confirmation_status!=="cancelled").length,clients:clients.length}} suppress={tourStep!==null&&tourStep!==undefined} quietKeys={fbShowing||tillOnly?["day1","day10"]:null} onCopyLink={()=>copyPublicLink("book")} onOpenCashier={()=>setActiveTab("cashier")} onContact={()=>setShowHelp(true)} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={actionBg} onWant={reportBanner} blocked={bannerBlocked(bannerWants,"trialNudge")}/>
+ <BookCountdownCard plan={planInfo} tenantId={settings.tenant_id} suppress={tillOnly||(tourStep!==null&&tourStep!==undefined)} onOpenBook={()=>setShowBook(true)} onContact={()=>setShowHelp(true)} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={actionBg} onWant={reportBanner} blocked={bannerBlocked(bannerWants,"bookCountdown")}/>
  <FeedbackBanner plan={planInfo} tenantId={settings.tenant_id} isDemo={isDemoTenantId(settings?.tenant_id)} counts={{appointments:clientAppts.filter(a=>a.confirmation_status!=="cancelled").length,clients:clients.length}} suppress={(tourStep!==null&&tourStep!==undefined)||activeTab!=="dashboard"||showSettings||showModal||showMoreSheet} onWant={reportBanner} blocked={bannerBlocked(bannerWants,"feedback","feedbackActive")}/>
           {/* Persistent, not per-screen, same placement logic as TrialBanner
               above it: a demo session (lib/demoTenants.ts) is never her own
@@ -9748,7 +9752,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           {isDemoTenantId(settings?.tenant_id) && (
  <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:10,flexWrap:"wrap",padding:"10px 16px",marginBottom:14,borderRadius:"var(--r-md)",background:"var(--pc-tint)",border:`1px solid ${pc}`}}>
  <p style={{fontSize:"var(--t-sm)",fontWeight:600,color:pcDeep,margin:0}}>{tr("זו תצוגת דמו - נתונים לדוגמה, לא עסק אמיתי")}</p>
- <a href="/signup" style={{flexShrink:0,padding:"8px 16px",minHeight:44,display:"inline-flex",alignItems:"center",boxSizing:"border-box",borderRadius:"var(--r-full)",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",fontWeight:700,textDecoration:"none"}}>{tr("התחילי בחינם")}</a>
+ <a href="/signup" style={{flexShrink:0,padding:"8px 16px",minHeight:44,display:"inline-flex",alignItems:"center",boxSizing:"border-box",borderRadius:"var(--r-full)",background:actionBg,color:actionFg,fontSize:"var(--t-sm)",fontWeight:700,textDecoration:"none"}}>{tr("התחילי בחינם")}</a>
  </div>
           )}
           {truncatedReads.length>0&&(
@@ -9774,7 +9778,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 :<>{todayTotals.byMethod.map((m,i)=><span key={m.method||i}>{i>0?" · ":""}<bdi>{trv(m.method)} ₪{m.total.toLocaleString("en-US")}</bdi></span>)}{todayTotals.tips>0&&<> · <bdi>{tr("טיפים ₪{0}", [todayTotals.tips.toLocaleString("en-US")])}</bdi></>}</>}
  </p>
  <div style={{display:"flex",gap:8,flexWrap:"wrap",marginTop:12}}>
- <button type="button" data-testid="till-only-new-sale" className="primary-btn" onClick={()=>handleOpenCashier(null)} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 18px",minHeight:44,fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תשלום חדש")}</button>
+ <button type="button" data-testid="till-only-new-sale" className="primary-btn" onClick={()=>handleOpenCashier(null)} style={{background:actionBg,color:actionFg,padding:"10px 18px",minHeight:44,fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תשלום חדש")}</button>
  <button type="button" onClick={()=>setActiveTab("cashier")} style={{background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-xl)",padding:"9px 16px",minHeight:44,fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{tr("לקופה")}</button>
  </div>
  </div>
@@ -10072,7 +10076,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{width:52,height:52,borderRadius:"var(--r-md)",margin:"0 auto 12px",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-2xl)",background:"var(--pc-tint)"}}>☕</div>
  <p style={{fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)",marginBottom:4}}>{tr("אין תורים להיום")}</p>
  <p style={{fontSize:"var(--t-md)",color:"var(--ink-3)",marginBottom:16,lineHeight:1.5}}>{tr("יום פנוי. הזדמנות טובה לקבוע תור או להתארגן")}</p>
- <button className="empty-cta" onClick={openNewAppt} style={{background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-xl)",padding:"10px 20px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-accent)"}}>{tr("+ קביעת תור")}</button>
+ <button className="empty-cta" onClick={openNewAppt} style={{background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-xl)",padding:"10px 20px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-accent)"}}>{tr("+ קביעת תור")}</button>
  </div>
                       );
                       return rows.slice().sort((a,b)=>(a.__gapFill?a.startMinute:startMinute(a)??0)-(b.__gapFill?b.startMinute:startMinute(b)??0)).map((a)=>{
@@ -10269,9 +10273,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                                 )}
  <div style={{display:"flex",gap:6,marginTop:8,flexWrap:"wrap"}}>
                                   {it.isSkin?(
- <button onClick={()=>approveSkinFollowup(it)} disabled={!it.hasPhone} className="primary-btn" style={{background:it.hasPhone?pcGrad:"var(--line-2)",color:"var(--pc-contrast)",fontSize:"var(--t-md)",padding:"7px 15px",opacity:it.hasPhone?1:0.65,cursor:it.hasPhone?"pointer":"not-allowed"}}>{tr("שליחה בוואטסאפ ✓")}</button>
+ <button onClick={()=>approveSkinFollowup(it)} disabled={!it.hasPhone} className="primary-btn" style={{background:it.hasPhone?actionBg:"var(--line-2)",color:actionFg,fontSize:"var(--t-md)",padding:"7px 15px",opacity:it.hasPhone?1:0.65,cursor:it.hasPhone?"pointer":"not-allowed"}}>{tr("שליחה בוואטסאפ ✓")}</button>
                                   ):(
- <button onClick={it.run} className="primary-btn" style={{background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",padding:"7px 15px"}}>{trv(it.primaryLabel)}</button>
+ <button onClick={it.run} className="primary-btn" style={{background:actionBg,color:actionFg,fontSize:"var(--t-md)",padding:"7px 15px"}}>{trv(it.primaryLabel)}</button>
                                   )}
  <button onClick={()=>setQueueDismissed(prev=>{const n=new Set(prev);n.add(it.key);return n;})} style={{background:"var(--surface)",border:"1px solid var(--line-2)",borderRadius:"var(--r-lg)",fontSize:"var(--t-md)",padding:"7px 12px",minHeight:44,color:"var(--ink-2)",cursor:"pointer",fontFamily:"inherit"}}>{tr("הסתרה")}</button>
  </div>
@@ -10445,7 +10449,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <button onClick={()=>openPersonalEditor(null,formatDate(calDay))} className={calView==="day"?"primary-btn desktop-only":"primary-btn"} style={{background:"var(--surface)",border:"1px solid var(--line-2)",color:"var(--ink-2)",padding:"10px 16px",fontSize:"var(--t-sm)"}}><Icon name="lock" size={14}/> {tr("אירוע אישי")}</button>
  <button data-testid="cal-waitlist-chip" onClick={openWaitlist} className={calView==="day"?"primary-btn desktop-only":"primary-btn"} style={{background:"var(--surface)",border:"1px solid var(--line-2)",color:"var(--ink-2)",padding:"10px 16px",fontSize:"var(--t-sm)"}}>{waitlistChipLabel}</button>
- <button className={calView==="day"?"primary-btn desktop-only":"primary-btn"} onClick={()=>{const svc=activeServices[0];setNewAppt({clientId:"",name:"",service:svc?.name||"",duration:svc?.duration||60,date:formatDate(nextOpenDay(settings)),hour:settings.working_hours_start,price:svc?.price||0});setApptNote("");setShowModal(true);}} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תור חדש")}</button>
+ <button className={calView==="day"?"primary-btn desktop-only":"primary-btn"} onClick={()=>{const svc=activeServices[0];setNewAppt({clientId:"",name:"",service:svc?.name||"",duration:svc?.duration||60,date:formatDate(nextOpenDay(settings)),hour:settings.working_hours_start,price:svc?.price||0});setApptNote("");setShowModal(true);}} style={{background:actionBg,color:actionFg,padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תור חדש")}</button>
  </div>
  </div>
  {teamCal&&(
@@ -10583,7 +10587,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{display:"flex",gap:8,marginBottom:14}}>
  <button onClick={()=>setCalDay(new Date())} style={{flex:1,background:"var(--pc-tint)",border:"none",borderRadius:"var(--r-md)",padding:"11px 0",fontSize:"var(--t-md)",fontWeight:600,color:pcDeep,cursor:"pointer",fontFamily:"inherit"}}>{tr("היום")}</button>
  <button onClick={()=>openPersonalEditor(null,formatDate(calDay))} style={{flex:1,background:"var(--surface)",border:"1px solid var(--line-2)",borderRadius:"var(--r-md)",padding:"11px 0",fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink-2)",cursor:"pointer",fontFamily:"inherit"}}><Icon name="lock" size={14}/> {tr("אירוע אישי")}</button>
- <button className="primary-btn" onClick={()=>{const svc=activeServices[0];setEditingAppointmentId(null);setNewAppt({clientId:"",name:"",service:svc?.name||"",duration:svc?.duration||60,date:formatDate(calDay),hour:dh?dh.open:settings.working_hours_start,price:svc?.price||0});setApptNote("");setShowModal(true);}} style={{flex:2,background:pcGrad,color:"var(--pc-contrast)",padding:"11px 0",fontSize:"var(--t-md)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תור חדש")}</button>
+ <button className="primary-btn" onClick={()=>{const svc=activeServices[0];setEditingAppointmentId(null);setNewAppt({clientId:"",name:"",service:svc?.name||"",duration:svc?.duration||60,date:formatDate(calDay),hour:dh?dh.open:settings.working_hours_start,price:svc?.price||0});setApptNote("");setShowModal(true);}} style={{flex:2,background:actionBg,color:actionFg,padding:"11px 0",fontSize:"var(--t-md)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תור חדש")}</button>
  </div>
  <div style={{display:"flex",justifyContent:"flex-start",marginTop:-6,marginBottom:12}}>
  <button data-testid="cal-waitlist-chip-day" onClick={openWaitlist} style={{minHeight:44,background:"var(--surface)",border:"1px solid var(--line-2)",borderRadius:"var(--r-full)",padding:"0 14px",fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink-2)",cursor:"pointer",fontFamily:"inherit"}}>{waitlistChipLabel}</button>
@@ -10713,7 +10717,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{display:"flex",gap:8,flexWrap:"wrap"}}>
  {clients.length>0&&<button onClick={()=>setShowLapsed(true)} style={{background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-xl)",padding:"9px 16px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-xs)"}}>{tr("מזמן לא הגיעו")}</button>}
  <button onClick={()=>openImportFor("clients")} style={{background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-xl)",padding:"9px 16px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-xs)"}}><Icon name="upload" size={14}/> {tr("ייבוא לקוחות")}</button>
- <button className="primary-btn" onClick={()=>{setEditingClient(null);setNewClient(emptyClient);setShowClientModal(true);}} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ לקוחה חדשה")}</button>
+ <button className="primary-btn" onClick={()=>{setEditingClient(null);setNewClient(emptyClient);setShowClientModal(true);}} style={{background:actionBg,color:actionFg,padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ לקוחה חדשה")}</button>
  </div>
  </div>
  {/* Clarity pass (2026-12-02): with no clients yet there is nothing to search or filter; the empty state below has the two ways to start. */}
@@ -10744,7 +10748,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",maxWidth:340,margin:"0 auto 18px",lineHeight:1.6}}>{(searchQuery||filterStatus!=="all")?tr("נסי לשנות את החיפוש או הסינון."):tr("הוסיפי את הלקוחה הראשונה, או ייבאי רשימה שלמה בבת אחת.")}</p>
  {!(searchQuery||filterStatus!=="all")&&(
  <div style={{display:"flex",gap:8,justifyContent:"center",flexWrap:"wrap"}}>
- <button className="empty-cta primary-btn" onClick={()=>{setEditingClient(null);setNewClient(emptyClient);setShowClientModal(true);}} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"11px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ לקוחה חדשה")}</button>
+ <button className="empty-cta primary-btn" onClick={()=>{setEditingClient(null);setNewClient(emptyClient);setShowClientModal(true);}} style={{background:actionBg,color:actionFg,padding:"11px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ לקוחה חדשה")}</button>
  <button className="empty-cta" onClick={()=>openImportFor("clients")} style={{background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-xl)",padding:"11px 22px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}><Icon name="upload" size={14}/> {tr("ייבוא לקוחות")}</button>
  </div>
  )}
@@ -10802,7 +10806,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
    <Icon name="bolt" size={14}/> {tr("אירועי פייסבוק")}{fbEventFails>0&&<span style={{background:"#B3261E",color:"#fff",borderRadius:"var(--r-sm)",padding:"1px 7px",fontSize:"var(--t-xs)",fontWeight:700,marginRight:6}}>{fbEventFails} {tr("נכשלו")}</span>}
  </button>}
  <button className="primary-btn" onClick={()=>setShowLeadImport(true)} style={{background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",padding:"10px 16px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-xs)"}}><Icon name="upload" size={14}/> {tr("ייבוא פניות")}</button>
- <button className="primary-btn" onClick={()=>{setEditingLead(null);setNewLead(emptyLead);setShowLeadModal(true);}} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פנייה חדשה")}</button>
+ <button className="primary-btn" onClick={()=>{setEditingLead(null);setNewLead(emptyLead);setShowLeadModal(true);}} style={{background:actionBg,color:actionFg,padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פנייה חדשה")}</button>
  </div>
  </div>
  <div style={{display:"flex",gap:7,marginBottom:12,overflowX:"auto",WebkitOverflowScrolling:"touch",paddingBottom:2}}>
@@ -10864,7 +10868,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
    onClick={()=>openBulk(leadGroup.status,leadGroup.matched)}
    disabled={leadGroup.withPhone.length===0}
    className="primary-btn"
-   style={{flexShrink:0,padding:"11px 18px",fontSize:"var(--t-sm)",fontWeight:700,background:leadGroup.withPhone.length===0?"var(--surface-2)":pcGrad,color:leadGroup.withPhone.length===0?"var(--ink-3)":"var(--pc-contrast)",border:leadGroup.withPhone.length===0?"1px solid var(--line)":"none",cursor:leadGroup.withPhone.length===0?"not-allowed":"pointer",boxShadow:leadGroup.withPhone.length===0?"none":"var(--shadow-accent)"}}>
+   style={{flexShrink:0,padding:"11px 18px",fontSize:"var(--t-sm)",fontWeight:700,background:leadGroup.withPhone.length===0?"var(--surface-2)":actionBg,color:leadGroup.withPhone.length===0?"var(--ink-3)":actionFg,border:leadGroup.withPhone.length===0?"1px solid var(--line)":"none",cursor:leadGroup.withPhone.length===0?"not-allowed":"pointer",boxShadow:leadGroup.withPhone.length===0?"none":"var(--shadow-accent)"}}>
    {tr("שליחת וואטסאפ ל-")}{leadGroup.withPhone.length} {tr("פניות")}
  </button>
  </div>
@@ -10878,7 +10882,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  )}
  <p style={{fontSize:"var(--t-lg)",fontWeight:700,color:"var(--ink)",marginBottom:5}}>{leadSearch||leadFilter!=="all"?tr("לא נמצאו פניות"):tr("עוד אין פניות")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",maxWidth:320,margin:"0 auto 18px",lineHeight:1.6}}>{leadSearch||leadFilter!=="all"?tr("נסי לשנות את החיפוש או הסינון."):tr("פניות מהאתר ומפייסבוק יופיעו כאן. אפשר גם להוסיף פנייה ידנית.")}</p>
- {!(leadSearch||leadFilter!=="all")&&<button className="empty-cta primary-btn" onClick={()=>{setEditingLead(null);setNewLead(emptyLead);setShowLeadModal(true);}} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"11px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פנייה חדשה")}</button>}
+ {!(leadSearch||leadFilter!=="all")&&<button className="empty-cta primary-btn" onClick={()=>{setEditingLead(null);setNewLead(emptyLead);setShowLeadModal(true);}} style={{background:actionBg,color:actionFg,padding:"11px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פנייה חדשה")}</button>}
  </div>
               ):filteredLeads.slice(0,leadsShown).map(lead=>{
                 const st=leadStatusMeta(lead.status);
@@ -10916,7 +10920,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <button onClick={()=>setActiveTab("tax")} style={{marginTop:0,background:"none",border:"none",padding:"13px 0",minHeight:44,color:"var(--pc-deep)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{tr("סיכום הכנסות ודוחות ←")}</button>
  </div>
  <div style={{display:"flex",gap:8,flexWrap:"wrap"}}>
- <button className="primary-btn" onClick={()=>handleOpenCashier(null)} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תשלום חדש")}</button>
+ <button className="primary-btn" onClick={()=>handleOpenCashier(null)} style={{background:actionBg,color:actionFg,padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תשלום חדש")}</button>
  {receipts.length>0&&<button onClick={handleExportCSV} style={{background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-xl)",padding:"9px 16px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-xs)"}}><Icon name="download" size={14}/> {tr("ייצוא לאקסל")}</button>}
  </div>
  </div>
@@ -10944,7 +10948,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {/* Client memberships: her numbers, the plans she sells, every member. Renders nothing unless the flag is on and Grow is ready for it. */}
  {!isDemoTenantId(settings?.tenant_id)&&clientMembershipsEnabled()&&(
  <div role={tabs.length>1?"tabpanel":undefined} hidden={cur!=="memberships"}>
- <MembershipsPanel services={services} pc={pc} pcTint={pcTint} pcGrad={pcGrad} toast={toast} onAvailable={setMembershipsAvail}/>
+ <MembershipsPanel services={services} pc={pc} pcTint={pcTint} pcGrad={actionBg} toast={toast} onAvailable={setMembershipsAvail}/>
  </div>
  )}
  <div role={tabs.length>1?"tabpanel":undefined} hidden={cur!=="pay"}>
@@ -11006,7 +11010,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <a key={pm.key} href={waPayment(client.phone,a.name,a.price,a.service,pm.key,settings.business_phone)} target="_blank" rel="noreferrer" title={pm.key} aria-label={tr("בקשת תשלום ב{0} מ{1} בוואטסאפ", [pm.key, a.name||"הלקוחה"])}
                               style={{display:"inline-flex",alignItems:"center",justifyContent:"center",minHeight:44,minWidth:44,background:"var(--surface)",color:"var(--ink)",border:"1px solid var(--line-2)",borderRadius:"var(--r-md)",padding:"5px 11px",fontSize:"var(--t-sm)",cursor:"pointer",textDecoration:"none",fontWeight:600,boxSizing:"border-box"}}>{tr(pm.key)}</a>
                           ))}
- <button onClick={()=>handleOpenCashier(a)} style={{minHeight:44,background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-md)",padding:"5px 12px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",fontWeight:600}}>{tr("לקופה")}</button>
+ <button onClick={()=>handleOpenCashier(a)} style={{minHeight:44,background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-md)",padding:"5px 12px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",fontWeight:600}}>{tr("לקופה")}</button>
  </div>
                       }
  </div>
@@ -11034,7 +11038,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{width:60,height:60,borderRadius:"var(--r-lg)",margin:"0 auto 14px",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-3xl)",background:"var(--surface)",boxShadow:"var(--shadow-md)"}}>🧾</div>
  <p style={{fontSize:"var(--t-lg)",fontWeight:700,color:"var(--ink)",marginBottom:5}}>{receiptFilter!=="all"?tr("אין תשלומים בסינון הזה"):tr("עוד אין תשלומים")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",maxWidth:320,margin:"0 auto 18px",lineHeight:1.6}}>{receiptFilter!=="all"?tr("נסי לשנות את אופן התשלום בסינון."):tr("כל תשלום שתגבי יופיע כאן. אפשר לפתוח תשלום חדש עכשיו.")}</p>
- {receiptFilter==="all"&&<button className="empty-cta primary-btn" onClick={()=>handleOpenCashier(null)} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"11px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תשלום חדש")}</button>}
+ {receiptFilter==="all"&&<button className="empty-cta primary-btn" onClick={()=>handleOpenCashier(null)} style={{background:actionBg,color:actionFg,padding:"11px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תשלום חדש")}</button>}
  </div>
               ):[...filteredReceipts].sort((a,b)=>(b.created_at||"").localeCompare(a.created_at||"")).slice(0,20).map(r=>{
                 const pm=PAYMENT_METHODS.find(p=>p.key===r.payment_method);
@@ -11125,8 +11129,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {/* Sub-tabs: the send tools, or the log of everything already sent. */}
  <div style={{display:"flex",justifyContent:"center",marginBottom:20}}>
  <div style={{display:"inline-flex",gap:3,background:"var(--surface)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",padding:3}}>
- <button onClick={()=>setWaView("send")} className="primary-btn" style={{padding:"8px 20px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:waView==="send"?pcGrad:"transparent",color:waView==="send"?"var(--pc-contrast)":"var(--ink-2)"}}>{tr("שליחת הודעות")}</button>
- <button onClick={()=>{setWaView("log");if(waMessages===null)loadWaMessages();}} className="primary-btn" style={{padding:"8px 20px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:waView==="log"?pcGrad:"transparent",color:waView==="log"?"var(--pc-contrast)":"var(--ink-2)"}}>{tr("יומן הודעות")}</button>
+ <button onClick={()=>setWaView("send")} className="primary-btn" style={{padding:"8px 20px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:waView==="send"?actionBg:"transparent",color:waView==="send"?actionFg:"var(--ink-2)"}}>{tr("שליחת הודעות")}</button>
+ <button onClick={()=>{setWaView("log");if(waMessages===null)loadWaMessages();}} className="primary-btn" style={{padding:"8px 20px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:waView==="log"?actionBg:"transparent",color:waView==="log"?actionFg:"var(--ink-2)"}}>{tr("יומן הודעות")}</button>
  </div>
  </div>
 
@@ -11210,7 +11214,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",fontWeight:700,color:"var(--ink)"}}>{tr("יומן הודעות")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginTop:2}}>{tr("100 ההודעות האחרונות שנשלחו מהמערכת בשמך.")}</p>
  </div>
- <button onClick={loadWaMessages} disabled={waLogLoading} className="primary-btn" style={{padding:"8px 18px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-xs)"}}>{waLogLoading?<Spinner inline label={tr("טוענת")}/>:tr("רענני")}</button>
+ <button onClick={loadWaMessages} disabled={waLogLoading} className="primary-btn" style={{padding:"8px 18px",background:actionBg,color:actionFg,fontSize:"var(--t-xs)"}}>{waLogLoading?<Spinner inline label={tr("טוענת")}/>:tr("רענני")}</button>
  </div>
 
  {waLogError&&(
@@ -11270,8 +11274,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
 
  {FB_ON&&<div style={{display:"inline-flex",gap:3,marginBottom:18,background:"var(--surface)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",padding:4,boxShadow:"var(--shadow-xs)"}}>
- <button onClick={()=>setMarketingView("posts")} className="primary-btn" style={{padding:"8px 18px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:marketingView==="posts"?pcGrad:"transparent",color:marketingView==="posts"?"var(--pc-contrast)":"var(--ink-2)"}}>{tr("פוסטים ותבניות")}</button>
- <button onClick={()=>setMarketingView("campaigns")} className="primary-btn" style={{padding:"8px 18px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:marketingView==="campaigns"?pcGrad:"transparent",color:marketingView==="campaigns"?"var(--pc-contrast)":"var(--ink-2)"}}>{tr("קמפיינים בפייסבוק")}</button>
+ <button onClick={()=>setMarketingView("posts")} className="primary-btn" style={{padding:"8px 18px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:marketingView==="posts"?actionBg:"transparent",color:marketingView==="posts"?actionFg:"var(--ink-2)"}}>{tr("פוסטים ותבניות")}</button>
+ <button onClick={()=>setMarketingView("campaigns")} className="primary-btn" style={{padding:"8px 18px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:marketingView==="campaigns"?actionBg:"transparent",color:marketingView==="campaigns"?actionFg:"var(--ink-2)"}}>{tr("קמפיינים בפייסבוק")}</button>
  </div>}
 
  {marketingView==="campaigns"&&(<>
@@ -11291,7 +11295,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <option value="last_30d">{tr("30 ימים")}</option>
  <option value="last_90d">{tr("90 ימים")}</option>
  </select>
- <button onClick={()=>loadFbCampaigns()} disabled={fbLoading} className="primary-btn" style={{padding:"7px 14px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-xs)"}}>{fbLoading?<Spinner inline label={tr("טוענת")}/>:fbCampaigns===null?tr("טעני קמפיינים"):tr("רענני")}</button>
+ <button onClick={()=>loadFbCampaigns()} disabled={fbLoading} className="primary-btn" style={{padding:"7px 14px",background:actionBg,color:actionFg,fontSize:"var(--t-xs)"}}>{fbLoading?<Spinner inline label={tr("טוענת")}/>:fbCampaigns===null?tr("טעני קמפיינים"):tr("רענני")}</button>
  </div>
  </div>
 
@@ -11300,9 +11304,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  )}
 
  {tplOn&&fbPage&&(
- <button data-testid="tpl-new-campaign" onClick={()=>setTplWizardOpen(true)} className="primary-btn" style={{marginBottom:12,padding:"10px 16px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("+ קמפיין חדש מתבנית")}</button>
+ <button data-testid="tpl-new-campaign" onClick={()=>setTplWizardOpen(true)} className="primary-btn" style={{marginBottom:12,padding:"10px 16px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("+ קמפיין חדש מתבנית")}</button>
  )}
- {tplOn&&<CampaignTemplateWizard open={tplWizardOpen} onClose={()=>setTplWizardOpen(false)} tenantId={settings.tenant_id} adAccountId={fbAdAccountId} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} onChanged={()=>loadFbCampaigns()} />}
+ {tplOn&&<CampaignTemplateWizard open={tplWizardOpen} onClose={()=>setTplWizardOpen(false)} tenantId={settings.tenant_id} adAccountId={fbAdAccountId} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={actionBg} onChanged={()=>loadFbCampaigns()} />}
 
  {fbAdAccounts.length>1&&(
  <label data-testid="fb-ad-account" style={{display:"flex",alignItems:"center",gap:8,flexWrap:"wrap",marginBottom:12,fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>
@@ -11444,7 +11448,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 })}
  </div>
 
-  {(!historyReady||deferred.leads!=="ok")?<DeferredGate status={(deferred.leads==="error"||deferred.history==="error")?"error":"loading"} what={tr("את הפניות וההכנסות")} onRetry={loadHistory}/>:<SourceReport leads={leads} receipts={liveRcpts} sourceList={leadSourceList} pc={pc} pcGrad={pcGrad} pcTint={pcTint} toast={toast} isDemo={isDemoTenantId(settings?.tenant_id)}/>}
+  {(!historyReady||deferred.leads!=="ok")?<DeferredGate status={(deferred.leads==="error"||deferred.history==="error")?"error":"loading"} what={tr("את הפניות וההכנסות")} onRetry={loadHistory}/>:<SourceReport leads={leads} receipts={liveRcpts} sourceList={leadSourceList} pc={pc} pcGrad={actionBg} pcTint={pcTint} toast={toast} isDemo={isDemoTenantId(settings?.tenant_id)}/>}
  {historyReady&&<BookingSourceReport appointments={appointments} receipts={liveRcpts} clients={clients} pc={pc} pcTint={pcTint}/>}
  </>)}
 
@@ -11489,7 +11493,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <button key={v} type="button" onClick={()=>setReelVibe(reelVibe===v?"":v)} style={{padding:"7px 13px",borderRadius:"var(--r-full)",fontSize:"var(--t-sm)",fontWeight:600,fontFamily:"inherit",cursor:"pointer",border:reelVibe===v?"none":"1px solid var(--line-2)",background:reelVibe===v?pcGrad:"var(--surface-2)",color:reelVibe===v?"var(--pc-contrast)":"var(--ink-2)"}}>{v}</button>
  ))}
  </div>
- <button onClick={generateReel} disabled={reelLoading} className="primary-btn" style={{width:"100%",padding:"13px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)"}}>
+ <button onClick={generateReel} disabled={reelLoading} className="primary-btn" style={{width:"100%",padding:"13px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)"}}>
  {reelLoading?<Spinner inline label={tr("יוצרת רילס")}/>:<><Icon name="film" size={14}/> {tr("צרי לי רילס")}</>}
  </button>
  <UpgradeChip pack="reels" meter/>
@@ -11499,7 +11503,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{background:"var(--surface-2)",border:"1px solid rgba(242,184,75,0.16)",borderRadius:"var(--r-md)",padding:"12px 16px",marginBottom:16}}>
  <p style={{fontSize:"var(--t-sm)",color:pc,fontWeight:600}}>{reelError}</p>
  {addonPackForMessage(reelError)&&packAvailable(addonPackForMessage(reelError).key)&&(
- <button type="button" data-testid="addon-offer-reels" onClick={()=>openUpgrades(addonPackForMessage(reelError).key)} className="primary-btn" style={{marginTop:10,background:"var(--pc-grad)",color:"var(--pc-contrast)",fontSize:"var(--t-sm)",fontWeight:600,padding:"10px 16px",minHeight:44,borderRadius:"var(--r-sm)",border:"none",cursor:"pointer",fontFamily:"inherit"}}>{addonButtonHe(addonPackForMessage(reelError))}</button>
+ <button type="button" data-testid="addon-offer-reels" onClick={()=>openUpgrades(addonPackForMessage(reelError).key)} className="primary-btn" style={{marginTop:10,background:actionBg,color:actionFg,fontSize:"var(--t-sm)",fontWeight:600,padding:"10px 16px",minHeight:44,borderRadius:"var(--r-sm)",border:"none",cursor:"pointer",fontFamily:"inherit"}}>{addonButtonHe(addonPackForMessage(reelError))}</button>
  )}
  </div>
  )}
@@ -11552,7 +11556,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
 
  {reelData.call_to_action&&(<div style={{background:"var(--pc-tint)",borderRadius:"var(--r-md)",padding:"14px 18px",marginBottom:10}}><p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600,marginBottom:3}}><Icon name="megaphone" size={13}/> {tr("קריאה לפעולה (בסוף הרילס)")}</p><p style={{fontSize:"var(--t-md)",color:pcDeep,fontWeight:600}}>{reelData.call_to_action}</p></div>)}
 
- {reelData.caption&&(<div style={{background:"var(--surface)",borderRadius:"var(--r-md)",border:"1px solid var(--line)",padding:"14px 18px",marginBottom:10,boxShadow:"var(--shadow-sm)"}}><div style={{display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:6}}><p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600}}><Icon name="pen" size={13}/> {tr("תיאור לפוסט")}</p><button onClick={()=>{navigator.clipboard.writeText(`${reelData.caption}\n\n${(reelData.hashtags||[]).join(" ")}`).then(()=>toast(tr("התיאור הועתק"))).catch(()=>toast(tr("ההעתקה לא הצליחה, אפשר לסמן ולהעתיק ידנית"),"error"));}} className="primary-btn" style={{padding:"4px 12px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("העתיקי")}</button></div><p style={{fontSize:"var(--t-sm)",color:"var(--ink)",lineHeight:1.6,whiteSpace:"pre-wrap"}}>{trv(reelData.caption)}</p>{reelData.hashtags&&reelData.hashtags.length>0&&<p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",marginTop:8}}>{reelData.hashtags.join(" ")}</p>}</div>)}
+ {reelData.caption&&(<div style={{background:"var(--surface)",borderRadius:"var(--r-md)",border:"1px solid var(--line)",padding:"14px 18px",marginBottom:10,boxShadow:"var(--shadow-sm)"}}><div style={{display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:6}}><p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600}}><Icon name="pen" size={13}/> {tr("תיאור לפוסט")}</p><button onClick={()=>{navigator.clipboard.writeText(`${reelData.caption}\n\n${(reelData.hashtags||[]).join(" ")}`).then(()=>toast(tr("התיאור הועתק"))).catch(()=>toast(tr("ההעתקה לא הצליחה, אפשר לסמן ולהעתיק ידנית"),"error"));}} className="primary-btn" style={{padding:"4px 12px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("העתיקי")}</button></div><p style={{fontSize:"var(--t-sm)",color:"var(--ink)",lineHeight:1.6,whiteSpace:"pre-wrap"}}>{trv(reelData.caption)}</p>{reelData.hashtags&&reelData.hashtags.length>0&&<p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",marginTop:8}}>{reelData.hashtags.join(" ")}</p>}</div>)}
 
  {reelData.music_vibe&&(<div style={{background:"var(--surface)",borderRadius:"var(--r-md)",border:"1px solid var(--line)",padding:"12px 18px",marginBottom:10,boxShadow:"var(--shadow-sm)"}}><p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600,marginBottom:2}}><Icon name="music" size={13}/> {tr("סגנון מוזיקה מומלץ")}</p><p style={{fontSize:"var(--t-sm)",color:"var(--ink)"}}>{reelData.music_vibe}</p></div>)}
 
@@ -11588,7 +11592,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               <div className="glass-card" style={{padding:18}}>
                 <p className="serif" style={{fontSize:"var(--t-lg)",fontWeight:600,color:"var(--ink)",marginBottom:6}}>{tr("סיכום הכנסות")}</p>
                 <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.6,marginBottom:12}}>{tr("כדי לחשב את הסיכום צריך לדעת איזה סוג עוסק את: פטור, מורשה או חברה. עוד לא בחרת, ואנחנו לא מנחשים.")}</p>
-                <button onClick={()=>openSettings("general")} className="primary-btn" style={{padding:"10px 18px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("לבחירת סטטוס עוסק")}</button>
+                <button onClick={()=>openSettings("general")} className="primary-btn" style={{padding:"10px 18px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("לבחירת סטטוס עוסק")}</button>
               </div>
             );
             const status = settings.business_tax_status;
@@ -11697,7 +11701,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
 
                 {/* PRINT / PDF */}
  <div style={{display:"flex",justifyContent:"center",marginBottom:14}}>
- <button onClick={()=>window.print()} className="primary-btn" style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 22px",fontSize:"var(--t-sm)",display:"inline-flex",alignItems:"center",gap:8}}>
+ <button onClick={()=>window.print()} className="primary-btn" style={{background:actionBg,color:actionFg,padding:"10px 22px",fontSize:"var(--t-sm)",display:"inline-flex",alignItems:"center",gap:8}}>
  <svg viewBox="0 0 24 24" width="16" height="16" style={{fill:"none",stroke:"currentColor",strokeWidth:1.7,strokeLinecap:"round",strokeLinejoin:"round"}}><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg>
                     {tr("הורדת PDF / הדפסה")}
  </button>
@@ -11777,7 +11781,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                           const sel=newExpense.category===cat.k;
                           return <button key={cat.k} onClick={()=>setNewExpense({...newExpense,category:cat.k})} style={{padding:"5px 12px",borderRadius:"var(--r-md)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",border:sel?`1.5px solid ${pc}`:"1px solid var(--line-2)",background:sel?"var(--pc-tint)":"var(--surface)",color:sel?pcDeep:"var(--ink-2)"}}>{trv(cat.l)}</button>;
                         })}
- <button onClick={handleAddExpense} disabled={isBusy("addExpense")} className="primary-btn" style={{marginRight:"auto",background:pcGrad,color:"var(--pc-contrast)",padding:"8px 18px",fontSize:"var(--t-sm)"}}>{isBusy("addExpense")?<Spinner inline label={tr("מוסיפה")}/>:tr("הוספת הוצאה")}</button>
+ <button onClick={handleAddExpense} disabled={isBusy("addExpense")} className="primary-btn" style={{marginRight:"auto",background:actionBg,color:actionFg,padding:"8px 18px",fontSize:"var(--t-sm)"}}>{isBusy("addExpense")?<Spinner inline label={tr("מוסיפה")}/>:tr("הוספת הוצאה")}</button>
  </div>
  </div>
 
@@ -11839,7 +11843,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div key={m.id} style={{alignSelf:m.role==="user"?"flex-start":"flex-end",maxWidth:"82%",background:m.role==="user"?pcGrad:"var(--surface-2)",color:m.role==="user"?"var(--pc-contrast)":"var(--ink)",border:m.role==="user"?"none":"1px solid var(--line)",borderRadius:m.role==="user"?"16px 16px 16px 4px":"16px 16px 4px 16px",padding:"12px 15px",fontSize:"var(--t-sm)",lineHeight:1.65,whiteSpace:"pre-wrap",boxShadow:m.role==="user"?"var(--shadow-accent)":"var(--shadow-xs)"}}>
                     {m.content}
                     {m.role!=="user"&&(()=>{const a=advisorAction(m.content);return a?(
- <button onClick={a.run} className="primary-btn" style={{display:"inline-block",marginTop:10,background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-xs)",fontWeight:600,padding:"8px 15px",borderRadius:"var(--r-sm)"}}>← {trv(a.label)}</button>
+ <button onClick={a.run} className="primary-btn" style={{display:"inline-block",marginTop:10,background:actionBg,color:actionFg,fontSize:"var(--t-xs)",fontWeight:600,padding:"8px 15px",borderRadius:"var(--r-sm)"}}>← {trv(a.label)}</button>
                     ):null;})()}
  </div>
               ))}
@@ -11853,7 +11857,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
      input itself and states why, rather than letting her type a question
      that the server would refuse with a 402. */}
  <textarea value={advisorInput} onChange={e=>setAdvisorInput(e.target.value)} disabled={readOnly} onKeyDown={e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();sendAdvisor();}}} placeholder={readOnly?readOnlyBadgeText():tr("כתבי שאלה עסקית… (Enter לשליחה)")} rows={1} style={{flex:1,border:"1px solid var(--line-2)",borderRadius:"var(--r-md)",padding:"12px 14px",fontSize:"var(--t-sm)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:readOnly?"var(--surface-2)":"var(--surface)",resize:"none",maxHeight:120,boxShadow:"var(--shadow-xs)",opacity:readOnly?0.6:1,cursor:readOnly?"not-allowed":"auto"}}/>
- <button onClick={sendAdvisor} disabled={readOnly||advisorSending||!advisorInput.trim()} title={readOnly?disabledReasonText():undefined} className="primary-btn" style={{background:pcGrad,color:"var(--pc-contrast)",padding:"12px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)",opacity:readOnly?0.5:1,cursor:readOnly?"not-allowed":"pointer"}}>{advisorSending?<Spinner inline label=""/>:tr("שליחה")}</button>
+ <button onClick={sendAdvisor} disabled={readOnly||advisorSending||!advisorInput.trim()} title={readOnly?disabledReasonText():undefined} className="primary-btn" style={{background:actionBg,color:actionFg,padding:"12px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)",opacity:readOnly?0.5:1,cursor:readOnly?"not-allowed":"pointer"}}>{advisorSending?<Spinner inline label=""/>:tr("שליחה")}</button>
  </div>
  <UpgradeChip pack="advisor" meter style={{textAlign:"center"}}/>
  </div>
@@ -11870,7 +11874,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:7}}>
  <button onClick={()=>copyPublicLink("community")} style={{padding:"9px 15px",background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-xs)"}}>{tr("העתקת קישור לקהילה")}</button>
- <button onClick={()=>{setNewPost({title:"",body:"",post_type:"update",cta_label:"",image_url:""});setShowPostModal(true);}} className="primary-btn" style={{padding:"10px 16px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פוסט חדש")}</button>
+ <button onClick={()=>{setNewPost({title:"",body:"",post_type:"update",cta_label:"",image_url:""});setShowPostModal(true);}} className="primary-btn" style={{padding:"10px 16px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פוסט חדש")}</button>
  </div>
  </div>
 
@@ -11884,7 +11888,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{width:60,height:60,borderRadius:"var(--r-lg)",margin:"0 auto 14px",display:"flex",alignItems:"center",justifyContent:"center",background:"var(--surface)",color:pc,boxShadow:"var(--shadow-md)"}}><svg viewBox="0 0 24 24" width="27" height="27" aria-hidden="true" style={{fill:"none",stroke:"currentColor",strokeWidth:1.5,strokeLinecap:"round",strokeLinejoin:"round"}}><path d="M20.5 15.2a2.3 2.3 0 0 1-2.3 2.3H7.9L3.5 21V5.6a2.3 2.3 0 0 1 2.3-2.3h12.4a2.3 2.3 0 0 1 2.3 2.3z"/><path d="M8.2 8.6h7.6M8.2 12.2h5"/></svg></div>
  <p style={{fontSize:"var(--t-lg)",fontWeight:700,color:"var(--ink)",marginBottom:5}}>{tr("עוד אין פוסטים")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",maxWidth:360,margin:"0 auto",lineHeight:1.6}}>{tr("פרסמי את הפוסט הראשון (מבצע, טיפ או עדכון), והלקוחות שלך יראו אותו במרחב הלקוחות.")}</p>
- <button className="empty-cta" onClick={()=>{setNewPost({title:"",body:"",post_type:"update",cta_label:"",image_url:""});setShowPostModal(true);}} style={{marginTop:16,background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-xl)",padding:"11px 22px",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit"}}>{tr("כתיבת הפוסט הראשון")}</button>
+ <button className="empty-cta" onClick={()=>{setNewPost({title:"",body:"",post_type:"update",cta_label:"",image_url:""});setShowPostModal(true);}} style={{marginTop:16,background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-xl)",padding:"11px 22px",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit"}}>{tr("כתיבת הפוסט הראשון")}</button>
  </div>
  ):(
  <div style={{display:"flex",flexDirection:"column",gap:13,marginTop:14}}>
@@ -11919,7 +11923,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   <h2 className="serif" style={{fontSize:"var(--t-2xl)",fontWeight:600,color:"var(--ink)",letterSpacing:"-0.01em"}}>{tr("פרוטוקולי טיפול")}</h2>
                   <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",marginTop:2}}>{tr("ספריית הטיפולים שלך לפי מותג ובעיה.")}</p>
                 </div>
-                <button onClick={()=>{setNewProtocol(emptyProtocol);setShowProtocolModal(true);}} className="primary-btn" style={{padding:"10px 16px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פרוטוקול חדש")}</button>
+                <button onClick={()=>{setNewProtocol(emptyProtocol);setShowProtocolModal(true);}} className="primary-btn" style={{padding:"10px 16px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פרוטוקול חדש")}</button>
               </div>
               {protocolsLoading?(
                 <div style={{display:"flex",flexDirection:"column",gap:10}}>{[0,1,2].map(i=><div key={i} className="skel" style={{width:"100%",height:74,borderRadius:"var(--r-md)"}}/>)}</div>
@@ -11960,7 +11964,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <h2 className="serif" style={{fontSize:"var(--t-2xl)",fontWeight:600,color:"var(--ink)",letterSpacing:"-0.01em"}}>{tr("חבילות")}</h2>
  </div>
  <div style={{display:"flex",gap:6}}>
- <button className="primary-btn" onClick={()=>setShowPackageModal(true)} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 16px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ מכירת חבילה ללקוחה")}</button>
+ <button className="primary-btn" onClick={()=>setShowPackageModal(true)} style={{background:actionBg,color:actionFg,padding:"10px 16px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ מכירת חבילה ללקוחה")}</button>
  <button onClick={()=>setShowWaitlistModal(true)} style={{background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-xl)",padding:"10px 16px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-xs)"}}>{tr("רשימת המתנה")}</button>
  </div>
  </div>
@@ -11989,7 +11993,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                     {Number(newOffering.sessions)>0&&Number(newOffering.price)>0&&(
  <p style={{fontSize:"var(--t-sm)",color:pcDeep,fontWeight:600}}>₪{Math.round(Number(newOffering.price)/Number(newOffering.sessions))} {tr("לטיפול")}</p>
                     )}
- <button onClick={handleSaveOffering} disabled={isBusy("saveOffering")} className="primary-btn" style={{background:pcGrad,color:"var(--pc-contrast)",padding:"9px 0",fontSize:"var(--t-sm)"}}>{isBusy("saveOffering")?<Spinner inline label={tr("שומרת")}/>:tr("הוספה לקטלוג")}</button>
+ <button onClick={handleSaveOffering} disabled={isBusy("saveOffering")} className="primary-btn" style={{background:actionBg,color:actionFg,padding:"9px 0",fontSize:"var(--t-sm)"}}>{isBusy("saveOffering")?<Spinner inline label={tr("שומרת")}/>:tr("הוספה לקטלוג")}</button>
  </div>
                 )}
                 {offerings.length===0&&!showOfferingForm?(
@@ -12024,7 +12028,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                             {tr("↩ ביטול")}
  </button>
                         )}
- <button onClick={()=>handleUsePackageSession(pkg)} style={{background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-lg)",padding:"6px 12px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",fontWeight:600}}>
+ <button onClick={()=>handleUsePackageSession(pkg)} style={{background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-lg)",padding:"6px 12px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",fontWeight:600}}>
                         {tr("✓ השתמשי")}
  </button>
  </div>
@@ -12138,7 +12142,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
         onManual={rebookNext.receiptId ? (args)=>{ setShowReceipt(null); openRebookForm(args); } : openRebookForm}
         createAppointment={rebookNext.receiptId ? async (args)=>{ const row = await insertRebookAppointment(args); if (row) setRebookDone({ receiptId: rebookNext.receiptId, appt: row }); return row; } : insertRebookAppointment}
         onQueued={refreshWaQueue} onOpened={markRebookMessageOpened} onClose={()=>setRebookNext(null)} toast={toast} bufferOf={apptBufferOf}
-        pc={pc} pcGrad={pcGrad} pcTint={pcTint} pcDeep={pcDeep}/>)}
+        pc={pc} pcGrad={actionBg} pcTint={pcTint} pcDeep={pcDeep}/>)}
       {formAnswersFor&&(<FormAnswersSheet form={formAnswersFor} tenantId={settings?.tenant_id} label={FORM_TYPES.find(ft=>ft.key===formAnswersFor.form_type)?.label} onClose={()=>setFormAnswersFor(null)} pcTint={pcTint}/>)}
       {clientPageFor&&(<ClientPageSheet client={clientPageFor} onClose={()=>setClientPageFor(null)} toast={toast} pc={pc} pcDeep={pcDeep} pcTint={pcTint}/>)}
       {depositLink&&(<DepositLinkSheet info={depositLink} onClose={()=>setDepositLink(null)} toast={toast} pc={pc} pcTint={pcTint}/>)}
@@ -12350,7 +12354,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:6,marginTop:16}}>
  <button onClick={closeApptModal} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line-2)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("סגירה")}</button>
- <button onClick={handleSave} disabled={isBusy("saveAppt")||!apptDayHours||apptSelectedTaken} className="primary-btn" style={{flex:2,padding:"11px 0",background:apptSelectedTaken?"var(--danger)":pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)",opacity:(apptDayHours&&!apptSelectedTaken)?1:0.6,cursor:(apptDayHours&&!apptSelectedTaken)?undefined:"not-allowed"}}>{isBusy("saveAppt")?<Spinner inline label={tr("שומרת")}/>:!apptDayHours?tr("סגור ביום זה"):apptSelectedTaken?tr("השעה תפוסה"):editingAppointmentId?tr("עדכון"):(apptRepeat.on&&apptRepeat.count>1)?tr("קביעת {0} תורים ✓", [apptRepeat.count]):tr("שמירה")}</button>
+ <button onClick={handleSave} disabled={isBusy("saveAppt")||!apptDayHours||apptSelectedTaken} className="primary-btn" style={{flex:2,padding:"11px 0",background:apptSelectedTaken?"var(--danger)":actionBg,color:actionFg,fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)",opacity:(apptDayHours&&!apptSelectedTaken)?1:0.6,cursor:(apptDayHours&&!apptSelectedTaken)?undefined:"not-allowed"}}>{isBusy("saveAppt")?<Spinner inline label={tr("שומרת")}/>:!apptDayHours?tr("סגור ביום זה"):apptSelectedTaken?tr("השעה תפוסה"):editingAppointmentId?tr("עדכון"):(apptRepeat.on&&apptRepeat.count>1)?tr("קביעת {0} תורים ✓", [apptRepeat.count]):tr("שמירה")}</button>
  </div>
               {/* Nothing under Save (owner decision 4): "התחלתי" and "הלקוחה לא הגיעה" moved into "עוד פעולות" at the top. */}
  </Sheet>
@@ -12368,7 +12372,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           and the drawers still come out on top. */}
       {showImportHub&&(
  <Sheet open onClose={()=>setShowImportHub(false)} width={440} zIndex={1050} className="pop-in" title={tr("ייבוא נתונים")}>
- <ImportFromSystem pc={pc} pcTint={pcTint} pcGrad={pcGrad} zIndex={1070} onImported={()=>{ loadAll(); }}/>
+ <ImportFromSystem pc={pc} pcTint={pcTint} pcGrad={actionBg} zIndex={1070} onImported={()=>{ loadAll(); }}/>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.7,marginBottom:16}}>{tr("יש לך רשימה באקסל, בטלפון או בתוכנה אחרת? אפשר להעביר אותה לכאן בכמה דקות, בלי להקליד הכל מחדש. בחרי מה להעביר:")}</p>
                 {renderImportChooser()}
  <button onClick={()=>setShowImportHub(false)} style={{width:"100%",marginTop:14,padding:"11px 0",background:"var(--surface)",color:"var(--ink-2)",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit"}}>{tr("אולי מאוחר יותר")}</button>
@@ -12412,7 +12416,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  );})()}
 
  <div style={{display:"flex",gap:8}}>
- <button onClick={goToImportMapping} disabled={!importText.trim()} className="primary-btn" style={{flex:2,padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",opacity:importText.trim()?1:0.5,boxShadow:"var(--shadow-accent)"}}>{tr("המשיכי להתאמת עמודות ←")}</button>
+ <button onClick={goToImportMapping} disabled={!importText.trim()} className="primary-btn" style={{flex:2,padding:"12px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)",opacity:importText.trim()?1:0.5,boxShadow:"var(--shadow-accent)"}}>{tr("המשיכי להתאמת עמודות ←")}</button>
  <button onClick={()=>{setShowImportModal(false);resetImport();}} style={{flex:1,padding:"12px 0",background:"var(--surface)",color:"var(--ink-2)",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",fontSize:"var(--t-md)",cursor:"pointer",fontFamily:"inherit"}}>{tr("ביטול")}</button>
  </div>
  </>)}
@@ -12508,7 +12512,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  )}
 
  <div style={{display:"flex",gap:8}}>
- <button onClick={importTarget==="appts"?importAppointments:importTarget==="services"?importServices:importContacts} disabled={importing||!hasName||built.rows.length-existingClientCount<=0} className="primary-btn" style={{flex:2,padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",opacity:(importing||!hasName||built.rows.length-existingClientCount<=0)?0.5:1,boxShadow:"var(--shadow-accent)"}}>{importing?<Spinner inline label={tr("מייבאת")}/>:tr("ייבוא {0} {1}", [built.rows.length-existingClientCount, importSpec.unit])}</button>
+ <button onClick={importTarget==="appts"?importAppointments:importTarget==="services"?importServices:importContacts} disabled={importing||!hasName||built.rows.length-existingClientCount<=0} className="primary-btn" style={{flex:2,padding:"12px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)",opacity:(importing||!hasName||built.rows.length-existingClientCount<=0)?0.5:1,boxShadow:"var(--shadow-accent)"}}>{importing?<Spinner inline label={tr("מייבאת")}/>:tr("ייבוא {0} {1}", [built.rows.length-existingClientCount, importSpec.unit])}</button>
  <button onClick={()=>setImportStage("paste")} style={{flex:1,padding:"12px 0",background:"var(--surface)",color:"var(--ink-2)",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",fontSize:"var(--t-md)",cursor:"pointer",fontFamily:"inherit"}}>{tr("→ חזרה")}</button>
  </div>
  </>);
@@ -12542,7 +12546,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
    )}
  </div>
  <div style={{display:"flex",gap:8}}>
- <button onClick={()=>{setShowImportModal(false);resetImport();}} className="primary-btn" style={{flex:2,padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",boxShadow:"var(--shadow-accent)"}}>{tr("סיום")}</button>
+ <button onClick={()=>{setShowImportModal(false);resetImport();}} className="primary-btn" style={{flex:2,padding:"12px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)",boxShadow:"var(--shadow-accent)"}}>{tr("סיום")}</button>
  <button onClick={resetImport} style={{flex:1,padding:"12px 0",background:"var(--surface)",color:"var(--ink-2)",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",fontSize:"var(--t-md)",cursor:"pointer",fontFamily:"inherit"}}>{tr("ייבוא נוסף")}</button>
  </div>
  </>)}
@@ -12574,7 +12578,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:6,marginTop:16}}>
  <button onClick={()=>setShowClientModal(false)} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button onClick={handleSaveClient} disabled={isBusy("saveClient")} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{isBusy("saveClient")?<Spinner inline label={tr("שומרת")}/>:tr("שמירה")}</button>
+ <button onClick={handleSaveClient} disabled={isBusy("saveClient")} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{isBusy("saveClient")?<Spinner inline label={tr("שומרת")}/>:tr("שמירה")}</button>
  </div>
  </Sheet>
       )}
@@ -12593,7 +12597,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:6,marginTop:16}}>
  <button onClick={()=>setShowLeadModal(false)} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button onClick={handleSaveLead} disabled={isBusy("saveLead")} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{isBusy("saveLead")?<Spinner inline label={tr("שומרת")}/>:tr("שמירה")}</button>
+ <button onClick={handleSaveLead} disabled={isBusy("saveLead")} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{isBusy("saveLead")?<Spinner inline label={tr("שומרת")}/>:tr("שמירה")}</button>
  </div>
  </Sheet>
       )}
@@ -12641,7 +12645,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               )}
  <div style={{display:"flex",gap:6}}>
  <button onClick={closeBulk} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button onClick={()=>setBulkStep("confirm")} disabled={!bulkMessage.trim()||withPhone===0} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("המשיכי")}</button>
+ <button onClick={()=>setBulkStep("confirm")} disabled={!bulkMessage.trim()||withPhone===0} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("המשיכי")}</button>
  </div>
             </>)}
 
@@ -12681,7 +12685,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   ))}
  </div>
               )}
- <button onClick={closeBulk} className="primary-btn" style={{width:"100%",padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("סיימתי")}</button>
+ <button onClick={closeBulk} className="primary-btn" style={{width:"100%",padding:"12px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("סיימתי")}</button>
             </>)}
  </Sheet>
         );
@@ -12786,7 +12790,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
             )}
  {/* A client membership: "יש לה מנוי: נשארו 1 מתוך 2", one tap to cover a treatment with a credit (app/MembershipTill.jsx). */}
- {!isDemoTenantId(settings?.tenant_id)&&cashierClient?.id&&(<MembershipTill clientId={String(cashierClient.id)} items={cashierItems} blocked={drawFromPackage&&!!cashierPackage} onChange={setMembershipAdj} pc={pc} pcGrad={pcGrad} pcDeep={pcDeep}/>)}
+ {!isDemoTenantId(settings?.tenant_id)&&cashierClient?.id&&(<MembershipTill clientId={String(cashierClient.id)} items={cashierItems} blocked={drawFromPackage&&!!cashierPackage} onChange={setMembershipAdj} pc={pc} pcGrad={actionBg} pcDeep={pcDeep}/>)}
  {giftVouchersVisible(settings)&&(<VoucherRedeemTill due={voucherDue} applied={voucherAdj} onApplied={setVoucherAdj} onCleared={()=>setVoucherAdj(null)} toast={toast} pc={pc} pcTint={pcTint} isDemo={isDemoTenantId(settings?.tenant_id)}/>)}
  <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:5}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",fontWeight:600}}>{tr("אמצעי תשלום")}</p>
@@ -12861,7 +12865,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {growWaiting&&<p id="cashier-grow-waiting" data-testid="cashier-grow-waiting" role="status" style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.5,margin:"0 0 8px"}}>{tr("דף התשלום של Grow מחכה ללקוחה. כשהיא משלמת, התשלום נרשם לבד, ולכן \"רשמי תשלום\" כבוי עד אז, כדי שלא יירשם פעמיים.")}</p>}
  <div style={{display:"flex",gap:6}}>
  <button onClick={()=>setShowCashier(false)} className="primary-btn" style={{flex:1,padding:"12px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button data-testid="cashier-save" onClick={handleSaveReceipt} disabled={isBusy("saveReceipt")||growWaiting} aria-describedby={growWaiting?"cashier-grow-waiting":undefined} className="primary-btn" style={{flex:2,padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",opacity:growWaiting?0.5:1,cursor:growWaiting?"not-allowed":"pointer"}}>{isBusy("saveReceipt")?<Spinner inline label={tr("שומרת")}/>:tr("רשמי תשלום")}</button>
+ <button data-testid="cashier-save" onClick={handleSaveReceipt} disabled={isBusy("saveReceipt")||growWaiting} aria-describedby={growWaiting?"cashier-grow-waiting":undefined} className="primary-btn" style={{flex:2,padding:"12px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)",opacity:growWaiting?0.5:1,cursor:growWaiting?"not-allowed":"pointer"}}>{isBusy("saveReceipt")?<Spinner inline label={tr("שומרת")}/>:tr("רשמי תשלום")}</button>
  </div>
  </Sheet>
       )}
@@ -12949,7 +12953,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div data-testid="consent-prompt" style={{margin:"0 24px 14px",padding:"12px 14px",borderRadius:"var(--r-md)",background:"var(--surface-2)",border:"1px solid var(--line-2)"}}>
  <p style={{fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink)",lineHeight:1.5,marginBottom:9}}>{tr("שאלת אם היא מאשרת לקבל עדכונים ומבצעים?")}</p>
  <div style={{display:"flex",gap:8}}>
- <button onClick={()=>saveClientMarketing(cl,consentFields("manual"),"ההסכמה לדיוור נשמרה")} disabled={isBusy("clientMarketing")} className="primary-btn" style={{flex:1,minHeight:44,padding:"10px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("כן, אישרה")}</button>
+ <button onClick={()=>saveClientMarketing(cl,consentFields("manual"),"ההסכמה לדיוור נשמרה")} disabled={isBusy("clientMarketing")} className="primary-btn" style={{flex:1,minHeight:44,padding:"10px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("כן, אישרה")}</button>
  <button onClick={()=>setConsentAskFor(null)} style={{flex:1,minHeight:44,padding:"10px 0",border:"1px solid var(--line-2)",borderRadius:"var(--r-md)",background:"var(--surface)",color:"var(--ink-2)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{tr("לא עכשיו")}</button>
  </div>
  </div>
@@ -13035,7 +13039,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
                 )}
  <div style={{display:"flex",gap:6,marginTop:10}}>
- <button onClick={confirmRebook} disabled={isBusy("rebook")} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",fontWeight:700}}>{isBusy("rebook")?<Spinner inline label={tr("קובעת")}/>:tr("קביעת התור")}</button>
+ <button onClick={confirmRebook} disabled={isBusy("rebook")} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)",fontWeight:700}}>{isBusy("rebook")?<Spinner inline label={tr("קובעת")}/>:tr("קביעת התור")}</button>
  <button onClick={editRebook} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line-2)",background:"var(--surface)",color:"var(--ink-2)",fontSize:"var(--t-sm)"}}>{tr("שינוי")}</button>
  </div>
  {sheetButton}
@@ -13047,7 +13051,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               {(()=>{const cl=clients.find(c=>String(c.id)===String(showReceipt.client_id));return cl?.phone?(
  <button onClick={async()=>{if(isBusy("sendReceipt"))return;setBusyKey("sendReceipt",true);try{await sendReceiptToClient(showReceipt);}finally{setBusyKey("sendReceipt",false);}}} disabled={isBusy("sendReceipt")} className="primary-btn" style={{flex:1,padding:"11px 0",background:"#25D366",color:"#fff",fontSize:"var(--t-xs)",border:"none"}}>{isBusy("sendReceipt")?<Spinner inline label={tr("שולחת")}/>:tr("שליחה ללקוחה")}</button>
               ):null;})()}
- <button onClick={()=>setShowReceipt(null)} className="primary-btn" style={{flex:1,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-xs)"}}>{tr("סגירה")}</button>
+ <button onClick={()=>setShowReceipt(null)} className="primary-btn" style={{flex:1,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-xs)"}}>{tr("סגירה")}</button>
  </div>
               {/* VOID. A cancelling record, never an edit and never a delete:
                   the reason is required, the original stays exactly as it was,
@@ -13164,7 +13168,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:6,marginTop:16}}>
  <button onClick={closePersonalEditor} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button onClick={handleSavePersonal} disabled={isBusy("savePersonal")} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{isBusy("savePersonal")?<Spinner inline label={tr("שומרת")}/>:tr("שמירה")}</button>
+ <button onClick={handleSavePersonal} disabled={isBusy("savePersonal")} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{isBusy("savePersonal")?<Spinner inline label={tr("שומרת")}/>:tr("שמירה")}</button>
  </div>
                 {personalDraft.ids.length>0&&(
  <button onClick={()=>handleDeletePersonal(appointments.find(a=>a.id===personalDraft.ids[0])||{id:personalDraft.ids[0],name:personalDraft.title,series_id:personalDraft.seriesId})} style={{width:"100%",marginTop:8,background:"none",border:"none",color:"var(--danger)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",padding:"8px 0"}}>{tr("מחיקת האירוע")}</button>
@@ -13218,7 +13222,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:6,marginTop:16}}>
  <button onClick={()=>setShowPackageModal(false)} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button onClick={handleSavePackage} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("שמירה")}</button>
+ <button onClick={handleSavePackage} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("שמירה")}</button>
  </div>
  </Sheet>
       )}
@@ -13343,7 +13347,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
       )}
 
-      {showBook&&<ProtocolBook512 full={planInfo.status==="active"} onClose={()=>setShowBook(false)} onContact={()=>{setShowBook(false);setShowHelp(true);}} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad}/>}
+      {showBook&&<ProtocolBook512 full={planInfo.status==="active"} onClose={()=>setShowBook(false)} onContact={()=>{setShowBook(false);setShowHelp(true);}} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={actionBg}/>}
 
       {/* PROTOCOL MODAL */}
       {showProtocolModal&&(
@@ -13361,7 +13365,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               <textarea value={newProtocol.notes} onChange={e=>setNewProtocol({...newProtocol,notes:e.target.value})} placeholder={tr("הערות / התוויות נגד")} rows={2} style={{width:"100%",border:"1px solid var(--line)",borderRadius:"var(--r-sm)",padding:"9px 12px",fontSize:"var(--t-xs)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:pcTint,resize:"none"}}/>
               <div style={{display:"flex",gap:8,marginTop:4}}>
                 <button onClick={()=>setShowProtocolModal(false)} style={{flex:1,padding:"11px 0",background:"var(--surface)",color:"var(--ink-2)",border:"1px solid var(--line)",borderRadius:"var(--r-sm)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{tr("ביטול")}</button>
-                <button onClick={handleSaveProtocol} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("שמירה")}</button>
+                <button onClick={handleSaveProtocol} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("שמירה")}</button>
               </div>
             </div>
           </Sheet>
@@ -13380,7 +13384,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:6,marginTop:16}}>
  <button onClick={()=>setShowWaitlistModal(false)} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button onClick={handleSaveWaitlist} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("שמירה")}</button>
+ <button onClick={handleSaveWaitlist} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("שמירה")}</button>
  </div>
  </Sheet>
       )}
@@ -13413,7 +13417,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </label>
 
  <div style={{display:"flex",gap:8}}>
- <button onClick={saveCommunityPost} disabled={savingPost} className="primary-btn" style={{flex:1,padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",opacity:savingPost?0.6:1}}>{savingPost?<Spinner inline label={tr("מפרסם")}/>:tr("פרסום")}</button>
+ <button onClick={saveCommunityPost} disabled={savingPost} className="primary-btn" style={{flex:1,padding:"12px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)",opacity:savingPost?0.6:1}}>{savingPost?<Spinner inline label={tr("מפרסם")}/>:tr("פרסום")}</button>
  <button onClick={()=>setShowPostModal(false)} style={{padding:"12px 18px",background:"var(--surface)",color:"var(--ink-2)",border:"1px solid var(--pc-tint)",borderRadius:"var(--r-sm)",fontSize:"var(--t-md)",cursor:"pointer",fontFamily:"inherit"}}>{tr("ביטול")}</button>
  </div>
  </Sheet>
@@ -13553,7 +13557,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{borderTop:"1px solid var(--line)",paddingTop:12,marginTop:4}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginBottom:4,fontWeight:700}}>{tr("התראות דפדפן")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginBottom:8,lineHeight:1.5}}>{tr("תור חדש וביטול תור מגיעים לכאן במקום בוואטסאפ. הפעילי כדי לקבל אותם גם כשהאפליקציה סגורה.")}</p>
- <PushSubscribeButton pc={pc} pcGrad={pcGrad} />
+ <PushSubscribeButton pc={pc} pcGrad={actionBg} />
  </div>
  </>)}
  {inG("business")&&(<>
@@ -13577,7 +13581,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
      <>
        <div style={{display:"flex",gap:6,alignItems:"stretch",marginBottom:8}}>
          <input readOnly value={scanLink} onFocus={e=>e.target.select()} aria-label={tr("קישור סורק העור")} dir="ltr" style={{flex:1,minWidth:0,border:"1px solid var(--line-2)",borderRadius:"var(--r-xs)",padding:"9px 10px",fontSize:"var(--t-xs)",fontFamily:"ui-monospace, monospace",color:"var(--ink-2)",background:"var(--surface)",textOverflow:"ellipsis"}}/>
-         <button onClick={()=>copyPublicLink("scan")} className="primary-btn" style={{padding:"9px 14px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",whiteSpace:"nowrap",boxShadow:"var(--shadow-accent)"}}>{tr("העתקת קישור")}</button>
+         <button onClick={()=>copyPublicLink("scan")} className="primary-btn" style={{padding:"9px 14px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)",whiteSpace:"nowrap",boxShadow:"var(--shadow-accent)"}}>{tr("העתקת קישור")}</button>
        </div>
        {scanQr && (
          <div style={{display:"flex",gap:12,alignItems:"center"}}>
@@ -13635,7 +13639,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <input type="password" value={pwCurrent} onChange={e=>setPwCurrent(e.target.value)} placeholder={tr("סיסמה נוכחית")} autoComplete="current-password" style={{width:"100%",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",padding:"9px 12px",fontSize:"var(--t-sm)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface-2)"}}/>
  <input type="password" value={pwNew} onChange={e=>setPwNew(e.target.value)} placeholder={tr("סיסמה חדשה (לפחות 8 תווים)")} autoComplete="new-password" style={{width:"100%",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",padding:"9px 12px",fontSize:"var(--t-sm)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface-2)"}}/>
  <input type="password" value={pwConfirm} onChange={e=>setPwConfirm(e.target.value)} placeholder={tr("אימות סיסמה חדשה")} autoComplete="new-password" style={{width:"100%",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",padding:"9px 12px",fontSize:"var(--t-sm)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface-2)"}}/>
- <button onClick={handleChangePassword} disabled={isBusy("changePw")} className="primary-btn" style={{padding:"10px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",marginTop:2}}>{isBusy("changePw")?<Spinner inline label={tr("מעדכנת")}/>:tr("עדכון סיסמה")}</button>
+ <button onClick={handleChangePassword} disabled={isBusy("changePw")} className="primary-btn" style={{padding:"10px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)",marginTop:2}}>{isBusy("changePw")?<Spinner inline label={tr("מעדכנת")}/>:tr("עדכון סיסמה")}</button>
  </div>
  </div>
 
@@ -13714,7 +13718,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                           {(slugNote||slugError(slugDraft))&&<p style={{fontSize:"var(--t-xs)",color:"var(--danger)",fontWeight:600}}>{slugNote||slugError(slugDraft)}</p>}
  <div style={{display:"flex",gap:6}}>
  <button onClick={()=>{setSlugDraft(null);setSlugNote("");}} style={{flex:1,background:"var(--surface)",border:"1px solid var(--line)",borderRadius:"var(--r-sm)",padding:"8px 0",fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink-2)",cursor:"pointer",fontFamily:"inherit"}}>{tr("ביטול")}</button>
- <button onClick={saveSlug} disabled={slugBusy||!!slugError(slugDraft)} style={{flex:2,background:pcGrad,border:"none",borderRadius:"var(--r-sm)",padding:"8px 0",fontSize:"var(--t-sm)",fontWeight:700,color:"var(--pc-contrast)",cursor:"pointer",fontFamily:"inherit",opacity:(slugBusy||!!slugError(slugDraft))?0.5:1}}>{slugBusy?<Spinner inline label={tr("שומרת")}/>:tr("שמירת הכתובת")}</button>
+ <button onClick={saveSlug} disabled={slugBusy||!!slugError(slugDraft)} style={{flex:2,background:actionBg,border:"none",borderRadius:"var(--r-sm)",padding:"8px 0",fontSize:"var(--t-sm)",fontWeight:700,color:actionFg,cursor:"pointer",fontFamily:"inherit",opacity:(slugBusy||!!slugError(slugDraft))?0.5:1}}>{slugBusy?<Spinner inline label={tr("שומרת")}/>:tr("שמירת הכתובת")}</button>
  </div>
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",lineHeight:1.5}}>{tr("אפשר בעברית או באנגלית. כתובת באנגלית נשארת קצרה ונקייה כשמעתיקים אותה לאינסטגרם ולוואטסאפ. הקישור הישן ימשיך לעבוד תמיד.")}</p>
                         </>)}
@@ -13725,7 +13729,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                     {settings?.tenant_id&&(
  <div style={{background:"var(--pc-tint)",borderRadius:"var(--r-md)",padding:"12px 14px",display:"flex",flexDirection:"column",gap:6}}>
  <a href={mySlug ? `${origin}/${encodeURIComponent(mySlug)}` : `${origin}/book?t=${encodeURIComponent(settings.tenant_id)}`} target="_blank" rel="noreferrer"
-   style={{display:"inline-flex",alignItems:"center",justifyContent:"center",gap:7,textDecoration:"none",background:pcGrad,color:"var(--pc-contrast)",borderRadius:"var(--r-sm)",padding:"10px 16px",fontSize:"var(--t-sm)",fontWeight:700,boxShadow:"var(--shadow-accent)"}}>
+   style={{display:"inline-flex",alignItems:"center",justifyContent:"center",gap:7,textDecoration:"none",background:actionBg,color:actionFg,borderRadius:"var(--r-sm)",padding:"10px 16px",fontSize:"var(--t-sm)",fontWeight:700,boxShadow:"var(--shadow-accent)"}}>
                         {tr("צפייה בעמוד שלי")}
  </a>
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-2)",textAlign:"center",lineHeight:1.5}}>{tr("נפתח בלשונית חדשה. מוצגת הגרסה השמורה, שינויים שטרם נשמרו לא יופיעו.")}</p>
@@ -14115,7 +14119,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{background:"var(--pc-tint)",border:`1px solid ${pc}`,borderRadius:"var(--r-sm)",padding:"10px 12px",marginBottom:8}}>
  <p style={{fontSize:"var(--t-sm)",fontWeight:700,color:pcDeep,marginBottom:4}}>{tr("המפתח שלך, מוצג פעם אחת בלבד:")}</p>
  <p style={{fontSize:"var(--t-sm)",fontFamily:"monospace",direction:"ltr",textAlign:"left",wordBreak:"break-all",background:"var(--surface)",borderRadius:"var(--r-xs)",padding:"8px 10px",userSelect:"all"}}>{leadKeyJustGenerated}</p>
- <button onClick={()=>{copyText(leadKeyJustGenerated).then(ok=>ok?toast(tr("המפתח הועתק")):toast(tr("ההעתקה נכשלה, סמני והעתיקי ידנית"),"error"));}} className="primary-btn" style={{marginTop:8,background:pcGrad,color:"var(--pc-contrast)",padding:"7px 14px",fontSize:"var(--t-sm)"}}>{tr("העתקה")}</button>
+ <button onClick={()=>{copyText(leadKeyJustGenerated).then(ok=>ok?toast(tr("המפתח הועתק")):toast(tr("ההעתקה נכשלה, סמני והעתיקי ידנית"),"error"));}} className="primary-btn" style={{marginTop:8,background:actionBg,color:actionFg,padding:"7px 14px",fontSize:"var(--t-sm)"}}>{tr("העתקה")}</button>
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",marginTop:8,marginBottom:4,fontWeight:600}}>{tr("לבונה האתר: שליחת פנייה")}</p>
  <pre style={{fontSize:"var(--t-xs)",fontFamily:"monospace",direction:"ltr",textAlign:"left",background:"var(--surface)",borderRadius:"var(--r-xs)",padding:"8px 10px",overflowX:"auto",whiteSpace:"pre",userSelect:"all"}}>{tr("curl -X POST {0}/api/leads/intake   -H \"Content-Type: application/json\"   -H \"x-api-key: {1}\"   -d '(\"name\":\"דנה לוי\",\"phone\":\"0501234567\",\"source\":\"landing-facebook\")'", [typeof window!=="undefined"?window.location.origin:"", leadKeyJustGenerated])}</pre>
  </div>
@@ -14235,7 +14239,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{fontSize:"var(--t-3xl)",marginBottom:8}}>•</div>
  <p style={{fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink)",marginBottom:4}}>{tr("עדיין לא הוספת שירותים")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.6,maxWidth:280,margin:"0 auto 12px"}}>{tr("הוסיפי את הטיפולים שאת מציעה עם המחיר ומשך הטיפול, הם יופיעו בקביעת תור, בקופה ובעמוד ההזמנות שלך.")}</p>
- <button onClick={()=>setShowTemplatePicker(true)} style={{background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-sm)",padding:"11px 20px",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit"}}>{tr("בחרי מרשימת טיפולים מוכנה")}</button>
+ <button onClick={()=>setShowTemplatePicker(true)} style={{background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-sm)",padding:"11px 20px",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit"}}>{tr("בחרי מרשימת טיפולים מוכנה")}</button>
  </div>
                   )}
                   {/* Rows marked for deletion. They leave the list immediately
@@ -14385,7 +14389,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  })()}
               {inG("clients")&&(
  <div>
- <ImportFromSystem pc={pc} pcTint={pcTint} pcGrad={pcGrad} zIndex={1070} onImported={()=>{ loadAll(); }}/>
+ <ImportFromSystem pc={pc} pcTint={pcTint} pcGrad={actionBg} zIndex={1070} onImported={()=>{ loadAll(); }}/>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.7,marginBottom:16}}>{tr("יש לך רשימה באקסל, בטלפון או בתוכנה אחרת? אפשר להעביר אותה לכאן בכמה דקות, בלי להקליד הכל מחדש. בחרי מה להעביר:")}</p>
                   {renderImportChooser()}
  <LeadSourcesEditor sources={resolveLeadSources(editSettings.automations)} pc={pc} pcTint={pcTint} onChange={(list)=>setEditSettings(prev=>{const a=(prev.automations&&typeof prev.automations==="object")?prev.automations:{};return {...prev,automations:{...a,lead_sources:list}};})}/>
@@ -14581,7 +14585,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                             if(r.ok&&d&&d.success){ setLegalAccount(a=>({...(a||{}),connected:true,provider:"morning",businessName:d.businessName||"",environment:d.environment,needsReconnect:false})); setLegalKeyId(""); setLegalSecret(""); toast(tr("החשבון חובר. מעכשיו כל תשלום יונפק כמסמך במורנינג")); }
                             else setLegalMsg((d&&d.error)||STUCK_HE);
                           }catch{ setLegalMsg(STUCK_HE); } finally { setBusyKey("legalConnect",false); }
-                        }} className="primary-btn" style={{padding:"10px 16px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{isBusy("legalConnect")?<Spinner inline label={tr("מתחברת")}/>:tr("חיבור החשבון")}</button>
+                        }} className="primary-btn" style={{padding:"10px 16px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{isBusy("legalConnect")?<Spinner inline label={tr("מתחברת")}/>:tr("חיבור החשבון")}</button>
  </div>
                     )}
                     {legalMsg&&<p style={{fontSize:"var(--t-xs)",color:"var(--danger)",lineHeight:1.5,margin:0}}>{legalMsg}</p>}
@@ -14605,7 +14609,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:6,padding:"14px 24px"}}>
  <button onClick={()=>closeSettings()} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("סגירה")}</button>
- <button onClick={saveSettingsPanel} disabled={isBusy("saveSettings")||!panelDirty} className="primary-btn" style={{flex:2,padding:"11px 0",background:panelDirty?pcGrad:"var(--line-2)",color:panelDirty?"var(--pc-contrast)":"var(--ink-3)",fontSize:"var(--t-sm)",cursor:panelDirty?"pointer":"default",display:"inline-flex",alignItems:"center",justifyContent:"center",gap:6}}>{isBusy("saveSettings")?<Spinner inline label={tr("שומרת")}/>:panelDirty?(<><BrandImage width={14} height={14} aria-hidden alt="" src={FLOWER_64} style={{width:14,height:14,objectFit:"contain"}}/>{tr("שמירה")}</>):tr("אין שינויים")}</button>
+ <button onClick={saveSettingsPanel} disabled={isBusy("saveSettings")||!panelDirty} className="primary-btn" style={{flex:2,padding:"11px 0",background:panelDirty?actionBg:"var(--line-2)",color:panelDirty?actionFg:"var(--ink-3)",fontSize:"var(--t-sm)",cursor:panelDirty?"pointer":"default",display:"inline-flex",alignItems:"center",justifyContent:"center",gap:6}}>{isBusy("saveSettings")?<Spinner inline label={tr("שומרת")}/>:panelDirty?(<><BrandImage width={14} height={14} aria-hidden alt="" src={FLOWER_64} style={{width:14,height:14,objectFit:"contain"}}/>{tr("שמירה")}</>):tr("אין שינויים")}</button>
  </div>
  </div>
  </Sheet>
@@ -14684,7 +14688,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <span><b>{tr("לא חובה:")}</b> {tr("לשמור את התמונה בכרטיס שלה. בלי הסימון נשמר רק הדוח, והתמונה לא נשמרת.")}</span>
  </label>
  <div style={{display:"flex",gap:8}}>
- <label style={{flex:1,display:"block",background:scanAgree?pc:"var(--surface-2)",color:scanAgree?"var(--pc-contrast)":"var(--ink-3)",borderRadius:"var(--r-sm)",padding:"9px 0",fontSize:"var(--t-xs)",fontWeight:700,textAlign:"center",cursor:scanAgree&&!scanLoading?"pointer":"not-allowed",pointerEvents:scanAgree&&!scanLoading?"auto":"none"}}>
+ <label style={{flex:1,display:"block",background:scanAgree?actionBg:"var(--surface-2)",color:scanAgree?actionFg:"var(--ink-3)",borderRadius:"var(--r-sm)",padding:"9px 0",fontSize:"var(--t-xs)",fontWeight:700,textAlign:"center",cursor:scanAgree&&!scanLoading?"pointer":"not-allowed",pointerEvents:scanAgree&&!scanLoading?"auto":"none"}}>
  {tr("צילום או בחירת תמונה")}
  <input type="file" accept="image/*" data-testid="skin-scan-file" disabled={!scanAgree||scanLoading} onChange={e=>{const f=e.target.files?.[0]; if(f&&scanAgree){const keep=scanKeepPhoto;setScanAskFor(null);scanClientSkin(c,f,{keepPhoto:keep});} e.target.value="";}} style={{display:"none"}}/>
  </label>
@@ -14729,7 +14733,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <LoyaltyClientCard state={loyaltyFor(c.id)} client={c} businessName={settings?.business_name} pc={pc} pcTint={pcTint} dbReady={loyaltyDb.ready} busy={isBusy("loyaltyAdjust")} onAdjust={(d,reason)=>writeLoyaltyAdjustment(c.id,d,reason)}/>
  <FeeQuestions clientId={selectedClient?.id} pc={pc} pcTint={pcTint} toast={toast} onCharged={feeCharged}/>
  {/* Her membership, or "צירוף למנוי" (app/MembershipClientCard): renders nothing unless memberships are on and ready for this business. */}
- {!isDemoTenantId(settings?.tenant_id)&&(<MembershipClientCard client={c} pc={pc} pcTint={pcTint} pcGrad={pcGrad} toast={toast}/>)}
+ {!isDemoTenantId(settings?.tenant_id)&&(<MembershipClientCard client={c} pc={pc} pcTint={pcTint} pcGrad={actionBg} toast={toast}/>)}
                       {/* Where she came from. Always shown, including when the
                           answer is "we do not know" - a blank row would read as
                           "no source", and לא ידוע is the honest version for a
@@ -14824,7 +14828,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                     cPackages.length===0?<p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)"}}>{tr("אין חבילות פעילות")}</p>
                     :cPackages.map(pkg=>(
  <div key={pkg.id} style={{background:pcTint,borderRadius:"var(--r-sm)",padding:"11px 12px",marginBottom:7}}>
- <div style={{display:"flex",justifyContent:"space-between",marginBottom:6}}><p style={{fontSize:"var(--t-xs)",fontWeight:700,color:"var(--ink)"}}>{pkg.service}</p><button onClick={()=>handleUsePackageSession(pkg)} style={{background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-md)",padding:"3px 9px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit"}}>{tr("✓ השתמשי")}</button></div>
+ <div style={{display:"flex",justifyContent:"space-between",marginBottom:6}}><p style={{fontSize:"var(--t-xs)",fontWeight:700,color:"var(--ink)"}}>{pkg.service}</p><button onClick={()=>handleUsePackageSession(pkg)} style={{background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-md)",padding:"3px 9px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit"}}>{tr("✓ השתמשי")}</button></div>
  <div style={{display:"flex",gap:2}}>{Array.from({length:Number(pkg.total_sessions)},(_,i)=><div key={i} style={{flex:1,height:6,borderRadius:"var(--r-xs)",background:i<Number(pkg.used_sessions)?pc:"var(--pc-tint)"}}/>)}</div>
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-2)",marginTop:3}}>{pkg.used_sessions}/{pkg.total_sessions}</p>
  </div>
@@ -14871,7 +14875,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <input placeholder={tr("שם הטיפול (לא חובה)")} onChange={e=>{taVal=e.target.value;}} style={{width:"100%",border:"1px solid var(--line)",borderRadius:"var(--r-sm)",padding:"8px 10px",fontSize:"var(--t-xs)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface)",marginBottom:6,boxSizing:"border-box"}}/>
  <input placeholder={tr("הערה (לא חובה)")} onChange={e=>{noteVal=e.target.value;}} style={{width:"100%",border:"1px solid var(--line)",borderRadius:"var(--r-sm)",padding:"8px 10px",fontSize:"var(--t-xs)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface)",marginBottom:8,boxSizing:"border-box"}}/>
- <button disabled={photoUploading} onClick={()=>uploadClientPhoto(beforeFile,afterFile,taVal,noteVal,c.id)} className="primary-btn" style={{width:"100%",padding:"10px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{photoUploading?<Spinner inline label={tr("מעלה")}/>:tr("שמירת התמונות")}</button>
+ <button disabled={photoUploading} onClick={()=>uploadClientPhoto(beforeFile,afterFile,taVal,noteVal,c.id)} className="primary-btn" style={{width:"100%",padding:"10px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{photoUploading?<Spinner inline label={tr("מעלה")}/>:tr("שמירת התמונות")}</button>
  </div>
  );
  })()}
@@ -14988,9 +14992,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
      pre-filled with her + the AI-matched service). Turns the scan's best moment
      from a dead end into a booking. Primary action when a service was matched. */}
  {selectedClient&&SR.matched_service&&(()=>{const svc=activeServices.find(s=>s.name===SR.matched_service);return(
- <button onClick={()=>{const c=selectedClient;setEditingAppointmentId(null);setNewAppt({clientId:c.id,name:c.name,service:svc?.name||SR.matched_service,duration:svc?.duration||60,date:formatDate(nextOpenDay(settings)),hour:settings.working_hours_start,price:svc?.price||0});setApptNote("");closeModal();setSelectedClient(null);setShowModal(true);}} className="primary-btn" style={{width:"100%",padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",marginBottom:8}}>{tr("+ קבעי טיפול")} {SR.matched_service}</button>
+ <button onClick={()=>{const c=selectedClient;setEditingAppointmentId(null);setNewAppt({clientId:c.id,name:c.name,service:svc?.name||SR.matched_service,duration:svc?.duration||60,date:formatDate(nextOpenDay(settings)),hour:settings.working_hours_start,price:svc?.price||0});setApptNote("");closeModal();setSelectedClient(null);setShowModal(true);}} className="primary-btn" style={{width:"100%",padding:"12px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)",marginBottom:8}}>{tr("+ קבעי טיפול")} {SR.matched_service}</button>
  );})()}
- <button onClick={closeModal} className="primary-btn" style={{width:"100%",padding:"12px 0",background:(selectedClient&&SR.matched_service)?"var(--surface)":pcGrad,color:(selectedClient&&SR.matched_service)?"var(--ink-2)":"var(--pc-contrast)",border:(selectedClient&&SR.matched_service)?"1px solid var(--line-2)":"none",fontSize:"var(--t-md)"}}>{tr("סגירה")}</button>
+ <button onClick={closeModal} className="primary-btn" style={{width:"100%",padding:"12px 0",background:(selectedClient&&SR.matched_service)?"var(--surface)":actionBg,color:(selectedClient&&SR.matched_service)?"var(--ink-2)":actionFg,border:(selectedClient&&SR.matched_service)?"1px solid var(--line-2)":"none",fontSize:"var(--t-md)"}}>{tr("סגירה")}</button>
  {!viewScan&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",textAlign:"center",marginTop:8}}>{tr("הסריקה נשמרה לכרטיס הלקוחה")}</p>}
  </Sheet>
       ); })()}

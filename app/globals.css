@@ -25,6 +25,14 @@
   --k-cream: #FBF8F1;
   --k-petal: #FBEDE9;
   --k-sage: #DCE4D5;
+  /* Plum: Kalmea's ACTION colour inside her dashboard only (owner decision 2026-12-28, map round 4): the main button, the
+     active tab, the keyboard focus ring. Green and cream stay the identity (text, headings, page). Never on her public
+     pages: [slug], booking, pay, review, skin scan and client pages wear HER colour (--pc-*), and none of them reads these.
+     Contrast (checked): white on plum 8.8:1, plum on cream 8.3:1, plum on its tint 7.6:1, hover plum + white 11.4:1, plum on tint-2 6.6:1. */
+  --k-plum: #6B3A5B;
+  --k-plum-deep: #552C48;
+  --k-plum-tint: #F4ECF1;
+  --k-plum-tint-2: #EADBE5;
 
   /* — Brand palette (fixed base) — */
   --bg: var(--k-cream);     /* app background: cream */
@@ -189,6 +197,15 @@
      ad-checklist.png's buttons are plain solid green with no border, so
      this is a real but occasional detail, not on every pill in the ads. */
   --brand-gold-hairline: #C2A06B;
+
+  /* — Action (dashboard only) — the semantic names screens use; values come from the --k-plum family above. */
+  --action: var(--k-plum);             /* main call to action, active tab / segment */
+  --action-hover: var(--k-plum-deep);
+  --action-contrast: #FFFFFF;          /* text ON --action (8.8:1) */
+  --action-tint: var(--k-plum-tint);   /* soft selected background */
+  --action-tint-2: var(--k-plum-tint-2);
+  --action-text: var(--k-plum);        /* action-coloured text on cream/white (8.3:1) */
+  --focus-ring: var(--k-plum);         /* keyboard focus, 3px, 8.3:1 on cream */
 
   /* — Brand typography (aliases; the stacks live in --sans / --display) — */
   --brand-font-display: var(--display);
