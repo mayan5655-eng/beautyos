@@ -4559,5 +4559,7 @@
  "הטפסים": "Forms",
  "הפניות": "Inquiries",
  "רשימת ההמתנה": "Waitlist",
- "חלק מההיסטוריה לא נטען ({0}), כי יש יותר מ-{1} רשומות. מה שמוצג חלקי, וגם סכומים שמחושבים ממנו. כתבי לנו ונטפל בזה.": "Part of your history did not load ({0}), because there are more than {1} records. What you see is partial, and so are totals calculated from it. Write to us and we will sort it out."
+ "חלק מההיסטוריה לא נטען ({0}), כי יש יותר מ-{1} רשומות. מה שמוצג חלקי, וגם סכומים שמחושבים ממנו. כתבי לנו ונטפל בזה.": "Part of your history did not load ({0}), because there are more than {1} records. What you see is partial, and so are totals calculated from it. Write to us and we will sort it out.",
+ "בדמו אי אפשר לשמור הגדרות": "Settings can't be saved in the demo",
+ "יימחקו: כרטיס הלקוחה, טפסים והצהרות בריאות, תמונות, ביקורות, פניות והודעות הוואטסאפ שלה, ותוצאות לפני ואחרי ששייכת לכרטיס שלה, גם אם פורסמו בעמוד העסק. התורים והתשלומים נשארים בחשבון שלך, בלי שם ובלי טלפון, כי חובה לשמור רישומי חשבונאות. תוצאה שנשמרה בלי לבחור לקוחה לא נמחקת מכאן: אפשר למחוק אותה במסך התוצאות. אי אפשר לבטל. אם היא ביקשה עותק, כדאי להוריד אותו לפני.": "This will delete: the client's card, forms and health declarations, photos, reviews, leads and her WhatsApp messages, and the before-and-after results linked to her card, even if published on your business page. Appointments and payments stay in your account, without name or phone, because accounting records must be kept. A result saved without choosing a client isn't deleted here: you can delete it on the results screen. This can't be undone. If she asked for a copy, download it first."
 }

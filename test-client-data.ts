@@ -29,6 +29,7 @@ const COLUMNS: Record<string, string[]> = {
   client_memberships: ['id', 'tenant_id', 'client_id', 'client_name', 'client_phone', 'status', 'cancelled_by', 'cancelled_at', 'token_id', 'process_id', 'next_retry_on', 'charge_lock_at', 'link_id'],
   grow_card_tokens: ['id', 'tenant_id', 'client_id', 'revoked_at', 'token_ref'],
   membership_redemptions: ['id', 'tenant_id', 'client_id', 'membership_id'],
+  treatment_results: ['id', 'tenant_id', 'client_id', 'before_url', 'after_url'],
 };
 function fakeDb(tables: Record<string, Row[]>, opts: { missingTables?: string[]; failDelete?: string[]; files?: Record<string, Array<{ name: string; id: string | null }>>; wrongColumn?: Record<string, string> } = {}) {
   const removed: string[] = [];
@@ -131,6 +132,12 @@ const seed = () => ({
   ],
   waitlist: [{ id: 'w1', tenant_id: T, phone: '0501234567', client_name: 'דנה' }],
   grow_payments: [{ id: 'g1', tenant_id: T, client_id: 'c1', client_name: 'דנה' }],
+  // her before/after results (MD-13): one still private, one published (public URL); another client's; one never linked
+  treatment_results: [
+    { id: 'tr1', tenant_id: T, client_id: 'c1', before_url: `${T}/results/before_a.jpg`, after_url: `https://p.supabase.co/storage/v1/object/public/community-images/${T}/results/after_a.jpg` },
+    { id: 'tr2', tenant_id: T, client_id: 'c2', before_url: null, after_url: `${T}/results/after_b.jpg` },
+    { id: 'tr3', tenant_id: T, client_id: null, before_url: null, after_url: `${T}/results/after_c.jpg` },
+  ],
 }) as Record<string, Row[]>;
 
 // phone shapes and error classification
@@ -160,7 +167,8 @@ assert.ok(isColumnMissing({ code: '42703' }) && isColumnMissing({ code: 'PGRST20
     assert.equal(r.data.sections.waitlist.length, 1);
     assert.ok(!('sign_token' in r.data.sections.forms[0]) && !JSON.stringify(r.data).includes('SECRET-TOKEN'), 'secret-like fields are never exported');
     assert.ok(!JSON.stringify(r.data).includes('אחרת'), 'nothing from another business');
-    assert.ok(r.data.notes.some((n) => n.startsWith('treatment_results')), 'it says plainly that published results are not included');
+    assert.equal(r.data.sections.before_after_results.length, 1, 'her linked before/after result is in her copy');
+    assert.ok(r.data.notes.some((n) => n.startsWith('treatment_results')), 'it says plainly that results never linked to her card are not included');
     const csv = exportToCsv(r.data);
     assert.ok(csv.startsWith('﻿') && csv.includes('תורים (1)') && csv.includes('תשלומים (1)') && csv.includes('250'));
   }
@@ -193,7 +201,8 @@ assert.ok(isColumnMissing({ code: '42703' }) && isColumnMissing({ code: 'PGRST20
   assert.deepEqual(data.leads.map((l) => l.id), ['ld3'], 'her lead (linked and by phone) is gone; an unrelated lead stays');
   assert.equal(data.slot_offers.length, 0);
   assert.deepEqual(data.owner_notifications.map((n) => n.id), ['n2'], 'the owner notifications about her bookings are gone');
-  assert.deepEqual(db.removed.sort(), [`${T}/clients/c1/a.jpg`, `${T}/clients/c1/scans/s1.jpg`], 'her files, including those in a sub-folder, and nothing else');
+  assert.deepEqual(db.removed.sort(), [`${T}/clients/c1/a.jpg`, `${T}/clients/c1/scans/s1.jpg`, `${T}/results/after_a.jpg`, `${T}/results/before_a.jpg`].sort(), 'her files, including those in a sub-folder, and her result photos (private and published), and nothing else');
+  assert.deepEqual(data.treatment_results.map((x) => x.id), ['tr2', 'tr3'], 'her results are gone; another client\'s and an unlinked one stay');
   const a1 = data.appointments.find((a) => a.id === 'a1')!;
   assert.equal(a1.name, ANONYMOUS_NAME_HE); assert.equal(a1.client_phone, null); assert.equal(a1.note, null); assert.equal(a1.client_id, null); assert.equal(a1.date, '2026-10-01');
   const a4 = data.appointments.find((a) => a.id === 'a4')!;
@@ -204,7 +213,8 @@ assert.ok(isColumnMissing({ code: '42703' }) && isColumnMissing({ code: 'PGRST20
   assert.equal(data.packages[0].client_name, ANONYMOUS_NAME_HE);
   assert.equal(data.grow_payments[0].client_name, ANONYMOUS_NAME_HE, 'card payments through Grow lose her name too');
   assert.equal(data.appointments.find((a) => a.id === 'a3')!.name, 'אחרת', 'another business\'s appointment untouched');
-  assert.ok(r.steps.some((s) => s.table === 'treatment_results' && s.action === 'skipped'), 'published results are reported as NOT covered');
+  assert.ok(r.steps.some((s) => s.table === 'treatment_results' && s.action === 'deleted' && s.count === 1 && /not covered/.test(s.note || '')), 'her results are deleted, and results never linked to her card are reported as NOT covered');
+  assert.ok(r.steps.some((s) => s.table === 'result photos' && s.action === 'deleted' && s.count === 2));
   const again = await eraseClientData(db as never, T, 'c1');
   assert.ok(!again.ok && again.error === 'not found');
 }
@@ -244,7 +254,7 @@ assert.ok(isColumnMissing({ code: '42703' }) && isColumnMissing({ code: 'PGRST20
   const many = Array.from({ length: 250 }, (_, i) => ({ name: `f${i}.jpg`, id: `id${i}` }));
   const db = fakeDb(seed(), { files: { [`${T}/clients/c1`]: many } });
   assert.ok((await eraseClientData(db as never, T, 'c1')).ok);
-  assert.equal(db.removed.length, 250, 'every file is removed, not just the first page');
+  assert.equal(db.removed.filter((p) => p.includes('/clients/')).length, 250, 'every file is removed, not just the first page');
   const data = seed(); const before = JSON.stringify(data);
   const r = await eraseClientData(fakeDb(data) as never, T, 'zzz');
   assert.ok(!r.ok && JSON.stringify(data) === before);
