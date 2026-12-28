@@ -4604,5 +4604,12 @@
  "עברו {0} ימים מ{1} האחרון": "{0} days since her last {1}",
  "עברו {0} שבועות מ{1} האחרון": "{0} weeks since her last {1}",
  "רק רגע": "One moment",
- "שלחי לכולן": "Send to all"
+ "שלחי לכולן": "Send to all",
+ "בתצוגה לא נשלח כלום. הכפתור רק פותח את המסך.": "In the demo nothing is sent. The button only opens the screen.",
+ "הכפתור רק פותח את המסך. שום הודעה לא יוצאת בלי שתאשרי.": "The button only opens the screen. No message goes out until you approve it.",
+ "הצעות לפעולה": "Suggested actions",
+ "לחורים ביומן": "To the open slots",
+ "למי מגיעה תזכורת היום": "Who is due a reminder today",
+ "לרשימת הלקוחות": "To the client list",
+ "פתיחת המסך": "Open the screen"
 }

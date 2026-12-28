@@ -99,6 +99,7 @@ const OWNER_FILES = [
       'app/GrowCostNote.jsx',
       'app/ApptDepositToggle.jsx',
       'app/TrialNudge.jsx',
+      'app/AdvisorActionCards.jsx',
       'app/ProtocolBook512.jsx', 'app/BookCountdownCard.jsx', 'app/bookContinue.js',
       'app/Sheet.tsx',
       // lib modules that only build words for her screens (wrapped with --mode=lib)
