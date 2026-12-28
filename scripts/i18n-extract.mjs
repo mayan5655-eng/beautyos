@@ -184,6 +184,8 @@ export const SURFACES = {
       'app/skin-scan/page.jsx',
       // Audit 2026-12-15: public surfaces that were not checked.
       'app/GiftVoucherLink.tsx', 'app/pay/membership/[token]/MembershipLinkClient.jsx', 'app/claim/[token]/page.tsx', 'app/v/[token]/page.tsx',
+      // Her page's next free slot and treatment quiz (2026-12-28).
+      'app/PublicWow.tsx',
     ],
     // Hebrew literals here are shown through tr(value): constant lists, defaults, refusal texts.
     lookups: [
@@ -193,6 +195,8 @@ export const SURFACES = {
       'app/skin-scan/page.jsx', 'lib/skinScanGuard.ts', 'lib/skinScanRouteText.ts',
       // Refusals a few public routes send her client (waitlist, voucher purchase, reviews, deposit and wallet payment, confirm).
       'lib/publicErrors.ts',
+      // The quiz's answer chips, built from the kinds of treatment on her menu.
+      'lib/treatmentQuiz.ts', 'app/PublicWow.tsx',
       // Audit 2026-12-15: waiting-list time windows, the membership page and its route's client texts, the voucher card's words,
       // the link-preview titles, the gift shop's offline message.
       'lib/waitlistMatch.js', 'app/pay/membership/[token]/MembershipLinkClient.jsx', 'app/api/memberships/link/route.ts', 'app/VoucherArt.tsx', 'lib/voucherWords.ts',
