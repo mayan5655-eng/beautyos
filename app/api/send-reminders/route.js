@@ -85,13 +85,15 @@ async function cronPost(request) {
     const state = await checkInstanceState();
     // Only a definite answer counts: GreenAPI said the session is not authorized. A failed CHECK (network) is not proof, and the
     // send path already falls back to the queue on network errors.
-    const sessionDown = state.ok && !state.authorized;
+    // A check that TIMED OUT also counts (2026-12-27 audit): GreenAPI is hanging, and sending would wait 15 s per client.
+    const checkTimedOut = !state.ok && /abort|timeout|timed out/i.test(String(state.error || ""));
+    const sessionDown = (state.ok && !state.authorized) || checkTimedOut;
     const send = sessionDown ? (phone, text, opts) => sendWhatsApp(phone, text, { ...(opts || {}), forceManual: true }) : sendWhatsApp;
     if (sessionDown) {
       await raiseOpsAlert({
         db: supabase, send: sendWhatsApp, to: String(process.env.NEXT_PUBLIC_SUPPORT_WHATSAPP || "").trim(),
         source: "send-reminders", severity: "error", push: opsPush(supabase),
-        message: `וואטסאפ המרכזי לא מחובר (${state.ok ? state.stateInstance : ""}). התזכורות למחר הועברו לתור השליחה הידנית של כל עסק במקום להישלח. כדאי לחבר מחדש ב-GreenAPI.`,
+        message: `וואטסאפ המרכזי לא מחובר (${state.ok ? state.stateInstance : "לא עונה"}). התזכורות למחר הועברו לתור השליחה הידנית של כל עסק במקום להישלח. כדאי לחבר מחדש ב-GreenAPI.`,
         details: { date: tomorrow, greenApi: state },
       });
     }
