@@ -185,7 +185,7 @@ import ApptDepositToggle from "./ApptDepositToggle";
 import MyDayCard from "./MyDayCard";
 import HomeShortcuts from "./HomeShortcuts";
 import { toastDurationMs, UNDO_SETTLE_MS } from "@/lib/toastDuration";
-import { apptStatus, APPT_STATUS_TONE_COLOR } from "@/lib/apptStatus";
+import { apptStatus, APPT_STATUS_TONE_COLOR, isActiveAppt } from "@/lib/apptStatus";
 import { buildMyDay, myDayEnabled } from "@/lib/myDay";
 import { feesChanged } from "./useFees";
 import { resolveGoals } from "@/lib/goals";
@@ -3071,6 +3071,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const todayEntries    = useMemo(() => appointments.filter(a=>a.date===today), [appointments, today]);
   const tomorrowEntries = useMemo(() => appointments.filter(a=>a.date===tomorrow), [appointments, tomorrow]);
   const todayAppts    = useMemo(() => todayEntries.filter(isClientAppointment), [todayEntries]);
+  // What is COUNTED as today's / this week's appointments: the same rule as "היום שלי" (lib/apptStatus.js isActiveAppt), so home and
+  // "תובנות" never disagree on a day with a cancellation. The lists themselves still show the cancelled row, marked בוטל.
+  const todayActive   = useMemo(() => todayAppts.filter(isActiveAppt), [todayAppts]);
   const tomorrowAppts = useMemo(() => tomorrowEntries.filter(isClientAppointment), [tomorrowEntries]);
   // Compare on local YYYY-MM-DD strings (via formatDate), not Date objects:
   // weekStart carries a time-of-day while new Date("YYYY-MM-DD") is UTC midnight,
@@ -3079,7 +3082,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // itself, so with an arbitrary weekStart the count covered Wednesday to
   // Tuesday while the columns showed Sunday to Saturday - two different weeks,
   // one screen. Deriving both from getWeekDates removes the possibility.
-  const weekAppts     = useMemo(() => { const ws=formatDate(weekSundayOf(weekStart)); const weEnd=new Date(weekSundayOf(weekStart)); weEnd.setDate(weEnd.getDate()+6); const we=formatDate(weEnd); return clientAppts.filter(a=>a.date&&a.date>=ws&&a.date<=we); }, [clientAppts, weekStart]);
+  // "תורים השבוע" in תובנות is THIS week, whatever week the calendar is showing (2026-12-28 audit: it followed the navigated week).
+  const weekActive    = useMemo(() => { const sun=weekSundayOf(new Date(`${today}T12:00:00`)); const ws=formatDate(sun); const weEnd=new Date(sun); weEnd.setDate(weEnd.getDate()+6); const we=formatDate(weEnd); return clientAppts.filter(a=>a.date&&a.date>=ws&&a.date<=we&&isActiveAppt(a)); }, [clientAppts, today]);
   const thisMonthAppts = useMemo(() => clientAppts.filter(a=>{if(!a.date)return false;const d=new Date(a.date);return d.getMonth()===thisMonth&&d.getFullYear()===thisYear;}), [clientAppts, thisMonth, thisYear]);
 
   // ── Last-visit index ──────────────────────────────────────────────────────
@@ -9630,7 +9634,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <aside className="sidebar-aside desktop-only" style={{order:2,width:195,background:"linear-gradient(0deg, var(--pc-chrome), var(--pc-chrome)), rgba(252,250,254,0.6)",borderRight:"1px solid var(--line)",padding:"14px 11px",display:"flex",flexDirection:"column",gap:11,flexShrink:0,overflowY:"auto"}}>
  <div>
  <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:7}}>
- <p className="serif" style={{fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{tr("היום (")}{todayAppts.length})</p>
+ <p className="serif" style={{fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{tr("היום (")}{todayActive.length})</p>
  <button className="mobile-only" onClick={()=>setShowMobileSidebar(false)} style={{display:"none",background:"none",border:"none",fontSize:"var(--t-md)",cursor:"pointer",color:"var(--ink-3)"}}>✕</button>
  </div>
             {todayEntries.length===0?<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}>{tr("אין תורים")}</p>
@@ -9936,12 +9940,12 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               const greeting=hour<12?"בוקר טוב":hour<17?"צהריים טובים":hour<21?"ערב טוב":"לילה טוב";
               // Warm, adaptive one-liner from today's existing data — no new sources.
               // Priority: full day → new leads → a lighter day → calm/empty.
-              const warmMsg = todayAppts.length>=5
-                ? `יום מלא היום, ${todayAppts.length} תורים. את מוכנה 💪`
+              const warmMsg = todayActive.length>=5
+                ? `יום מלא היום, ${todayActive.length} תורים. את מוכנה 💪`
                 : newLeadsCount>0
                 ? `${newLeadsCount} ${newLeadsCount===1?"פנייה חדשה מחכה":"פניות חדשות מחכות"} לך`
-                : todayAppts.length>0
-                ? `${todayAppts.length} ${todayAppts.length===1?"תור היום":"תורים היום"}, שיהיה יום נהדר`
+                : todayActive.length>0
+                ? `${todayActive.length} ${todayActive.length===1?"תור היום":"תורים היום"}, שיהיה יום נהדר`
                 : `${hour<12?"בוקר רגוע":hour<17?"צהריים רגועים":hour<21?"ערב רגוע":"לילה רגוע"} ☕ יום טוב לפנות ללקוחות ותיקות`;
               const bdToday=upcomingBirthdays.filter(c=>birthdayDays(c.birthday,now)===0);
               // Revenue stats + chart moved to the "תובנות" (insights) tab.
@@ -10284,8 +10288,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               const stats=[
                 {label:tr("הכנסות החודש"),value:`₪${thisMonthRevenue.toLocaleString("en-US")}`,icon:"₪",accent:pc,trend:revTrend,
                   sub:revTrend!==null?(revTrend>=0?tr("עלייה של {0}% מהחודש שעבר", [revTrend]):tr("ירידה של {0}% מהחודש שעבר", [Math.abs(revTrend)])):tr("החודש הראשון שלך")},
-                {label:tr("תורים השבוע"),value:weekAppts.length,icon:"◴",accent:pc,trend:null,sub:tr("{0} מהם היום", [todayAppts.length])},
-                {label:tr("לקוחות פעילות"),value:activeClients.length,icon:"♥",accent:"var(--success)",trend:null,sub:thisMonthLeads.length>0?tr("{0} פניות חדשות החודש", [thisMonthLeads.length]):tr("אין פניות חדשות")},
+                {label:tr("תורים השבוע"),value:weekActive.length,icon:"◴",accent:pc,trend:null,sub:tr("{0} מהם היום", [todayActive.length])},
+                {label:tr("לקוחות פעילות"),value:activeClients.length,icon:"♥",accent:"var(--success)",trend:null,sub:thisMonthLeads.length===1?tr("פנייה אחת הגיעה החודש"):thisMonthLeads.length>1?tr("{0} פניות הגיעו החודש", [thisMonthLeads.length]):tr("לא הגיעו פניות החודש")},
                 {label:tr("להתחדשות"),value:coldClients.length,icon:"•",accent:"var(--warning)",trend:null,onClick:coldClients.length>0?()=>setShowLapsed(true):null,sub:coldClients.length>0?tr("שווה לשלוח הודעה"):tr("כל הלקוחות פעילות ")},
               ];
               const maxRev=Math.max(...monthlyData.map(m=>m.revenue),1);
@@ -13470,7 +13474,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {waCentralConnected===true&&(
  <div style={{border:"1px solid var(--line-2)",borderRadius:"var(--r-md)",padding:"14px",background:"var(--surface-2)"}}>
  <p style={{fontSize:"var(--t-md)",fontWeight:700,color:"var(--ink)",margin:"0 0 4px"}}>{tr("וואטסאפ")}</p>
- <p style={{fontSize:"var(--t-sm)",lineHeight:1.6,margin:0,color:waCentralConnected===true?"var(--success)":waCentralConnected===false?"var(--warning)":"var(--ink-3)"}}>{waCentralConnected===true?tr("✓ המספר המרכזי מחובר: תזכורות ואישורים יוצאים אוטומטית."):waCentralConnected===false?tr("בשלב הזה ההודעות לא יוצאות לבד: הן מחכות לך ב\"הודעות מוכנות לשליחה\", לחיצה אחת לכל הודעה."):tr("בודקת את מצב החיבור...")}</p>
+ <p style={{fontSize:"var(--t-sm)",lineHeight:1.6,margin:0,color:waCentralConnected===true?"var(--success)":waCentralConnected===false?"var(--warning)":"var(--ink-3)"}}>{waCentralConnected===true?tr("✓ המספר המרכזי מחובר: תזכורות ואישורי תורים יוצאים אוטומטית."):waCentralConnected===false?tr("בשלב הזה ההודעות לא יוצאות לבד: הן מחכות לך ב\"הודעות מוכנות לשליחה\", לחיצה אחת לכל הודעה."):tr("בודקת את מצב החיבור...")}</p>
  </div>
  )}
  </>)}
@@ -14130,7 +14134,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {inG("messages")&&(<>
  <div style={{borderTop:"1px solid var(--line)",paddingTop:12,marginTop:4}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",fontWeight:600,marginBottom:4}}>{tr("הודעות וואטסאפ")}</p>
- <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",lineHeight:1.6}}>{waCentralConnected===true?tr("תזכורות, אישורי תורים ואישורי תשלום יוצאים אוטומטית מהמספר המרכזי של קלמיה, עם שם העסק שלך בגוף ההודעה. הודעה שלא יצאה מחכה בתור השליחה שלך, ולא נעלמת."):tr("תזכורות, אישורי תורים ואישורי תשלום מחכים לך מוכנים ב\"הודעות מוכנות לשליחה\", לחיצה אחת לכל הודעה מהוואטסאפ שלך. התזכורות לתורים של מחר מוכנות כל יום אחר הצהריים, ובמוצאי שבת בערב.")} {tr("הודעות שיווקיות (הצעות תור, חזרה ללקוחות ישנות, \"חזרנו\") תמיד ממתינות בתור, לא רק כשהמרכזי לא זמין, את שולחת אותן מהוואטסאפ האישי שלך, הודעה-הודעה. כך המספר שלך לעולם לא מחובר לשום מערכת אוטומטית.")}</p>
+ <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",lineHeight:1.6}}>{waCentralConnected===true?tr("תזכורות ואישורי תורים יוצאים אוטומטית מהמספר המרכזי של קלמיה, עם שם העסק שלך בגוף ההודעה. הודעה שלא יצאה מחכה בתור השליחה שלך, ולא נעלמת. אישור תשלום ללקוחה יוצא לבד רק אם הפעלת למטה \"שליחת אישור תשלום ללקוחה מיד אחרי הרישום\"."):tr("תזכורות ואישורי תורים מחכים לך מוכנים ב\"הודעות מוכנות לשליחה\", לחיצה אחת לכל הודעה מהוואטסאפ שלך. התזכורות לתורים של מחר מוכנות כל יום אחר הצהריים, ובמוצאי שבת בערב.")} {tr("הודעות שיווקיות (הצעות תור, חזרה ללקוחות ישנות, \"חזרנו\") תמיד ממתינות בתור, לא רק כשהמרכזי לא זמין, את שולחת אותן מהוואטסאפ האישי שלך, הודעה-הודעה. כך המספר שלך לעולם לא מחובר לשום מערכת אוטומטית.")}</p>
  </div>
 
  </>)}

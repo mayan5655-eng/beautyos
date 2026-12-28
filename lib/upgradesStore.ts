@@ -144,6 +144,16 @@ export function storeCards(d: UpgradesData | null | undefined, env?: Record<stri
   return out;
 }
 
+/**
+ * What the Settings entry row may name under "שדרוגים", built only from the cards the store really shows (map 2026-12-28, item 2):
+ * the row used to promise "תשלום שנתי" on every tenant, while the yearly card exists only with its flag, its migration, a chargeable
+ * deployment and a monthly subscription. Each kind maps to one literal tr() string in app/UpgradesStore.jsx.
+ */
+export function entrySubtitleKinds(cards: StoreCard[]): Array<StoreCard['kind']> {
+  const order: Array<StoreCard['kind']> = ['pack', 'annual', 'bot', 'referral'];
+  return order.filter((k) => cards.some((c) => c.kind === k));
+}
+
 /** The pack she can buy for one screen, or null (packs off, billing off, or the server did not offer it). */
 export function packFor(d: UpgradesData | null | undefined, k: AddonPackKey, env?: Record<string, string | undefined>): PackUsage | null {
   const c = storeCards(d, env).find((x) => x.kind === 'pack' && x.key === k);

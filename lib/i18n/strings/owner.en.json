@@ -4563,5 +4563,22 @@
  "בדמו אי אפשר לשמור הגדרות": "Settings can't be saved in the demo",
  "יימחקו: כרטיס הלקוחה, טפסים והצהרות בריאות, תמונות, ביקורות, פניות והודעות הוואטסאפ שלה, ותוצאות לפני ואחרי ששייכת לכרטיס שלה, גם אם פורסמו בעמוד העסק. התורים והתשלומים נשארים בחשבון שלך, בלי שם ובלי טלפון, כי חובה לשמור רישומי חשבונאות. תוצאה שנשמרה בלי לבחור לקוחה לא נמחקת מכאן: אפשר למחוק אותה במסך התוצאות. אי אפשר לבטל. אם היא ביקשה עותק, כדאי להוריד אותו לפני.": "This will delete: the client's card, forms and health declarations, photos, reviews, leads and her WhatsApp messages, and the before-and-after results linked to her card, even if published on your business page. Appointments and payments stay in your account, without name or phone, because accounting records must be kept. A result saved without choosing a client isn't deleted here: you can delete it on the results screen. This can't be undone. If she asked for a copy, download it first.",
  "החשבון לא פעיל, אי אפשר לחבר דף כרגע": "The account is not active, so a Page cannot be connected right now",
- "רק בעלת העסק או מנהלת יכולות לחבר דף": "Only the business owner or an admin can connect a Page"
+ "רק בעלת העסק או מנהלת יכולות לחבר דף": "Only the business owner or an admin can connect a Page",
+ "- אישור תשלום ללקוחה הוא הגדרה נפרדת": "- Payment confirmation to the client is a separate setting",
+ "- אישור תשלום ללקוחה הוא הגדרה נפרדת: הוא יוצא מיד אחרי הרישום רק אם הפעלת **שליחת אישור תשלום ללקוחה מיד אחרי הרישום** בהגדרות, תחת **הודעות והתראות**": "- Payment confirmation to the client is a separate setting: it goes out right after you record the payment only if you turned on **Send the client a payment confirmation right after recording** in Settings, under **Messages and alerts**",
+ "- לחיצה על **שליחה** ליד הודעה שמחכה פותחת את הוואטסאפ עם ההודעה כבר כתובה, ונשאר רק ללחוץ שלח": "- Tapping **Send** next to a waiting message opens WhatsApp with the message already written, so you only tap send",
+ "- לחיצה על **שליחה** פותחת": "- Tapping **Send** opens",
+ "{0} פניות הגיעו החודש": "{0} inquiries came in this month",
+ "{0}, בלחיצה אחת": "{0}, in one tap",
+ "בחודש הניסיון פתוחים לך {0} פרוטוקולים לדוגמה. כשממשיכים עם Kalmea במנוי, נפתחים כל {1}: פנים, פילינג, מכשירים, שעווה, ריסים, ציפורניים וגוף.": "During the trial month {0} sample protocols are open to you. When you continue with a Kalmea subscription, all {1} open: face, peels, devices, waxing, lashes, nails and body.",
+ "בכל יום התזכורות לתורי מחר יוצאות אוטומטית מהמספר המרכזי של קלמיה, עם שם העסק שלך בגוף ההודעה. תזכורת שלא יצאה מחכה לך לשליחה ידנית, ולא נעלמת.": "Every day, reminders for tomorrow's appointments go out automatically from Kalmea's central number, with your business name in the message. A reminder that did not go out waits for you to send by hand, and is never lost.",
+ "לא הגיעו פניות החודש": "No inquiries this month",
+ "עוד 3 ימים מסתיים חודש הניסיון": "Your trial month ends in 3 days",
+ "עוד יומיים מסתיים חודש הניסיון": "Your trial month ends in 2 days",
+ "עוד יצירות AI": "More AI creations",
+ "פנייה אחת הגיעה החודש": "One inquiry came in this month",
+ "תזכורות ואישורי תורים יוצאים אוטומטית מהמספר המרכזי של קלמיה, עם שם העסק שלך בגוף ההודעה. הודעה שלא יצאה מחכה בתור השליחה שלך, ולא נעלמת. אישור תשלום ללקוחה יוצא לבד רק אם הפעלת למטה \"שליחת אישור תשלום ללקוחה מיד אחרי הרישום\".": "Reminders and booking confirmations go out automatically from Kalmea's central number, with your business name in the message. A message that did not go out waits in your send queue, and is never lost. A payment confirmation to the client goes out by itself only if you turned on \"Send the client a payment confirmation right after recording\" below.",
+ "תזכורות ואישורי תורים מחכים לך מוכנים ב\"הודעות מוכנות לשליחה\", לחיצה אחת לכל הודעה מהוואטסאפ שלך. התזכורות לתורים של מחר מוכנות כל יום אחר הצהריים, ובמוצאי שבת בערב.": "Reminders and booking confirmations wait for you, ready, in \"Messages ready to send\": one tap per message, from your own WhatsApp. Reminders for tomorrow's appointments are ready every afternoon, and on Saturday evening.",
+ "תשלום שנתי": "Annual payment",
+ "✓ המספר המרכזי מחובר: תזכורות ואישורי תורים יוצאים אוטומטית.": "✓ The central number is connected: reminders and booking confirmations go out automatically."
 }
