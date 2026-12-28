@@ -14,9 +14,11 @@ export type QuizAnswers = { area: string; time: 'short' | 'long' | 'any'; first:
 const AREAS: { key: string; label: string; words: RegExp }[] = [
   // Short words (ג'ל, לק, בנייה) only as whole words: "גל" sits inside "רגליים", "לק" inside "חלק".
   { key: 'nails', label: 'ציפורניים', words: /ציפור|מניקור|פדיקור|(^|[\s\-])(ג'ל|לק|בנייה|בניה)([\s\-]|$)|nail|mani|pedi|\bgel\b|أظافر|مانيكير|باديكير|(^|\s)جل(\s|$)/i },
-  { key: 'face', label: 'טיפול פנים', words: /פנים|ניקוי|פילינג|אקנה|הידרה|מיקרו|דרמה|עור|facial|peel|skin|وجه|بشرة|تنظيف/i },
+  { key: 'hair', label: 'הסרת שיער ולייזר', words: /שעווה|הסרת שיער|לייזר|שפם|wax|laser|hair removal|شمع|ليزر|إزالة الشعر/i },
+  // Body before face: "צלוליט ועור הבטן" is a body treatment even though it says עור.
+  { key: 'body', label: 'טיפולי גוף', words: /גוף|בטן|ירכיים|ישבן|צלוליט|הרזיה|חיטוב|עיסוי|ניקוז|לימפ|body|cellulite|massage|contour|جسم|سيلوليت|مساج|تنحيف/i },
+  { key: 'face', label: 'טיפולי פנים', words: /פנים|ניקוי|פילינג|אקנה|הידרה|מיקרו|דרמה|עור|facial|peel|skin|وجه|بشرة|تنظيف/i },
   { key: 'brows', label: 'גבות וריסים', words: /גב(ה|ות)|ריס|הרמת|למינציה|brow|lash|حواجب|رموش/i },
-  { key: 'hair', label: 'הסרת שיער', words: /שעווה|הסרת שיער|לייזר|שפם|wax|laser|hair removal|شمع|ليزر|إزالة الشعر/i },
   { key: 'makeup', label: 'איפור', words: /איפור|קעקוע|פיגמנט|makeup|make-up|tattoo|مكياج|تاتو/i },
 ];
 
@@ -30,11 +32,11 @@ export function areaOf(s: QuizService): string {
   return 'other';
 }
 
-/** The kinds her menu really has (at most 4, plus "other" when something is left). Empty: the quiz is not shown. */
+/** The kinds her menu really has (at most 5, plus "other" when something is left). Empty: the quiz is not shown. */
 export function quizAreas(services: QuizService[]): QuizArea[] {
   const list = (services || []).filter(live);
   const keys = new Set(list.map(areaOf));
-  const out: QuizArea[] = AREAS.filter((a) => keys.has(a.key)).slice(0, 4).map(({ key, label }) => ({ key, label }));
+  const out: QuizArea[] = AREAS.filter((a) => keys.has(a.key)).slice(0, 5).map(({ key, label }) => ({ key, label }));
   if (keys.has('other') && out.length) out.push({ key: 'other', label: 'משהו אחר' });
   return out;
 }

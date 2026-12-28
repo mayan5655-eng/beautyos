@@ -864,7 +864,10 @@
  "פורסם בהסכמת הלקוחה": "Published with the client's consent",
  "פעם ראשונה אצלנו?": "First time with us?",
  "שלוש שאלות קצרות, ונמליץ על טיפול מתוך המחירון.": "Three quick questions, and we'll suggest a treatment from the price list.",
- "תאמי לי טיפול ב-15 שניות": "Find your treatment in 15 seconds",
+ "איזה טיפול מתאים לך?": "Which treatment suits you?",
  "תור פנוי קרוב: {0} ב-{1}": "Next free slot: {0} at {1}",
- "שתי שאלות קצרות, ונמליץ על טיפול מתוך המחירון.": "Two quick questions, and we'll suggest a treatment from the price list."
+ "שתי שאלות קצרות, ונמליץ על טיפול מתוך המחירון.": "Two quick questions, and we'll suggest a treatment from the price list.",
+ "טיפולי גוף": "Body treatments",
+ "טיפולי פנים": "Facials",
+ "הסרת שיער ולייזר": "Hair removal and laser"
 }

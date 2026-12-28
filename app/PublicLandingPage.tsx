@@ -461,7 +461,7 @@ export default function PublicLandingPage({
 
         {/* 2b. FIND YOUR TREATMENT - three taps, a result from her own menu (app/PublicWow.tsx). Hidden on a short menu. */}
         {canBook && quizAvailable(services) && (
-          <Section id="quiz" title={tr("תאמי לי טיפול ב-15 שניות")}>
+          <Section id="quiz" title={tr("איזה טיפול מתאים לך?")}>
             <TreatmentQuiz services={services} onPick={onQuizPick} bookBase={bookBase} />
           </Section>
         )}

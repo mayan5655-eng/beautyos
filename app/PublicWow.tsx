@@ -6,7 +6,7 @@
 //    then the same rules /book applies (lib/botSlots.ts nextFreeSlots: hours, holidays, break, buffer, notice). The tap
 //    opens /book on that treatment, day and time; /book re-checks the time before it selects it. Hidden on the team
 //    calendar (the rules here are for one practitioner), while loading, and on any failure: never a guessed time.
-//  - TreatmentQuiz: "תאמי לי טיפול ב-15 שניות". Answers come from the kinds of treatment on her own menu, the result is one
+//  - TreatmentQuiz: "איזה טיפול מתאים לך?". Answers come from the kinds of treatment on her own menu, the result is one
 //    of her existing services (lib/treatmentQuiz.ts), and choosing it moves the "next free slot" to that treatment.
 // The demo businesses have a real seeded diary (lib/demoWeek.ts), so both work there unchanged.
 

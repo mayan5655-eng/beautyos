@@ -27,6 +27,10 @@ assert.equal(quizAvailable(cosmetics.slice(0, 2)), false, 'two treatments: no qu
 assert.equal(areaOf({ name: 'משהו', field: 'nails' }), 'nails');
 assert.equal(areaOf({ name: 'מניקור (שיוף, הסרת עור, לק)' }), 'nails', 'a manicure that removes cuticle skin is not a facial');
 assert.deepEqual(quizAreas(cosmetics).map((a) => a.key).sort(), ['brows', 'face', 'hair']);
+// her clinic's kinds: facials, laser hair removal, body treatments
+const clinic = [{ name: 'טיפול פנים מעמיק' }, { name: 'לייזר בית שחי' }, { name: 'לייזר פנים' }, { name: 'טיפול צלוליט ירכיים' }, { name: 'עיסוי לימפטי' }];
+assert.deepEqual(quizAreas(clinic).map((a) => a.label), ['הסרת שיער ולייזר', 'טיפולי גוף', 'טיפולי פנים']);
+assert.equal(areaOf({ name: 'לייזר פנים' }), 'hair', 'laser on the face is hair removal');
 // a hidden treatment is never offered
 assert.equal(quizAvailable([...cosmetics.slice(0, 2), { name: 'עיצוב גבות', active: false }]), false);
 
@@ -48,4 +52,4 @@ const page = readFileSync('app/PublicLandingPage.tsx', 'utf8');
 assert.match(page, /canBook && quizAvailable\(services\)/);
 assert.match(page, /<NextSlot /);
 assert.match(page, /פורסם בהסכמת הלקוחה/);
-console.log('21 checks passed');
+console.log('23 checks passed');
