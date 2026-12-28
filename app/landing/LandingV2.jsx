@@ -15,6 +15,20 @@ import DocLang from "./DocLang";
 import DemoVideo from "./DemoVideo";
 import AvatarPop from "./AvatarPop";
 import { AVATAR_POP } from "@/lib/landingVersion";
+import CostTable from "./CostTable";
+
+// What running the business costs without Kalmea (owner, 2026-12-27: bring the table back, with lower ranges so it reads as
+// real). Booking and invoicing are the published plan prices; design, social and an advisor are modest freelance rates.
+// The previous page keeps its own rows (app/LandingPage.jsx COST_ROWS) untouched.
+const COST_ROWS_V2 = [
+  { label: "מערכת לניהול תורים", low: 99, high: 170 },
+  { label: "הנהלת חשבונות / חשבוניות", low: 32, high: 69 },
+  { label: "עיצוב גרפי", low: 150, high: 400 },
+  { label: "ניהול רשתות חברתיות", low: 700, high: 1500 },
+  { label: "יועצת עסקית", low: 250, high: 600 },
+];
+const COST_LOW_V2 = COST_ROWS_V2.reduce((t, r) => t + r.low, 0);
+const COST_HIGH_V2 = COST_ROWS_V2.reduce((t, r) => t + r.high, 0);
 
 // The same article the previous page links (app/LandingPage.jsx ARTICLE_URL).
 const ARTICLE_URL = "https://40under40globe.com/kalmea";
@@ -128,6 +142,15 @@ export default function LandingV2({ signedIn = false, lang = "he" }) {
               {DEMOS.map((d, i) => <span key={d.field}>{i > 0 && " · "}<a href={d.href}>דמו {d.title}</a></span>)}
             </p>
           )}
+        </div>
+      </section>
+
+      {/* ── WHAT IT COSTS WITHOUT KALMEA (owner, 2026-12-27). ─────────────────── */}
+      <section className="costs" id="pricing" data-testid="landing-compare">
+        <div className="in">
+          <h2>{tr("כמה עולה לנהל עסק בלי Kalmea")}</h2>
+          <CostTable rows={he ? COST_ROWS_V2 : COST_ROWS_V2.map((r) => ({ ...r, label: tr(r.label) }))} totalLow={COST_LOW_V2} totalHigh={COST_HIGH_V2} closingLine={tr("בקלמיה: {0} לחודש, מחיר סופי, הכול בתוכנה אחת.", [price])} to={tr("עד")} totalLabel={tr("סך הכל, לפני קלמיה")} />
+          <p className="note">{tr("הסכומים הם הערכה לפי מחירי שוק.")}</p>
         </div>
       </section>
 
