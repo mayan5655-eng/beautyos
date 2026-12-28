@@ -36,7 +36,7 @@ import { dirOf, localeOf } from "@/lib/i18n/core";
 import {
   DAYS_HE, displayPhone, fmtHour, googleInfo, hasRealHours, instagramHandle, israelClock,
   mapsHref, openStatus, openStatusLabel, planMessage, telHref, todayHours, waHref, wazeHref,
-  facebookHref, type OpenStatus,
+  facebookHref, publicPrice, type OpenStatus,
 } from "@/lib/publicLanding";
 
 type Service = { id?: string | number; name?: string; price?: number | string | null; duration?: number | string | null; description?: string | null; field?: string | null; active?: boolean | null };
@@ -358,7 +358,7 @@ export default function PublicLandingPage({
       <style>{`
         .serif { font-family: var(--font-frank), 'Frank Ruhl Libre', serif; }
         .lp-wrap { width: 100%; max-width: 560px; margin: 0 auto; padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
-        .lp-sec { margin: 0 16px 28px; }
+        .lp-sec { margin: 0 16px 28px; padding: 0; } /* globals.css .lp-sec is Kalmea's own landing (52-76px padding): reset, or every section here gets a wide empty band */
         .lp-h2 { margin: 0 0 12px; font-size: var(--t-xl, 22px); font-weight: 700; line-height: 1.3; color: ${ink}; }
         .lp-card { background: ${surface}; border: 1px solid ${hair}; border-radius: var(--r-card, 18px); padding: 16px; box-shadow: var(--shadow-sm); }
         .lp-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: var(--r-full, 999px); font-family: inherit; font-size: var(--t-md, 16px); font-weight: 700; text-decoration: none; cursor: pointer; border: none; transition: transform .15s, filter .15s; -webkit-tap-highlight-color: transparent; }
@@ -497,18 +497,21 @@ export default function PublicLandingPage({
 
               {pickedServices.length > 0 && (totalMin > 0 || allPriced) && (
                 <p style={{ margin: "12px 0 0", fontSize: "var(--t-sm, 15px)", color: ink, fontWeight: 600 }}>
-                  {[totalMin > 0 ? tr("כ-{0} דק׳", [totalMin]) : "", allPriced ? `₪${totalPrice.toLocaleString(localeOf(lang))}` : ""].filter(Boolean).join(" · ")}
+                  {[totalMin > 0 ? tr("כ-{0} דק׳", [totalMin]) : "", allPriced ? publicPrice(totalPrice, localeOf(lang)) : ""].filter(Boolean).join(" · ")}
                 </p>
               )}
 
+              {/* Only once she picked something: before that the same two buttons are already in the hero and in the bar. */}
+              {picked.length > 0 && (
               <div style={{ display: "flex", flexDirection: "column", gap: 8, marginTop: 14 }}>
                 <a href={bookHref} className="lp-btn lp-primary" style={{ width: "100%" }}><Icon name="calendar" size={18} /> {tr("קביעת תור אונליין")}</a>
                 {planWa && (
                   <a href={planWa} target="_blank" rel="noreferrer" className="lp-btn lp-ghost" style={{ width: "100%" }}>
-                    <Icon name="whatsapp" size={18} /> {picked.length ? tr("שליחת הבחירה בוואטסאפ") : tr("שאלה בוואטסאפ")}
+                    <Icon name="whatsapp" size={18} /> {tr("שליחת הבחירה בוואטסאפ")}
                   </a>
                 )}
               </div>
+              )}
             </div>
           </Section>
         )}
@@ -638,7 +641,7 @@ export default function PublicLandingPage({
                     {g.title && <p style={{ margin: "0 0 8px", fontSize: "var(--t-xs, 13px)", fontWeight: 700, color: ink2 }}>{g.title}</p>}
                     <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 10 }}>
                       {withPhoto.map((s, i) => {
-                        const meta = [minutesOf(s) ? tr("{0} דק׳", [minutesOf(s)]) : "", priceOf(s) ? `₪${priceOf(s).toLocaleString(localeOf(lang))}` : ""].filter(Boolean).join(" · ");
+                        const meta = [minutesOf(s) ? tr("{0} דק׳", [minutesOf(s)]) : "", publicPrice(priceOf(s), localeOf(lang))].filter(Boolean).join(" · ");
                         // An odd last card spans both columns, so the grid never ends on an empty cell.
                         const wide = withPhoto.length % 2 === 1 && i === withPhoto.length - 1;
                         return (
@@ -661,7 +664,7 @@ export default function PublicLandingPage({
               <div className="lp-card" style={{ padding: "4px 16px" }}>
                 {g.title && !withPhoto.length && <p style={{ margin: "12px 0 0", fontSize: "var(--t-xs, 13px)", fontWeight: 700, color: ink2 }}>{g.title}</p>}
                 {plain.map((s, i) => {
-                  const meta = [minutesOf(s) ? tr("{0} דק׳", [minutesOf(s)]) : "", priceOf(s) ? `₪${priceOf(s).toLocaleString(localeOf(lang))}` : ""].filter(Boolean).join(" · ");
+                  const meta = [minutesOf(s) ? tr("{0} דק׳", [minutesOf(s)]) : "", publicPrice(priceOf(s), localeOf(lang))].filter(Boolean).join(" · ");
                   return (
                     <a key={String(s.id ?? s.name)} href={`${bookBase}&service=${encodeURIComponent(String(s.name))}`}
                       style={{ display: "flex", alignItems: "center", gap: 10, padding: "12px 0", borderTop: i === 0 && (!g.title || withPhoto.length > 0) ? "none" : "1px solid " + hair, textDecoration: "none", color: ink }}>

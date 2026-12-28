@@ -33,7 +33,7 @@ const supabase = createClient(
   process.env.SUPABASE_SERVICE_ROLE_KEY
 );
 
-const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://beautyos-theta.vercel.app";
+import { APP_URL } from "@/lib/appUrl";
 
 export async function POST(request) {
   try {

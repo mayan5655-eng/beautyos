@@ -47,7 +47,7 @@ const supabase = createClient(
 
 const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
 
-const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://beautyos-theta.vercel.app";
+import { APP_URL } from "@/lib/appUrl";
 
 // Extract the text body from a GreenAPI message payload
 function extractText(messageData) {

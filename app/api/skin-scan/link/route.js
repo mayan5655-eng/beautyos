@@ -28,11 +28,10 @@ import { getQuotaStatus } from "../../../../lib/skinScanQuota";
 import { skinScanVisible } from "../../../../lib/featureFlags";
 import { loadFlagSettings } from "../../../../lib/flagSettings";
 
+import { APP_URL } from "../../../../lib/appUrl";
+
 function appBase() {
-  return (
-    process.env.NEXT_PUBLIC_APP_URL ||
-    "https://beautyos-theta.vercel.app"
-  ).replace(/\/+$/, "");
+  return APP_URL;
 }
 
 export async function GET() {

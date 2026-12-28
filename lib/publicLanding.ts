@@ -191,3 +191,14 @@ export function wazeHref(address: string): string {
 
 // planMessage lives in lib/planMessage.ts (a public-only extractor lookup, so its keys are not asked of the owner's tables).
 export { planMessage } from './planMessage.ts';
+
+/**
+ * A price on her public page, the way the rest of the product writes one: "300 ₪" (lib/pricing.ts priceHe), digits in her
+ * page's locale, a no-break space so the ₪ never wraps away from its digits. Stage 3 (2026-12-28): the menu said "₪300"
+ * while the booking page, the till and the app said "300 ₪". Empty for no price.
+ */
+export function publicPrice(n: number, locale: string): string {
+  const v = Number(n);
+  if (!Number.isFinite(v) || v <= 0) return '';
+  return `${v.toLocaleString(locale)}\u00a0₪`;
+}

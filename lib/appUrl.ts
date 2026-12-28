@@ -9,9 +9,10 @@
 // Two independently-written fallbacks are two chances for them to drift, and
 // the failure would only appear at the last step of a flow that looked fine.
 //
-// The literal is the production deployment, matching what send-reminders,
-// send-reminder-manual and whatsapp-webhook already fall back to.
-const FALLBACK = 'https://beautyos-theta.vercel.app';
+// The literal is the production domain (stage 3, 2026-12-28: it was the *.vercel.app alias, so any environment without
+// NEXT_PUBLIC_APP_URL printed canonical, OpenGraph and share links on vercel.app). Production sets the variable to the same
+// value; the routes that used to carry their own copy of the old literal now import this one.
+const FALLBACK = 'https://kalmea.app';
 
 export const APP_URL: string = (process.env.NEXT_PUBLIC_APP_URL || FALLBACK).replace(/\/+$/, '');
 
