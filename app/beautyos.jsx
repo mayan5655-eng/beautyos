@@ -85,6 +85,7 @@ function dayWordFor(dateStr) {
 }
 import { resizeImage, IMAGE_PRESETS, MAX_SOURCE_BYTES, TOO_LARGE_SOURCE_HE, COULD_NOT_SHRINK_HE, notUploadable } from "@/lib/imageResize";
 import { readAllRows, CEILING as READ_CEILING } from "@/lib/pagedRead";
+import { CLIENT_LIST_COLUMNS, CLIENT_CORE_COLUMNS, stripHealth, healthOf, fetchClientHealth } from "@/lib/clientColumns";
 import { historyCutoff, mergeById } from "@/lib/historyWindow";
 import { advisorWaitLine } from "@/lib/advisorWait";
 import { defaultHowIWork, defaultHeroHeadline, defaultValueProps } from "@/lib/branding";
@@ -342,6 +343,13 @@ function VoiceCommandList() {
 // Pixels per 30-minute row in the week grid. 28 gives a 60-minute
 // appointment 56px - enough for a name plus one detail line at 62px wide.
 const WK_ROW_H = 28;
+
+// Reads one client's health fields when the card that shows them mounts (the "next client" card). A component and not a
+// call in the render, so the read is an effect and runs once per client, not on every minute's re-render.
+function HealthPrefetch({ id, onNeed }) {
+  useEffect(() => { if (id != null) onNeed(id); }, [id, onNeed]);
+  return null;
+}
 // Every hour of the day, indexed BY THE HOUR: HOURS_ALL[9] === "09:00".
 //
 // This was 07:00–20:00, which meant a cosmetician who works evenings could not
@@ -1129,6 +1137,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [editingClient,     setEditingClient]      = useState(null);
   const [editingLead,       setEditingLead]        = useState(null);
   const [selectedClient,    setSelectedClient]     = useState(null);
+  // Health fields (allergies, medical) of the clients whose card was opened, read one client at a time (lib/clientColumns.js).
+  // id -> { status: "ok"|"error", allergies, medical }. The client list itself never carries them.
+  const [clientHealth,      setClientHealth]       = useState({});
   const [photoPost, setPhotoPost] = useState(null); // null = closed; { clientName } = open (clientName may be "")
   const [ownReel, setOwnReel] = useState(null); // the same, for "רילס מהצילומים שלי"
   // Which agenda card has its "עוד" actions open (the day view shows one main action per card).
@@ -2807,7 +2818,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       const EARLY_READS = [
         // Only the recent window here (lib/historyWindow.js): the rest of the history and the leads arrive in the background (loadHistory).
         ["appointments",   readAllRows(supabase, "appointments", { filter: (q) => q.gte("date", bootCut.date) })],
-        ["clients",        readAllRows(supabase, "clients")],
+        // Named columns, never "*": no client's allergies or medical notes are read at boot. They are read one client at a time,
+        // when her card is open (lib/clientColumns.js, audit 2026-12-28). A missing later column falls back to the core list, not to "*".
+        ["clients",        readAllRows(supabase, "clients", { columns: CLIENT_LIST_COLUMNS }).then(r => (r?.error && isMissingColumnError(r.error) ? readAllRows(supabase, "clients", { columns: CLIENT_CORE_COLUMNS }) : r))],
         // Named columns, never "*": the encrypted tokens stay on the server (lib/settingsReadColumns.ts, audit LO-10).
         ["settings",       readDashboardSettings(supabase)],
         ["receipts",       readAllRows(supabase, "receipts", { filter: (q) => q.gte("created_at", bootCut.iso) })],
@@ -3884,7 +3897,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       if(!clientId){
         const {data:nc,error:ce}=await supabase.from("clients").insert([{name:newAppt.name,phone:"",skinType:"",notes:"",status:"active",...tenantField}]).select();
         if(ce){handleDbError(ce, "create client"); return;}
-        if(nc?.[0]){clientId=nc[0].id;setClients(prev=>[...prev,nc[0]]);}
+        if(nc?.[0]){clientId=nc[0].id;setClients(prev=>[...prev,stripHealth(nc[0])]);}
       }
       const svcColor=activeServices.find(s=>s.name===newAppt.service)?.color||DEFAULT_SERVICE_COLOR;
       if(editingAppointmentId){
@@ -4537,6 +4550,40 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     setPackages(prev=>prev.map(k=>same(k.client_id)?{...k,client_id:null,client_name:"לקוחה שנמחקה"}:k));
     setLeads(prev=>prev.filter(l=>!same(l.client_id)));
   };
+  // ── Health fields on demand (audit 2026-12-28) ───────────────────────────
+  // The boot reads no client's allergies or medical notes. They are read here, for ONE client, when something that
+  // shows them is on screen: her card, her edit form, the "next client" card. A failed read is remembered as an error
+  // so the card can SAY it could not load them - an empty allergy line must never mean "we do not know".
+  const healthInFlight = useRef(new Map());
+  const rememberClientHealth = useCallback((id, h) => {
+    if (id == null) return;
+    setClientHealth(prev => ({ ...prev, [String(id)]: { status: "ok", ...healthOf(h) } }));
+  }, []);
+  const ensureClientHealth = useCallback((id, { force = false } = {}) => {
+    if (id == null || id === "") return Promise.resolve(null);
+    const key = String(id);
+    if (!force && clientHealthRef.current[key]?.status === "ok") return Promise.resolve(clientHealthRef.current[key]);
+    if (healthInFlight.current.has(key)) return healthInFlight.current.get(key);
+    const p = fetchClientHealth(supabase, id).then((r) => {
+      healthInFlight.current.delete(key);
+      if (!r.ok) {
+        console.warn("[client health] read failed:", r.error?.message || r.error);
+        setClientHealth(prev => ({ ...prev, [key]: { status: "error", allergies: "", medical: "" } }));
+        return null;
+      }
+      const h = { status: "ok", allergies: r.allergies, medical: r.medical };
+      setClientHealth(prev => ({ ...prev, [key]: h }));
+      return h;
+    });
+    healthInFlight.current.set(key, p);
+    return p;
+  }, []);
+  const clientHealthRef = useRef(clientHealth);
+  clientHealthRef.current = clientHealth;
+  // Her card is open: read that one client's health fields, fresh each time the card opens.
+  const selectedClientId = selectedClient?.id ?? null;
+  useEffect(() => { if (selectedClientId != null) ensureClientHealth(selectedClientId, { force: true }); }, [selectedClientId, ensureClientHealth]);
+
   const saveClientDupOk = useRef(false);
   // Every new-client form opens short again (name and phone), whichever button opened it.
   useEffect(() => { if (!showClientModal) setClientMoreOpen(false); }, [showClientModal]);
@@ -4562,13 +4609,16 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         const {data,error}=await supabase.from("clients").update(toSave).eq("id",editingClient.id).select();
         if(error){handleDbError(error, "update client"); return;}
         if(!data||!data[0]){toast(SAVE_FAILED_HE,"error");return;}
-        setClients(prev=>prev.map(c=>c.id===editingClient.id?data[0]:c));setSelectedClient(data[0]);
+        // The list keeps no health fields; what she just saved goes into the on-demand store for her open card.
+        rememberClientHealth(data[0].id, data[0]);
+        setClients(prev=>prev.map(c=>c.id===editingClient.id?stripHealth(data[0]):c));setSelectedClient(stripHealth(data[0]));
         toast(tr("הלקוחה עודכנה"));
       }else{
         const {data,error}=await supabase.from("clients").insert([toSave]).select();
         if(error){handleDbError(error, "create client"); return;}
         if(!data||!data[0]){toast(SAVE_FAILED_HE,"error");return;}
-        setClients(prev=>[...prev,data[0]]);
+        rememberClientHealth(data[0].id, data[0]);
+        setClients(prev=>[...prev,stripHealth(data[0])]);
         // The next step, one tap away (UX pass 2026-11-08): book her first visit with the client already filled in.
         const nc=data[0];
         toast(tr("נוספה ✓ · לקבוע לה תור?"), "success", { label:tr("קביעת תור"), onClick:()=>{ openNewAppt(); setNewAppt(prev=>({...prev,clientId:nc.id,name:nc.name})); } });
@@ -4594,9 +4644,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         return;
       }
       if(!data||!data[0]){toast(SAVE_FAILED_HE,"error");return;}
-      setClients(prev=>prev.map(c=>c.id===client.id?data[0]:c));
+      setClients(prev=>prev.map(c=>c.id===client.id?stripHealth(data[0]):c));
       // Only refresh the open card; from the cashier prompt no client card is open and none should pop up.
-      setSelectedClient(prev=>prev&&String(prev.id)===String(client.id)?data[0]:prev);
+      setSelectedClient(prev=>prev&&String(prev.id)===String(client.id)?stripHealth(data[0]):prev);
       toast(doneMsg);
     } finally {
       setBusyKey("clientMarketing", false);
@@ -4823,7 +4873,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         if (data) newClients.push(...data);
       }
       for (const c of newClients) { const k = digits(c.phone); if (k) byPhone.set(k, c.id); }
-      if (newClients.length) setClients(prev => [...prev, ...newClients]);
+      if (newClients.length) setClients(prev => [...prev, ...newClients.map(stripHealth)]);
 
       // Skip anything already on the calendar in that slot for that person.
       // Reruns after a partial failure are normal, and the week grid renders
@@ -4966,7 +5016,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
 
       // Only rows the database actually returned go into local state, so the
       // list on screen always matches what was really written.
-      if (inserted.length) setClients(prev => [...prev, ...inserted]);
+      if (inserted.length) setClients(prev => [...prev, ...inserted.map(stripHealth)]);
       setImportResult({ added: inserted.length, dupes, noName, nameIsService, badPhone, failed,
                         error: firstError ? firstError.message : null });
       setImportStage("done");
@@ -5191,7 +5241,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         if(!cd||!cd[0]){toast(couldNotHe("להמיר את זה"),"error");return;}
         const {data:ld, error:le}=await supabase.from("leads").update({status:"closed",converted_at:new Date().toISOString(),client_id:cd[0].id}).eq("id",lead.id).select();
         if(le){handleDbError(le, "convert lead -> update lead"); return;}
-        setClients(prev=>[...prev,cd[0]]);
+        setClients(prev=>[...prev,stripHealth(cd[0])]);
         if(ld&&ld[0])setLeads(prev=>prev.map(l=>l.id===lead.id?normalizeLeadRow(ld[0]):l));
         setSelectedLead(null);
         // Next step: offer to book her first appointment, pre-filled with the
@@ -5267,7 +5317,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         toast(tr("התמונה לא נשמרה בכרטיס, נסי שוב"),"error");
         return;
       }
-      setClients(prev=>prev.map(c=>c.id===client.id?data[0]:c));setSelectedClient(data[0]);
+      setClients(prev=>prev.map(c=>c.id===client.id?stripHealth(data[0]):c));setSelectedClient(stripHealth(data[0]));
       toast(tr("התמונה הועלתה"));
     } finally {
       setUploading(false);
@@ -5288,7 +5338,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         const {data,error}=await supabase.from("clients").update({images:newImages}).eq("id",client.id).select();
         if(error){handleDbError(error, "delete image"); return;}
         if(!data||!data[0]){ toast(tr("המחיקה לא נשמרה, נסי שוב"),"error"); return; }
-        setClients(prev=>prev.map(c=>c.id===client.id?data[0]:c));setSelectedClient(data[0]);
+        setClients(prev=>prev.map(c=>c.id===client.id?stripHealth(data[0]):c));setSelectedClient(stripHealth(data[0]));
         // Through toStoragePath, which normalises both shapes the column
         // holds: bare paths written since the private-bucket move, and full
         // URLs from before it. .remove() takes paths, so passing the raw value
@@ -6795,7 +6845,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         const {data:nc,error:ce} = await supabase.from("clients")
           .insert([{name:clientName,phone:"",skinType:"",notes:"",status:"active"}]).select();
         if (ce) { handleDbError(ce, "create client (voice receipt)"); return; }
-        if (nc?.[0]) { clientId = nc[0].id; setClients(prev=>[...prev, nc[0]]); }
+        if (nc?.[0]) { clientId = nc[0].id; setClients(prev=>[...prev, stripHealth(nc[0])]); }
       }
       const receipt = {
         client_id: clientId,
@@ -7183,7 +7233,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         const {data:nc,error:ce} = await supabase.from("clients")
           .insert([{name:b.clientName.trim(),phone:"",skinType:"",notes:"",status:"active",...tenantField}]).select();
         if (ce) { handleDbError(ce, "create client (voice)"); return; }
-        if (nc?.[0]) { clientId = nc[0].id; setClients(prev=>[...prev, nc[0]]); }
+        if (nc?.[0]) { clientId = nc[0].id; setClients(prev=>[...prev, stripHealth(nc[0])]); }
       }
       const appt = {
         date: b.date,
@@ -7651,9 +7701,14 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     });
   };
 
-  const openEditClient = (client) => {
+  // The edit form saves allergies and medical with everything else, so it opens only once they are read: opened with
+  // them empty, a save would wipe what she had written (the list carries no health fields, lib/clientColumns.js).
+  const openEditClient = async (client) => {
+    if (!client) return;
+    const h = await ensureClientHealth(client.id);
+    if (!h) { toast(tr("לא הצלחנו לטעון את פרטי הלקוחה לעריכה. אפשר לנסות שוב בעוד רגע."), "error"); return; }
     setEditingClient(client);
-    setNewClient({name:client.name||"",phone:client.phone||"",birthday:client.birthday||"",skinType:client.skinType||"",allergies:client.allergies||"",medical:client.medical||"",notes:client.notes||"",status:client.status||"active"});
+    setNewClient({name:client.name||"",phone:client.phone||"",birthday:client.birthday||"",skinType:client.skinType||"",allergies:h.allergies||"",medical:h.medical||"",notes:client.notes||"",status:client.status||"active"});
     setShowClientModal(true);
   };
 
@@ -9985,7 +10040,10 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 {(()=>{
                   const brief=buildNextClientBrief({appointments:clientAppts,clients,now,startMinute,endMinute});
                   if(!brief) return null;
-                  const {appt,client,minutesUntil,lastVisit,allergies,note,isNew}=brief;
+                  const {appt,client,minutesUntil,lastVisit,note,isNew}=brief;
+                  // Her allergies come from the one-client read (lib/clientColumns.js), not from the list: the list has none.
+                  const nh=client?clientHealth[String(client.id)]:null;
+                  const allergies=nh?.status==="ok"?String(nh.allergies||"").trim():"";
                   return(
  <div className="glass-card card-boxed card-boxed-accent" style={{order:HOME_ORDER.nextClient,maxWidth:1180,margin:"0 auto 12px",padding:"16px 20px",borderInlineStart:"4px solid var(--pc)"}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600,margin:"0 0 2px"}}>{untilHe(minutesUntil)}</p>
@@ -9993,9 +10051,11 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{display:"flex",flexDirection:"column",gap:4}}>
                         {isNew&&<p style={{fontSize:"var(--t-md)",color:"var(--ink-2)",margin:0}}>{tr("ביקור ראשון שלה אצלך.")}</p>}
                         {lastVisit&&<p style={{fontSize:"var(--t-md)",color:"var(--ink-2)",margin:0}}>{tr("פעם שעברה")}{lastVisit.service?": "+lastVisit.service:""}, {lastVisit.ago}.</p>}
+                        {client&&<HealthPrefetch id={client.id} onNeed={ensureClientHealth}/>}
                         {allergies&&<p style={{fontSize:"var(--t-md)",color:"var(--ink)",margin:0,background:"rgba(240,180,41,0.16)",borderRadius:"var(--r-xs)",padding:"4px 10px",alignSelf:"flex-start"}}>{tr("אלרגיות:")} {allergies}</p>}
+                        {nh?.status==="error"&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",margin:0}}>{tr("לא הצלחנו לבדוק אם יש לה אלרגיות. אפשר לראות בכרטיס שלה.")}</p>}
                         {note&&<p style={{fontSize:"var(--t-md)",color:"var(--ink)",margin:0}}>{trv(note)}</p>}
-                        {client&&!allergies&&!note&&!isNew&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",margin:0}}>{tr("אין הערות עליה. אפשר להוסיף בכרטיס שלה.")}</p>}
+                        {client&&nh?.status==="ok"&&!allergies&&!note&&!isNew&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",margin:0}}>{tr("אין הערות עליה. אפשר להוסיף בכרטיס שלה.")}</p>}
  </div>
  </div>
                   );
@@ -14604,7 +14664,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{position:"fixed",inset:0,background:"rgba(43,34,51,0.45)",backdropFilter:"blur(4px)",WebkitBackdropFilter:"blur(4px)",display:"flex",justifyContent:"flex-start",zIndex:1200}} data-overlay="client" onClick={()=>setSelectedClient(null)}>
  <div onClick={e=>e.stopPropagation()} className="client-drawer" style={{background:"var(--surface)",width:440,maxWidth:"100%",height:"100%",overflowY:"auto",boxShadow:"var(--shadow-xl)",borderLeft:"1px solid var(--line)"}}>
             {(()=>{
-              const c=selectedClient;
+              // The list row plus this one client's health fields, read when the card opened (ensureClientHealth).
+              const cHealth=clientHealth[String(selectedClient.id)]||null;
+              const c=cHealth?.status==="ok"?{...selectedClient,allergies:cHealth.allergies,medical:cHealth.medical}:selectedClient;
               const appts=getClientAppts(c.id).sort((a,b)=>(b.date||"").localeCompare(a.date||""));
               const cReceipts=getClientReceipts(c.id).sort((a,b)=>(b.created_at||"").localeCompare(a.created_at||""));
               const cForms=getClientForms(c.id);
@@ -14740,6 +14802,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                       ); })()}
  {c.birthday&&<div style={{display:"flex",justifyContent:"space-between",padding:"8px 0",borderBottom:"1px solid var(--surface-2)"}}><span style={{color:"var(--ink-2)"}}>{tr("יום הולדת")}</span><span style={{fontWeight:600}}>{c.birthday}</span></div>}
                       {c.skinType&&<div style={{display:"flex",justifyContent:"space-between",padding:"8px 0",borderBottom:"1px solid var(--surface-2)"}}><span style={{color:"var(--ink-2)"}}>{tr("סוג עור")}</span><span style={{fontWeight:600}}>{c.skinType}</span></div>}
+                      {cHealth?.status==="error"&&<div role="alert" data-testid="client-health-error" style={{padding:"8px 10px",background:"var(--surface-2)",borderRadius:"var(--r-sm)",border:"1px solid rgba(242,184,75,0.4)"}}><p style={{color:"var(--ink)",fontSize:"var(--t-sm)",marginBottom:4}}>{tr("לא הצלחנו לטעון את האלרגיות והמידע הרפואי שלה, אז אי אפשר לדעת מכאן אם יש.")}</p><button type="button" onClick={()=>ensureClientHealth(c.id,{force:true})} style={{minHeight:36,padding:"0 12px",background:"var(--surface)",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",color:"var(--ink)"}}>{tr("לנסות שוב")}</button></div>}
                       {c.allergies&&<div style={{padding:"8px 10px",background:"var(--surface-2)",borderRadius:"var(--r-sm)",border:"1px solid rgba(242,184,75,0.16)"}}><p style={{color:"var(--warning)",fontWeight:700,fontSize:"var(--t-sm)",marginBottom:2}}>{tr("אלרגיות")}</p><p>{c.allergies}</p></div>}
                       {c.medical&&<div style={{padding:"8px 10px",background:"var(--surface-2)",borderRadius:"var(--r-sm)",border:"1px solid #A7C4F4"}}><p style={{color:"#5580C4",fontWeight:700,fontSize:"var(--t-sm)",marginBottom:2}}>{tr("רפואי")}</p><p>{c.medical}</p></div>}
                       {c.notes&&<div style={{padding:"8px 10px",background:pcTint,borderRadius:"var(--r-sm)"}}><p style={{color:"var(--ink-2)",fontWeight:700,fontSize:"var(--t-sm)",marginBottom:2}}>{tr("הערות")}</p><p>{c.notes}</p></div>}
