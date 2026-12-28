@@ -9928,7 +9928,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 this screen (today's appointments, needs-attention) already
                 carries an empty day fine on its own. */}
             {!fbShowing&&historyReady&&deferred.leads==="ok"&&clients.length===0&&appointments.length===0&&leads.length===0&&services.length===0&&(
-              <div style={{order:HOME_ORDER.start}}><EmptyState icon="home" moment accent={pc} accentTint={pcTint}
+              <div style={{order:HOME_ORDER.start}}><EmptyState icon="home" moment accent={pc} accentTint={pcTint} primaryBg={actionBg}
                 title={<><span className="brand-rose-word">{tr("ברוכה הבאה")}</span>{displayName(settings.therapist_name)?(getActiveLang()==="ar"?"، ":", ")+displayName(settings.therapist_name):""}</>}
                 body={tr("המסך הזה יתמלא מעצמו ברגע שיהיה מה להראות. הדבר הראשון שכדאי לעשות הוא להוסיף את הטיפולים והמחירים. בלעדיהם אי אפשר לקבוע תור ועמוד ההזמנות שלך ריק.")}
                 actions={[
@@ -9938,7 +9938,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 ]}/></div>
             )}
             {!fbShowing&&historyReady&&deferred.leads==="ok"&&clients.length===0&&appointments.length===0&&leads.length===0&&services.length>0&&(
-              <div style={{order:HOME_ORDER.start}}><EmptyState icon="home" moment accent={pc} accentTint={pcTint}
+              <div style={{order:HOME_ORDER.start}}><EmptyState icon="home" moment accent={pc} accentTint={pcTint} primaryBg={actionBg}
                 title={<><span className="brand-rose-word">{tr("ברוכה הבאה")}</span>{displayName(settings.therapist_name)?(getActiveLang()==="ar"?"، ":", ")+displayName(settings.therapist_name):""}</>}
                 body={tr("ההגדרות מוכנות. הדבר הראשון שכדאי לעשות עכשיו הוא להביא את הלקוחה הראשונה שלך: הוסיפי אותה ידנית, או שלחי לה את קישור ההזמנות שלך.")}
                 actions={[
@@ -10413,7 +10413,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               <p role="status" style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",textAlign:"center",marginBottom:10}}>{deferred.history==="error"?tr("לא הצלחנו לטעון את התורים הישנים. השבוע הזה עלול להיראות חלקי."):tr("התורים הישנים בדרך, והמסך הזה יתמלא בעוד רגע.")}</p>
             )}
             {historyReady&&appointments.length===0&&(
-              <EmptyState icon="calendar" accent={pc} accentTint={pcTint}
+              <EmptyState icon="calendar" accent={pc} accentTint={pcTint} primaryBg={actionBg}
                 title={tr("הלוח עדיין ריק")}
                 body={tr("אפשר לקבוע תור בלחיצה על שעה פנויה בלוח, או מהכפתור כאן. תורים שנקבעים מעמוד ההזמנות הציבורי שלך מופיעים כאן לבד.")}
                 actions={[
@@ -11423,7 +11423,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginBottom:14,lineHeight:1.6}}>
                 {tr("לקוחות רשומות, לפי מאיפה הגיעו. \"לא ידוע\" הן לקוחות שנוספו לפני שהמעקב היה קיים או שנוספו ידנית, לא ניחוש.")}
  </p>
-              {clients.length===0?<EmptyState compact icon="people" accent={pc} accentTint={pcTint}
+              {clients.length===0?<EmptyState compact icon="people" accent={pc} accentTint={pcTint} primaryBg={actionBg}
                  title={tr("אין עדיין ממי ללמוד")}
                  body={tr("הפילוח הזה מתמלא מעצמו ככל שנרשמות לקוחות. אחרי חמש-שש כבר רואים מאיפה מגיעות הכי הרבה.")}
                  actions={[{label:tr("הוספת לקוחה"),onClick:()=>{setEditingClient(null);setNewClient(emptyClient);setShowClientModal(true);}},{label:tr("ייבוא לקוחות"),onClick:()=>openImportFor("clients")}]}/>
@@ -11787,7 +11787,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
 
                     {/* LIST */}
                     {periodExpenses.length===0?(
-  <EmptyState compact icon="receipt" accent={pc} accentTint={pcTint}
+  <EmptyState compact icon="receipt" accent={pc} accentTint={pcTint} primaryBg={actionBg}
      title={tr("לא רשמת הוצאות בתקופה הזו")}
      body={tr("חומרים, מכשירים, שכירות ופרסום מקטינים את המס. רישום שוטף שווה יותר מלשחזר הכל בסוף השנה.")}
      />
@@ -12012,7 +12012,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
 
  <div className="glass-card" style={{padding:18,marginBottom:14}}>
  <h3 className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,color:"var(--ink)",letterSpacing:"-0.01em",marginBottom:12}}>{tr("חבילות פעילות (")}{packages.filter(p=>p.active).length})</h3>
-              {packages.filter(p=>p.active).length===0?<EmptyState compact icon="package" accent={pc} accentTint={pcTint}
+              {packages.filter(p=>p.active).length===0?<EmptyState compact icon="package" accent={pc} accentTint={pcTint} primaryBg={actionBg}
                  title={tr("אין חבילות פעילות")}
                  body={tr("חבילה היא כמה טיפולים שנמכרים מראש. היא מקבעת לקוחה לסדרה שלמה במקום תור אחד, והתשלום נכנס בהתחלה.")}
                  actions={[{label:tr("מכירת חבילה"),onClick:()=>setShowPackageModal(true)}]}/>
@@ -12048,7 +12048,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <BrandImage width={44} height={44} aria-hidden alt="" src={ICON_CALENDAR} style={{width:44,height:44,objectFit:"contain",flexShrink:0}}/>
  <h3 className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,color:"var(--ink)",letterSpacing:"-0.01em",margin:0}}>{tr("רשימת המתנה (")}{waitlist.filter(w=>w.status==="waiting").length})</h3>
  </div>
-              {waitlist.filter(w=>w.status==="waiting").length===0?<EmptyState icon="calendar" accent={pc} accentTint={pcTint}
+              {waitlist.filter(w=>w.status==="waiting").length===0?<EmptyState icon="calendar" accent={pc} accentTint={pcTint} primaryBg={actionBg}
                  title={tr("רשימת ההמתנה ריקה")}
                  body={tr("כשלקוחה רוצה תור ואין לך מקום, הוסיפי אותה לכאן. כשמתפנה תור, היא הראשונה שתדע.")}
                  actions={[{label:tr("הוספה לרשימה"),onClick:()=>setShowWaitlistModal(true)}]}/>

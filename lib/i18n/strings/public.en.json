@@ -849,5 +849,10 @@
  "הסורק לא פעיל בעסק הזה. אפשר לפנות לעסק ישירות בוואטסאפ או בטלפון.": "The scanner is not active for this business. You can contact the business directly on WhatsApp or by phone.",
  "לפני הסריקה צריך לאשר גיל 18 ומעלה והסכמה לניתוח התמונה.": "Before the scan, please confirm you are 18 or older and agree to the photo being analysed.",
  "התשלום אונליין לא פתוח כרגע אצל העסק. אפשר לפנות לעסק ישירות כדי לשלם.": "Online payment is not open at this business right now. You can contact the business directly to pay.",
- "לפני ואחרי": "Before and after"
+ "לפני ואחרי": "Before and after",
+ "אני מאשרת שהשם והטלפון שלי יישמרו אצל {0} לצורך ניהול התור, ושאקבל עליו הודעות בוואטסאפ.": "I agree that my name and phone number will be kept by {0} to manage the appointment, and that I will get WhatsApp messages about it.",
+ "אפשר לבטל עד {0} שעות לפני התור.": "You can cancel up to {0} hours before the appointment.",
+ "אפשר להפסיק בכל רגע בתשובה \"הסר\". תזכורות לתורים ימשיכו להגיע.": "You can stop at any time by replying \"הסר\" (remove). Appointment reminders will still arrive.",
+ "לא חובה:": "Optional:",
+ "מקדמה של ₪{0} לתיאום התור": "A ₪{0} deposit to secure the appointment"
 }
