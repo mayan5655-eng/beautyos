@@ -186,6 +186,7 @@ import MyDayCard from "./MyDayCard";
 import HomeShortcuts from "./HomeShortcuts";
 import { toastDurationMs, UNDO_SETTLE_MS } from "@/lib/toastDuration";
 import { apptStatus, APPT_STATUS_TONE_COLOR } from "@/lib/apptStatus";
+import SmartGapCards from "./SmartGapCards";
 import { countBooked, bookedInMonth } from "@/lib/apptCounts";
 import { buildMyDay, myDayEnabled } from "@/lib/myDay";
 import { feesChanged } from "./useFees";
@@ -11815,6 +11816,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <p style={{textAlign:"center",fontSize:"var(--t-sm)",color:"var(--ink-2)",marginBottom:16}}>{tr("יועצת אישית שמכירה את הנתונים של")} {settings.business_name||tr("העסק שלך")}{tr(", שאלי כל שאלה עסקית")}</p>
 
+ {/* Action cards from her own calendar (stage 4): never-booked gaps this week and clients due back. Manual send only. */}
+ {historyReady&&<SmartGapCards appointments={appointments} clients={clients} settings={settings} services={services} lastVisitByClient={lastApptDateByClient} coldClients={coldClients} onOpenLapsed={()=>setShowLapsed(true)} now={now}/>}
  <div id="advisor-scroll" className="glass-card" style={{flex:1,overflowY:"auto",padding:"18px 18px",display:"flex",flexDirection:"column",gap:12,minHeight:300}}>
               {advisorMessages===null?(
  <p style={{textAlign:"center",color:"var(--ink-3)",fontSize:"var(--t-sm)",margin:"auto"}}><Spinner inline label={tr("טוענת")}/></p>
