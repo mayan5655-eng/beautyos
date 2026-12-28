@@ -71,9 +71,9 @@ ok('labels and the morning reminder in Hebrew', () => {
 });
 
 ok('flag: off unless explicitly true', () => {
-  assert.equal(contentPlanVisible({}), false);
+  assert.equal(contentPlanVisible({}, ''), false);
   assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: true } } } as never), true);
-  assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: 'yes' } } } as never), false);
+  assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: 'yes' } } } as never, ''), false);
   assert.equal(isMissingContentTable({ code: 'PGRST205', message: 'x' }), true);
   assert.equal(isMissingContentTable({ code: '23505', message: 'dup' }), false);
 });
