@@ -6,6 +6,7 @@ import { normalizeIsraeliMobile, toWhatsAppNumber, waLink as waMsgLink } from "@
 import { APP_URL } from "@/lib/appUrl";
 import { displayName } from "@/lib/personName";
 import { SETTINGS_SWATCHES, swatchLabel } from "@/lib/brandSwatches";
+import { readDashboardSettings } from "@/lib/settingsReadColumns";
 import { useRouter } from "next/navigation";
 import { supabase } from "./supabase";
 import { daysSinceLastVisit, isActiveClient, isColdClient, winbackDaysOf } from "@/lib/clientActivity";
@@ -2577,6 +2578,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
           invalid_state: "פג תוקף החיבור, נסי שוב",
           not_authenticated: "יש להתחבר קודם למערכת",
           no_tenant: "לא זוהה עסק לחשבון הזה",
+          not_allowed: "רק בעלת העסק או מנהלת יכולות לחבר דף",
+          plan_inactive: "החשבון לא פעיל, אי אפשר לחבר דף כרגע",
           no_pages: "לא נמצאו דפי פייסבוק בחשבון",
           save_failed: "לא הצלחנו לשמור את הדף, אפשר לנסות שוב",
           page_taken: "הדפים בחשבון הפייסבוק הזה כבר מחוברים לעסק אחר שלך בקלמיה. כל דף יכול להיות מחובר לעסק אחד.",
@@ -2805,7 +2808,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         // Only the recent window here (lib/historyWindow.js): the rest of the history and the leads arrive in the background (loadHistory).
         ["appointments",   readAllRows(supabase, "appointments", { filter: (q) => q.gte("date", bootCut.date) })],
         ["clients",        readAllRows(supabase, "clients")],
-        ["settings",       supabase.from("settings").select("*")],
+        // Named columns, never "*": the encrypted tokens stay on the server (lib/settingsReadColumns.ts, audit LO-10).
+        ["settings",       readDashboardSettings(supabase)],
         ["receipts",       readAllRows(supabase, "receipts", { filter: (q) => q.gte("created_at", bootCut.iso) })],
         // Not core: the table arrives with add_till_and_calendar_small_things.sql,
         // applied by hand, and a missing table must not stop the boot. Until it

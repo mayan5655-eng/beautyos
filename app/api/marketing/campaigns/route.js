@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { createClient } from "../../../../lib/supabase/server";
+import { createClient as createServiceClient } from "@supabase/supabase-js";
 import { decryptToken } from "../../../../lib/facebook/encryption";
 import { getAdAccounts, getCampaignsWithInsights, accountProblem, graphErrorKind } from "../../../../lib/facebook/insights";
 import { adviceFor, presetDays } from "../../../../lib/facebook/adAdvice";
@@ -8,7 +9,7 @@ import { ownRow, callerTenantId } from "../../../../lib/tenantScope";
 /**
  * GET /api/marketing/campaigns
  * Returns the logged-in tenant's Facebook ad campaigns + performance.
- * Multi-tenant: reads the token belonging to THIS tenant only (RLS enforced).
+ * Multi-tenant: reads the token belonging to THIS tenant only (service role, filtered by her tenant_id and re-checked with ownRow).
  *
  * Optional query: ?adAccountId=act_123  (must be one of HER ad accounts; if omitted or not hers, the first one)
  *                 ?datePreset=last_7d|last_30d|...   (default last_7d)
@@ -39,7 +40,10 @@ export async function GET(req) {
     // Get this tenant's active Facebook page row: scoped in the query AND checked on the row
     // The ad account is read with the USER token (the Page token cannot list ad accounts); the columns come from
     // add_facebook_user_token.sql, so a deployment without it falls back to the Page token as before.
-    const pageQuery = (cols) => supabase
+    // The token columns are not readable by a session (revoke_secret_columns_from_browser_2026-12-28.sql, audit LO-10): the row is
+    // read with the service role, only after the session and tenant checks above, and scoped by tenant_id in the query.
+    const db = createServiceClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY, { auth: { autoRefreshToken: false, persistSession: false } });
+    const pageQuery = (cols) => db
       .from("facebook_pages")
       .select(cols)
       .eq("tenant_id", tenantId)

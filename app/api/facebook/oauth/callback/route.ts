@@ -109,6 +109,21 @@ export async function GET(request: NextRequest) {
       return NextResponse.redirect(`${appUrl}/dashboard?fb_error=demo_blocked`);
     }
 
+    // The Page rows are written with the service role (the token columns are not writable or readable by a session,
+    // revoke_secret_columns_from_browser_2026-12-28.sql, audit LO-10), which skips the table's policies. So their two
+    // conditions are checked here, before anything is exchanged with Meta: she is an owner or admin of this business
+    // (tenants_manage_own_pages), and the business is active (facebook_pages_require_active_insert). Unknown is "no".
+    const { data: canManage, error: roleError } = await supabase.rpc('is_tenant_admin_or_owner', { target_tenant_id: tenantId });
+    if (roleError || canManage !== true) {
+      console.error('[fb-oauth] not an owner/admin of the business, or the check failed:', roleError?.message || canManage);
+      return NextResponse.redirect(`${appUrl}/dashboard?fb_error=not_allowed`);
+    }
+    const { data: active, error: activeError } = await supabase.rpc('is_tenant_active');
+    if (activeError || active !== true) {
+      console.error('[fb-oauth] business not active, or the check failed:', activeError?.message || active);
+      return NextResponse.redirect(`${appUrl}/dashboard?fb_error=plan_inactive`);
+    }
+
     const tokenResponse = await FacebookClient.exchangeCodeForToken(
       code,
       `${appUrl}/api/facebook/oauth/callback`
@@ -178,14 +193,14 @@ export async function GET(request: NextRequest) {
         is_active: true,
       };
       // The user-level columns come from add_facebook_user_token.sql; until it is run the row is saved without them.
-      let { error: upsertError } = await supabase
+      let { error: upsertError } = await svc
         .from('facebook_pages')
         .upsert(
           { ...baseRow, fb_user_id: fbUserId, user_access_token_encrypted: encryptedUserToken, granted_scopes: grantedScopes },
           { onConflict: 'tenant_id,page_id' }
         );
       if (upsertError && /fb_user_id|user_access_token_encrypted|granted_scopes|schema cache|column/i.test(upsertError.message || '')) {
-        ({ error: upsertError } = await supabase.from('facebook_pages').upsert(baseRow, { onConflict: 'tenant_id,page_id' }));
+        ({ error: upsertError } = await svc.from('facebook_pages').upsert(baseRow, { onConflict: 'tenant_id,page_id' }));
       }
 
       if (upsertError && (upsertError as any).code === '23505') {

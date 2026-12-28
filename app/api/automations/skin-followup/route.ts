@@ -50,7 +50,8 @@ export async function GET() {
     // Read automation control defensively (columns may not exist yet -> defaults).
     const { data: settingsRows } = await supabase
       .from('settings')
-      .select('*')
+      // Named columns: a session client cannot read '*' on settings (the encrypted tokens are not granted to it, audit LO-10).
+      .select('automations, branding')
       .eq('tenant_id', tenantId)
       .limit(1)
     const settings: Record<string, unknown> = settingsRows?.[0] || {}

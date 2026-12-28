@@ -19,9 +19,14 @@ const TOKEN = 'EAAB-USER-TOKEN-OF-A';
 let n = 0;
 const ok = async (name: string, fn: () => Promise<void>) => { await fn(); n++; console.log('ok -', name); };
 
-// ── session client (testkit stub): A is logged in and owns one active Page row ──
+// ── session client (testkit stub): A is logged in. The Page rows live in the "database", read by the route with the service
+// role (the token columns are not readable by a session, audit LO-10), so the session stub refuses facebook_pages outright. ──
+let dbRows: any[] = [];
+const serviceReads: string[] = [];
 function sessionDb(rows: any[], tenant: string | null = A) {
+  dbRows = rows;
   const q = (table: string) => {
+    if (table === 'facebook_pages') throw new Error('facebook_pages read through the session client');
     const f: [string, unknown][] = [];
     const api: any = {
       select: () => api, limit: () => api, order: () => api,
@@ -49,6 +54,12 @@ const graphCalls: string[] = [];
 function fakeMeta(m: Meta) {
   return async (input: any, init?: any) => {
     const url = new URL(typeof input === 'string' ? input : input.url);
+    if (url.hostname === 'placeholder.supabase.co' && url.pathname === '/rest/v1/facebook_pages' && (init?.method || 'GET') === 'GET') {
+      const f = [...url.searchParams.entries()].filter(([k]) => k !== 'select' && k !== 'limit');
+      serviceReads.push(f.map(([k, v]) => `${k}=${v}`).sort().join('&'));
+      const hit = dbRows.filter((r) => f.every(([k, v]) => `eq.${r[k]}` === v));
+      return new Response(JSON.stringify(hit), { status: 200, headers: { 'content-type': 'application/json' } });
+    }
     if (url.hostname === 'graph.facebook.com') {
       assert.equal(url.searchParams.get('access_token') !== null, true);
       const path = url.pathname.replace(/^\/v[\d.]+\//, '');
@@ -116,6 +127,7 @@ await okq('she sees her chosen account: WhatsApp chats count as enquiries, an ol
   assert.ok(logs.some((l) => l.startsWith('[meta] GET act_826387168567709/insights 200')), 'one log line per call');
   assert.ok(!logs.join('\n').includes(TOKEN) && !logs.join('\n').includes('access_token'), 'the token is never logged');
   assert.ok(!JSON.stringify(j).includes(TOKEN));
+  assert.ok(serviceReads.length > 0 && serviceReads.every((r) => r === `is_active=eq.true&tenant_id=eq.${A}`), 'the service-role read is scoped to her tenant: ' + serviceReads.join(' | '));
 });
 
 await okq('an ad account id that is not hers is ignored: the first of hers is shown, the other is never asked for', async () => {
