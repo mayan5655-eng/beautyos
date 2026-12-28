@@ -50,6 +50,8 @@ const PhotoToPost = dynamic(() => import("./design/PhotoToPost"), { ssr: false }
 const OwnReel = dynamic(() => import("./design/OwnReel"), { ssr: false });
 import EmptyState from "./EmptyState";
 import Sheet from "./Sheet";
+import CloseDaySheet from "./CloseDaySheet";
+import { buildClientOverview } from "@/lib/clientOverview";
 import Spinner from "./Spinner";
 import DeferredGate from "./DeferredGate";
 import Icon from "./Icon";
@@ -971,6 +973,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [whatsappPending, setWhatsappPending] = useState([]);
   const [ownerNotifs, setOwnerNotifs] = useState([]);
   const [showWaQueue, setShowWaQueue] = useState(false);
+  const [showCloseDay, setShowCloseDay] = useState(false);
   const [showFaqLibrary, setShowFaqLibrary] = useState(false); // the 53 ready Q&As for the bot (app/FaqLibrary.jsx)
   const [waQueueDone, setWaQueueDone] = useState({}); // {[row.id]: true} - optimistic, mirrors composeDone
   const liveRcpts = useMemo(() => liveReceipts(receipts, receiptVoids), [receipts, receiptVoids]);
@@ -5561,6 +5564,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // that still meets the missing column drops only that column (the nudge then uses the automatic interval).
   // intake (lib/intakeGate.ts) comes from add_reschedule_intake_2026-11-09.sql (hand-run): the setting is hidden until it has run.
   const SERVICE_FIELDS = ["name", "price", "duration", "description", "field", "color", "active", "requires_deposit", "buffer_minutes", "rebook_days", "intake"];
+  SERVICE_FIELDS.push("prep_note"); // "לפני הטיפול" on the booking confirmation (add_service_prep_note_2026-12-28.sql)
   const commitServiceDraft = async (tid) => {
     // rebook_days is typed freely (typedRebookDays) and only validated here and on blur: clamping each keystroke turned "21" into 71.
     const draft = editServices ? editServices.map(s => (s && Object.prototype.hasOwnProperty.call(s, "rebook_days") ? { ...s, rebook_days: cleanRebookDays(s.rebook_days) } : s)) : editServices;
@@ -5568,6 +5572,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     // A save that failed on a column the database does not have yet: retry without THAT column only (lib/pgError
     // missingColumnName), up to three optional columns. Returns null when the error was not a missing optional column.
     const OPTIONAL_SERVICE_COLS = ["field", "requires_deposit", "buffer_minutes", "rebook_days", "intake"];
+    OPTIONAL_SERVICE_COLS.push("prep_note");
     const retryWithoutMissing = async (row, firstError, run) => {
       if (!firstError || !isMissingColumnError(firstError)) return null;
       let cur = { ...row }, err = firstError, result = null;
@@ -9271,6 +9276,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           (unlike composeDone above, which never writes anything) - there is
           no delivery receipt for a tap WhatsApp doesn't report back on, so
           trusting her tap is the whole mechanism, same as every prepare flow. */}
+      {showCloseDay&&<CloseDaySheet onClose={()=>setShowCloseDay(false)} appointments={clientAppts} liveReceipts={liveRcpts} pending={whatsappPending} endMinute={endMinute} onOpenQueue={()=>{setShowCloseDay(false);setShowWaQueue(true);}} onOpenCashier={(a)=>{setShowCloseDay(false);handleOpenCashier(a);}}/>}
       {showWaQueue&&(
  <Sheet open onClose={()=>setShowWaQueue(false)} width={440} zIndex={4000} title={tr("הודעות מוכנות לשליחה")}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.6,marginBottom:14}}>{tr("ההודעות כאן עוד לא נשלחו. לחיצה על \"שליחה\" פותחת את הוואטסאפ שלך עם הטקסט מוכן, ונשאר רק ללחוץ שליחה.")}</p>
@@ -10129,7 +10135,10 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   const {items,allClear}=buildClosingList({appointments:clientAppts,receipts:liveRcpts,now,endMinute});
                   return(
  <div className="glass-card card-boxed" style={{order:HOME_ORDER.day,maxWidth:1180,margin:"0 auto 12px",padding:"16px 20px"}}>
- <p className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,color:"var(--ink)",margin:"0 0 8px"}}>{tr("לפני שהולכים הביתה")}</p>
+ <div style={{display:"flex",alignItems:"center",gap:10,margin:"0 0 8px"}}>
+ <p className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,color:"var(--ink)",margin:0,flex:1}}>{tr("לפני שהולכים הביתה")}</p>
+ <button data-testid="open-close-day" className="ghost-btn" onClick={()=>setShowCloseDay(true)} style={{padding:"6px 12px",fontSize:"var(--t-sm)"}}>{tr("סגירת יום")}</button>
+ </div>
                       {allClear?(
  <p style={{fontSize:"var(--t-md)",color:"var(--ink-2)",margin:0}}>{ALL_CLEAR_HE}</p>
                       ):(
@@ -14325,6 +14334,12 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </label>
  {!bufferColumnReady&&<p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",margin:"3px 0 0",lineHeight:1.5}}>{tr("יופעל אחרי עדכון קטן במערכת. עד אז חל הזמן הכללי בין טיפולים מ״כללי קביעת תור״.")}</p>}
  <ServiceIntakeToggle ready={intakeColumnReady(services)} value={svc.intake} onChange={v=>patchDraftService(idx,{intake:v})}/>
+ {/* Shown to the client on the booking confirmation as "לפני הטיפול" (app/BookingPage.jsx step 4). Empty = nothing shown.
+     service_prices.prep_note, add_service_prep_note_2026-12-28.sql (applied live). */}
+ <label data-testid="service-prep-note" style={{display:"block",marginTop:7,fontSize:"var(--t-xs)",color:"var(--ink-2)"}}>
+ <span style={{display:"block",marginBottom:3}}>{tr("הנחיות לפני הטיפול (יופיעו ללקוחה באישור התור)")}</span>
+ <textarea rows={2} maxLength={600} aria-label={tr("הנחיות לפני הטיפול")} value={svc.prep_note||""} placeholder={tr("למשל: להגיע בלי איפור, לא להשתזף שבוע לפני")} onChange={e=>patchDraftService(idx,{prep_note:e.target.value||null})} style={{width:"100%",boxSizing:"border-box",border:"1px solid var(--line)",borderRadius:"var(--r-xs)",padding:"6px 8px",fontSize:"var(--t-sm)",fontFamily:"inherit",resize:"vertical",background:"var(--surface)"}}/>
+ </label>
  {/* Days after a visit of this treatment until the "time for the next one" nudge. Empty = automatic (her rhythm, else a
      suggestion by the name, shown as the placeholder); 0 = never for this treatment. */}
  {rebookShown&&(()=>{const sug=suggestedRebookDays(svc.name,svc.field);return(<>
@@ -14740,6 +14755,22 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{padding:"16px 22px"}}>
                   {clientTab==="info"&&(
  <div style={{display:"flex",flexDirection:"column",gap:9,fontSize:"var(--t-sm)"}}>
+ {/* One picture of her (lib/clientOverview.js, 2026-12-28): visits by the same rule as every count, what she paid, packages
+     left, and what she agreed to. An opt-out line says reminders keep coming, so it never reads as "she gets nothing". */}
+ {(()=>{const ov=buildClientOverview({client:c,appointments:clientAppts,liveReceipts:liveRcpts,packages,vouchers:[],scans:[],now});
+   const tile={flex:"1 1 0",minWidth:0,background:"var(--surface-2)",borderRadius:"var(--r-sm)",padding:"9px 6px",textAlign:"center"};
+   const big={fontSize:"var(--t-lg)",fontWeight:700,color:"var(--ink)",margin:0};const small={fontSize:"var(--t-xs)",color:"var(--ink-3)",margin:"2px 0 0"};
+   return(
+ <div data-testid="client-overview" style={{display:"flex",flexDirection:"column",gap:7}}>
+ <div style={{display:"flex",gap:6}}>
+ <div style={tile}><p style={big}>{ov.visits}</p><p style={small}>{tr("ביקורים")}</p></div>
+ <div style={tile}><p style={big}><bdi dir="ltr">₪{Math.round(ov.paidTotal).toLocaleString("en-US")}</bdi></p><p style={small}>{tr("שולם עד היום")}</p></div>
+ <div style={tile}><p style={big}>{ov.nextVisit?<bdi dir="ltr">{fmtDateHe(ov.nextVisit.date).replace(/\.\d{4}$/,"")}</bdi>:"—"}</p><p style={small}>{tr("התור הבא")}</p></div>
+ </div>
+ {ov.noShows>0&&<p style={{margin:0,fontSize:"var(--t-xs)",color:"var(--warning)"}}>{ov.noShows===1?tr("לא הגיעה פעם אחת"):tr("לא הגיעה {0} פעמים",[ov.noShows])}</p>}
+ {ov.packages.map(p=><p key={p.id} style={{margin:0,fontSize:"var(--t-xs)",color:"var(--ink-2)"}}>{tr("חבילה: {0} · נשארו {1} מתוך {2}",[p.service||tr("טיפולים"),p.left,p.total])}</p>)}
+ <p data-testid="client-overview-marketing" style={{margin:0,fontSize:"var(--t-xs)",color:"var(--ink-3)",lineHeight:1.5}}>{trv(ov.marketing.line)}</p>
+ </div>);})()}
  {/* Her loyalty stamp card (app/LoyaltyClientCard): progress, rewards given, and a +1 / -1 correction with a reason. */}
  <LoyaltyClientCard state={loyaltyFor(c.id)} client={c} businessName={settings?.business_name} pc={pc} pcTint={pcTint} dbReady={loyaltyDb.ready} busy={isBusy("loyaltyAdjust")} onAdjust={(d,reason)=>writeLoyaltyAdjustment(c.id,d,reason)}/>
  <FeeQuestions clientId={selectedClient?.id} pc={pc} pcTint={pcTint} toast={toast} onCharged={feeCharged}/>

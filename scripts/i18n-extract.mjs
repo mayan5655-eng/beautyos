@@ -22,6 +22,7 @@ const OWNER_FILES = [
       'app/onboarding/page.tsx',
       'app/LeadImportModal.jsx',
       'app/ImportFromSystem.jsx',
+      'app/CloseDaySheet.jsx',
       'app/GiftVouchersPanel.jsx',
       'app/GrowCard.jsx',
       'app/BillingCard.jsx',
@@ -111,6 +112,7 @@ const OWNER_FILES = [
       'app/GapAutopilotCard.jsx',
       'lib/myDay.js',
       'lib/closingList.js',
+      'lib/clientOverview.js',
       // 2026-12-15 (owner i18n fix): screens that had no tr() at all, and the standalone routes.
       'app/onboarding/page.tsx',
       'app/MembershipsPanel.jsx', 'app/MembershipClientCard.jsx', 'app/MembershipTill.jsx',

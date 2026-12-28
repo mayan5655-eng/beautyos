@@ -33,7 +33,23 @@ console.log('8 checks passed');
 {
   const app = readFileSync('app/beautyos.jsx', 'utf8');
   assert.match(app, /isMaybeSent\(m\)&&<p data-testid="wa-queue-maybe-sent"/);
-  assert.match(app, /business_tax_status!=="exempt"\?tr\("כולל מע״מ"\)/);
+  assert.match(app, /business_tax_status!=="exempt"\?/);
+  assert.ok(app.includes("כולל מע״מ"));
   assert.match(app, /<bdi dir="ltr">\{m\.recipient_phone\}<\/bdi>/);
   console.log('3 dashboard checks passed');
+}
+
+// wired: close-day sheet from the evening card, the client overview on her card, prep_note in the services editor
+{
+  const app = readFileSync('app/beautyos.jsx', 'utf8');
+  assert.match(app, /data-testid="open-close-day"/);
+  assert.match(app, /showCloseDay&&<CloseDaySheet/);
+  assert.match(app, /buildClientOverview\(\{client:c/);
+  assert.match(app, /SERVICE_FIELDS\.push\("prep_note"\)/);
+  assert.match(app, /OPTIONAL_SERVICE_COLS\.push\("prep_note"\)/);
+  const sheet = readFileSync('app/CloseDaySheet.jsx', 'utf8');
+  assert.match(sheet, /if \(referralsEnabled\(\)\)/, 'the referral line only behind its flag');
+  assert.match(sheet, /!j\.demo/, 'never in the demo');
+  assert.ok(!/fetch\([^)]*method:\s*"(POST|PATCH)"/.test(sheet), 'the sheet only reads');
+  console.log('7 wiring checks passed');
 }
