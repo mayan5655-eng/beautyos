@@ -1,7 +1,8 @@
 // app/api/watchdog/route.ts
 //
 // The hourly health check (vercel.json "47 * * * *"): crons on time and finishing, today's reminders handled, the public booking
-// page up, WhatsApp connected and not failing. The checks live in lib/watchdog.js.
+// page up, WhatsApp connected and not failing. The checks live in lib/watchdog.js. It also keeps the central instance sending
+// delivery statuses (lib/greenApi/centralWebhook.ts): the one thing here that may change a setting, at most once a day.
 //
 // SILENT WHEN HEALTHY, and one alert per NEW problem: a problem already alerted in the last 12 hours (ops_events, source
 // 'watchdog') is not alerted again, so a cron that stays broken is one message, not one an hour. The alert goes only to the
@@ -25,6 +26,7 @@ import { isYomTov } from '@/lib/greetings/calendar';
 import { closedTenantIds } from '@/lib/tenantActive';
 import { isUtilityAutoSendEnabled } from '@/lib/platformSettings.js';
 import { APP_URL } from '@/lib/appUrl';
+import { ensureCentralStatusWebhook } from '@/lib/greenApi/centralWebhook';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
@@ -53,7 +55,20 @@ async function cronGet(request: Request) {
       });
       alerted = true;
     }
-    return Response.json({ success: true, healthy: problems.length === 0, problems: problems.length, alerted, checks });
+    // Delivery statuses (audit HI-13): the central instance must send outgoingMessageStatus callbacks. At most one change a day,
+    // only the outgoingWebhook switch, only when its webhook URL is ours (lib/greenApi/centralWebhook.ts). Never fails the run.
+    let statusWebhook: unknown = null;
+    try {
+      const to = String(process.env.NEXT_PUBLIC_SUPPORT_WHATSAPP || '').trim();
+      statusWebhook = await ensureCentralStatusWebhook({
+        db, appUrl: APP_URL, now, fetch: (u, o) => fetch(u, o),
+        alert: (a) => raiseOpsAlert({ db, ...a, ...(a.severity === 'info' ? {} : { send: sendWhatsApp, to }), push: opsPush(db) }),
+      });
+      console.log('[watchdog] central status webhook:', JSON.stringify(statusWebhook));
+    } catch (e) {
+      console.error('[watchdog] central status webhook check threw:', (e as Error)?.message || String(e));
+    }
+    return Response.json({ success: true, healthy: problems.length === 0, problems: problems.length, alerted, checks, statusWebhook });
   } catch (e) {
     console.error('[watchdog] threw:', (e as Error)?.message || String(e));
     return Response.json({ success: false, error: 'internal' }, { status: 500 });
