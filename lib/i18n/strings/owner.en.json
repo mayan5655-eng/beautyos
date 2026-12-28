@@ -4569,6 +4569,8 @@
  "תור שהתבטל ונתפס מחדש": "cancelled slot booked again",
  "תורים שהתבטלו ונתפסו מחדש": "cancelled slots booked again",
  "מתעכבת? לעדכן אותה:": "Running late? Tell her:",
+ "העבירי את הלקוחות הקבועות": "Bring over your regular clients",
+ "מי שקובעת דרך הקישור נכנסת לרשימה לבד. את הקבועות אפשר להעביר עכשיו: הדביקי רשימה, בחרי קובץ אנשי קשר מהטלפון, או הוסיפי ביד.": "A client who books through your link is added to your list by herself. You can bring your regulars over now: paste a list, pick a contacts file from your phone, or add them by hand.",
  "- אישור תשלום ללקוחה הוא הגדרה נפרדת": "- Payment confirmation to the client is a separate setting",
  "- אישור תשלום ללקוחה הוא הגדרה נפרדת: הוא יוצא מיד אחרי הרישום רק אם הפעלת **שליחת אישור תשלום ללקוחה מיד אחרי הרישום** בהגדרות, תחת **הודעות והתראות**": "- Payment confirmation to the client is a separate setting: it goes out right after you record the payment only if you turned on **Send the client a payment confirmation right after recording** in Settings, under **Messages and alerts**",
  "- לחיצה על **שליחה** ליד הודעה שמחכה פותחת את הוואטסאפ עם ההודעה כבר כתובה, ונשאר רק ללחוץ שלח": "- Tapping **Send** next to a waiting message opens WhatsApp with the message already written, so you only tap send",
