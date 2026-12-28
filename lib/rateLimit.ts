@@ -543,6 +543,15 @@ export const RATE_POLICIES = {
     tenantMessage: (m: string) => `נשלחו יותר מדי בקשות. אפשר לנסות שוב ${m}.`,
   },
 
+  // The Smart Gap Autopilot card (app/api/gap-autopilot/send, /skip): each send can message up to 30 approved clients, and the daily cap
+  // applies on top. A real morning is a few taps; 20 in ten minutes is a loop.
+  'gap-autopilot': {
+    perIp: { limit: 20, windowMs: 10 * MINUTE },
+    perTenant: { limit: 20, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `נשלחו יותר מדי בקשות. אפשר לנסות שוב ${m}.`,
+  },
+
   // The client moving her own appointment from her link (app/api/confirm/reschedule). Looking at the free times is a few reads; a move is
   // one write. A woman looks at two or three days and moves once; the per-appointment move cap (lib/reschedule.ts) is the hard limit.
   'reschedule': {

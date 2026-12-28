@@ -106,6 +106,8 @@ const OWNER_FILES = [
       'app/AcademyNavEntry.jsx',
       'app/TeamSettings.jsx',
       'app/TeamReport.jsx',
+      // The Smart Gap Autopilot card (not wired into the dashboard yet; behind automations.feature_flags.gap_autopilot).
+      'app/GapAutopilotCard.jsx',
       'lib/myDay.js',
       'lib/closingList.js',
       // 2026-12-15 (owner i18n fix): screens that had no tr() at all, and the standalone routes.
