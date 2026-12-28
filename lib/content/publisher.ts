@@ -18,6 +18,7 @@ import {
   PublishError, PUBLISH_ERROR_HE, publishFacebookPhoto, instagramContainer, instagramPublish, igCaption, publishAbility,
   type PublishErrorClass,
 } from './metaPublish.ts';
+import { contentPublishVisible } from '../featureFlags.ts';
 
 export const MAX_ATTEMPTS = 3;
 export const CLAIM_MINUTES = 4;
@@ -145,6 +146,18 @@ async function publishOne(deps: Deps, job: Job, now: Date): Promise<'published' 
     await set({ state: 'paused', locked_until: null, error_text: 'plan on hold' });
     await logEvent(db, job, 'paused', { reason: 'plan on hold' });
     return 'skipped';
+  }
+
+  // Her publishing switch, read again at run time (map 2026-12-28 round 2): a job queued while it was on must not go out after it
+  // was switched off. Unreadable settings: the job waits for the next run rather than publishing on a guess.
+  {
+    const st = await db.from('settings').select('automations').eq('tenant_id', job.tenant_id).maybeSingle();
+    if (st.error) { await set({ state: 'queued', locked_until: null }); await logEvent(db, job, 'deferred', { reason: 'settings unreadable' }); return 'skipped'; }
+    if (!contentPublishVisible(st.data as never)) {
+      await set({ state: 'cancelled', locked_until: null, error_text: 'publishing switched off' });
+      await logEvent(db, job, 'cancelled', { reason: 'publishing switched off' });
+      return 'skipped';
+    }
   }
 
   const item = (await db.from('content_items').select('id, status, media_path').eq('id', job.item_id).maybeSingle()).data as { status: string; media_path: string | null } | null;

@@ -8,6 +8,10 @@ import BillingActions from './BillingActions'
 import AddonPurchasesAdmin from './AddonPurchasesAdmin'
 import { addonPacksEnabled } from '@/lib/pricing'
 
+/** The table itself is missing (the migration has not run): 42P01 or PostgREST's "not in the schema cache". */
+const isMissingTableError = (e: { code?: string; message?: string } | null) =>
+  !!e && (e.code === '42P01' || e.code === 'PGRST205' || /does not exist|Could not find the table/i.test(e.message || ''))
+
 type Row = { id: string; tenant_id: string; price: number | string; status: string; next_charge_at: string | null; card_last4: string | null; failed_attempts: number; past_due_since: string | null; ends_at: string | null }
 
 const STATUS_HE: Record<string, { label: string; color: string }> = {
@@ -36,7 +40,8 @@ export default async function BillingAdmin({ db }: { db: SupabaseClient }) {
     return (
       <section style={wrap}>
         <h2 style={{ fontSize: 'var(--t-xl)', fontWeight: 600 }}>מנויים וחיובים</h2>
-        <p style={note}>הרשימה עוד לא זמינה: צריך להריץ את add_kalmea_billing.sql.</p>
+        {/* Only a missing table means the migration (map 2026-12-28 round 3): any other error used to be blamed on it too. */}
+        <p style={note}>{isMissingTableError(error) ? 'הרשימה עוד לא זמינה: צריך להריץ את add_kalmea_billing.sql.' : `לא הצלחנו לקרוא את המנויים כרגע (${String(error.message || '').slice(0, 160)}). אפשר לרענן בעוד רגע.`}</p>
       </section>
     )
   }
@@ -49,11 +54,23 @@ export default async function BillingAdmin({ db }: { db: SupabaseClient }) {
     for (const t of ts || []) names[String(t.id)] = String(t.name || '')
   }
   const td = { padding: '8px 10px', borderBottom: '1px solid var(--line)', verticalAlign: 'top' as const }
+  // Failed charges first, in one line each, so a card that keeps failing is seen before it becomes a lost customer.
+  const failing = rows.filter((r) => r.status === 'past_due' || (r.failed_attempts || 0) > 0)
 
   return (
     <section id="billing" style={wrap}>
       <h2 style={{ fontSize: 'var(--t-xl)', fontWeight: 600, marginBottom: 6 }}>מנויים וחיובים</h2>
       <p style={note}>המנויים של קלמיה. אפשר לסמן תשלום ידני למי ששילמה ישירות, ולקבוע מחיר לכל עסק.</p>
+      {failing.length > 0 && (
+        <div data-testid="billing-failing" style={{ background: '#FBEDE9', borderRadius: 'var(--r-md)', padding: '10px 14px', margin: '8px 0 12px' }}>
+          <p style={{ fontSize: 'var(--t-sm)', fontWeight: 700, margin: '0 0 4px' }}>חיובים שנכשלו ({failing.length})</p>
+          {failing.map((r) => (
+            <p key={r.id} style={{ fontSize: 'var(--t-sm)', margin: '2px 0', color: 'var(--ink)' }}>
+              {names[r.tenant_id] || r.tenant_id.slice(0, 8)}: {r.failed_attempts || 0} ניסיונות כושלים{r.past_due_since ? `, בפיגור מאז ${fmt(r.past_due_since)}` : ''}
+            </p>
+          ))}
+        </div>
+      )}
       {rows.length === 0 ? (
         <p style={note}>עוד אין מנויים.</p>
       ) : (

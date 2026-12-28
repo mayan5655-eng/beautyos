@@ -30,7 +30,7 @@ import { tr, getActiveLang } from "@/lib/i18n/tr";
 import {
   UPGRADES_EVENT, UPGRADES_CHANGED_EVENT, upgradesFlagsOn, storeCards, packFor, homeNudgePack, usageLevel, usagePct, usageLineHe,
   pageChipHe, packTitleHe, packWhatHe, priceNoteHe, confirmChargeHe, successHe, annualSavingHe, newRequestId, openUpgrades,
-  isFinalRefusal, requestVerdict, requestStateHe, LOST_ANSWER_HE,
+  isFinalRefusal, requestVerdict, requestStateHe, LOST_ANSWER_HE, entrySubtitleKinds,
 } from '@/lib/upgradesStore';
 
 /** Above every drawer and sheet that can hold a chip (the client drawer 1200, the scan report 1300, the "more" sheet 1401), below the
@@ -238,6 +238,14 @@ export function UpgradeChip({ pack, used, cap, meter = false, style }) {
   );
 }
 
+/** The words under "שדרוגים", one per store card kind; only the kinds the store shows right now are named (lib/upgradesStore.ts). */
+const ENTRY_PART = {
+  pack: () => tr("עוד יצירות AI"),
+  annual: () => tr("תשלום שנתי"),
+  bot: () => tr("בוט ווטסאפ חכם"),
+  referral: () => tr("חברה מביאה חברה"),
+};
+
 /** Entry points. `settings`: a row at the top of Settings. `home`: a soft card on home, only when a feature is about to run out. */
 export function UpgradesEntry({ variant = 'settings', style }) {
   const d = useUpgrades();
@@ -266,7 +274,7 @@ export function UpgradesEntry({ variant = 'settings', style }) {
       <span aria-hidden style={{ fontSize: 'var(--t-lg)', flexShrink: 0 }}>✨</span>
       <span style={{ flex: 1, minWidth: 0 }}>
         <span style={{ display: 'block', fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)' }}>{tr("שדרוגים")}</span>
-        <span style={{ display: 'block', fontSize: 'var(--t-sm)', color: 'var(--ink-2)' }}>{tr("עוד יצירות AI, תשלום שנתי ועוד, בלחיצה אחת")}</span>
+        <span style={{ display: 'block', fontSize: 'var(--t-sm)', color: 'var(--ink-2)' }}>{tr("{0}, בלחיצה אחת", [entrySubtitleKinds(cards).map((k) => ENTRY_PART[k]()).join(', ')])}</span>
       </span>
       <span aria-hidden style={{ color: 'var(--ink-2)', flexShrink: 0 }}>‹</span>
     </button>

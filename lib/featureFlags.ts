@@ -73,7 +73,9 @@ export const STUB_TABS = ['protocols', 'community'] as const;
  * one-tap door to a dead-end screen for every new tenant (2026-11-05 review, "broken or inconsistent" 2).
  * HIDDEN, NOT DELETED: a tenant who already turned it on keeps the tab AND the toggle, so she can turn it off again.
  */
-export const SETTINGS_TOGGLE_ONLY_WHEN_ON = ['protocols'] as const;
+// `community` joined it 2026-12-28 (map round 2): a stub with one write path, offered to every tenant as a toggle that opened a
+// half-built tab. Same rule as protocols: a tenant who already turned it on keeps the toggle, to turn it off.
+export const SETTINGS_TOGGLE_ONLY_WHEN_ON = ['protocols', 'community'] as const;
 /**
  * Tabs she can switch off herself (Settings -> אוטומציות -> מסכים נוספים).
  * On by default; only an explicit false hides one. Stored under

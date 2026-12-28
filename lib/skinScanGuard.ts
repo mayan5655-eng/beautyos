@@ -121,3 +121,17 @@ export function hasForeignScript(value: unknown): boolean {
   if (value && typeof value === 'object') return Object.values(value as Record<string, unknown>).some(hasForeignScript);
   return false;
 }
+
+/**
+ * Consent, checked on the SERVER (map 2026-12-28, round 2). The scanner page and the client card both ask for it before a
+ * photo is taken, but a request that skips the page must not reach the paid AI call: the person scanned confirmed she is 18
+ * or over, and agreed to a cosmetic (not medical) analysis of the photo. Both must be the literal `true`.
+ */
+export const SCAN_CONSENT_HE = 'לפני הסריקה צריך לאשר גיל 18 ומעלה והסכמה לניתוח התמונה.';
+export function checkScanConsent(p: { consent?: unknown; adult?: unknown }): Verdict {
+  if (p.consent !== true || p.adult !== true) return no(400, 'no_consent', SCAN_CONSENT_HE);
+  return { ok: true };
+}
+
+/** Said when the business has the scanner switched off (a nails-only business, or she turned it off in Settings). */
+export const SCAN_OFF_HE = 'הסורק לא פעיל בעסק הזה. אפשר לפנות לעסק ישירות בוואטסאפ או בטלפון.';

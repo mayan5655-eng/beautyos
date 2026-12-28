@@ -370,14 +370,13 @@ await ok('dry run (enabled, mock): decisions logged as mock rows, nothing reache
   assert.equal((tables.whatsapp_messages || []).length, 0, 'no "sent" row for a message nobody got');
 });
 
-await ok('opt-out: a recorded opt-out, a "הסר" on her card, or a suppression: no automatic message, her queue instead', async () => {
+await ok('opt-out: only the reminders opt-out stops them; a marketing "הסר" does not (reminders keep coming, as her reply says)', async () => {
   const a = stub();
   const one = memDb({ wa_auto_optouts: [{ tenant_id: T, recipient_hash: recipientHash(DIGITS), source: 'button' }] });
   assert.equal((await sendAutoMessage({ ...baseInput(one.db), adapter: a })).outcome, 'fallback');
   assert.equal(one.tables.wa_auto_claims[0].status, 'fallback', 'claimed, so the hourly run queues it once');
   const two = memDb({ clients: [{ id: 'c1', tenant_id: T, phone: PHONE, marketing_opted_out_at: '2026-10-01T00:00:00Z' }] });
-  const r2 = await sendAutoMessage({ ...baseInput(two.db), clientId: 'c1', adapter: a });
-  assert.ok(r2.outcome === 'fallback' && r2.reason === 'client_opted_out');
+  assert.equal(await isAutoOptedOut(two.db, T, DIGITS, 'c1'), false, 'a marketing opt-out on her card does not stop a reminder (map 2026-12-28 round 2)');
   const three = memDb({ clients: [{ id: 'c2', tenant_id: T, phone: PHONE, marketing_opted_out_at: null }] });
   assert.equal(await isAutoOptedOut(three.db, T, DIGITS, 'c2'), false);
   assert.equal(await isAutoOptedOut(memDb({}, { missing: ['wa_auto_optouts'] }).db, T, DIGITS), null, 'unreadable = do not send');

@@ -9,6 +9,7 @@
 import { createClient } from '@supabase/supabase-js';
 import { isAuthorizedCron, cronUnauthorized } from '@/lib/cronAuth';
 import { markCronRun, withCronFinish } from '../../../../lib/cronHeartbeat.js';
+import { raiseOpsAlert } from '../../../../lib/opsAlert.js';
 import { resetDemoTenant } from '@/lib/demoSeed';
 import type { DemoField } from '@/lib/demoTenants';
 
@@ -21,9 +22,14 @@ const db = createClient(
 );
 
 async function run() {
-  const results: Record<string, { ok: boolean; error?: string }> = {};
+  const results: Record<string, { ok: boolean; error?: string; notWiped?: string[] }> = {};
   for (const field of ['cosmetics', 'nails'] as DemoField[]) {
     results[field] = await resetDemoTenant(db, field);
+    // Leftovers a visitor made that this reset could not remove: visible on the admin alerts, not only in a log line.
+    const left = results[field].notWiped;
+    if (left?.length) {
+      await raiseOpsAlert({ db, source: 'demo-reset', severity: 'warning', message: `Demo ${field}: ${left.length} table(s) not wiped`, details: { field, tables: left } }).catch(() => {});
+    }
     if (!results[field].ok) {
       console.error(`[demo/reset] ${field} failed:`, results[field].error);
     } else {

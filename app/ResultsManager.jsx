@@ -245,7 +245,7 @@ export default function ResultsManager({ tenantId, services }) {
     <label style={{ flex: 1, textAlign: "center", cursor: "pointer", fontSize: "var(--t-xs)", color: "var(--ink-3)" }}>
       {url
         ? <ResultImg src={url} style={{ width: "100%", aspectRatio: "3 / 4", objectFit: "cover", borderRadius: "var(--r-xs)", display: "block", marginBottom: 4 }} />
-        : <span style={{ display: "flex", alignItems: "center", justifyContent: "center", width: "100%", aspectRatio: "3 / 4", border: "1.5px dashed var(--line-2)", borderRadius: "var(--r-xs)", marginBottom: 4, color: "var(--pc-deep)", fontWeight: 600 }}>
+        : <span style={{ display: "flex", alignItems: "center", justifyContent: "center", width: "100%", aspectRatio: "3 / 4", border: "1.5px dashed var(--line-2)", borderRadius: "var(--r-xs)", marginBottom: 4, color: "var(--action-text)", fontWeight: 600 }}>
             {busy === "up:" + side ? <Spinner inline label={tr("מעלה")} /> : "+"}
           </span>}
       {trv(label)}
@@ -255,15 +255,23 @@ export default function ResultsManager({ tenantId, services }) {
 
   return (
     <div style={{ borderTop: "1px solid var(--line)", paddingTop: 12 }}>
-      <p style={{ fontSize: "var(--t-sm)", color: "var(--ink)", fontWeight: 700, marginBottom: 2 }}><Icon name="image" size={14} /> {tr("תוצאות טיפולים")}</p>
+      <p style={{ fontSize: "var(--t-sm)", color: "var(--ink)", fontWeight: 700, marginBottom: 2 }}><Icon name="image" size={14} /> {tr("תוצאות אמיתיות")}</p>
       <p style={{ ...hint, fontSize: "var(--t-sm)", marginBottom: 10 }}>
-        {tr("תמונות של לקוחות, לפי טיפול. מוצגות בדף ההזמנות מקובצות לפי טיפול, וגם בכרטיס הטיפול. אפשר זוג לפני ואחרי או תמונת אחרי בלבד. כל תמונה נשמרת עם רישום אישור, ואי אפשר לפרסם אותה בלעדיו. כאן השמירה היא מיידית, לא בכפתור השמירה של העמוד.")}
+        {tr("תמונות של לקוחות, לפי טיפול. מופיעות בדף שלך בחלק \"תוצאות אמיתיות\", וגם בכרטיס הטיפול. אפשר זוג לפני ואחרי או תמונת אחרי בלבד. כל תמונה נשמרת עם רישום הסכמה, ואי אפשר לפרסם אותה בלעדיו. כאן השמירה מיידית, לא בכפתור השמירה של העמוד.")}
       </p>
 
       {loadError && <p style={{ ...hint, color: "var(--danger)", marginBottom: 8 }}>{loadError}</p>}
       {msg && <p style={{ ...hint, color: "var(--danger)", marginBottom: 8 }}>{trv(msg)}</p>}
 
       {rows === null && <Spinner inline label={tr("טוענת")} />}
+
+      {/* Empty state (map 2026-12-28 round 4): what this is for, and that the section appears on her page with the first one. */}
+      {rows && rows.length === 0 && !draft && !loadError && (
+        <div data-testid="results-empty" style={{ textAlign: "center", padding: "14px 12px", marginBottom: 8, border: "1px solid var(--line)", borderRadius: "var(--r-sm)", background: "var(--surface)" }}>
+          <p style={{ fontSize: "var(--t-md)", fontWeight: 700, color: "var(--ink)", margin: "0 0 4px" }}>{tr("עוד אין תוצאות")}</p>
+          <p style={{ ...hint, margin: 0 }}>{tr("תמונת אחרי אחת עם הסכמת הלקוחה מספיקה. עם הפרסום הראשון, החלק \"תוצאות אמיתיות\" יופיע בדף שלך.")}</p>
+        </div>
+      )}
 
       {rows && rows.length > 0 && !draft && (
         <div style={{ display: "flex", flexDirection: "column", gap: 8, marginBottom: 8 }}>
@@ -275,20 +283,20 @@ export default function ResultsManager({ tenantId, services }) {
               </div>
               <div style={{ flex: 1, minWidth: 0 }}>
                 <p style={{ fontSize: "var(--t-md)", color: "var(--ink)", fontWeight: 600, margin: 0 }}>{r.service_name || tr("ללא טיפול")}</p>
-                <p style={{ ...hint, color: r.published ? "var(--pc-deep)" : "var(--ink-3)" }}>
+                <p style={{ ...hint, color: r.published ? "var(--action-text)" : "var(--ink-3)" }}>
                   {r.published ? tr("מפורסם") : consentComplete(fromRow(r)) ? tr("טיוטה") : tr("טיוטה, חסרה הסכמה")}
                   {r.sessions ? tr(" · {0} טיפולים", [r.sessions]) : ""}
                   {r.client_id && clientName(r.client_id) ? ` · ${clientName(r.client_id)}` : ""}
                 </p>
               </div>
               <button disabled={!!busy || (!r.published && !consentComplete(fromRow(r)))} onClick={() => togglePublish(r)}
-                style={{ background: "none", border: "none", color: "var(--pc-deep)", fontSize: "var(--t-xs)", fontWeight: 600, fontFamily: "inherit", textDecoration: "underline", opacity: (!r.published && !consentComplete(fromRow(r))) ? 0.4 : 1, cursor: (!r.published && !consentComplete(fromRow(r))) ? "not-allowed" : "pointer" }}>
+                style={{ background: "none", border: "none", minHeight: 40, padding: "0 6px", color: "var(--action-text)", fontSize: "var(--t-sm)", fontWeight: 600, fontFamily: "inherit", textDecoration: "underline", opacity: (!r.published && !consentComplete(fromRow(r))) ? 0.4 : 1, cursor: (!r.published && !consentComplete(fromRow(r))) ? "not-allowed" : "pointer" }}>
                 {r.published ? tr("הסרה מהדף") : tr("פרסום")}
               </button>
               <button disabled={!!busy} onClick={() => { dropFiles([...unsaved.current]); unsaved.current = new Set(); setMsg(""); setDraft(fromRow(r)); }}
-                style={{ background: "none", border: "none", color: "var(--ink-2)", fontSize: "var(--t-xs)", cursor: "pointer", fontFamily: "inherit", textDecoration: "underline" }}>{tr("עריכה")}</button>
+                style={{ background: "none", border: "none", minHeight: 40, padding: "0 6px", color: "var(--ink-2)", fontSize: "var(--t-sm)", cursor: "pointer", fontFamily: "inherit", textDecoration: "underline" }}>{tr("עריכה")}</button>
               <button disabled={!!busy} onClick={() => remove(r)} aria-label={tr("מחיקה")}
-                style={{ background: "none", border: "none", color: "var(--ink-3)", fontSize: "var(--t-lg)", cursor: "pointer", padding: "0 4px" }}>×</button>
+                style={{ background: "none", border: "none", color: "var(--ink-3)", fontSize: "var(--t-lg)", cursor: "pointer", minWidth: 40, minHeight: 40, padding: 0 }}>×</button>
             </div>
           ))}
         </div>
@@ -346,7 +354,7 @@ export default function ResultsManager({ tenantId, services }) {
             </div>
             <label style={{ display: "flex", alignItems: "flex-start", gap: 10, cursor: "pointer" }}>
               <input type="checkbox" checked={draft.consentConfirmed} onChange={(e) => set({ consentConfirmed: e.target.checked })}
-                style={{ width: 20, height: 20, marginTop: 2, flexShrink: 0, accentColor: "var(--pc)" }} />
+                style={{ width: 20, height: 20, marginTop: 2, flexShrink: 0, accentColor: "var(--action)" }} />
               <span style={{ fontSize: "var(--t-sm)", color: "var(--ink)", lineHeight: 1.6 }}>
                 {tr("הלקוחה ידעה והסכימה שאפרסם את התמונות האלה בדף העסק שלי.")}
               </span>
@@ -355,15 +363,15 @@ export default function ResultsManager({ tenantId, services }) {
 
           <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
             <button disabled={!!busy || blockers.length > 0} onClick={() => save(true)} className="primary-btn"
-              style={{ flex: 1, minWidth: 140, opacity: blockers.length ? 0.5 : 1 }}>
+              style={{ flex: 1, minWidth: 140, minHeight: 44, background: "var(--action)", color: "var(--action-contrast)", borderRadius: "var(--r-sm)", padding: "9px 14px", fontSize: "var(--t-sm)", opacity: blockers.length ? 0.5 : 1 }}>
               {busy === "save" ? <Spinner inline label={tr("שומרת")} /> : tr("שמירה ופרסום")}
             </button>
             <button disabled={!!busy} onClick={() => save(false)}
-              style={{ flex: 1, minWidth: 120, background: "var(--surface)", color: "var(--pc-deep)", border: "1px solid var(--line-2)", borderRadius: "var(--r-sm)", padding: "9px 14px", fontSize: "var(--t-sm)", fontWeight: 600, cursor: "pointer", fontFamily: "inherit" }}>
+              style={{ flex: 1, minWidth: 120, minHeight: 44, background: "var(--surface)", color: "var(--action-text)", border: "1px solid var(--line-2)", borderRadius: "var(--r-sm)", padding: "9px 14px", fontSize: "var(--t-sm)", fontWeight: 600, cursor: "pointer", fontFamily: "inherit" }}>
               {tr("שמירה כטיוטה")}
             </button>
             <button disabled={!!busy} onClick={() => { dropFiles([...unsaved.current]); unsaved.current = new Set(); setDraft(null); setMsg(""); }}
-              style={{ background: "none", border: "none", color: "var(--ink-3)", fontSize: "var(--t-sm)", cursor: "pointer", fontFamily: "inherit" }}>{tr("ביטול")}</button>
+              style={{ background: "none", border: "none", minHeight: 44, padding: "0 10px", color: "var(--ink-2)", fontSize: "var(--t-sm)", cursor: "pointer", fontFamily: "inherit" }}>{tr("ביטול")}</button>
           </div>
           {blockers.length > 0 && <p style={hint}>{tr("כדי לפרסם חסר:")} {blockers.join(", ")}.</p>}
         </div>
@@ -371,7 +379,7 @@ export default function ResultsManager({ tenantId, services }) {
 
       {!draft && !loadError && (
         <button onClick={() => { dropFiles([...unsaved.current]); unsaved.current = new Set(); setMsg(""); setDraft(blank()); }}
-          style={{ display: "block", width: "100%", border: "1.5px dashed var(--line-2)", borderRadius: "var(--r-sm)", padding: 12, textAlign: "center", cursor: "pointer", fontSize: "var(--t-sm)", fontWeight: 600, color: "var(--pc-deep)", background: "var(--surface-2)", fontFamily: "inherit" }}>
+          style={{ display: "block", width: "100%", border: "1.5px dashed var(--line-2)", borderRadius: "var(--r-sm)", padding: 12, textAlign: "center", cursor: "pointer", fontSize: "var(--t-sm)", fontWeight: 600, minHeight: 44, color: "var(--action-text)", background: "var(--surface-2)", fontFamily: "inherit" }}>
           {tr("+ הוספת תוצאה")}
         </button>
       )}

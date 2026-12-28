@@ -180,7 +180,8 @@ ${GROUNDING_RULES}
         max_tokens: 16000,
         output_config: { effort: EFFORT.writer },
         messages: [{ role: 'user', content: prompt + langLine + (correction ? `\n\n${correction}` : '') }],
-      }, { tenantId, callSite: 'marketing/reel' })
+      // The claims-guard retry is tagged on its own (map 2026-12-28 round 2): one reel she asked for counts once in her quota.
+      }, { tenantId, callSite: correction ? 'marketing/reel/retry' : 'marketing/reel' })
       const textBlock = message.content.find((b) => b.type === 'text')
       let reel: unknown = null
       if (textBlock && textBlock.type === 'text') {

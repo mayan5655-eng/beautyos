@@ -39,9 +39,8 @@ import { israelMonthStartIso, israelMonthKey, israelDayStartIso } from './policy
 import { utilityCostUsd, type WaCloudEnv } from './config.ts';
 import { resolveWaCloudAdapter, mockAdapter, type WaCloudAdapter } from './adapter.ts';
 import { recipientHash } from './send.ts';
-import { toWhatsAppNumber, normalizeIsraeliMobile } from '../phone.ts';
+import { toWhatsAppNumber } from '../phone.ts';
 import { isDemoTenantId } from '../demoTenants.ts';
-import { suppressionHash, phoneVariants } from '../clientData.ts';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Db = { from: (table: string) => any };
@@ -81,10 +80,9 @@ async function realAlert(): Promise<Alert> {
 }
 
 /**
- * Has this client asked not to get automatic messages from this business? true / false, or null when the record cannot
- * be read (the migration has not run): the caller treats null as "do not send automatically".
- * Respects the existing consent records too: a client who already wrote "הסר" (marketing_opted_out_at on her card, or the
- * hashed marketing_suppressions record that outlives a deleted card) is not sent automatic messages either.
+ * Has this client asked not to get automatic reminders/confirmations from this business (the "stop" button or reply that
+ * writes wa_auto_optouts)? true / false, or null when the record cannot be read (the migration has not run): the caller
+ * treats null as "do not send automatically". A marketing opt-out is a different consent and does not count here.
  */
 export async function isAutoOptedOut(db: Db, tenantId: string, digits: string, clientId?: string | null): Promise<boolean | null> {
   try {
@@ -94,25 +92,11 @@ export async function isAutoOptedOut(db: Db, tenantId: string, digits: string, c
   } catch {
     return null;
   }
-  // The older records are best-effort: a read that fails here does not block (the dedicated table above answered).
-  try {
-    const e164 = normalizeIsraeliMobile(digits);
-    if (e164.ok) {
-      const { data } = await db.from('marketing_suppressions').select('tenant_id').eq('tenant_id', tenantId).eq('phone_hash', suppressionHash(tenantId, e164.e164)).limit(1);
-      if (Array.isArray(data) && data.length > 0) return true;
-    }
-  } catch { /* not decisive */ }
-  try {
-    let q = db.from('clients').select('id, marketing_opted_out_at').eq('tenant_id', tenantId);
-    if (clientId) q = q.eq('id', clientId);
-    else {
-      const v = phoneVariants(digits);
-      if (!v.length) return false;
-      q = q.in('phone', v);
-    }
-    const { data } = await q.limit(5);
-    if (Array.isArray(data) && data.some((c: { marketing_opted_out_at?: string | null }) => !!c.marketing_opted_out_at)) return true;
-  } catch { /* not decisive */ }
+  // A marketing "הסר" (marketing_opted_out_at on her card, or the hashed marketing_suppressions record) is NOT a refusal of
+  // appointment reminders and booking confirmations: the reply she got says "תזכורות לתורים ימשיכו להגיע"
+  // (lib/marketingConsent.js optOutAckText). These automatic messages are only reminders and confirmations (AutoKind), so only
+  // the dedicated wa_auto_optouts record above stops them (map 2026-12-28 round 2: a marketing opt-out used to block them too).
+  void clientId;
   return false;
 }
 

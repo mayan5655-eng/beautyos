@@ -194,9 +194,12 @@ export default function OnboardingPage() {
         } catch { /* attribution is a nicety */ }
 
         // If settings already exist → onboarding already complete
+        // HER row, by tenant (map 2026-12-28 round 3): RLS limits the read today, but a member of two businesses, or a
+        // policy change, must not send a new business to the dashboard because another one has settings.
         const { data: existing } = await supabase
           .from("settings")
           .select("id")
+          .eq("tenant_id", rpcTenant)
           .limit(1);
         if (existing && existing.length > 0) {
           // Already onboarded: straight to the app, no import detour.

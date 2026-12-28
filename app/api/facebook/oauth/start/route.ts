@@ -6,7 +6,7 @@ import { createClient } from '../../../../../lib/supabase/server';
 import { createClient as createServiceClient } from '@supabase/supabase-js';
 import { APP_URL, APP_URL_IS_CONFIGURED } from '../../../../../lib/appUrl';
 import crypto from 'crypto';
-import { campaignTemplatesVisible } from '../../../../../lib/featureFlags';
+import { campaignTemplatesVisible, fbConnectVisible, fbConnectEnabled, contentPublishVisible } from '../../../../../lib/featureFlags';
 
 // Service-role client for the state row. facebook_oauth_states has RLS with no
 // policies (REVOKE ALL), which is correct: only these two OAuth routes may
@@ -60,6 +60,17 @@ function scopesFor(publish: boolean, create = false): string {
   return [...new Set([...FACEBOOK_SCOPES.split(','), ...extra, ...(create ? CREATE_SCOPES : [])])].join(',');
 }
 
+/** May this business start the Facebook connection at all? Any doubt = no. */
+async function connectAllowed(supabase: Awaited<ReturnType<typeof createClient>>, publish: boolean): Promise<boolean> {
+  try {
+    const { data: tenantId } = await supabase.rpc('get_user_tenant_id');
+    if (!tenantId) return false;
+    const { data: settings, error } = await admin().from('settings').select('automations').eq('tenant_id', tenantId).maybeSingle();
+    if (error || !settings) return fbConnectEnabled();
+    return fbConnectVisible(settings as never) || (publish && contentPublishVisible(settings as never));
+  } catch { return false; }
+}
+
 /** ?create=1 counts only for a business whose switch is on. Any doubt = no. */
 async function createAllowed(supabase: Awaited<ReturnType<typeof createClient>>): Promise<boolean> {
   try {
@@ -89,6 +100,13 @@ export async function GET(request: NextRequest) {
         { error: 'You must be logged in to connect Facebook' },
         { status: 401 }
       );
+    }
+
+    // Off until Meta approves the app (map 2026-12-28 round 2): the connect button is hidden while the switch is off, and now the
+    // route refuses too. On for her business with fbConnectVisible, or, for publishing only (?publish=1), with her publishing
+    // switch (contentPublishVisible). Any doubt = no.
+    if (!(await connectAllowed(supabase, request.nextUrl.searchParams.get('publish') === '1'))) {
+      return NextResponse.json({ error: 'not available' }, { status: 404 });
     }
 
     const appId = process.env.FACEBOOK_APP_ID;

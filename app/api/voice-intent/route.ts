@@ -20,6 +20,7 @@ import { checkIpLimit, checkTenantLimit } from '@/lib/rateLimit'
 import { DemoBlockedError } from '@/lib/ai/callCaps'
 import { userMessageForAiError } from '@/lib/ai/aiErrorResponse'
 import { normalizeLang, type Lang } from '@/lib/i18n/core'
+import { voiceBookingVisible } from '@/lib/featureFlags'
 
 const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY })
 
@@ -44,6 +45,14 @@ export async function POST(request: NextRequest) {
     // meter must not cost her the feature - it just records the call as
     // unattributed.
     const { data: tenantId } = await supabase.rpc('get_user_tenant_id')
+
+    // Voice control is hidden unless her switch is on (lib/featureFlags.ts voiceBookingVisible); the route now refuses too (map
+    // 2026-12-28 round 2), before anything is spent. No tenant = no switch = off. Her own settings row, through her session.
+    {
+      if (!tenantId) return NextResponse.json({ error: 'not available' }, { status: 404 })
+      const { data: st, error: stErr } = await supabase.from('settings').select('automations').eq('tenant_id', tenantId as string).maybeSingle()
+      if (stErr || !voiceBookingVisible(st as never)) return NextResponse.json({ error: 'not available' }, { status: 404 })
+    }
 
     // The public demo is shared by every visitor: bound each address, before anything is read or spent.
     if (isDemoTenantId(tenantId as string | null)) {

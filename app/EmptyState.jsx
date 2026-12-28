@@ -56,6 +56,8 @@ export default function EmptyState({
   title,
   body,
   accent = "var(--pc)",
+  // The primary action's background. The dashboard passes its action colour (plum, map 2026-12-28 round 4); default: accent.
+  primaryBg = null,
   accentTint = "var(--pc-tint)",
   actions = [],
   compact = false,
@@ -219,7 +221,7 @@ export default function EmptyState({
                   ? isMoment
                     ? { fontSize: "var(--t-sm)", padding: "11px 20px", minHeight: 44 }
                     : {
-                        background: accent, color: "var(--surface)", border: "none",
+                        background: primaryBg || accent, color: primaryBg ? "var(--action-contrast)" : "var(--surface)", border: "none",
                         borderRadius:"var(--r-xl)", padding: "11px 20px", minHeight: 44, fontSize:"var(--t-sm)",
                         fontWeight: 700, cursor: "pointer", fontFamily: "inherit",
                       }
