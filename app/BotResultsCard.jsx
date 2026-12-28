@@ -5,18 +5,26 @@
 // Home: what the WhatsApp bot did for her this month (app/api/bot/stats, lib/botStats.ts). Only real counts: the replies it prepared,
 // the clients they were for, the bookings made through its links (shown only when there is one), and how many still wait for her approval. Rendered by the home screen only where her bot is connected and
 // on; the route answers show:false otherwise, and with no reply yet this month, so the card never appears empty.
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { tr, uiDir } from '@/lib/i18n/tr';
+import { CardSkeleton, CardLoadError } from './CardLoadState';
 
 export default function BotResultsCard({ style, onOpenQueue }) {
+  // null while loading; { hidden } when there is nothing to show this month; { failed } when the read failed.
   const [s, setS] = useState(null);
-  useEffect(() => {
-    let alive = true;
+  const load = useCallback((alive = { current: true }) => {
     fetch('/api/bot/stats', { cache: 'no-store' }).then((r) => r.json()).catch(() => null)
-      .then((j) => { if (alive && j && j.success && j.show) setS(j); });
-    return () => { alive = false; };
+      .then((j) => { if (alive.current) setS(j && j.success ? (j.show ? j : { hidden: true }) : { failed: true }); });
   }, []);
-  if (!s) return null;
+  useEffect(() => {
+    const alive = { current: true };
+    load(alive);
+    return () => { alive.current = false; };
+  }, [load]);
+  const frame = { marginBottom: 12, maxWidth: 1180, marginInline: 'auto', width: '100%', direction: uiDir(), ...style };
+  if (!s) return <CardSkeleton testid="bot-results-loading" style={frame} />;
+  if (s.failed) return <CardLoadError title={tr('בוט הווטסאפ החודש')} onRetry={() => { setS(null); load(); }} testid="bot-results-error" style={frame} />;
+  if (s.hidden) return null;
 
   const tile = { flex: 1, minWidth: 0, background: 'var(--surface-2)', borderRadius: 'var(--r-sm)', padding: '10px 12px' };
   const num = { fontFamily: "var(--font-frank),'Frank Ruhl Libre',serif", fontWeight: 900, fontSize: 28, lineHeight: 1.1, color: 'var(--ink)' };

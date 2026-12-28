@@ -614,6 +614,12 @@ body:has(.sheet-backdrop, [data-overlay]) [data-install-banner] { display: none 
 @keyframes flower-pulse { 0%, 100% { opacity: 0.55; transform: scale(0.9); } 50% { opacity: 1; transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { .spinner-flower { animation-duration: 2.4s; } .sheet { animation: none; } }
 
+/* ── Skeleton bars: the same shimmer the dashboard draws (app/beautyos.jsx), here too so a card outside it (the plan-blocked
+   screen's BillingCard, app/CardLoadState.jsx) gets it as well. ── */
+@keyframes shimmer { 0% { background-position: -360px 0; } 100% { background-position: 360px 0; } }
+.skel { background: linear-gradient(90deg, #EFE7F3 25%, #F8F2FB 50%, #EFE7F3 75%); background-size: 720px 100%; animation: shimmer 1.3s infinite linear; border-radius: 10px; }
+@media (prefers-reduced-motion: reduce) { .skel { animation: none; } }
+
 /* ── Tap targets: 44px on a phone, whatever the desk size ─────────────────── */
 @media (max-width: 680px) {
   .tap44 { min-width: 44px !important; min-height: 44px !important; }

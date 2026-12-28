@@ -71,6 +71,7 @@ const OWNER_FILES = [
       'app/ServiceIntakeToggle.jsx',
       'app/GoalsCard.jsx',
       'app/WaitlistActivity.jsx',
+      'app/CardLoadState.jsx',
       'app/ProductSettings.jsx',
       'app/DepositLinkSheet.jsx',
       'app/WaitlistOfferSetting.jsx',

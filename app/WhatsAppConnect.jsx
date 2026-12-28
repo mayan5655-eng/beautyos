@@ -16,6 +16,7 @@
 // cannot use it (2026-11-09 owner rule). The token field is write-only: it is sent once and never shown back.
 import { useEffect, useRef, useState } from 'react';
 import { tr, uiDir } from '@/lib/i18n/tr';
+import { CardSkeleton, CardLoadError } from './CardLoadState';
 
 const field = {
   width: '100%', border: '1px solid var(--line-2)', borderRadius: 'var(--r-sm)', padding: '10px 12px', fontSize: 'var(--t-sm)',
@@ -59,11 +60,12 @@ export default function WhatsAppConnect({ pc, phone = '', onChange }) {
   const linking = !!(code || qr);
   const linked = status && status.connected && status.state === 'authorized';
 
+  const loadStatus = (alive = { current: true }) => call('GET').catch(() => ({ ok: false, j: null }))
+    .then(({ ok, j }) => { if (alive.current) setStatus(ok && j.enabled ? j : { connected: false, failed: !ok }); });
   useEffect(() => {
-    let alive = true;
-    call('GET').catch(() => ({ ok: false, j: null }))
-      .then(({ ok, j }) => { if (alive) setStatus(ok && j.enabled ? j : { connected: false, failed: !ok }); });
-    return () => { alive = false; };
+    const alive = { current: true };
+    loadStatus(alive);
+    return () => { alive.current = false; };
   }, []);
 
   // While a code or QR is on screen, ask every 4 seconds whether she has linked; stop as soon as she has.
@@ -142,7 +144,9 @@ export default function WhatsAppConnect({ pc, phone = '', onChange }) {
     });
   };
 
-  if (!status) return null;
+  // Mounted only where the connect screen is on (deployFlags.botConnect): a skeleton while the status loads, a retry if it failed.
+  if (!status) return <CardSkeleton bare lines={3} testid="wa-connect-loading" />;
+  if (status.failed) return <CardLoadError bare onRetry={() => { setStatus(null); loadStatus(); }} testid="wa-connect-error" />;
   const btn = { padding: '10px 18px', borderRadius: 'var(--r-sm)', border: 'none', fontSize: 'var(--t-sm)', fontWeight: 600, fontFamily: 'inherit', cursor: busy ? 'default' : 'pointer', opacity: busy ? 0.6 : 1 };
   const primary = { ...btn, background: pc, color: '#fff' };
   const secondary = { ...btn, background: 'var(--surface-2)', color: 'var(--ink-2)', border: '1px solid var(--line-2)' };

@@ -34,11 +34,13 @@ export default function ProductsPanel({ api, receipts, receiptVoids, pc, pcTint,
   const primary = { ...btn, background: pc, color: 'var(--pc-contrast, #1F3A30)', border: 'none' };
   const label = { fontSize: 'var(--t-sm)', color: 'var(--ink-2)', fontWeight: 600, margin: '10px 0 4px', display: 'block' };
   const muted = { fontSize: 'var(--t-sm)', color: 'var(--ink-3)', margin: 0 };
+  // In the demo every button looks and taps as it does for her, and says why nothing is written (the route refuses demo writes).
+  const demoGate = (fn) => (...args) => { if (isDemo) { toast?.(tr("בדמו אפשר להסתכל, במערכת שלך זה נשמר באמת")); return; } fn(...args); };
 
   const header = (
     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, marginBottom: 6 }}>
       <p style={{ fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)', margin: 0 }}>{tr("🧴 מוצרים ומלאי")}</p>
-      {api.status === 'ready' && !form && products.length > 0 && <button type="button" data-testid="product-new" style={btn} disabled={isDemo} onClick={() => setForm({ id: null, ...EMPTY, low_stock_threshold: String(defaultThreshold ?? DEFAULT_LOW_THRESHOLD) })}>{tr("מוצר חדש")}</button>}
+      {api.status === 'ready' && !form && products.length > 0 && <button type="button" data-testid="product-new" style={btn} onClick={demoGate(() => setForm({ id: null, ...EMPTY, low_stock_threshold: String(defaultThreshold ?? DEFAULT_LOW_THRESHOLD) }))}>{tr("מוצר חדש")}</button>}
     </div>
   );
 
@@ -110,7 +112,7 @@ export default function ProductsPanel({ api, receipts, receiptVoids, pc, pcTint,
         <div data-testid="products-empty" style={{ textAlign: 'center', padding: '14px 6px 6px' }}>
           <p style={{ fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)', margin: '0 0 4px' }}>{tr("מוכרת גם מוצרים?")}</p>
           <p style={{ ...muted, marginBottom: 12 }}>{tr("הוסיפי את המוצר הראשון שלך, והוא יופיע בקופה ליד הטיפולים, עם מלאי שמתעדכן לבד בכל מכירה.")}</p>
-          <button type="button" data-testid="product-first" style={primary} disabled={isDemo} onClick={() => setForm({ id: null, ...EMPTY, low_stock_threshold: String(defaultThreshold ?? DEFAULT_LOW_THRESHOLD) })}>{tr("הוסיפי את המוצר הראשון")}</button>
+          <button type="button" data-testid="product-first" style={primary} onClick={demoGate(() => setForm({ id: null, ...EMPTY, low_stock_threshold: String(defaultThreshold ?? DEFAULT_LOW_THRESHOLD) }))}>{tr("הוסיפי את המוצר הראשון")}</button>
         </div>
       )}
 
@@ -186,12 +188,12 @@ export default function ProductsPanel({ api, receipts, receiptVoids, pc, pcTint,
                 {(p.routine_types || []).length > 0 && <p style={muted}>{tr("בשגרה:")} {ROUTINE_TYPES.filter((t) => p.routine_types.includes(t.key)).map((t) => t.he).join(', ')}</p>}
                 {!adj && isActiveProduct(p) && (
                   <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 8 }}>
-                    <button type="button" data-testid="product-adjust" style={btn} disabled={isDemo} onClick={() => setAdj({ id: p.id, kind: 'received', qty: '', reason: '', key: newKey() })}>{tr("עדכון מלאי")}</button>
-                    <button type="button" style={btn} disabled={isDemo} onClick={() => setForm({ id: p.id, name: p.name, brand: p.brand || '', category: p.category || '', price: String(p.price), cost_price: p.cost_price == null ? '' : String(p.cost_price), sku: p.sku || '', openingStock: '', low_stock_threshold: String(thresholdOf(p)), routine_types: p.routine_types || [] })}>{tr("עריכה")}</button>
-                    <button type="button" style={btn} disabled={isDemo || busy} onClick={() => archive(p, true)}>{tr("לארכיון")}</button>
+                    <button type="button" data-testid="product-adjust" style={btn} onClick={demoGate(() => setAdj({ id: p.id, kind: 'received', qty: '', reason: '', key: newKey() }))}>{tr("עדכון מלאי")}</button>
+                    <button type="button" style={btn} onClick={demoGate(() => setForm({ id: p.id, name: p.name, brand: p.brand || '', category: p.category || '', price: String(p.price), cost_price: p.cost_price == null ? '' : String(p.cost_price), sku: p.sku || '', openingStock: '', low_stock_threshold: String(thresholdOf(p)), routine_types: p.routine_types || [] }))}>{tr("עריכה")}</button>
+                    <button type="button" style={btn} disabled={busy} onClick={demoGate(() => archive(p, true))}>{tr("לארכיון")}</button>
                   </div>
                 )}
-                {!isActiveProduct(p) && <button type="button" style={{ ...btn, marginTop: 8 }} disabled={isDemo || busy} onClick={() => archive(p, false)}>{tr("החזרה לקטלוג")}</button>}
+                {!isActiveProduct(p) && <button type="button" style={{ ...btn, marginTop: 8 }} disabled={busy} onClick={demoGate(() => archive(p, false))}>{tr("החזרה לקטלוג")}</button>}
                 {adj && adj.id === p.id && (
                   <div data-testid="adjust-form" style={{ background: 'var(--surface-2)', borderRadius: 'var(--r-sm)', padding: 10, marginTop: 8 }}>
                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
