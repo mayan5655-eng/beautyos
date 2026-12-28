@@ -8,7 +8,7 @@ import {
 } from './lib/content/pack.ts';
 import { contentReminderHe } from './lib/content/remind.ts';
 import { isMissingContentTable } from './lib/content/db.ts';
-import { contentPlanVisible } from './lib/featureFlags.ts';
+import { contentPlanVisible, contentPublishVisible } from './lib/featureFlags.ts';
 import { MONTHLY_CALL_CAPS } from './lib/ai/callCaps.ts';
 
 const rd = (p: string) => readFileSync(p, 'utf8').split('\r\n').join('\n');
@@ -74,6 +74,19 @@ ok('flag: off unless explicitly true', () => {
   assert.equal(contentPlanVisible({}), false);
   assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: true } } } as never), true);
   assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: 'yes' } } } as never), false);
+  // Stage 7 (2026-12-28): CONTENT_PLAN_ENABLED = "1" opens it for everyone; a business's stored false still hides it;
+  // publishing is never opened by the switch alone.
+  assert.equal(contentPlanVisible({}, '1'), true);
+  assert.equal(contentPlanVisible({}, '0'), false);
+  assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: false } } } as never, '1'), false);
+  assert.equal(contentPlanVisible({ automations: { screens: { content_plan: false } } } as never, '1'), false, 'she may hide it');
+  assert.equal(contentPlanVisible({ automations: { screens: { content_plan: true } } } as never, undefined), false, 'she may not open it');
+  const was = process.env.CONTENT_PLAN_ENABLED;
+  process.env.CONTENT_PLAN_ENABLED = '1';
+  try {
+    assert.equal(contentPublishVisible({}), false, 'auto publishing stays off');
+    assert.equal(contentPublishVisible({ automations: { feature_flags: { content_publish_meta: true } } } as never), true);
+  } finally { if (was === undefined) delete process.env.CONTENT_PLAN_ENABLED; else process.env.CONTENT_PLAN_ENABLED = was; }
   assert.equal(isMissingContentTable({ code: 'PGRST205', message: 'x' }), true);
   assert.equal(isMissingContentTable({ code: '23505', message: 'dup' }), false);
 });

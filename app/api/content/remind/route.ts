@@ -20,6 +20,7 @@ import { israelDay, israelHourToUtc } from '@/lib/content/pack';
 import { isMissingContentTable } from '@/lib/content/db';
 import { contentReminderHe } from '@/lib/content/remind';
 import { fanOut, describeMissed } from '@/lib/cronFanout';
+import { contentPlanVisible } from '@/lib/featureFlags';
 
 // 60 s ceiling: four businesses at a time, none started after 40 s, none allowed past 15 s (2026-12-26 scale audit: this was
 // a serial loop). A business not reached keeps reminder_sent_at empty, so a manual rerun the same day still reminds her.
@@ -77,6 +78,8 @@ async function run() {
       const prefs = await db.from('content_preferences').select('reminders').eq('tenant_id', tenantId).maybeSingle();
       if (!prefs.error && prefs.data && prefs.data.reminders === false) { skipped++; return; }
       const settingsRow = (await db.from('settings').select('business_phone, automations').eq('tenant_id', tenantId).maybeSingle()).data;
+      // The plan switched off for this business (or for everyone): no reminder about a screen she cannot see.
+      if (settingsRow && !contentPlanVisible(settingsRow as never)) { skipped++; return; }
       const msg = contentReminderHe(items.map((i) => ({ topic: i.topic, plannedFor: new Date(i.planned_for) })));
       await notifyOwner({ tenantId, kind: 'content_today', title: msg.title, body: msg.body, settingsRow });
       await db.from('content_items').update({ reminder_sent_at: now.toISOString() }).in('id', items.map((i) => i.id));
