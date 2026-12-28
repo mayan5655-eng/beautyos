@@ -21,6 +21,7 @@ import { insertPickedServices, type PickedService } from './seedServices.ts';
 import { serviceColorAt } from './serviceColors.ts';
 import { getTemplate } from './design/templates/index.ts';
 import { buildDemoWeek, clientDetails, fullName, type WeekService } from './demoWeek.ts';
+import { seedDemoProducts, withProductSales, seedDemoProductLedger, seedDemoExtras } from './demoSeedExtras.ts';
 
 type Db = {
   from: (table: string) => any;
@@ -356,7 +357,7 @@ export async function resetDemoTenant(db: Db, field: DemoField, now: Date = new 
       tenant_id: tenantId,
       kind: 'appointment',
     }));
-    const { data: insertedAppts, error: apptErr } = await db.from('appointments').insert(apptRows).select('id, date, start_minute, client_id, name, confirmation_status');
+    const { data: insertedAppts, error: apptErr } = await db.from('appointments').insert(apptRows).select('id, date, start_minute, duration, service, client_id, name, confirmation_status');
     if (apptErr) return { ok: false, error: `appointments: ${apptErr.message}` };
     const apptIdByKey = new Map<string, string>((insertedAppts || []).map((a: { id: string; date: string; start_minute: number }) => [`${a.date}#${a.start_minute}`, a.id]));
     const pastAppts = (insertedAppts || []).filter((a: { confirmation_status: string; date: string }) => a.confirmation_status === 'confirmed' && a.date < week.today).slice(0, 8);
@@ -374,9 +375,14 @@ export async function resetDemoTenant(db: Db, field: DemoField, now: Date = new 
       items: JSON.stringify([{ id: '1', name: r.service, price: r.amount, qty: 1 }]),
       created_at: r.createdAtUtc,
     });
+    // ── Products (lib/demoSeedExtras.ts): the catalog first, so a few of this month's treatment receipts can carry a product line
+    // the way the till writes it, then the stock ledger behind the numbers. Best-effort: no products, plain receipts. ──
+    const products = await seedDemoProducts(db, tenantId, field, now);
     if (week.receipts.length) {
-      const { error: recErr } = await db.from('receipts').insert(week.receipts.map(receiptRow));
+      const rows = withProductSales(week.receipts.map(receiptRow), products, field, now);
+      const { data: insertedReceipts, error: recErr } = await db.from('receipts').insert(rows).select('id, items, created_at');
       if (recErr) return { ok: false, error: `receipts: ${recErr.message}` };
+      await seedDemoProductLedger(db, tenantId, products, insertedReceipts || [], now);
     }
     // Last month, so "this month vs last month" and the month screen have something to show. NOT fatal: it is decoration, and a
     // failure here must never leave the demo half-seeded.
@@ -448,6 +454,16 @@ export async function resetDemoTenant(db: Db, field: DemoField, now: Date = new 
       const { error: designErr } = await db.from('designs').insert(designRows);
       if (designErr) return { ok: false, error: `designs: ${designErr.message}` };
     }
+
+    // ── The rest of the clinic (lib/demoSeedExtras.ts): gift vouchers, packages, signed forms, expenses, the WhatsApp log and
+    // queue, visit feedback. Each part is best-effort and never fails the reset. ──
+    await seedDemoExtras({
+      db, tenantId, field, now,
+      services: services.map((s: any) => ({ name: String(s.name || ''), price: Number(s.price) || 0, duration: Number(s.duration) || 60 })),
+      clientIds, nameOf: fullName, phoneOf: fakePhone,
+      appts: (insertedAppts || []) as any[],
+      feedbackAppts: pastAppts.slice(reviewAppts.length) as any[],
+    });
 
     return { ok: true };
   } catch (err) {
