@@ -12,6 +12,8 @@ export const metadata = hebrewPageMeta('נסי את קלמיה · דמו', 'עס
 const ERROR_NOTE: Record<string, string> = {
   '1': 'משהו נתקע בפתיחת הדמו. אפשר לנסות שוב בעוד רגע.',
   busy: 'הדמו נפתח הרבה פעמים מהמכשיר הזה. אפשר לנסות שוב בעוד כמה דקות.',
+  // ?error=signed_in: she is signed in to her own business; opening the demo would sign her out of it (map 2026-12-28 round 3).
+  signed_in: 'את מחוברת עכשיו לעסק שלך, והדמו היה מוציא אותך ממנו. כדי לראות את הדמו אפשר לפתוח את הקישור בחלון גלישה פרטית.',
 };
 
 export default async function DemoChooserPage({ searchParams }: { searchParams: Promise<{ error?: string | string[] }> }) {
@@ -37,6 +39,12 @@ export default async function DemoChooserPage({ searchParams }: { searchParams: 
       {note && (
         <p role="status" style={{ fontSize: 'var(--t-md)', color: 'var(--ink, #1F3A30)', background: '#FBEDE9', borderRadius: 'var(--r-md)', padding: '10px 16px', maxWidth: 420, margin: 0 }}>
           {note}
+          {String(Array.isArray(raw) ? raw[0] : raw ?? '') === 'signed_in' && (
+            <>
+              {' '}
+              <a href="/dashboard" style={{ color: 'var(--ink, #1F3A30)', fontWeight: 700 }}>חזרה לעסק שלי</a>
+            </>
+          )}
         </p>
       )}
       <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap', justifyContent: 'center', marginTop: 8 }}>

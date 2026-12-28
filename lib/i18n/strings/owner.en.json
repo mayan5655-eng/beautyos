@@ -4586,5 +4586,10 @@
  "לא חובה:": "Optional:",
  "לפני הסריקה": "Before the scan",
  "לשמור את התמונה בכרטיס שלה. בלי הסימון נשמר רק הדוח, והתמונה לא נשמרת.": "Keep the photo on her card. Without this tick only the report is saved, and the photo is not kept.",
- "צילום או בחירת תמונה": "Take or choose a photo"
+ "צילום או בחירת תמונה": "Take or choose a photo",
+ "{0} תורים כבר הסתיימו": "{0} appointments already finished",
+ "ועוד {0} ב״דורש תשומת לב״ למטה.": "And {0} more under “Needs attention” below.",
+ "ועוד אחד ב״דורש תשומת לב״ למטה.": "And one more under “Needs attention” below.",
+ "טיפים ₪{0}": "Tips ₪{0}",
+ "כרגע רשום \"{0}\" כברירת מחדל, ועוד לא אישרת שזה נכון.": "Currently set to \"{0}\" as the default, and you haven't confirmed it's correct yet."
 }

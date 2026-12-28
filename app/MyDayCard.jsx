@@ -73,7 +73,7 @@ export default function MyDayCard({ model, loading = false, brandNew = false, no
 
       {done.length > 0 && (
         <button type="button" onClick={() => setShowDone((v) => !v)} aria-expanded={showDone} style={{ background: "none", border: "none", padding: "6px 2px", minHeight: 36, color: MUTED, fontFamily: "inherit", fontSize: 12.5, cursor: "pointer" }}>
-          {showDone ? tr("להסתיר את מה שהסתיים") : `${done.length === 1 ? "תור אחד כבר הסתיים" : `${done.length} תורים כבר הסתיימו`}`}
+          {showDone ? tr("להסתיר את מה שהסתיים") : done.length === 1 ? tr("תור אחד כבר הסתיים") : tr("{0} תורים כבר הסתיימו", [done.length])}
         </button>
       )}
 
@@ -104,7 +104,7 @@ export default function MyDayCard({ model, loading = false, brandNew = false, no
             </div>
           ))}
           {model.more > 0 && (
-            <p data-testid="my-day-more" style={{ fontSize: 12.5, color: MUTED, margin: "8px 0 0" }}>{tr("ועוד")} {model.more} {tr("ב״דורש תשומת לב״ למטה.")}</p>
+            <p data-testid="my-day-more" style={{ fontSize: 12.5, color: MUTED, margin: "8px 0 0" }}>{model.more === 1 ? tr("ועוד אחד ב״דורש תשומת לב״ למטה.") : tr("ועוד {0} ב״דורש תשומת לב״ למטה.", [model.more])}</p>
           )}
         </div>
       )}

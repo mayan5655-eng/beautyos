@@ -9771,7 +9771,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontFamily:"var(--font-frank),'Frank Ruhl Libre',serif",fontWeight:900,fontSize:"var(--t-hero)",letterSpacing:"-0.02em",color:"var(--ink)",lineHeight:1.05,marginTop:1}}>₪{todayTotals.total.toLocaleString("en-US")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--brand-muted)",marginTop:3}}>
               {todayTotals.count===0?tr("עוד לא נרשמו תשלומים היום")
-                :<>{todayTotals.byMethod.map(m=>`${m.method} ${m.total.toLocaleString("en-US")}`).join(" · ")}{todayTotals.tips>0&&tr(" · טיפים {0}", [todayTotals.tips.toLocaleString("en-US")])}</>}
+                :<>{todayTotals.byMethod.map((m,i)=><span key={m.method||i}>{i>0?" · ":""}<bdi>{trv(m.method)} ₪{m.total.toLocaleString("en-US")}</bdi></span>)}{todayTotals.tips>0&&<> · <bdi>{tr("טיפים ₪{0}", [todayTotals.tips.toLocaleString("en-US")])}</bdi></>}</>}
  </p>
  <div style={{display:"flex",gap:8,flexWrap:"wrap",marginTop:12}}>
  <button type="button" data-testid="till-only-new-sale" className="primary-btn" onClick={()=>handleOpenCashier(null)} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 18px",minHeight:44,fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תשלום חדש")}</button>
@@ -12699,7 +12699,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{margin:"3px 0 4px",color:"var(--ink-2)"}}>{legalAccount?.connected?tr("בלי לבחור פטור, מורשה או חברה, מורנינג לא תפיק קבלה חוקית על התשלום הזה."):tr("בלי לבחור פטור, מורשה או חברה לא נוכל להפיק קבלה חוקית כשתחברי את מורנינג, וסיכום ההכנסות לא יחושב.")} {tr("התשלום עצמו יירשם כרגיל.")}</p>
  </>):(<>
  <p style={{fontWeight:700,margin:0}}>{tr("רגע לפני שגובים: בדקי את סוג העסק")}</p>
- <p style={{margin:"3px 0 4px",color:"var(--ink-2)"}}>{tr("כרגע רשום \"")}{TAX_STATUS_HE[settings.business_tax_status]||settings.business_tax_status}{tr("\" כברירת מחדל, ועוד לא אישרת שזה נכון.")} {legalAccount?.connected?tr("אם זה לא הסוג שלך, הקבלה ממורנינג תצא מהסוג הלא נכון."):tr("זה קובע איזו קבלה תצא כשתחברי את מורנינג.")} {tr("התשלום עצמו יירשם כרגיל.")}</p>
+ <p style={{margin:"3px 0 4px",color:"var(--ink-2)"}}>{tr("כרגע רשום \"{0}\" כברירת מחדל, ועוד לא אישרת שזה נכון.", [trv(TAX_STATUS_HE[settings.business_tax_status]||settings.business_tax_status)])} {legalAccount?.connected?tr("אם זה לא הסוג שלך, הקבלה ממורנינג תצא מהסוג הלא נכון."):tr("זה קובע איזו קבלה תצא כשתחברי את מורנינג.")} {tr("התשלום עצמו יירשם כרגיל.")}</p>
  </>)}
  <button type="button" onClick={()=>{setShowCashier(false);openSetupTab("general");}} style={{background:"none",border:"none",padding:"8px 0",minHeight:40,color:"var(--k-green)",fontWeight:700,fontSize:"var(--t-sm)",textDecoration:"underline",cursor:"pointer",fontFamily:"inherit"}}>{settings.business_tax_status?tr("לאישור סוג העסק בהגדרות ←"):tr("לבחירת סוג העסק בהגדרות ←")}</button>
  </div>
