@@ -58,7 +58,7 @@ await ok('route: auth, then dedupe, before routing, opt-out and any AI call', ()
   assert.ok(dedupe < route.indexOf('await generateReply('));
   assert.match(route, /if \(seen === "duplicate"\) return Response\.json\(\{ ok: true, duplicate: true \}\);/);
   const mig = rd('supabase/migrations/wa_inbound_central_2026-12-27.sql');
-  assert.ok(mig.startsWith('-- STATUS: WRITTEN, NOT RUN'));
+  assert.match(mig, /^-- STATUS: (WRITTEN, NOT RUN|APPLIED )/);
   assert.match(mig, /primary key \(id_instance, id_message\)/);
   assert.match(mig, /alter table public\.whatsapp_inbound alter column tenant_id drop not null/);
   assert.match(mig, /enable row level security/);

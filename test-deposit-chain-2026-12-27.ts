@@ -83,7 +83,7 @@ await ok('MD-02 the route answers a repeat with the first booking, before the sl
   assert.ok(/if \(res\.status < 500\) requestIdRef\.current = null;/.test(page), 'a clear answer ends the attempt; a lost one (catch) keeps the id');
   assert.ok(/crypto\.randomUUID\(\)/.test(page));
   const mig = read('supabase/migrations/appointments_client_request_id_2026-12-27.sql');
-  assert.equal(mig.split('\n')[0], '-- STATUS: WRITTEN, NOT RUN');
+  assert.match(mig.split('\n')[0], /^-- STATUS: (WRITTEN, NOT RUN|APPLIED )/);
   assert.ok(/add column if not exists client_request_id text/.test(mig) && /create unique index if not exists appointments_tenant_client_request_uniq\s+on public\.appointments \(tenant_id, client_request_id\)\s+where client_request_id is not null/.test(mig));
   assert.ok(!/drop |delete from|truncate|update public/i.test(mig.replace(/^--.*$/gm, '')), 'additive only');
   assert.ok(/-- ── verify/.test(mig));
