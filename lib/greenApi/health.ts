@@ -31,7 +31,8 @@ export async function checkInstanceState(): Promise<InstanceState> {
   const url = `${apiUrl}/waInstance${idInstance}/getStateInstance/${apiToken}`;
 
   try {
-    const res = await fetch(url, { method: "GET" });
+    // A hung GreenAPI used to hold the whole reminders run until Vercel killed it, with no alert (2026-12-27 audit).
+    const res = await fetch(url, { method: "GET", signal: AbortSignal.timeout(8000) });
     const text = await res.text();
     if (!res.ok) {
       return { ok: false, error: `HTTP ${res.status}: ${text.slice(0, 300)}` };
