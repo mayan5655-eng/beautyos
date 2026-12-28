@@ -17,7 +17,8 @@
     "test": "node scripts/check-hook-deps-order.mjs && node scripts/check-jsx-parse.mjs && node scripts/check-render-order.mjs && node scripts/check-hooks-after-return.mjs && node scripts/run-tests.mjs",
     "migrations:status": "node --env-file=.env.local scripts/migration-status.mjs",
     "check:hooks": "node scripts/check-hook-deps-order.mjs",
-    "e2e": "node e2e/run.mjs"
+    "e2e": "node e2e/run.mjs",
+    "smoke": "node scripts/smoke.mjs"
   },
   "//build": [
     "npm test runs FIRST, before next build even starts. A test file that",

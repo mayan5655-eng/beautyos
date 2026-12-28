@@ -4620,5 +4620,8 @@
  "הסרטון גדול מדי להמרה (עד 100MB). הקובץ נשאר בפורמט {0}, וייתכן שאינסטגרם לא תקבל אותו.": "The video is too large to convert (up to 100MB). The file stays in {0} format, and Instagram may not accept it.",
  "הסרטון מוכן ב-MP4 לאינסטגרם": "The video is ready as MP4 for Instagram",
  "לא הצלחנו להמיר את הסרטון ל-MP4. הקובץ נשאר בפורמט {0}, וייתכן שאינסטגרם לא תקבל אותו. אפשר לנסות שוב, או ליצור את הרילס בכרום מעודכן או בספארי.": "We could not convert the video to MP4. The file stays in {0} format, and Instagram may not accept it. You can try again, or make the reel in an up-to-date Chrome or in Safari.",
- "ממירה ל-MP4 לאינסטגרם…": "Converting to MP4 for Instagram…"
+ "ממירה ל-MP4 לאינסטגרם…": "Converting to MP4 for Instagram…",
+ "תור שהתבטל ונתפס מחדש": "cancelled slot booked again",
+ "תורים שהתבטלו ונתפסו מחדש": "cancelled slots booked again",
+ "מתעכבת? לעדכן אותה:": "Running late? Tell her:"
 }

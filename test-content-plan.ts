@@ -117,10 +117,10 @@ ok('SQL: four tables, her rows only, gated, files only', () => {
   assert.match(gate, /as restrictive for insert to authenticated with check \(public\.is_tenant_active\(\)\)/);
 });
 
-ok('the screen renders nothing when the flag is off, and says plainly that auto-publishing waits for Meta', () => {
+ok('the screen renders nothing when the flag is off, and promises no auto-publishing that is not live (owner rule, 2026-12-28)', () => {
   const c = rd('app/design/ContentPlan.jsx');
   assert.match(c, /if \(!state \|\| state\.enabled === false\) return null;/);
-  assert.match(c, /אחרי האישור של Meta/);
+  assert.doesNotMatch(c, /אחרי האישור של Meta/);
   assert.doesNotMatch(c, /פורסם אוטומטית|graph\.facebook/);
   assert.match(rd('app/design/DesignStudio.jsx'), /<ContentPlan settings=\{settings\}/);
 });

@@ -11,11 +11,11 @@ let passed = 0;
 const ok = (c: unknown, m: string) => { assert.ok(c, m); passed++; };
 const eq = (a: unknown, b: unknown, m: string) => { assert.deepEqual(a, b, m); passed++; };
 
-eq(VAT_EXEMPT_CEILING_NIS, 120_000, 'the value in use (marked לבדוק in the source)');
+eq(VAT_EXEMPT_CEILING_NIS, 122_833, 'the value in use (marked לבדוק in the source)');
 eq(VAT_EXEMPT_WARN_RATIO, 0.8, 'about 80%');
-ok(VAT_EXEMPT_CEILING_CHECKED_FOR_YEAR >= 2025, 'the year it was taken for is recorded');
+ok(VAT_EXEMPT_CEILING_CHECKED_FOR_YEAR >= 2026, 'the year it was taken for is recorded');
 const src = readFileSync('lib/vatExemptCeiling.ts', 'utf8');
-ok(/VAT_EXEMPT_CEILING_NIS = 120_000; \/\/ לבדוק/.test(src), 'the constant carries the "לבדוק" mark');
+ok(/VAT_EXEMPT_CEILING_NIS = 122_833; \/\/ לבדוק/.test(src), 'the constant carries the "לבדוק" mark');
 ok(/CHANGES/.test(src) && /every January/.test(src), 'and the comment says it changes yearly and must be verified');
 
 // Only an exempt dealer.
@@ -27,11 +27,11 @@ eq(exemptCeilingWarning({ status: null, yearToDate: 500_000 }), null, 'no regist
 eq(exemptCeilingWarning({ status: 'exempt', yearToDate: 0 }), null, 'a new business: nothing');
 eq(exemptCeilingWarning({ status: 'exempt', yearToDate: 'abc' }), null, 'garbage: nothing');
 eq(exemptCeilingWarning({ status: 'exempt', yearToDate: 95_999 }), null, 'just under 80%: nothing');
-const near = exemptCeilingWarning({ status: 'exempt', yearToDate: 96_000 })!;
+const near = exemptCeilingWarning({ status: 'exempt', yearToDate: Math.ceil(VAT_EXEMPT_CEILING_NIS * 0.8) })!;
 ok(near && near.level === 'near' && near.pct === 80, 'exactly 80%: the soft notice');
-const near99 = exemptCeilingWarning({ status: 'exempt', yearToDate: 119_999 })!;
+const near99 = exemptCeilingWarning({ status: 'exempt', yearToDate: VAT_EXEMPT_CEILING_NIS - 1 })!;
 ok(near99.level === 'near' && near99.pct === 99, '99.99% is still "near", and never rounds up to 100');
-const over = exemptCeilingWarning({ status: 'exempt', yearToDate: 120_000 })!;
+const over = exemptCeilingWarning({ status: 'exempt', yearToDate: VAT_EXEMPT_CEILING_NIS })!;
 ok(over.level === 'over' && over.pct === 100, 'exactly at the ceiling: the second notice');
 ok(exemptCeilingWarning({ status: 'exempt', yearToDate: 150_000 })!.level === 'over', 'past it: still the second notice');
 ok(exemptCeilingWarning({ status: 'exempt', yearToDate: 80, ceiling: 100 })!.level === 'near', 'the ceiling can be passed in (one place for the default)');
@@ -43,12 +43,12 @@ for (const w of [near, near99, over]) {
   ok(/רואה החשבון/.test(all), 'sends her to the accountant');
   ok(!/[–—]/.test(all), 'no en or em dashes');
   ok(!/ - /.test(all), 'no hyphen used as a dash');
-  ok(all.includes('₪120,000'), 'prints the ceiling it used, so a stale value is visible');
+  ok(all.includes('₪122,833'), 'prints the ceiling it used, so a stale value is visible');
   ok(/מתעדכן מדי שנה/.test(all), 'and says it changes yearly');
 }
 ok(/את מתקרבת/.test(near.title), 'feminine second person');
 ok(/עברת/.test(over.title), 'feminine second person');
-ok(over.text.includes('₪120,000, מעל התקרה') || over.text.includes('מעל התקרה'), 'over: says it is above');
+ok(over.text.includes('₪122,833, מעל התקרה') || over.text.includes('מעל התקרה'), 'over: says it is above');
 
 // The screen: exempt only, this year only, from the yearly total it already shows.
 const app = readFileSync('app/beautyos.jsx', 'utf8');

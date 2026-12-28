@@ -4,16 +4,26 @@
 // On "היום": what Kalmea did for her this month, counted only from what the app recorded (lib/monthValue.ts): bookings clients
 // made themselves through the link and what was paid for them, WhatsApp confirmations, new clients. Shows nothing at all when
 // there is nothing true to say yet, so a new business never sees a row of zeros.
-import { useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { monthValue, monthOf, monthValueLines } from '@/lib/monthValue';
 import { tr, trv } from "@/lib/i18n/tr";
 
 // embedded: a section inside the home screen's one money card (owner decision 2, 2026-12-15), without a card of its own.
 export default function MonthValueCard({ appointments, receipts, clients, ready, style, embedded = false }) {
+  // Freed slots clients took again this month (app/api/month-value). Read once; a failed read leaves the line out.
+  const [filled, setFilled] = useState(0);
+  useEffect(() => {
+    let alive = true;
+    fetch(`/api/month-value?month=${monthOf(new Date())}`, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => { if (alive && j?.success && Number(j.filled) > 0) setFilled(Number(j.filled)); })
+      .catch(() => {});
+    return () => { alive = false; };
+  }, []);
   const lines = useMemo(() => {
     if (!ready) return [];
-    return monthValueLines(monthValue({ appointments, receipts, clients, month: monthOf(new Date()) }));
-  }, [appointments, receipts, clients, ready]);
+    return monthValueLines({ ...monthValue({ appointments, receipts, clients, month: monthOf(new Date()) }), filled });
+  }, [appointments, receipts, clients, ready, filled]);
   if (lines.length === 0) return null;
   return (
     <section className={embedded ? undefined : 'glass-card card-boxed'} aria-label={tr("מה קלמיה עשתה בשבילך החודש")} data-testid="month-value"
