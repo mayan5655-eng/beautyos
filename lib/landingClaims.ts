@@ -18,6 +18,8 @@ import { growUiEnabled, growMode } from './grow/adapter.ts';
 import { growPlatformStatus } from './grow/config.ts';
 import { depositsOnWallet } from './grow/wallet.ts';
 import { morningConfig } from './legalReceipts/morning.js';
+import { createClient } from '@supabase/supabase-js';
+import { isUtilityAutoSendEnabled } from './platformSettings.js';
 
 type Env = Record<string, string | undefined>;
 
@@ -31,4 +33,19 @@ export function landingClaims(env: Env = process.env): LandingClaims {
   // Same reading as lib/grow/config.ts growPlatformStatus.
   const deposits = growUiEnabled(env, null) && growMode(env) === 'live' && growPlatformStatus(env).env === 'production' && growPlatformStatus(env).configured;
   return { deposits, depositBit: deposits && depositsOnWallet(env), receipts: morningConfig(env).environment === 'production' };
+}
+
+/**
+ * autoReminders: tomorrow's reminders go out by themselves through the central WhatsApp number (platform_settings.
+ * whatsapp_auto_utility_enabled, the admin panel's switch; owner turned it on 2026-12-20). Read per request, so the page says
+ * "יוצאות לבד" exactly while it is true, and goes back to "מוכנות בלחיצה" the moment the switch is off. Fails closed: no
+ * credentials or an unreadable row is "not automatic", the same reading as lib/whatsapp.js.
+ */
+export async function landingAutoReminders(env: Env = process.env): Promise<boolean> {
+  const url = env.NEXT_PUBLIC_SUPABASE_URL, key = env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!url || !key) return false;
+  try {
+    const db = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } });
+    return (await isUtilityAutoSendEnabled(db)) === true;
+  } catch { return false; }
 }

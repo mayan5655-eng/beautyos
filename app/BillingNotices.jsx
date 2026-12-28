@@ -19,7 +19,8 @@
 import { useEffect, useState } from 'react';
 import dynamic from 'next/dynamic';
 import TrialBanner from './TrialBanner';
-import { trialEndDateHe, upgradeCtaHe, payToContinueHe, UPGRADE_HINT_HE } from '@/lib/planCopy';
+import { trialEndDateHe } from '@/lib/planCopy';
+import { upgradeCtaText, payToContinueText, upgradeHintText } from '@/lib/planCopyOwner';
 import { defaultPlanPrice, upgradeButtonsEnabled } from '@/lib/pricing';
 import { LAUNCH_PRICE_CUTOFF_ISO } from '@/lib/ownerControl';
 import { tr, trv } from "@/lib/i18n/tr";
@@ -32,7 +33,10 @@ const todayKey = () => new Date().toISOString().slice(0, 10);
 export function popupSeenToday() { try { return window.localStorage.getItem(POPUP_KEY) === todayKey(); } catch { return false; } }
 function markPopupSeen() { try { window.localStorage.setItem(POPUP_KEY, todayKey()); } catch { /* private window: fine */ } }
 
-export default function BillingNotices({ plan, onOpenBilling, isDemo, toast, ...banner }) {
+// onWant / blockCard / blockLine: at most one account banner at a time (lib/accountBanner.ts, owner decision 3). Billing (a failed charge,
+// the trial's last days, a paused account) is the most urgent; the quiet trial line is the least, and waits for every other banner.
+// The payment pop-up is not a banner and is not held back.
+export default function BillingNotices({ plan, onOpenBilling, isDemo, toast, onWant, blockCard = false, blockLine = false, ...banner }) {
   const [s, setS] = useState(null);
   const [popup, setPopup] = useState(false);
 
@@ -53,6 +57,10 @@ export default function BillingNotices({ plan, onOpenBilling, isDemo, toast, ...
   const upgrade = upgradeOn && canPay && plan?.isTrial && (plan?.tone === 'gentle' || plan?.tone === 'urgent') && !sub?.card_last4;
   const pastDue = canPay && sub?.status === 'past_due' && plan?.tone !== 'blocked';
   const autoPopup = !!((invite || pastDue) && !s?.founder);
+  const wantsCard = !!(plan && (plan.tone === 'urgent' || plan.tone === 'blocked')) || !!pastDue;
+  const wantsLine = !!(plan && plan.tone === 'gentle' && !banner.hideGentle);
+  useEffect(() => { onWant?.('billing', wantsCard); onWant?.('trialLine', wantsLine); }, [wantsCard, wantsLine, onWant]);
+  const showCard = !blockCard;
 
   useEffect(() => {
     if (!autoPopup || popupSeenToday()) return;
@@ -102,13 +110,13 @@ export default function BillingNotices({ plan, onOpenBilling, isDemo, toast, ...
         data-testid="upgrade-cta"
         style={{ background: 'none', border: 'none', padding: '0 4px', minHeight: 44, color: banner.pcDeep, fontWeight: 700, fontSize: 'var(--t-sm)', textDecoration: 'underline', cursor: 'pointer', fontFamily: 'inherit', whiteSpace: 'nowrap', marginInlineStart: 'auto' }}
       >
-        {upgradeCtaHe(price)}
+        {upgradeCtaText(price)}
       </button>
     );
-    return <><TrialBanner plan={plan} cta={quiet} {...banner} />{modal}</>;
+    return <>{!blockLine && <TrialBanner plan={plan} cta={quiet} {...banner} />}{modal}</>;
   }
 
-  const label = payToContinue ? (upgradeOn ? payToContinueHe(price) : 'תשלום וחזרה לעבודה') : (upgrade ? upgradeCtaHe(price) : 'הוספת כרטיס אשראי');
+  const label = payToContinue ? (upgradeOn ? payToContinueText(price) : 'תשלום וחזרה לעבודה') : (upgrade ? upgradeCtaText(price) : 'הוספת כרטיס אשראי');
   const button = (invite || payToContinue || upgrade) ? (
     <button
       type="button"
@@ -123,15 +131,15 @@ export default function BillingNotices({ plan, onOpenBilling, isDemo, toast, ...
   const cta = button && upgrade ? (
     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4, flexShrink: 0 }}>
       {button}
-      <span style={{ fontSize: 'var(--t-xs, 12px)', color: 'var(--ink-2)' }}>{UPGRADE_HINT_HE}</span>
+      <span style={{ fontSize: 'var(--t-xs, 12px)', color: 'var(--ink-2)' }}>{upgradeHintText()}</span>
     </div>
   ) : button;
 
   return (
     <>
       {modal}
-      <TrialBanner plan={plan} cta={trv(cta)} {...banner} />
-      {pastDue && (
+      {(plan?.tone === 'gentle' ? !blockLine : showCard) && <TrialBanner plan={plan} cta={trv(cta)} {...banner} />}
+      {pastDue && showCard && (
         <div role="status" data-testid="billing-past-due" style={{ maxWidth: 1180, margin: '0 auto 16px', display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap', background: 'var(--surface)', border: '1px solid var(--danger)', borderRadius: 'var(--r-lg)', padding: '14px 18px' }}>
           <div style={{ flex: 1, minWidth: 200 }}>
             <p className="serif" style={{ fontSize: 'var(--t-lg)', fontWeight: 600, color: 'var(--ink)', marginBottom: 3 }}>{tr("החיוב החודשי נכשל")}</p>

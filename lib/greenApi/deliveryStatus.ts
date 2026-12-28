@@ -27,3 +27,22 @@ export function mapGreenApiDeliveryStatus(greenApiStatus: unknown): DeliveryStat
   if (FAILURE_STATUSES.has(s)) return "undelivered";
   return null;
 }
+
+/**
+ * The order a message moves through: undelivered < sent < delivered < read. A status update may only move a row UP (2026-12-27
+ * audit MD-09): GreenAPI's callbacks can arrive out of order, and a late "delivered" used to overwrite "read".
+ */
+export const DELIVERY_RANK: Record<string, number> = { undelivered: 0, sent: 1, delivered: 2, read: 3 };
+
+/** The stored statuses `next` may replace (strictly lower). A row with no delivery_status yet may always be set. */
+export function deliveryStatusesBelow(next: DeliveryStatus): string[] {
+  const r = DELIVERY_RANK[next];
+  return Object.keys(DELIVERY_RANK).filter((k) => DELIVERY_RANK[k] < r);
+}
+
+/** May a row whose delivery_status is `current` be moved to `next`? */
+export function deliveryStatusMayMove(current: unknown, next: DeliveryStatus): boolean {
+  if (current === null || current === undefined || current === '') return true;
+  const c = DELIVERY_RANK[String(current)];
+  return c === undefined ? true : DELIVERY_RANK[next] > c;
+}

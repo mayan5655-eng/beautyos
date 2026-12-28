@@ -52,6 +52,12 @@ export type GrowPayment = {
 export type GrowRepo = {
   insertPayment(row: Record<string, unknown>): Promise<GrowPayment>;
   updatePayment(id: string, patch: Record<string, unknown>): Promise<void>;
+  /**
+   * Compare-and-set: the patch is written only while the payment is still in `fromStatus`. True when THIS call changed it. Optional so
+   * older in-memory repos keep working (callers then fall back to a read-then-write). Used by the deposit hold release (2026-12-27 audit
+   * HI-03): a payment that turned paid a moment earlier must never be overwritten to cancelled.
+   */
+  updatePaymentIf?(id: string, fromStatus: string, patch: Record<string, unknown>): Promise<boolean>;
   /** Flip created -> paid atomically; null when it was not 'created' any more (a duplicate callback). */
   markPaid(id: string, patch: Record<string, unknown>): Promise<GrowPayment | null>;
   findByToken(token: string): Promise<GrowPayment | null>;
@@ -69,6 +75,11 @@ export type GrowRepo = {
    * or the till's own onPaid write got there first): that IS success. 'missing': the table is not there yet.
    */
   insertLoyaltyRedemption?(row: LoyaltyRedemptionRow): Promise<'inserted' | 'already' | 'missing'>;
+  /**
+   * The client credit and booking deposit the till took off this link (grow_payments.till_adjustments,
+   * money-server-2026-12-15.sql, live), or null: none. Read on its own, like loyaltyIntentOf.
+   */
+  tillAdjustmentsOf?(paymentId: string): Promise<unknown>;
 };
 
 export type LoyaltyRedemptionRow = { tenant_id: string; client_id: string; receipt_id: string; reward: string; every: number; stamps_used: number };
@@ -101,12 +112,28 @@ export type ChargeInput = {
   loyalty?: LoyaltyIntent | null;
   /** Which page opened this payment (lib/grow/paymentOrigin.ts). Stored in grow_payments.origin; dropped by the repo until that column exists. */
   origin?: PaymentOrigin;
+  /**
+   * Client credit and the booking deposit taken off this link at the till, validated by the charge route (lib/grow/tillAdjustments.ts).
+   * Stored in grow_payments.till_adjustments and consumed by the server when the link is paid (Deps.onReceipt). Dropped by the repo
+   * until that column exists: then the till's browser stays the only one that marks them used, exactly as before.
+   */
+  tillAdjustments?: Record<string, unknown> | null;
 };
 
 type Deps = {
   repo: GrowRepo; creds: Creds; fetchImpl?: typeof fetch; appUrl: string; newToken: () => string; now?: () => Date;
   /** Runs once, right after a payment flips to paid (a booking deposit confirms its booking here). A failure is logged and never undoes the payment. */
-  afterPaid?: (p: GrowPayment, raw?: Record<string, unknown>) => Promise<void>;
+  /**
+   * The follow-up after a payment turned paid (confirm a deposit booking, a credit, a voucher). MUST be idempotent: it runs again, with
+   * opts.retry, on a later duplicate callback (2026-12-27 audit HI-02), so a first run that failed or died half way is finished then.
+   */
+  afterPaid?: (p: GrowPayment, raw?: Record<string, unknown>, opts?: { retry?: boolean }) => Promise<void>;
+  /**
+   * Runs right after a paid payment's receipt is written and BEFORE receipt_id goes on the payment (the till's onPaid fires only once it
+   * sees receipt_id): the client credit and deposit the link carried are marked used for that receipt here, once (keyed by the receipt),
+   * so the browser's later write for the same receipt finds them used. Never fails the receipt; a failure is alerted.
+   */
+  onReceipt?: (p: GrowPayment, receiptId: string) => Promise<void>;
 };
 
 export type ChargeResult =
@@ -137,6 +164,7 @@ export async function createCharge(i: ChargeInput, d: Deps): Promise<ChargeResul
     // The reward is consumed by the server when this payment is paid (createReceiptFor), not by her browser. Only for the payment's own
     // client: an intent naming anyone else is never stored.
     ...(i.loyalty && i.clientId && i.loyalty.client_id === i.clientId ? { loyalty_redemption: i.loyalty } : {}),
+    ...(i.tillAdjustments ? { till_adjustments: i.tillAdjustments } : {}),
   });
 
   const base = d.appUrl.replace(/\/+$/, '');
@@ -241,6 +269,12 @@ async function createReceiptFor(p: GrowPayment, n: Notification, d: Deps): Promi
     // The ledger row BEFORE receipt_id goes on the payment: the till's onPaid fires only once it sees receipt_id, so its own write of the
     // same redemption then always meets the unique index (receipt_id) and is the same reward, once.
     if (loyalty) await recordRedemption(p, r.id, loyalty, d);
+    if (d.onReceipt) {
+      try { await d.onReceipt(p, r.id); } catch (e) {
+        console.error('[grow] till adjustments after the receipt failed for payment', p.id, (e as Error)?.message);
+        await moneyAlert('grow:till-adjust', 'a paid Grow link carried client credit / a deposit that could not be marked used: check the client card before giving it again', { paymentId: p.id, tenantId: p.tenant_id }, { key: String(p.id) });
+      }
+    }
     await d.repo.updatePayment(p.id, { receipt_id: r.id });
     // Grow's invoice callback can land BEFORE this one; it then stored the link on the payment only (there was no receipt yet), and Grow
     // does not send it again. Read it back now so the receipt shows Grow's document (2026-11-02 audit).
@@ -320,9 +354,12 @@ async function applyToPayment(p: GrowPayment, raw: Record<string, unknown>, d: D
     // Only when that first callback has had two minutes to finish: Grow delivers to two URLs at nearly the same moment,
     // and a second callback landing while the first is still writing the receipt must not write another one.
     const ageMs = p.updated_at ? (d.now || (() => new Date()))().getTime() - Date.parse(p.updated_at) : Infinity;
-    if (p.status === 'paid' && !p.receipt_id && !(ageMs < 120_000)) {
-      const rid = await createReceiptFor(p, n, d);
-      return { status: 'paid', paymentId: p.id, receiptId: rid };
+    if (p.status === 'paid' && !(ageMs < 120_000)) {
+      const rid = p.receipt_id ? null : await createReceiptFor(p, n, d);
+      // The follow-up is re-run too (2026-12-27 audit HI-02): a first callback whose afterPaid threw (or died) left a paid deposit with its
+      // booking unconfirmed, and Grow's retries used to stop here. afterPaid is idempotent, so a run that already finished changes nothing.
+      await runAfterPaid(p, raw, d, true);
+      if (rid) return { status: 'paid', paymentId: p.id, receiptId: rid };
     }
     if (p.status === 'paid' && p.transaction_id && n.transactionId && String(p.transaction_id) !== String(n.transactionId)) {
       console.error('[grow] payment', p.id, 'received a SECOND transaction', n.transactionId, '- the client may have paid twice; check Grow and refund one'); await moneyAlert('grow:double-payment', 'a payment received a second Grow transaction: the client may have paid twice', { paymentId: p.id, tenantId: p.tenant_id }, { key: String(p.id) });
@@ -332,9 +369,20 @@ async function applyToPayment(p: GrowPayment, raw: Record<string, unknown>, d: D
     return { status: 'already' };
   }
   const receiptId = await createReceiptFor(flipped, n, d);
-  if (d.afterPaid) { try { await d.afterPaid(flipped, raw); } catch (e) { console.error('[grow] afterPaid failed for payment', flipped.id, (e as Error)?.message); await moneyAlert('grow:after-paid', 'follow-up after a paid Grow payment failed (booking confirm / credit)', { paymentId: flipped.id, tenantId: flipped.tenant_id }, { key: String(flipped.id) }); } }
+  await runAfterPaid(flipped, raw, d, false);
   if (approve) { try { await approve(n, flipped); } catch (e) { console.error('[grow] approveTransaction failed:', (e as Error)?.message); await moneyAlert('grow:approve', 'approveTransaction call failed', { paymentId: flipped.id }, { key: String(flipped.id) }); } }
   return { status: 'paid', paymentId: flipped.id, receiptId };
+}
+
+/** afterPaid, never thrown out of the callback: a failure is alerted, and Grow's next duplicate callback (or the deposit sweep) runs it again. */
+async function runAfterPaid(p: GrowPayment, raw: Record<string, unknown>, d: Deps, retry: boolean): Promise<void> {
+  if (!d.afterPaid) return;
+  try {
+    await d.afterPaid(p, raw, retry ? { retry: true } : undefined);
+  } catch (e) {
+    console.error('[grow] afterPaid failed for payment', p.id, retry ? '(retry)' : '', (e as Error)?.message);
+    await moneyAlert('grow:after-paid', 'follow-up after a paid Grow payment failed (booking confirm / credit); a repeated callback or the deposit sweep retries it', { paymentId: p.id, tenantId: p.tenant_id, retry }, { key: String(p.id) });
+  }
 }
 
 /** TODO(grow-docs) helper: an invoice callback we could not fully read logs its field names (no values) once per call. */

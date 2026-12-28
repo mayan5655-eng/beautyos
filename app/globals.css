@@ -618,6 +618,10 @@ body:has(.sheet-backdrop, [data-overlay]) [data-install-banner] { display: none 
 @media (max-width: 680px) {
   .tap44 { min-width: 44px !important; min-height: 44px !important; }
 }
+/* .hit44: a 44px hit area WITHOUT changing how the control looks (audit 2026-12-27 MD-19). An invisible ::before, centred on the
+   control, at least 44x44; a tap on it is a tap on the control. For small pills and text buttons whose look should stay compact. */
+.hit44 { position: relative; }
+.hit44::before { content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }
 
 /* ── Public pages: one brand language (2026-10-06) ────────────────────────────
    The pages a CLIENT sees (booking, confirm, cancel, review, claim, skin-scan, community) and Kalmea's own (404, error)

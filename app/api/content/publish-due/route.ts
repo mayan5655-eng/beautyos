@@ -8,7 +8,7 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
 import { isAuthorizedCron, cronUnauthorized } from '@/lib/cronAuth';
-import { markCronRun } from '@/lib/cronHeartbeat';
+import { markCronRun, withCronFinish } from '@/lib/cronHeartbeat';
 import { notifyOwner } from '@/lib/ownerNotify';
 import { raiseOpsAlert } from '@/lib/opsAlert.js';
 import { decryptToken } from '@/lib/facebook/encryption';
@@ -22,13 +22,13 @@ export const maxDuration = 120;
 const admin = () =>
   createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, { auth: { persistSession: false, autoRefreshToken: false } });
 
-export async function GET(request: Request) {
+async function cronGet(request: Request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('content-publish');
   return run();
 }
 
-export async function POST(request: Request) {
+async function cronPost(request: Request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('content-publish');
   return run();
@@ -64,3 +64,7 @@ async function run() {
   });
   return NextResponse.json(report);
 }
+
+// Each run's outcome (finished, ok, counts) goes to cron_runs for the hourly watchdog (lib/cronHeartbeat.js withCronFinish).
+export const GET = withCronFinish('content-publish', cronGet);
+export const POST = withCronFinish('content-publish', cronPost);

@@ -205,3 +205,17 @@ export function ownerMoveMessage(p: { name?: string | null; service?: string | n
     'השעה הקודמת התפנתה ביומן.',
   ].join(' ');
 }
+
+type TrFn = (he: string, args?: ReadonlyArray<unknown>) => string;
+const whoIn = (tr: TrFn, businessName?: string | null) => String(businessName || '').trim() || tr('העסק');
+/** movesUsedHe in the client's language (2026-12-26 audit). For Hebrew it is the same text. */
+export function movesUsedIn(tr: TrFn, max: number, businessName?: string | null): string {
+  const who = whoIn(tr, businessName);
+  if (max <= 0) return tr('אצל {0} מזיזים תור ישירות מולה. אפשר לכתוב לה, והיא תשמח למצוא לך זמן אחר.', [who]);
+  const times = max === 1 ? tr('פעם אחת') : max === 2 ? tr('פעמיים') : tr('{0} פעמים', [max]);
+  return tr('את התור הזה כבר הזזת {0} דרך הקישור. לשינוי נוסף אפשר ליצור קשר ישירות עם {1}.', [times, who]);
+}
+/** moveConsentUnreadableHe in the client's language. */
+export function moveConsentUnreadableIn(tr: TrFn, businessName?: string | null): string {
+  return tr('לא הצלחנו לבדוק את מדיניות הביטול של התור הזה, אז אי אפשר להזיז אותו מהקישור כרגע. אפשר לנסות שוב בעוד רגע, או ליצור קשר ישירות עם {0}.', [whoIn(tr, businessName)]);
+}

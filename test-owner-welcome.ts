@@ -180,7 +180,7 @@ await ok('no opt-in at signup, no message: nothing read, nothing sent', async ()
   assert.deepEqual(r, { status: 'skipped', reason: 'no-consent' });
   assert.equal(f.reads(), 0);
   assert.equal(a.sent.length, 0);
-  const signup = readFileSync('app/signup/page.tsx', 'utf8');
+  const signup = readFileSync('app/signup/SignupForm.tsx', 'utf8');
   assert.ok(signup.includes('const [waOptIn, setWaOptIn] = useState(false)'), 'the box starts unticked');
   assert.ok(signup.includes('wa_welcome_optin: true'), 'the yes is stored on the account');
   assert.ok(readFileSync('app/api/settings/save/route.ts', 'utf8').includes("user.user_metadata?.wa_welcome_optin === true"), 'the route reads it');

@@ -21,7 +21,7 @@ const t = (name: string, fn: () => void) => { fn(); n++; };
 
 const ALL_TABS = ['dashboard', 'insights', 'calendar', 'clients', 'leads', 'cashier', 'tax', 'whatsapp', 'campaigns', 'community', 'packages', 'protocols', 'advisor', 'help'];
 const MORE = ['insights', 'tax', 'packages', 'protocols', 'advisor', 'community', 'help'];
-const GROUPS = ['business', 'page', 'booking', 'payments', 'messages', 'clients', 'connections', 'advanced'];
+const GROUPS = ['business', 'page', 'booking', 'payments', 'messages', 'clients', 'account'];
 const till = { automations: { view_mode: 'till_only', loyalty: { enabled: true } } };
 
 // ── 1. Default unchanged ─────────────────────────────────────────────────────
@@ -47,7 +47,7 @@ t('till-only hides the diary, leads, messages, content, insights and advisor', (
   for (const id of ['dashboard', 'cashier', 'clients', 'tax', 'packages', 'help']) assert.equal(viewAllowsTab(till, id), true, `${id} kept`);
   assert.equal(viewAllowsSettingsGroup(till, 'page'), false);
   assert.equal(viewAllowsSettingsGroup(till, 'messages'), false);
-  for (const g of ['business', 'booking', 'payments', 'clients', 'connections', 'advanced']) assert.equal(viewAllowsSettingsGroup(till, g), true, g);
+  for (const g of ['business', 'booking', 'payments', 'clients', 'account']) assert.equal(viewAllowsSettingsGroup(till, g), true, g);
 });
 
 t('till-only bottom bar and more sheet', () => {

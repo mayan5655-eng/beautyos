@@ -33,6 +33,7 @@ export const BOOKING_ERRORS_HE: readonly string[] = [
   'אין טיפולים בתאריך הזה, אפשר לבחור יום אחר?',
   'השעה הזו מחוץ לשעות העבודה. אפשר לבחור מועד אחר.',
   'משהו נתקע אצלנו, לא אצלך. נסי שוב בעוד רגע.',
+  'לא הצלחנו לבדוק את תנאי המקדמה כרגע. אפשר לנסות שוב בעוד רגע?',
   HOLIDAY_CLOSED_HE,
   ...Object.values(PHONE_ERROR_HE),
   LEAD_HOURS_HE, LEAD_MINUTES_HE, MAX_AHEAD_HE, OUTSIDE_HOURS_HE,
@@ -51,5 +52,15 @@ export function bookingErrorText(tr: Tr, r: { error?: unknown; i18n?: { key?: un
     const args = Array.isArray(r?.i18n?.args) ? (r!.i18n!.args as unknown[]).map((a) => (typeof a === 'number' ? a : String(a))) : [];
     return tr(k, args);
   }
+  // A rate limit's sentence carries the wait in Hebrew words, so its full text is never in the ar/en tables (2026-12-26 audit). A client
+  // of an Arabic or English business gets the general sentence in her language; Hebrew keeps the exact one with the wait.
+  if ((r as { rateLimited?: unknown } | null | undefined)?.rateLimited === true && typeof r?.error === 'string') {
+    const exact = tr(r.error);
+    if (exact !== r.error) return exact;
+    const general = tr(RATE_LIMITED_HE);
+    return general !== RATE_LIMITED_HE ? general : r.error;
+  }
   return typeof r?.error === 'string' && r.error ? tr(r.error) : fallback;
 }
+
+export const RATE_LIMITED_HE = 'נשלחו יותר מדי בקשות. אפשר לנסות שוב בעוד כמה דקות.';

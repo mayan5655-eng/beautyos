@@ -10,6 +10,8 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { clientMembershipsEnabled } from '@/lib/membershipFlag';
+import { tr, trv } from "@/lib/i18n/tr";
+import { creditsText } from "@/lib/membershipText";
 
 export default function MembershipTill({ clientId, items = [], blocked = false, onChange, pc = 'var(--pc)', pcGrad, pcDeep = 'var(--pc-deep)' }) {
   const on = clientMembershipsEnabled();
@@ -46,14 +48,14 @@ export default function MembershipTill({ clientId, items = [], blocked = false, 
     <div data-testid="membership-till" style={{ background: active ? 'var(--pc-tint)' : 'var(--surface-2)', border: `1px solid ${active ? pc : 'var(--line-2)'}`, borderRadius: 'var(--r-sm)', padding: '11px 12px', marginBottom: 10 }}>
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
         <div style={{ minWidth: 0 }}>
-          <p style={{ fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)' }}>יש לה מנוי: {m.label}</p>
-          <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)' }}>{m.planName}{m.status === 'past_due' || m.status === 'attention' ? ' · החיוב החודשי ממתין' : m.status === 'paused' ? ' · מושהה' : ''}</p>
+          <p style={{ fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)' }}>{tr("יש לה מנוי:")} {creditsText(m)}</p>
+          <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)' }}>{m.planName}{m.status === 'past_due' || m.status === 'attention' ? tr(" · החיוב החודשי ממתין") : m.status === 'paused' ? tr(" · מושהה") : ''}</p>
         </div>
-        {m.available > 0 && <button type="button" data-testid="membership-till-toggle" disabled={!canUse} onClick={() => setUse((v) => !v)} style={{ background: active ? pcGrad || pc : 'var(--surface)', color: active ? 'var(--pc-contrast)' : pcDeep, border: active ? 'none' : '1px solid var(--line-2)', borderRadius: 'var(--r-lg)', padding: '7px 14px', minHeight: 40, fontSize: 'var(--t-sm)', fontWeight: 700, cursor: canUse ? 'pointer' : 'not-allowed', opacity: canUse ? 1 : 0.6, fontFamily: 'inherit', whiteSpace: 'nowrap' }}>{active ? '✓ מהמנוי' : 'לנכות מהמנוי'}</button>}
+        {m.available > 0 && <button type="button" data-testid="membership-till-toggle" disabled={!canUse} onClick={() => setUse((v) => !v)} style={{ background: active ? pcGrad || pc : 'var(--surface)', color: active ? 'var(--pc-contrast)' : pcDeep, border: active ? 'none' : '1px solid var(--line-2)', borderRadius: 'var(--r-lg)', padding: '7px 14px', minHeight: 40, fontSize: 'var(--t-sm)', fontWeight: 700, cursor: canUse ? 'pointer' : 'not-allowed', opacity: canUse ? 1 : 0.6, fontFamily: 'inherit', whiteSpace: 'nowrap' }}>{active ? tr("✓ מהמנוי") : tr("לנכות מהמנוי")}</button>}
       </div>
-      {active && <p style={{ fontSize: 'var(--t-xs)', color: pcDeep, marginTop: 6, lineHeight: 1.5 }}>{item.name} ינוכה מהמנוי עם רישום התשלום.</p>}
-      {m.available > 0 && !item && <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-2)', marginTop: 6 }}>הוסיפי לקופה טיפול שכלול במנוי{Array.isArray(m.services) && m.services.length ? ` (${m.services.join(', ')})` : ''}.</p>}
-      {m.available > 0 && item && blocked && <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-2)', marginTop: 6 }}>הטיפול הזה כבר מנוכה מחבילה.</p>}
+      {active && <p style={{ fontSize: 'var(--t-xs)', color: pcDeep, marginTop: 6, lineHeight: 1.5 }}>{item.name} {tr("ינוכה מהמנוי עם רישום התשלום.")}</p>}
+      {m.available > 0 && !item && <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-2)', marginTop: 6 }}>{tr("הוסיפי לקופה טיפול שכלול במנוי")}{Array.isArray(m.services) && m.services.length ? ` (${m.services.join(', ')})` : ''}.</p>}
+      {m.available > 0 && item && blocked && <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-2)', marginTop: 6 }}>{tr("הטיפול הזה כבר מנוכה מחבילה.")}</p>}
     </div>
   );
 }

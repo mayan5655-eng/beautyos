@@ -33,7 +33,7 @@ for (const t of [notice.body, blockedNoticeHe('paused').body, WRITE_BLOCKED_TOAS
 }
 assert.match(BLOCKED_CLIENTS_NOTE_HE, /תזכורות/, 'booked clients keep their reminders'); assert.match(BLOCKED_CLIENTS_NOTE_HE, /לא מקבל תורים חדשים/, 'the booking page takes no new bookings');
 // The price: launch 349 only, no date, no "instead of 499" (owner 2026-11-16), in the urgent warning.
-assert.equal(PRICE_LINE_HE, 'מחיר השקה 349 ₪ לחודש.');
+assert.equal(PRICE_LINE_HE, 'מחיר השקה 349 ₪ לחודש.');
 assert.ok(!/\d\d\.\d\d\.\d{4}/.test(PRICE_LINE_HE), 'no date on the intro price');
 assert.ok(TRIAL_URGENT_BODY_HE.includes(PRICE_LINE_HE) && !/499/.test(PRICE_LINE_HE), 'the urgent body quotes 349 only');
 assert.ok(/נסגרת/.test(TRIAL_URGENT_BODY_HE), 'the warning says the system closes at the end');

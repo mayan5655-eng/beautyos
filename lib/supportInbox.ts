@@ -23,8 +23,7 @@ export type StaleSupportResult = {
 /**
  * How many unhandled support_messages rows are older than `days`.
  *
- * Degrades to `{ count: null }` rather than throwing: support-messages.sql
- * may not be applied yet on every environment, and a missing table here must
+ * Degrades to `{ count: null }` rather than throwing: a failed read here must
  * not take down the whole nightly invariants run over an unrelated feature.
  */
 export async function staleSupportMessages(

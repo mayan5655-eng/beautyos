@@ -18,6 +18,7 @@ import { sendWhatsApp } from "../../../lib/whatsapp";
 import { cancelNoticeText } from "../../../lib/cancelNotice.js";
 import { langOfSettings } from "../../../lib/i18n/core.ts";
 import { fmtApptTime } from "../../../lib/apptTime";
+import { supersedeQueuedForAppointment } from "../../../lib/queueSupersede.js";
 
 const admin = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -41,7 +42,7 @@ export async function POST(request) {
 
     const { data: appt, error: aErr } = await admin
       .from("appointments")
-      .select("id, name, service, date, hour, start_minute, client_id, client_phone, cancelled_at, cancelled_by, confirmation_status")
+      .select("id, name, service, date, hour, start_minute, duration, client_id, client_phone, cancelled_at, cancelled_by, confirmation_status")
       .eq("id", appointmentId)
       .eq("tenant_id", tenantId)
       .maybeSingle();
@@ -56,6 +57,9 @@ export async function POST(request) {
       const { data: c } = await admin.from("clients").select("phone").eq("id", appt.client_id).eq("tenant_id", tenantId).maybeSingle();
       if (c?.phone) phone = c.phone;
     }
+    // She cancelled it: the reminder / confirmation still waiting in her queue for this visit leaves the list before the
+    // cancel notice joins it (lib/queueSupersede.js). Best effort, never blocks the notice.
+    await supersedeQueuedForAppointment(admin, { tenantId, appointmentId: appt.id, reason: "cancelled by the business", before: { ...appt, client_phone: phone || appt.client_phone } }).catch(() => undefined);
     if (!phone) return Response.json({ success: false, error: "אין ללקוחה מספר טלפון" }, { status: 400 });
 
     const { data: st } = await admin.from("settings").select("business_name, therapist_name, branding").eq("tenant_id", tenantId).maybeSingle();

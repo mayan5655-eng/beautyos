@@ -7,7 +7,7 @@
 // skipped. Each business runs on its own (lib/cronFanout): one slow business never holds up the rest. Sends no client message.
 import { NextResponse } from 'next/server';
 import { isAuthorizedCron, cronUnauthorized } from '@/lib/cronAuth';
-import { markCronRun } from '@/lib/cronHeartbeat.js';
+import { markCronRun, withCronFinish } from '@/lib/cronHeartbeat.js';
 import { fanOut } from '@/lib/cronFanout';
 import { clientMembershipsEnabled } from '@/lib/membershipFlag';
 import { runDueMemberships } from '@/lib/memberships';
@@ -18,7 +18,7 @@ import { membershipDeps } from '../_deps';
 
 export const maxDuration = 300;
 
-export async function POST(request: Request) {
+async function cronPost(request: Request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('client-memberships');
   if (!clientMembershipsEnabled()) return NextResponse.json({ success: true, skipped: 'flag-off' });
@@ -45,6 +45,10 @@ export async function POST(request: Request) {
   }
 }
 
-export async function GET(request: Request) {
+async function cronGet(request: Request) {
   return POST(request);
 }
+
+// Each run's outcome (finished, ok, counts) goes to cron_runs for the hourly watchdog (lib/cronHeartbeat.js withCronFinish).
+export const GET = withCronFinish('client-memberships', cronGet);
+export const POST = withCronFinish('client-memberships', cronPost);

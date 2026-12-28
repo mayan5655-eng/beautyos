@@ -26,6 +26,7 @@ async function anonRpc(name, args) {
 }
 import { dayHoursFrom, isOpenOn, normalizeBusinessHours } from "@/lib/businessHours";
 import { closedForHoliday } from "@/lib/holidayClosure";
+import { trackBookingDone } from "@/lib/pixels/events";
 import { fetchPublicSettings, resolveBranding, defaultHowIWork, defaultHeroHeadline, defaultAboutText, defaultHeroBenefits, defaultValueProps } from "@/lib/branding";
 import { defaultImageUrl, serviceImage, defaultHeroKey, defaultAboutKey } from "@/lib/defaultImages";
 import { cleanPublicResults, groupResults, groupKeyForService, resultsForService } from "@/lib/results";
@@ -49,7 +50,7 @@ import BrandImage from "@/app/BrandImage";
 import Image from "next/image";
 import { CARD_CONSENT_TEXT_HE } from "@/lib/grow/tokenFlow";
 import { PAYMENT_TERMS_HREF, PAY_TERMS_BEFORE_HE, PAY_TERMS_LINK_HE, PAY_TERMS_AFTER_HE } from "@/lib/paymentTerms";
-import { patchTestConfirmHe, intakeFromBusinessHe } from "@/lib/intakeCopy";
+import { patchTestConfirmIn, intakeFromBusinessIn } from "@/lib/intakeCopy";
 import { useTr } from "@/lib/i18n/useTr";
 import { useLang } from "@/lib/i18n/react";
 import { dirOf, localeOf } from "@/lib/i18n/core";
@@ -217,6 +218,8 @@ function ResultThumb({ result, onOpen, label }) {
 // scroll while it is open.
 function ResultLightbox({ items, index, title, onClose, onStep }) {
   const tr = useTr();
+  // Prev/next glyphs point the way the row reads: in RTL "previous" sits on the right (›), in LTR on the left (‹).
+  const ltr = useLang() === "en";
   const closeRef = useRef(null);
   const r = items[index];
   useEffect(() => {
@@ -260,9 +263,9 @@ function ResultLightbox({ items, index, title, onClose, onStep }) {
         )}
         {items.length > 1 && (
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 6, marginTop: 8 }}>
-            <button onClick={() => onStep(-1)} aria-label={tr("הקודמת")} style={arrow}>›</button>
+            <button onClick={() => onStep(-1)} aria-label={tr("הקודמת")} style={arrow}>{ltr ? "‹" : "›"}</button>
             <span style={{ fontSize: "var(--t-sm)", color: "var(--brand-muted, #7D8D87)" }}>{index + 1} / {items.length}</span>
-            <button onClick={() => onStep(1)} aria-label={tr("הבאה")} style={arrow}>‹</button>
+            <button onClick={() => onStep(1)} aria-label={tr("הבאה")} style={arrow}>{ltr ? "›" : "‹"}</button>
           </div>
         )}
       </div>
@@ -297,6 +300,12 @@ function cleanTeam(t) {
  * the server. Without it the component falls back to reading ?t= itself, which
  * is exactly what it always did.
  */
+// The booking attempt's id (MD-02). crypto.randomUUID where the browser has it; otherwise a random id of the same shape.
+function newRequestId() {
+  try { if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") return crypto.randomUUID(); } catch { /* below */ }
+  return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (c) => { const r = (Math.random() * 16) | 0; return (c === "x" ? r : (r & 0x3) | 0x8).toString(16); });
+}
+
 export default function BookingPage({ tenantId: tenantIdProp, initialSettings = /** @type {any} */ (null), initialServices = /** @type {any} */ (null) }) {
   const tr = useTr();
   const lang = useLang();
@@ -362,6 +371,8 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   const [expandedGroups, setExpandedGroups] = useState({});
   const [openResult, setOpenResult] = useState(null);
   const [showAllHours, setShowAllHours] = useState(false);
+  // On a computer the week fits beside the map: show it whole (a phone keeps it one tap away).
+  useEffect(() => { if (typeof window !== "undefined" && window.matchMedia?.("(min-width: 900px)").matches) setShowAllHours(true); }, []);
 
   // === BOOKING FLOW STATE ===
   const [step, setStep] = useState(1); // 1=business card + service, 2=date+time, 3=details, 4=done
@@ -434,6 +445,12 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   // Saving a card is a second, separate tick (Grow's rule): the client agrees that her card details are kept for future charges. A deposit
   // paid on the wallet page keeps no card (/api/grow/policy/public cardSave: false), so it asks for none.
   const needsCardTick = needsPolicy && (growPolicy.mode === "saved_card" || (growPolicy.mode === "deposit" && growPolicy.cardSave !== false));
+  // The Grow deposit applies to this booking: her manual deposit line (branding.booking_rules.deposit_amount) is not shown next to it, so the
+  // client is never asked for two deposits (2026-12-27 audit MD-04; the server leaves it out of its answer too).
+  const growDeposit = needsPolicy && growPolicy.mode === "deposit";
+  // One id per booking attempt, kept for its retry (2026-12-27 audit MD-02): an answer lost on the way back (the network, a timeout) and a
+  // second tap give the server the same id, and it answers with the booking already made, not "taken" and not a second booking.
+  const requestIdRef = useRef(null);
   // Where this visit came from (?src= / ?ref=, lib/bookingSource.ts): remembered for the visit and sent with the booking.
   useEffect(() => {
     if (tenantId && typeof window !== "undefined") rememberSource(tenantId, window.location.search);
@@ -747,6 +764,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
     if (needsCardTick && !cardOk) { setErrorMsg(tr("כדי לשמור את הכרטיס צריך לאשר את שמירת פרטי האשראי")); return; }
     if (submitting) return;
     setSubmitting(true);
+    if (!requestIdRef.current) requestIdRef.current = newRequestId();
     try {
       // The API saves the appointment AND sends WhatsApp messages to both
       // the client and the business owner. We pass the tenantId so it lands
@@ -774,9 +792,13 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
           acceptedTerms: termsRequired ? termsOk === true : undefined,
           acceptedPolicy: needsPolicy ? policyOk === true : undefined,
           acceptedCardSave: needsCardTick ? cardOk === true : undefined,
+          requestId: requestIdRef.current,
         }),
       });
       const result = await res.json();
+      // A clear answer (booked, or refused) ends this attempt: the next tap is a new booking. A lost answer (the catch below) or a server
+      // error (the booking may have been saved before it failed) keeps the id, so the retry finds that booking.
+      if (res.status < 500) requestIdRef.current = null;
       // Prefer the server's specific message (e.g. "slot taken") when provided,
       // otherwise fall back to the generic error.
       // Someone else took that time a moment ago: back to the times, nothing picked, the grid read again so it shows as taken.
@@ -810,6 +832,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       setBookedId(result.appointmentId || null);
       setManageUrl(typeof result.manageUrl === "string" && result.manageUrl.startsWith("http") ? result.manageUrl : "");
       setBookedWith(result.staff && typeof result.staff.name === "string" ? result.staff.name : "");
+      trackBookingDone();
       setStep(4);
     } catch (err) {
       setErrorMsg(tr(CLIENT_STUCK_HE));
@@ -883,7 +906,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   // The sticky bar exists whenever there is something to tap: WhatsApp if she has a
   // number, otherwise the online flow (which needs a bookable service and day).
   const barShown = !!wa || canBook;
-  const waHref = wa ? "https://wa.me/" + wa + "?text=" + encodeURIComponent("היי, אשמח לקבוע תור") : "";
+  const waHref = wa ? "https://wa.me/" + wa + "?text=" + encodeURIComponent(tr("היי, אשמח לקבוע תור")) : "";
   // Public-page copy: hers when set, otherwise a default that claims nothing
   // - and, since business_fields shipped, a default that names the right
   // body part. brand.fields is real (lib/branding.js's resolveBranding sets
@@ -921,7 +944,10 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   const avgRating = reviews.length ? reviews.reduce((a, r) => a + (Number(r.rating) || 0), 0) / reviews.length : 0;
   const now = mounted ? new Date() : null;
   const weekHours = normalizeBusinessHours(settings);
-  const todayHours = now ? weekHours[now.getDay()] : null;
+  // "Today" is Israel's day, not the visitor's phone's: a client abroad (or a phone on UTC) saw "סגור היום" on an open Sunday
+  // (found by the e2e suite, 2026-12-26). The server-rendered /[slug] header already used Israel time.
+  const todayDow = now ? ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Jerusalem", weekday: "short" }).format(now)) : -1;
+  const todayHours = now && todayDow >= 0 ? weekHours[todayDow] : null;
   const socials = [
     brand?.website && { key: "web", label: tr("אתר"), href: socialHref("https://", brand.website) },
     brand?.instagram && { key: "ig", label: tr("אינסטגרם"), href: socialHref("https://instagram.com/", brand.instagram) },
@@ -998,9 +1024,61 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
         .bk-btn:disabled { opacity: .5; cursor: default; }
         .gal-item { transition: transform .28s, box-shadow .28s; }
         .gal-item:hover { transform: scale(1.04); box-shadow: 0 12px 26px -14px rgba(70,50,60,0.45); }
+        /* HER SITE (owner, 2026-12-26: "she should feel she has a website"). A top bar on every screen; on a computer the
+           page opens up to a real site width instead of a phone column in the middle of the screen. */
+        .bk-nav { position: fixed; top: 0; inset-inline: 0; z-index: 70; height: 58px; display: flex; align-items: center; gap: 18px;
+          padding: 0 max(16px, calc((100vw - 1120px) / 2)); background: rgba(251,248,241,.86); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+          border-bottom: 1px solid rgba(31,58,48,.08); }
+        .bk-nav-name { font-weight: 700; font-size: 18px; color: var(--ink, #1F3A30); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 52vw; text-decoration: none; }
+        .bk-nav-links { display: none; gap: 22px; margin-inline-start: 8px; }
+        .bk-nav-links a { color: var(--ink, #1F3A30); text-decoration: none; font-size: 15px; font-weight: 500; opacity: .8; }
+        .bk-nav-links a:hover { opacity: 1; color: var(--pc-text); }
+        .bk-nav-cta { margin-inline-start: auto; height: 40px; padding: 0 20px; border-radius: 999px; display: inline-flex; align-items: center; gap: 6px;
+          background: var(--pc); color: var(--pc-contrast, #fff); font-weight: 600; font-size: 15px; text-decoration: none; white-space: nowrap; }
+        .bk-nav-space { height: 58px; flex-shrink: 0; }
+        [id^="bk-"] { scroll-margin-top: 72px; }
+        .bk-contact-grid { display: grid; gap: 30px; }
+        .bk-map { width: 100%; height: 220px; border: 0; border-radius: var(--r-card, 18px); margin-top: 14px; display: block; }
+        .bk-foot-name { font-weight: 700; font-size: 18px; color: var(--ink, #1F3A30); margin: 0 0 4px; }
+        @media (min-width: 900px) {
+          .bk-nav { height: 68px; }
+          .bk-nav-space { height: 68px; }
+          .bk-nav-links { display: flex; }
+          .bk-nav-name { font-size: 20px; max-width: 320px; }
+          .bk-hero { max-width: none !important; min-height: min(84vh, 760px) !important; }
+          .bk-hero h1 { font-size: clamp(44px, 4.6vw, 68px) !important; }
+          .bk-hero-in { padding: 40px 32px 70px !important; }
+          .bk-sec { max-width: 1120px !important; padding: 0 32px !important; margin-bottom: 72px !important; }
+          .bk-svc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 24px !important; }
+          .bk-about { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) !important; gap: 56px !important; }
+          .bk-about p { font-size: 19px !important; }
+          .bk-about > :last-child { max-width: 400px; justify-self: center; }
+          .bk-vals { max-width: 760px; margin: 0 auto; }
+          .bk-contact-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; align-items: start; }
+          .bk-bar { display: none !important; }
+          .bk-gal { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)) !important; gap: 14px !important; }
+        }
       `}</style>
 
       <Watermark style={{ top: "auto", bottom: 120, insetInlineEnd: "auto", insetInlineStart: -70, width: 240 }} />
+
+      {step === 1 && (
+        <nav className="bk-nav" aria-label={tr("תפריט")}>
+          <a href="#" className="bk-nav-name serif" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}>{bizName}</a>
+          <div className="bk-nav-links">
+            {services.length > 0 && <a href="#bk-services">{tr("טיפולים")}</a>}
+            {resultGroups.length > 0 && <a href="#bk-results">{tr("תוצאות")}</a>}
+            <a href="#bk-about">{tr("אודות")}</a>
+            {reviews.length > 0 && <a href="#bk-reviews">{tr("ביקורות")}</a>}
+            <a href="#bk-contact">{tr("צרי קשר")}</a>
+          </div>
+          {canBook ? (
+            <a href="#bk-services" className="bk-nav-cta" data-testid="nav-book">{brand?.ctaLabel || tr("קביעת תור")}</a>
+          ) : wa ? (
+            <a href={waHref} target="_blank" rel="noreferrer" className="bk-nav-cta" data-testid="nav-book"><Icon name="whatsapp" size={15} /> {tr("קביעת תור")}</a>
+          ) : null}
+        </nav>
+      )}
 
       {/* ============ STEP 1 - THE PUBLIC PAGE ============
           One continuous page, top to bottom: hero, treatments, results, about,
@@ -1009,6 +1087,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
           as finished. */}
       {step === 1 && (
         <div className="bk-stack" style={{ paddingBottom: barShown ? "calc(112px + env(safe-area-inset-bottom, 0px))" : 0 }}>
+          <div className="bk-nav-space" aria-hidden="true" />
           {growReturn && (
             <div role="status" data-testid="grow-return" style={{ width: "100%", maxWidth: 540, boxSizing: "border-box", padding: "14px 18px", background: cream, borderBottom: `1px solid ${hair}`, textAlign: "center", fontSize: "var(--t-md)", color: ink, lineHeight: 1.6 }}>
               {growReturn === "paid" ? tr("✓ הכל הושלם, תודה! 🌸 התור שלך שמור, אין צורך לקבוע אותו שוב.") : tr("התשלום לא הושלם ולא חויב כסף. לשאלות אפשר לפנות לעסק.")}
@@ -1019,11 +1098,11 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
           {/* HERO - the photograph is the page; everything is written ON it.
               Her hero photo, else the shipped default. The veil is light and
               opaque enough that dark type reads on any photo she picks. */}
-          <div style={{ position: "relative", width: "100%", maxWidth: 540, minHeight: "min(80vh, 660px)", overflow: "hidden", display: "flex" }}>
+          <div className="bk-hero" style={{ position: "relative", width: "100%", maxWidth: 540, minHeight: "min(80vh, 660px)", overflow: "hidden", display: "flex" }}>
             <Photo src={brand?.heroImageUrl || defaultImageUrl(defaultHeroKey(brand?.fields))} eager
               style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }} />
             <div aria-hidden="true" style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(254,250,247,0.88) 0%, rgba(254,250,247,0.64) 46%, rgba(254,250,247,0.34) 100%)" }} />
-            <div style={{ position: "relative", width: "100%", padding: "26px 22px 34px", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
+            <div className="bk-hero-in" style={{ position: "relative", width: "100%", padding: "26px 22px 34px", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
               {brand?.logoUrl ? (
                 <Logo src={logoSrc(brand.logoUrl, tenantIdProp || tenantId)} alt={bizName} w={300} h={104}
                   style={{ maxHeight: 104, maxWidth: "min(78%, 300px)", width: "auto", height: "auto", objectFit: "contain", display: "block" }} />
@@ -1098,9 +1177,9 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
 
           {/* TREATMENTS - a photo, a name, a line, its own button. */}
           {services.length > 0 && (
-            <div id="bk-services" style={{ ...section, scrollMarginTop: 14 }}>
+            <div id="bk-services" className="bk-sec" style={{ ...section }}>
               <SectionTitle>{tr("הטיפולים שלי")}</SectionTitle>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 12 }}>
+              <div className="bk-svc-grid" style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 12 }}>
                 {services.map((sv, i) => {
                   const img = serviceImage(sv, brand?.serviceImages);
                   return (
@@ -1146,7 +1225,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
               record reach this page (get_public_results). Two per row, four per
               group until she asks for more; tapping one opens it full-size. */}
           {resultGroups.length > 0 && (
-            <div id="bk-results" style={{ ...section, marginTop: 34 }}>
+            <div id="bk-results" className="bk-sec" style={{ ...section, marginTop: 34 }}>
               <SectionTitle>{tr("תוצאות")}</SectionTitle>
               <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
                 {resultGroups.map((g) => {
@@ -1176,9 +1255,9 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
           )}
 
           {/* ABOUT - her portrait on one side, her words on the other. */}
-          <div style={{ ...section, marginTop: 34 }}>
+          <div id="bk-about" className="bk-sec" style={{ ...section, marginTop: 34 }}>
             <SectionTitle>{tr("אודותיי")}</SectionTitle>
-            <div style={{ display: "grid", gridTemplateColumns: "minmax(0, 1.15fr) minmax(0, 1fr)", gap: 16, alignItems: "center" }}>
+            <div className="bk-about" style={{ display: "grid", gridTemplateColumns: "minmax(0, 1.15fr) minmax(0, 1fr)", gap: 16, alignItems: "center" }}>
               <div>
                 {personName && <p className="serif" style={{ ...T_BODY, fontWeight: 700, color: ink, margin: "0 0 8px" }}>{tr("נעים מאוד, אני")} {personName},</p>}
                 <p style={{ fontSize: "var(--t-md)", color: ink, lineHeight: 1.85, margin: 0, whiteSpace: "pre-line" }}>{aboutText}</p>
@@ -1189,8 +1268,8 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
           </div>
 
           {/* WHAT SHE STANDS FOR - four short lines, four icons. */}
-          <div style={{ ...section, marginTop: 34 }}>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: 8 }}>
+          <div className="bk-sec" style={{ ...section, marginTop: 34 }}>
+            <div className="bk-vals" style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: 8 }}>
               {valueProps.map((v, i) => (
                 <div key={i} style={{ textAlign: "center" }}>
                   <div style={{ width: 58, height: 58, borderRadius: "50%", border: "1px solid " + HAIR, background: "var(--brand-surface, #FDFBF9)", margin: "0 auto 8px", display: "flex", alignItems: "center", justifyContent: "center", color: pcText }}>
@@ -1206,7 +1285,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
               default any cosmetician could stand behind until she writes her
               own; an explicitly cleared list renders nothing. */}
           {howIWork.length > 0 && (
-            <div style={{ ...section }}>
+            <div className="bk-sec" style={{ ...section }}>
               <div style={cardBox}>
                 {eyebrow(tr("איך זה עובד אצלי"))}
                 <div>
@@ -1225,7 +1304,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
               Full-bleed of the column, no card, so they read as place rather
               than portfolio. */}
           {clinicPhotos.length > 0 && (
-            <div style={{ ...section }}>
+            <div className="bk-sec" style={{ ...section }}>
               <div style={{ display: "grid", gridTemplateColumns: clinicPhotos.length === 1 ? "1fr" : `repeat(${clinicPhotos.length}, 1fr)`, gap: 8 }}>
                 {clinicPhotos.map((p, i) => (
                   <div key={i} style={{ aspectRatio: clinicPhotos.length === 1 ? "16 / 9" : "3 / 4", borderRadius:"var(--r-md)", overflow: "hidden", border: `1px solid ${hair}` }}>
@@ -1238,10 +1317,10 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
 
           {/* GALLERY */}
           {gallery.length > 0 && (
-            <div style={{ ...section }}>
+            <div id="bk-gallery" className="bk-sec" style={{ ...section }}>
               <div style={cardBox}>
                 {eyebrow(tr("גלריה"))}
-                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(90px, 1fr))", gap: 8 }}>
+                <div className="bk-gal" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(90px, 1fr))", gap: 8 }}>
                   {gallery.map((g, i) => (
                     <a key={i} href={g} target="_blank" rel="noreferrer" className="gal-item" aria-label={tr("תמונה {0} מתוך {1} בגלריה", [i + 1, gallery.length])} style={{ display: "block", aspectRatio: "1 / 1", borderRadius:"var(--r-md)", overflow: "hidden", border: `1px solid ${hair}` }}>
                       <Photo src={g} sizes="(max-width: 540px) 25vw, 135px" style={{ width: "100%", height: "100%" }} />
@@ -1254,7 +1333,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
 
           {/* REVIEWS */}
           {reviews.length > 0 && (
-            <div style={{ ...section }}>
+            <div id="bk-reviews" className="bk-sec" style={{ ...section }}>
               <div style={cardBox}>
                 {eyebrow(tr("ביקורות"))}
                 <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 18 }}>
@@ -1281,63 +1360,63 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
             </div>
           )}
 
-          {/* HOURS */}
-          <div style={{ ...section }}>
-            <div>
-              {eyebrow(tr("שעות פעילות"))}
-              {/* Today's line lives in the header, where she actually looks for
-                  it. The full week is reference material and was costing seven
-                  rows of chrome on every visit, above the prices. */}
-              {!showAllHours && (
-                <button onClick={() => setShowAllHours(true)} className="bk-btn"
-                  style={{ ...T_BODY, background: "none", padding: 0, color: ink, textDecoration: "underline", textDecorationColor: hair, textUnderlineOffset: 5 }}>
-                  {tr("כל השעות")}
-                </button>
-              )}
-              {(showAllHours ? [0, 1, 2, 3, 4, 5, 6] : []).map((d) => {
-                const v = weekHours[d];
-                const today = !!now && d === now.getDay();
-                return (
-                  <div key={d} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "9px 12px", margin: "0 -12px", borderRadius:"var(--r-sm)", background: today ? "var(--pc-tint)" : "transparent", borderBottom: d < 6 ? `1px solid ${hair}` : "none" }}>
-                    <span style={{ fontSize:"var(--t-md)", color: today ? deep : "var(--ink-2, #6B6275)", fontWeight: today ? 700 : 500 }}>{tr(DAYS_HE[d])}{today ? " · " + tr("היום") : ""}</span>
-                    <span style={{ fontSize:"var(--t-md)", color: v ? (today ? deep : "var(--ink, #1F3A30)") : faint, fontWeight: today ? 700 : 500, letterSpacing: v ? "0.5px" : 0 }}>{v ? `${hh(v.open)}–${hh(v.close)}` : tr("סגור")}</span>
+          {/* CONTACT - hours, where, and how to reach her, as one block (three columns on a computer). */}
+          <div id="bk-contact" className="bk-sec" style={{ ...section }}>
+            <div className="bk-contact-grid">
+              <div>
+                {eyebrow(tr("שעות פעילות"))}
+                {/* The full week is reference material; on a phone it opens on request. */}
+                {!showAllHours && (
+                  <button onClick={() => setShowAllHours(true)} className="bk-btn"
+                    style={{ ...T_BODY, background: "none", padding: 0, color: ink, textDecoration: "underline", textDecorationColor: hair, textUnderlineOffset: 5 }}>
+                    {tr("להצגת השעות בכל ימי השבוע")}
+                  </button>
+                )}
+                {(showAllHours ? [0, 1, 2, 3, 4, 5, 6] : []).map((d) => {
+                  const v = weekHours[d];
+                  const today = !!now && d === todayDow;
+                  return (
+                    <div key={d} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "9px 12px", margin: "0 -12px", borderRadius:"var(--r-sm)", background: today ? "var(--pc-tint)" : "transparent", borderBottom: d < 6 ? `1px solid ${hair}` : "none" }}>
+                      <span style={{ fontSize:"var(--t-md)", color: today ? deep : "var(--ink-2, #6B6275)", fontWeight: today ? 700 : 500 }}>{tr(DAYS_HE[d])}{today ? " · " + tr("היום") : ""}</span>
+                      <span style={{ fontSize:"var(--t-md)", color: v ? (today ? deep : "var(--ink, #1F3A30)") : faint, fontWeight: today ? 700 : 500, letterSpacing: v ? "0.5px" : 0 }}>{v ? `${hh(v.open)}–${hh(v.close)}` : tr("סגור")}</span>
+                    </div>
+                  );
+                })}
+              </div>
+
+              {/* LOCATION - only with an address: the address, a map, and Waze / Google straight to it. */}
+              {addr && (
+                <div data-testid="site-location">
+                  {eyebrow(tr("מיקום"))}
+                  <p style={{ fontSize:"var(--t-md)", color: "var(--ink, #1F3A30)", marginBottom: 12, lineHeight: 1.7 }}>{addr}</p>
+                  <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+                    <a href={`https://waze.com/ul?q=${encodeURIComponent(addr)}&navigate=yes`} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 7, background: "var(--pc-tint)", color: deep, textDecoration: "none", padding: "10px 18px", borderRadius:"var(--r-full)", fontSize:"var(--t-md)", fontWeight: 600, border: "1px solid var(--pc-soft)" }}>{tr("ניווט ב-Waze")}</a>
+                    {mapsHref && <a href={mapsHref} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 7, background: "var(--pc-tint)", color: deep, textDecoration: "none", padding: "10px 18px", borderRadius:"var(--r-full)", fontSize:"var(--t-md)", fontWeight: 600, letterSpacing: "0.4px", border: "1px solid var(--pc-soft)" }}>{tr("ניווט במפות Google")}</a>}
                   </div>
-                );
-              })}
+                  {mounted && <iframe className="bk-map" title={tr("מפה")} loading="lazy" referrerPolicy="no-referrer-when-downgrade" src={`https://maps.google.com/maps?q=${encodeURIComponent(addr)}&z=15&output=embed`} />}
+                </div>
+              )}
+
+              {/* SOCIAL LINKS - "follow" only when there is something to follow; WhatsApp alone is a way to write. */}
+              {(socials.length > 0 || wa) && (
+                <div>
+                  {eyebrow(socials.length > 0 ? tr("עקבי אחריי") : tr("כתבי לנו"))}
+                  <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+                    {wa && <a href={`https://wa.me/${wa}`} target="_blank" rel="noreferrer" style={socialPill("#0B7A3E")}>{tr("וואטסאפ")}</a>}
+                    {socials.map((s) => (
+                      <a key={s.key} href={s.href} target="_blank" rel="noreferrer" style={socialPill("var(--brand-surface, #FDFBF9)", deep, pc)}>{s.label}</a>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
           </div>
-
-          {/* LOCATION */}
-          {addr && (
-            <div style={{ ...section }}>
-              <div>
-                {eyebrow(tr("מיקום"))}
-                <p style={{ fontSize:"var(--t-md)", color: "var(--ink, #1F3A30)", marginBottom: 16, lineHeight: 1.7 }}>{addr}</p>
-                {mapsHref && <a href={mapsHref} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 7, background: "var(--pc-tint)", color: deep, textDecoration: "none", padding: "11px 20px", borderRadius:"var(--r-full)", fontSize:"var(--t-md)", fontWeight: 600, letterSpacing: "0.4px", border: "1px solid var(--pc-soft)" }}>{tr("ניווט במפות Google")}</a>}
-              </div>
-            </div>
-          )}
-
-          {/* SOCIAL LINKS */}
-          {(socials.length > 0 || wa) && (
-            <div style={{ ...section }}>
-              <div>
-                {/* "Follow us" only when there is something to follow; WhatsApp alone is a way to write. */}{eyebrow(socials.length > 0 ? tr("עקבי אחריי") : tr("כתבי לנו"))}
-                <div style={{ display: "flex", gap: 10, flexWrap: "wrap", justifyContent: "center" }}>
-                {wa && <a href={`https://wa.me/${wa}`} target="_blank" rel="noreferrer" style={socialPill("#0B7A3E")}>{tr("וואטסאפ")}</a>}
-                  {socials.map((s) => (
-                    <a key={s.key} href={s.href} target="_blank" rel="noreferrer" style={socialPill("var(--brand-surface, #FDFBF9)", deep, pc)}>{s.label}</a>
-                  ))}
-                </div>
-              </div>
-            </div>
-          )}
 
           {/* ANNOUNCEMENTS (her client feed — read-only, hidden when empty).
               Placed right before the booking CTA so her latest offer/update is
               the last thing a client sees before booking. */}
           {recentPosts.length > 0 && (
-            <div style={{ ...section }}>
+            <div className="bk-sec" style={{ ...section }}>
               <div style={cardBox}>
                 {eyebrow(tr("עדכונים"))}
                 <div style={{ display: "flex", flexDirection: "column", gap: 13 }}>
@@ -1387,7 +1466,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       {/* STICKY BOOKING BAR. WhatsApp when she has a number - the fastest way to
           reach a person; otherwise the online flow. */}
       {step === 1 && barShown && (
-        <div style={{ position: "fixed", insetInline: 0, bottom: 0, zIndex: 60,
+        <div className="bk-bar" style={{ position: "fixed", insetInline: 0, bottom: 0, zIndex: 60,
           padding: "14px 20px calc(14px + env(safe-area-inset-bottom, 0px))",
           background: "linear-gradient(180deg, rgba(254,250,247,0) 0%, var(--brand-cream, #FBF8F1) 38%)" }}>
           {wa ? (
@@ -1596,7 +1675,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                   <label data-testid="booking-terms" style={{ display: "flex", alignItems: "flex-start", gap: 10, padding: "12px 12px", borderRadius: "var(--r-md)", border: `1px solid ${termsOk ? pc : hair}`, background: "var(--brand-surface, #FDFBF9)", marginBottom: 12, cursor: "pointer" }}>
                     <input type="checkbox" checked={termsOk} onChange={(e) => { setTermsOk(e.target.checked); if (e.target.checked) setErrorMsg(""); }} aria-label={tr("אישור תנאי ההזמנה")} style={{ width: 20, height: 20, marginTop: 2, flexShrink: 0, accentColor: pc }} />
                     <span style={{ fontSize: "var(--t-md)", color: ink, lineHeight: 1.6 }}>
-                      {bookingRules.depositAmount > 0 && <>{tr("מקדמה של ₪")}{bookingRules.depositAmount} {tr("לתיאום התור")}{bookingRules.depositNote ? ` (${bookingRules.depositNote})` : ""}. </>}
+                      {bookingRules.depositAmount > 0 && !growDeposit && <>{tr("מקדמה של ₪")}{bookingRules.depositAmount} {tr("לתיאום התור")}{bookingRules.depositNote ? ` (${bookingRules.depositNote})` : ""}. </>}
                       {bookingRules.cancelWindowHours > 0 && <>{tr("אפשר לבטל עד")} {bookingRules.cancelWindowHours} {tr("שעות לפני התור.")} </>}
                       {tr("קראתי ואני מאשרת.")}
                     </span>
@@ -1631,7 +1710,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                   style={{ width: "100%", padding: "16px 0", borderRadius:"var(--r-md)", background: pc, color: "var(--pc-contrast, #FFFFFF)", fontSize:"var(--t-lg)", fontWeight: 600, letterSpacing: "0.8px", boxShadow:"var(--shadow-accent)" }}>
                   {submitting ?<Spinner inline label={tr("קובעת את התור")}/>: (brand?.ctaLabel || tr("קביעת תור"))}
                 </button>
-                <p style={{ ...T_META, color: faint, textAlign: "center", marginTop: 10 }}>{/* No WhatsApp promise: while the central number is off the confirmation waits for her tap. */}{tr("התור נשמר מיד, וכל הפרטים יופיעו כאן. יש שאלה? אפשר לפנות אלינו בוואטסאפ")}</p>
+                <p style={{ ...T_META, color: faint, textAlign: "center", marginTop: 10 }}>{/* No WhatsApp promise: while the central number is off the confirmation waits for her tap. */}{growDeposit ? tr("התור יישמר עבורך ל-30 דקות, עד לתשלום המקדמה. יש שאלה? אפשר לפנות אלינו בוואטסאפ") : tr("התור נשמר מיד, וכל הפרטים יופיעו כאן. יש שאלה? אפשר לפנות אלינו בוואטסאפ")}</p>
               </div>
             )}
 
@@ -1659,8 +1738,8 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                 {/* The form she asked for before this treatment, and a first-timer's patch test (lib/intakeGate.ts). Only for a gated service. */}
                 {intakeInfo && (intakeInfo.formFromBusiness || intakeInfo.patchTest) && (
                   <div data-testid="intake-step" style={{ background: cream, borderRadius: "var(--r-card)", padding: "16px 18px", border: `1px solid ${pc}`, textAlign: "start", marginBottom: 18, lineHeight: 1.7 }}>
-                    {intakeInfo.formFromBusiness && <p data-testid="intake-from-business" style={{ fontSize: "var(--t-md)", color: ink }}>{intakeFromBusinessHe(bizName)}</p>}
-                    {intakeInfo.patchTest && <p data-testid="intake-patch-test" style={{ fontSize: "var(--t-md)", color: ink, marginTop: intakeInfo.formFromBusiness ? 12 : 0 }}>{patchTestConfirmHe(bizName)}</p>}
+                    {intakeInfo.formFromBusiness && <p data-testid="intake-from-business" style={{ fontSize: "var(--t-md)", color: ink }}>{intakeFromBusinessIn(tr, bizName)}</p>}
+                    {intakeInfo.patchTest && <p data-testid="intake-patch-test" style={{ fontSize: "var(--t-md)", color: ink, marginTop: intakeInfo.formFromBusiness ? 12 : 0 }}>{patchTestConfirmIn(tr, bizName)}</p>}
                   </div>
                 )}
                 {/* The manual deposit and how to pay it. It sat in step 1's social links, which are gone by step 4, so the client never saw it. */}
@@ -1747,11 +1826,12 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       {/* FOOTER - her address (when she has one), then Kalmea as a small mark. The full 340px banner used to sit here and
           out-shouted her own page; on a business's page the business is the most prominent thing (public-page language). */}
       <div style={{ marginTop: "auto", textAlign: "center", padding: "30px 20px 0", display: "flex", flexDirection: "column", alignItems: "center" }}>
+        {step === 1 && <p className="bk-foot-name serif">{bizName}</p>}
         {addr && step === 1 && (
           <p style={{ fontSize:"var(--t-sm)", color: muted, fontWeight: 500, marginBottom: 8, letterSpacing: "0.3px" }}>{addr}</p>
         )}
         <PoweredBy lang={lang} />
-        <PublicFooterLinks />
+        <PublicFooterLinks lang={lang} />
       </div>
     </div>
   );

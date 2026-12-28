@@ -5,7 +5,7 @@
 // after looking in her Morning account. See lib/legalReceipts/service.retryDue.
 
 import { isAuthorizedCron, cronUnauthorized } from "../../../../lib/cronAuth";
-import { markCronRun } from '../../../../lib/cronHeartbeat.js';
+import { markCronRun, withCronFinish } from '../../../../lib/cronHeartbeat.js';
 import { sendWhatsApp } from "../../../../lib/whatsapp";
 import { raiseOpsAlert } from "../../../../lib/opsAlert.js";
 import { adminDb } from "../../../../lib/legalReceipts/routeAuth";
@@ -14,7 +14,7 @@ import { retryDue } from "../../../../lib/legalReceipts/service.js";
 
 export const maxDuration = 120;
 
-export async function POST(request) {
+async function cronPost(request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('legal-receipts-retry');
   try {
@@ -37,6 +37,10 @@ export async function POST(request) {
   }
 }
 
-export async function GET(request) {
+async function cronGet(request) {
   return POST(request);
 }
+
+// Each run's outcome (finished, ok, counts) goes to cron_runs for the hourly watchdog (lib/cronHeartbeat.js withCronFinish).
+export const GET = withCronFinish('legal-receipts-retry', cronGet);
+export const POST = withCronFinish('legal-receipts-retry', cronPost);

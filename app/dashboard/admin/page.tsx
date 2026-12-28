@@ -76,13 +76,11 @@ export default async function AdminPage() {
 
   const db = createAdminClient()
 
-  // The rich path: platform_tenant_metrics() (supabase/migrations/pending/
+  // The rich path: platform_tenant_metrics() (supabase/migrations/
   // platform-admin-view.sql), metadata-only by construction - client and
-  // appointment COUNTS come out, never a client row. Degrades to the plain
-  // tenants select if the function has not been applied yet (the standing
-  // rule in that migration's own README: code that depends on a new database
-  // object must degrade rather than break), so this page never goes down
-  // over a migration nobody has run by hand yet.
+  // appointment COUNTS come out, never a client row. The function is live
+  // (verified 2026-12-26); the plain tenants select below stays as the answer
+  // to any failed call (a timeout, a restart), so the panel never goes down.
   const rich = await db.rpc('platform_tenant_metrics')
 
   let rows: AdminTenantRow[]
@@ -119,6 +117,17 @@ export default async function AdminPage() {
       )
     }
     rows = (data || []) as AdminTenantRow[]
+  }
+
+  // "שולם עד" for a manually activated plan (tenants.paid_until, money-server-2026-12-15.sql). Its own read, so a failed
+  // read leaves every row without a date (shown as "—") instead of taking the panel down.
+  {
+    const pu = await db.from('tenants').select('id, paid_until')
+    if (!pu.error) {
+      const byId = new Map<string, string | null>()
+      for (const r of (pu.data || []) as { id: string; paid_until: string | null }[]) byId.set(r.id, r.paid_until)
+      rows = rows.map((r) => ({ ...r, paid_until: byId.get(r.id) ?? null }))
+    }
   }
 
   // Which tenant is the admin's own, so the UI can flag it before she pauses

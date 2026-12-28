@@ -36,6 +36,8 @@ import { sanitizeVoucherAutomations } from '@/lib/giftVouchers';
 import { storageHostOf } from '@/lib/giftVoucherDesign';
 import { sanitizeProductAutomations } from '@/lib/products';
 import { googleReviewUrlOf, GOOGLE_LINK_INVALID_HE } from '@/lib/reviewRequests';
+import { PIXEL_FIELDS, checkPixelId } from '@/lib/pixels/ids';
+import { isDemoTenantId } from '@/lib/demoTenants';
 
 function admin() {
   return createClient(
@@ -74,6 +76,12 @@ export async function POST(request: Request) {
   const t = await resolveTenant();
   if (!t.tenantId) return NextResponse.json({ success: false, error: t.error }, { status: t.status });
   const tenantId = t.tenantId;
+  // The demo businesses are one shared, public session (app/demo/[field]/route.ts): a visitor's save would show on the public
+  // demo page to every later prospect (her own tracking pixel, a stranger's phone, a fake review link) until the reset.
+  // Audit 2026-12-27, HI-11. Refused before the body is read; the hourly reset restores the canonical values anyway.
+  if (isDemoTenantId(tenantId)) {
+    return NextResponse.json({ success: false, error: 'בדמו אי אפשר לשמור הגדרות', demo: true }, { status: 403 });
+  }
 
   const raw = await request.text();
   if (raw.length > MAX_BODY_BYTES) {
@@ -93,6 +101,13 @@ export async function POST(request: Request) {
     // back. Logged so a NEW dropped key - one the UI started editing without
     // being added to the list - is visible, not silently ignored.
     console.log(`[settings/save] tenant ${tenantId}: dropped ${dropped.join(', ')}`);
+  }
+  // Tracking IDs end up inside a script on her public page: strict shape or nothing. Empty clears.
+  for (const f of PIXEL_FIELDS) {
+    if (!(f in payload)) continue;
+    const c = checkPixelId(f, (payload as Record<string, unknown>)[f]);
+    if (c.error) return NextResponse.json({ success: false, error: c.error }, { status: 400 });
+    (payload as Record<string, unknown>)[f] = c.value;
   }
   if (Object.keys(payload).length === 0) {
     return NextResponse.json({ success: false, error: 'אין מה לשמור' }, { status: 400 });

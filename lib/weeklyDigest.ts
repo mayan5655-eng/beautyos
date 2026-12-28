@@ -22,6 +22,20 @@ import { startMinute, endMinute } from './apptTime.ts';
 import { resolveLunch } from './lunchBreak.js';
 import { parseDb } from './dbTime.js';
 import { israelClock, israelDayKey, EVE_LATEST_HOUR, SATURDAY_NIGHT_HOUR, isRestOver, isNightRun } from './shabbat.js';
+import { trWith, type Args } from "./i18n/tr.ts";
+// Her words in HER language (i18n audit 2026-12-15). The API route and the cron run the build inside withDigestLang(ownerTrFor(lang), ...)
+// (lib/i18n/ownerServerTr.ts), which sets the language for the length of that SYNCHRONOUS call only, so no other request can
+// see it; anywhere else this file speaks Hebrew, exactly as before. tr() keys are collected by scripts/i18n-extract.mjs.
+type LangT = (he: string, args?: Args) => string;
+const HE_T: LangT = (he, args) => trWith(null, he, args);
+let current: LangT = HE_T;
+const tr = (he: string, args?: Args): string => current(he, args);
+/** Runs `fn` (synchronous) with this file's words in the language of `t`. */
+export function withDigestLang<R>(t: LangT | null | undefined, fn: () => R): R {
+  const prev = current;
+  current = t || HE_T;
+  try { return fn(); } finally { current = prev; }
+}
 
 // ── Israeli days ─────────────────────────────────────────────────────────────────────────────────────────────────────────
 
@@ -202,7 +216,7 @@ export const MIN_FREE_HOURS = 2;
 export const MAX_ACTIONS = 3;
 
 const firstName = (n: unknown) => String(n || '').trim().split(/\s+/)[0] || '';
-const joinHe = (names: string[]) => (names.length <= 1 ? names[0] || '' : `${names.slice(0, -1).join(', ')} ו${names[names.length - 1]}`);
+const joinHe = (names: string[]) => (names.length <= 1 ? names[0] || '' : tr("{0} ו{1}", [names.slice(0, -1).join(', '), names[names.length - 1]]));
 
 /**
  * Up to three actions, most time sensitive first: messages already prepared and waiting, people who asked and got no answer,
@@ -216,29 +230,29 @@ export function pickActions(s: ActionSignals): DigestAction[] {
 
   if ((s.pendingMessages || 0) > 0) {
     const n = s.pendingMessages as number;
-    out.push({ key: 'queue', title: n === 1 ? 'הודעה אחת מוכנה ומחכה לשליחה' : `הודעות שמוכנות ומחכות לשליחה: ${n}`, short: n === 1 ? 'הודעה אחת מוכנה לשליחה' : `${n} הודעות מוכנות לשליחה`, detail: 'כל אחת נשלחת בלחיצה מהוואטסאפ שלך', cta: 'לרשימת ההודעות', href: digestHref('queue') });
+    out.push({ key: 'queue', title: n === 1 ? tr("הודעה אחת מוכנה ומחכה לשליחה") : tr("הודעות שמוכנות ומחכות לשליחה: {0}", [n]), short: n === 1 ? tr("הודעה אחת מוכנה לשליחה") : tr("{0} הודעות מוכנות לשליחה", [n]), detail: tr("כל אחת נשלחת בלחיצה מהוואטסאפ שלך"), cta: tr("לרשימת ההודעות"), href: digestHref('queue') });
   }
   if ((s.newLeads || 0) > 0) {
     const n = s.newLeads as number;
-    out.push({ key: 'leads', title: n === 1 ? 'פנייה אחת עוד מחכה לתשובה' : `פניות שעוד מחכות לתשובה: ${n}`, short: n === 1 ? 'פנייה אחת מחכה לתשובה' : `${n} פניות מחכות לתשובה`, detail: 'מי שמקבלת תשובה מהר קובעת יותר', cta: 'לפניות החדשות', href: digestHref('leads') });
+    out.push({ key: 'leads', title: n === 1 ? tr("פנייה אחת עוד מחכה לתשובה") : tr("פניות שעוד מחכות לתשובה: {0}", [n]), short: n === 1 ? tr("פנייה אחת מחכה לתשובה") : tr("{0} פניות מחכות לתשובה", [n]), detail: tr("מי שמקבלת תשובה מהר קובעת יותר"), cta: tr("לפניות החדשות"), href: digestHref('leads') });
   }
   if (s.overdueClients > 0) {
     const n = s.overdueClients;
     out.push({
       key: 'winback',
-      title: n === 1 ? 'לקוחה אחת מזמן לא הגיעה' : `לקוחות שמזמן לא הגיעו: ${n}`,
-      short: n === 1 ? 'לקוחה אחת שמזמן לא הגיעה' : `${n} לקוחות שמזמן לא הגיעו`,
-      detail: freeHours >= MIN_FREE_HOURS ? 'אפשר להציע להן את השעות הפנויות של השבוע' : 'הודעה קצרה ממך מחזירה הרבה מהן',
-      cta: 'לרשימה', href: digestHref('winback'),
+      title: n === 1 ? tr("לקוחה אחת מזמן לא הגיעה") : tr("לקוחות שמזמן לא הגיעו: {0}", [n]),
+      short: n === 1 ? tr("לקוחה אחת שמזמן לא הגיעה") : tr("{0} לקוחות שמזמן לא הגיעו", [n]),
+      detail: freeHours >= MIN_FREE_HOURS ? tr("אפשר להציע להן את השעות הפנויות של השבוע") : tr("הודעה קצרה ממך מחזירה הרבה מהן"),
+      cta: tr("לרשימה"), href: digestHref('winback'),
     });
   }
   if (freeHours >= MIN_FREE_HOURS && emptiest) {
     out.push({
       key: 'week',
-      title: `שעות פנויות ביומן השבוע: ${freeHours}`,
-      short: `${freeHours} שעות פנויות ביומן`,
-      detail: `הכי פנוי ביום ${WEEKDAY_HE[weekdayOfKey(emptiest.day)]}`,
-      cta: 'ליומן השבועי', href: digestHref('week'),
+      title: tr("שעות פנויות ביומן השבוע: {0}", [freeHours]),
+      short: tr("{0} שעות פנויות ביומן", [freeHours]),
+      detail: tr("הכי פנוי ביום {0}", [tr(WEEKDAY_HE[weekdayOfKey(emptiest.day)])]),
+      cta: tr("ליומן השבועי"), href: digestHref('week'),
     });
   }
   if ((s.birthdays || []).length > 0) {
@@ -247,10 +261,10 @@ export function pickActions(s: ActionSignals): DigestAction[] {
     const more = names.length - shown.length;
     out.push({
       key: 'birthdays',
-      title: s.birthdays.length === 1 ? 'יום הולדת אחד השבוע' : `ימי הולדת השבוע: ${s.birthdays.length}`,
-      short: s.birthdays.length === 1 ? 'יום הולדת אחד' : `${s.birthdays.length} ימי הולדת`,
-      detail: shown.length ? `${joinHe(shown)}${more > 0 ? ` ועוד ${more}` : ''}. ברכה קטנה עושה הרבה` : 'ברכה קטנה עושה הרבה',
-      cta: 'לימי ההולדת', href: digestHref('birthdays'),
+      title: s.birthdays.length === 1 ? tr("יום הולדת אחד השבוע") : tr("ימי הולדת השבוע: {0}", [s.birthdays.length]),
+      short: s.birthdays.length === 1 ? tr("יום הולדת אחד") : tr("{0} ימי הולדת", [s.birthdays.length]),
+      detail: shown.length ? tr("{0}{1}. ברכה קטנה עושה הרבה", [joinHe(shown), more > 0 ? tr(" ועוד {0}", [more]) : '']) : tr("ברכה קטנה עושה הרבה"),
+      cta: tr("לימי ההולדת"), href: digestHref('birthdays'),
     });
   }
   return out.slice(0, MAX_ACTIONS);
@@ -258,7 +272,8 @@ export function pickActions(s: ActionSignals): DigestAction[] {
 
 // ── the positive line ────────────────────────────────────────────────────────────────────────────────────────────────────
 
-const money = (n: number) => `₪${Math.round(n).toLocaleString('he-IL')}`;
+// en-US grouping: Western digits with commas, the same as he-IL gave, in every language.
+const money = (n: number) => `₪${Math.round(n).toLocaleString('en-US')}`;
 
 /** Her best day of the week (by money, then by visits), else the treatment that earned most, else how many she saw. */
 export function positiveLine(r: DayRange, receipts: ReportReceipt[], appointments: DigestAppt[], visits: number): string | null {
@@ -269,17 +284,17 @@ export function positiveLine(r: DayRange, receipts: ReportReceipt[], appointment
     byDay.set(d, (byDay.get(d) || 0) + (Number(rc.amount) || 0));
   }
   const days = [...byDay.entries()].filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
-  if (days.length >= 2) return `היום החזק שלך היה יום ${WEEKDAY_HE[weekdayOfKey(days[0][0])]}, עם ${money(days[0][1])} 🌸`;
+  if (days.length >= 2) return tr("היום החזק שלך היה יום {0}, עם {1} 🌸", [tr(WEEKDAY_HE[weekdayOfKey(days[0][0])]), money(days[0][1])]);
   const top = topTreatment(weekReceipts);
-  if (top) return `הטיפול שהכניס הכי הרבה השבוע: ${top.name} 🌸`;
+  if (top) return tr("הטיפול שהכניס הכי הרבה השבוע: {0} 🌸", [top.name]);
   const visitsByDay = new Map<string, number>();
   for (const a of appointments || []) {
     const d = String(a.date || '').slice(0, 10);
     if (inRange(d, r) && isVisit(a)) visitsByDay.set(d, (visitsByDay.get(d) || 0) + 1);
   }
   const vd = [...visitsByDay.entries()].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1));
-  if (vd.length >= 2 && vd[0][1] > vd[1][1]) return `היום הכי מלא שלך היה יום ${WEEKDAY_HE[weekdayOfKey(vd[0][0])]} 🌸`;
-  if (visits > 0) return visits === 1 ? 'פגשת השבוע לקוחה אחת. כל ביקור נחשב 🌸' : `פגשת השבוע ${visits} לקוחות. כל הכבוד 🌸`;
+  if (vd.length >= 2 && vd[0][1] > vd[1][1]) return tr("היום הכי מלא שלך היה יום {0} 🌸", [tr(WEEKDAY_HE[weekdayOfKey(vd[0][0])])]);
+  if (visits > 0) return visits === 1 ? tr("פגשת השבוע לקוחה אחת. כל ביקור נחשב 🌸") : tr("פגשת השבוע {0} לקוחות. כל הכבוד 🌸", [visits]);
   return null;
 }
 
@@ -308,13 +323,13 @@ export type Digest = {
 
 export const DIGEST_TITLE = 'הסיכום השבועי שלך';
 
-const countLine = (label: string, c: Change) => `${label}: ${c.cur} (בשבוע שלפניו ${c.prev})`;
+const countLine = (label: string, c: Change) => tr("{0}: {1} (בשבוע שלפניו {2})", [label, c.cur, c.prev]);
 
 export function revenueLine(c: Change): string {
-  if (c.prev <= 0) return c.cur > 0 ? `הכנסות: ${money(c.cur)}` : 'הכנסות: עוד לא נרשמו תשלומים';
-  if (c.dir === 'up') return `הכנסות: ${money(c.cur)}, עלייה של ${c.pct}% לעומת השבוע שלפניו`;
-  if (c.dir === 'down') return `הכנסות: ${money(c.cur)}, ירידה של ${c.pct}% לעומת השבוע שלפניו`;
-  return `הכנסות: ${money(c.cur)}, כמו בשבוע שלפניו`;
+  if (c.prev <= 0) return c.cur > 0 ? tr("הכנסות: {0}", [money(c.cur)]) : tr("הכנסות: עוד לא נרשמו תשלומים");
+  if (c.dir === 'up') return tr("הכנסות: {0}, עלייה של {1}% לעומת השבוע שלפניו", [money(c.cur), c.pct]);
+  if (c.dir === 'down') return tr("הכנסות: {0}, ירידה של {1}% לעומת השבוע שלפניו", [money(c.cur), c.pct]);
+  return tr("הכנסות: {0}, כמו בשבוע שלפניו", [money(c.cur)]);
 }
 
 /** The digest, or null when there is nothing to say: both weeks empty and nothing waiting. */
@@ -343,17 +358,17 @@ export function buildDigest(i: DigestInput): Digest | null {
   const positive = positiveLine(weeks.last, rows.receipts, rows.appointments, cur.visits);
   const lines = [
     revenueLine(numbers.revenue),
-    countLine('ביקורים', numbers.visits),
-    countLine('לקוחות חדשות', numbers.newClients),
-    ...(cur.noShows > 0 || prev.noShows > 0 ? [countLine('לא הגיעו לתור', numbers.noShows)] : []),
+    countLine(tr("ביקורים"), numbers.visits),
+    countLine(tr("לקוחות חדשות"), numbers.newClients),
+    ...(cur.noShows > 0 || prev.noShows > 0 ? [countLine(tr("לא הגיעו לתור"), numbers.noShows)] : []),
   ];
   // The notification body is ONE short paragraph of whole sentences: the in-app list shows it without line breaks and a phone
   // push cuts it after a few lines, and the full picture is one tap away on /dashboard/digest.
-  const counts = [`ביקורים: ${cur.visits}`, `לקוחות חדשות: ${cur.newClients}`, ...(cur.noShows > 0 ? [`לא הגיעו לתור: ${cur.noShows}`] : [])].join(', ');
+  const counts = [tr("ביקורים: {0}", [cur.visits]), tr("לקוחות חדשות: {0}", [cur.newClients]), ...(cur.noShows > 0 ? [tr("לא הגיעו לתור: {0}", [cur.noShows])] : [])].join(', ');
   const body = [
     `${revenueLine(numbers.revenue)}.`,
     `${counts}.`,
-    ...(actions.length ? [`מה כדאי לעשות השבוע: ${actions.map((a) => a.short).join(', ')}.`] : []),
+    ...(actions.length ? [tr("מה כדאי לעשות השבוע: {0}.", [actions.map((a) => a.short).join(', ')])] : []),
     ...(positive ? [positive] : []),
   ].join(' ');
   return { title: DIGEST_TITLE, weeks, numbers, actions, positive, lines, body };

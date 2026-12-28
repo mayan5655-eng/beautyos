@@ -14,6 +14,7 @@ import { createClient } from "@supabase/supabase-js";
 import { createClient as createSessionClient } from "@/lib/supabase/server";
 import { requireActiveTenant } from "@/lib/planGuard";
 import { isDemoTenantId } from "@/lib/demoTenants";
+import { readAllRows } from "@/lib/pagedRead";
 import { isMissingFeedbackTable, feedbackSummaryLine, FEEDBACK_NEEDS_MIGRATION_HE, israelDateBack } from "@/lib/reviewRequests";
 
 export const dynamic = "force-dynamic";
@@ -48,9 +49,12 @@ export async function GET() {
     const sinceIso = new Date(now.getTime() - WINDOW_DAYS * 864e5).toISOString();
 
     // Asked: review rows in the reminder log whose visit is inside the window (the log row's reference is the appointment id).
-    const log = await admin.from("auto_reminders_log").select("reference_id").eq("tenant_id", tenantId).eq("reminder_type", "review");
+    // Paged to the end (lib/pagedRead): the server caps one read at 1,000 rows. An incomplete read gives no "asked" number rather
+    // than a short one.
+    const log = await readAllRows(admin, "auto_reminders_log", { columns: "id, reference_id",
+      filter: (q) => q.eq("tenant_id", tenantId).eq("reminder_type", "review") });
     let requested = null;
-    if (!log.error) {
+    if (!log.error && log.complete) {
       const ids = [...new Set((log.data || []).map((r) => String(r.reference_id || "")).filter((id) => UUID_RE.test(id)))];
       requested = 0;
       for (let i = 0; i < ids.length; i += 200) {
@@ -63,10 +67,12 @@ export async function GET() {
     const rv = await admin.from("reviews").select("id", { count: "exact", head: true }).eq("tenant_id", tenantId).gte("created_at", sinceIso);
     const inAppReviews = !rv.error && typeof rv.count === "number" ? rv.count : 0;
 
-    // The counts: every answer inside the window (a few columns, a generous cap).
-    const fb = await admin.from("visit_feedback")
-      .select("id, mood, google_clicked_at, created_at")
-      .eq("tenant_id", tenantId).gte("created_at", sinceIso).order("created_at", { ascending: false }).limit(5000);
+    // The counts: every answer inside the window (a few columns), paged to the end (lib/pagedRead) so a busy business is never
+    // shown a count stuck at the server's 1,000-row page. Read as rows rather than head counts so a missing table still reads as
+    // "migration not run" (a head request carries no error body to tell). Incomplete is an error, never a smaller number.
+    const fb = await readAllRows(admin, "visit_feedback", { columns: "id, mood, google_clicked_at, created_at",
+      filter: (q) => q.eq("tenant_id", tenantId).gte("created_at", sinceIso) });
+    if (!fb.error && !fb.complete) throw new Error(`feedback not fully read (${fb.fetched}/${fb.total})`);
     if (fb.error) {
       if (!isMissingFeedbackTable(fb.error)) throw new Error(`feedback read failed: ${fb.error.message}`);
       const counts = { requested: requested || 0, happy: 0, unhappy: 0, googleClicks: 0, inAppReviews };

@@ -29,7 +29,7 @@
 import { autoConfig, tenantOptedIn, type AutoConfig } from './autoConfig.ts';
 import { buildAutoTemplate, WA_AUTO_TEMPLATES, type AutoKind } from './autoTemplates.ts';
 import { confirmExpiry } from '../confirmToken.ts';
-import { enforcePublicCap, enforceRecipientCap, dailyCap, recipientCap, RECIPIENT_TYPES } from '../outboundCap.js';
+import { enforcePublicCap, enforceRecipientCap, dailyCap, recipientCap, recipientGlobalCap, RECIPIENT_TYPES } from '../outboundCap.js';
 import { isUtilityAutoSendEnabled } from '../platformSettings.js';
 import { automationsPaused, remindersEnabled } from '../automationPause.js';
 import { isMissingColumnError } from '../pgError.ts';
@@ -317,6 +317,8 @@ export async function sendAutoMessage(p: SendAutoInput): Promise<AutoOutcome> {
     const { error } = await db.from('whatsapp_messages').insert({
       tenant_id: p.tenantId, recipient_name: p.name || null, recipient_phone: p.phone, message_body: built.preview,
       message_type: p.kind, status: 'sent', green_api_id: res.messageId,
+      // The appointment it is about, so the hourly watchdog sees this reminder as handled (2026-12-27 audit HI-14).
+      ...(p.appointmentId ? { appointment_id: p.appointmentId } : {}),
     });
     if (error) console.error('[waAuto] message log insert failed:', error.message);
   } catch (e) { console.error('[waAuto] message log insert threw:', (e as Error)?.message || String(e)); }
@@ -356,7 +358,7 @@ export async function autoGate(db: Db, g: {
   });
   if (!pub.allowed) return { reason: 'public_capped', detail: `daily public-send ceiling (${pub.count}/${pub.cap})` };
   if (g.digits) {
-    const rv = await enforceRecipientCap({ db, digits: g.digits, type: g.kind, cap: recipientCap(capEnv), now: nowMs, countTypes: AUTO_RECIPIENT_TYPES });
+    const rv = await enforceRecipientCap({ db, digits: g.digits, type: g.kind, cap: recipientCap(capEnv), globalCap: recipientGlobalCap(capEnv), tenantId: g.tenantId, now: nowMs, countTypes: AUTO_RECIPIENT_TYPES });
     if (!rv.allowed) return { reason: 'recipient_capped', detail: `per-recipient daily ceiling (${rv.count}/${rv.cap})` };
   }
   return null;

@@ -100,6 +100,24 @@ export function recalledSource(tenantId: string, search: string, store?: Pick<St
   }
 }
 
+/** The same message in the business's language (settings.branding.language). Hebrew is referralMessageHe, unchanged. */
+export function referralMessage(i: { clientName?: string | null; businessName?: string | null; link: string; lang?: string | null }): string {
+  if (i.lang !== 'ar' && i.lang !== 'en') return referralMessageHe(i);
+  const first = String(i.clientName || '').trim().split(/\s+/)[0] || '';
+  const biz = String(i.businessName || '').trim();
+  return (i.lang === 'ar' ? [
+    `مرحبا${first ? ` ${first}` : ''} 🌸`,
+    `شكرًا لأنك معي${biz ? ` في ${biz}` : ''}! إذا كانت لديك صديقة ستسعد بعلاج، هذا رابطك الشخصي لترسليه لها:`,
+    i.link,
+    'عندما تحجز من خلاله، أعرف أنها جاءت من طرفك 💛',
+  ] : [
+    `Hi${first ? ` ${first}` : ''} 🌸`,
+    `Thank you for being with me${biz ? ` at ${biz}` : ''}! If you have a friend who would enjoy a treatment, here is your personal link to send her:`,
+    i.link,
+    'When she books through it, I will know she came from you 💛',
+  ]).join('\n');
+}
+
 /** The message she sends a happy client, with her personal link to pass on. */
 export function referralMessageHe(i: { clientName?: string | null; businessName?: string | null; link: string }): string {
   const first = String(i.clientName || '').trim().split(/\s+/)[0] || '';

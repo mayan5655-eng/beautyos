@@ -16,6 +16,7 @@ import type { OwnerTenant, ActivityRow, NewestSignup } from '@/lib/ownerControl'
 import { loadSignupContacts } from './signups/contacts'
 import type { SignupContact } from '@/lib/ownerContact'
 import { isMissingTable } from '@/lib/feedbackBanner'
+import { bookOnlyTenantIds } from '@/lib/bookOnly'
 import type { FeedbackRow } from '@/lib/feedbackBanner'
 
 /** Gate every owner page with this first. */
@@ -38,7 +39,9 @@ async function readTenants(db: ReturnType<typeof createAdminClient>, ownTenantId
     console.error('[owner] tenants read failed:', error?.message)
     return null
   }
-  return realTenants(data as unknown as OwnerTenant[], ownTenantId)
+  // A business made for someone who bought only the protocol book (lib/bookOnly.ts) is not a sign-up or a trial.
+  const bookOnly = await bookOnlyTenantIds(db)
+  return realTenants(data as unknown as OwnerTenant[], ownTenantId).filter((t) => !bookOnly.has(t.id))
 }
 
 export async function loadTenants(): Promise<{ ok: true; rows: OwnerTenant[] } | { ok: false }> {

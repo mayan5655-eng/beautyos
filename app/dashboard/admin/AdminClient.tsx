@@ -9,7 +9,7 @@
 // Hebrew, RTL, no em-dashes, second person feminine, matching lib/planCopy.
 
 import { useMemo, useState } from 'react'
-import { planState, type PlanStatus } from '@/lib/planState'
+import { planState, nextPaidUntil, type PlanStatus } from '@/lib/planState'
 import { daysHe } from '@/lib/planCopy'
 import { isFounder, FOUNDER_PRICE, FOUNDER_LABEL_HE } from '@/lib/founder'
 import { ConfirmDialog } from '../../MiniToast'
@@ -26,9 +26,11 @@ export interface AdminTenantRow {
   trial_ends_at: string | null
   plan_price: number | string | null
   signup_source: string | null
-  // Everything below only exists when platform_tenant_metrics() is live
-  // (supabase/migrations/pending/platform-admin-view.sql). Optional so the
-  // plain-tenants fallback in page.tsx still satisfies this type without
+  // Paid through, for a plan activated by hand (2026-12-15). Absent/null: no end date (or the column is not there yet).
+  paid_until?: string | null
+  // Everything below comes from platform_tenant_metrics()
+  // (supabase/migrations/platform-admin-view.sql, live). Optional so the
+  // plain-tenants fallback in page.tsx (a failed call) still satisfies this type without
   // a second interface, and the UI treats an absent field as "unknown", not
   // as zero - a tenant who genuinely has never spent a cent must read the
   // same as one this panel simply cannot see the number for yet.
@@ -170,7 +172,7 @@ export default function AdminClient({
       action === 'extend'
         ? `להאריך את ההתנסות של ${label} ב-${daysHe(days || 0)}?`
         : action === 'activate'
-          ? `להעביר את ${label} למצב פעיל?`
+          ? `להעביר את ${label} למצב פעיל לחודש? (שולם עד ${fmtDate(nextPaidUntil(row?.plan_status === 'active' ? row?.paid_until : null).toISOString())}. הפעלה נוספת מוסיפה עוד חודש.)`
           : action === 'founder'
           ? `לסמן את ${label} כמייסדת? המנוי יהיה פעיל וחינם לכל החיים, בלי חיוב.`
           : `להעביר את ${label} להשהיה? המערכת שלו תיסגר עד להפעלה מחדש.`
@@ -301,8 +303,8 @@ export default function AdminClient({
           padding: '11px 15px', borderRadius:"var(--r-sm)", background: '#FBF3E2',
           border: '1px solid #EADFC4', color: '#8A6A2F', fontSize:"var(--t-sm)", marginBottom: 16, lineHeight: 1.6,
         }}>
-          נתוני שימוש (לקוחות, תורים, פעילות אחרונה, הגדרה, עלות AI, וואטסאפ) עדיין לא זמינים -
-          המיגרציה platform-admin-view.sql לא הורצה עדיין. ניהול המנויים למטה עובד כרגיל.
+          נתוני שימוש (לקוחות, תורים, פעילות אחרונה, הגדרה, עלות AI, וואטסאפ) לא נטענו הפעם -
+          אפשר לרענן את הדף. ניהול המנויים למטה עובד כרגיל.
         </div>
       )}
 
@@ -405,6 +407,9 @@ export default function AdminClient({
                         fontSize:"var(--t-sm)", fontWeight: 600, color: c.fg, background: c.bg,
                         border: `1px solid ${c.border}`, borderRadius:"var(--r-full)", padding: '4px 12px',
                       }}>{STATUS_HE[plan.status]}</span>
+                      {tenant.paid_until && plan.rawStatus === 'active' && (
+                        <div data-testid="admin-paid-until" style={{ fontSize: 'var(--t-xs)', color: ink2, marginTop: 4, whiteSpace: 'nowrap' }}>שולם עד {fmtDate(tenant.paid_until)}</div>
+                      )}
                     </td>
                     <td style={{ ...td, color: plan.daysRemaining !== null && plan.daysRemaining <= 7 ? '#9A5148' : ink }}>
                       {plan.daysRemaining !== null ? daysHe(plan.daysRemaining) : '—'}

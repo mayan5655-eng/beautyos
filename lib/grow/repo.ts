@@ -24,6 +24,7 @@ export function supabaseGrowRepo(db: SupabaseClient): GrowRepo {
       //                       receipt gets no 🎁 mark and the till's onPaid remains its only record.
       //   origin              add_grow_payment_origin_2026-11-09.sql: which page opened the payment. Without it the panel infers it
       //                       from kind and description (lib/grow/paymentOrigin.ts), so nothing is lost but the exact label.
+      // till_adjustments (money-server-2026-12-15.sql) is live (verified 2026-12-26) and is no longer optional.
       let rest: Record<string, unknown> = row;
       for (let i = 0; i < OPTIONAL_INSERT_COLUMNS.length && error && isMissingColumn(error); i++) {
         const named = missingColumnName(error);
@@ -40,6 +41,11 @@ export function supabaseGrowRepo(db: SupabaseClient): GrowRepo {
     async updatePayment(id, patch) {
       const { error } = await db.from('grow_payments').update(patch).eq('id', id);
       if (error) throw new Error(error.message);
+    },
+    async updatePaymentIf(id, fromStatus, patch) {
+      const { data, error } = await db.from('grow_payments').update(patch).eq('id', id).eq('status', fromStatus).select('id');
+      if (error) throw new Error(error.message);
+      return !!(data && data.length);
     },
     async markPaid(id, patch) {
       let { data, error } = await db.from('grow_payments').update(patch).eq('id', id).eq('status', 'created').select(SELECT);
@@ -90,6 +96,11 @@ export function supabaseGrowRepo(db: SupabaseClient): GrowRepo {
       if (error && isMissingColumn(error)) return null; // the migration has not run: no payment can carry a reward yet
       if (error) throw new Error(error.message);
       return (data as { loyalty_redemption?: unknown } | null)?.loyalty_redemption ?? null;
+    },
+    async tillAdjustmentsOf(paymentId) {
+      const { data, error } = await db.from('grow_payments').select('till_adjustments').eq('id', paymentId).maybeSingle();
+      if (error) throw new Error(error.message);
+      return (data as { till_adjustments?: unknown } | null)?.till_adjustments ?? null;
     },
     async insertLoyaltyRedemption(row) {
       // source: the column does not exist; a Grow redemption is told apart by its receipt (written by the server, legal_provider grow).

@@ -68,7 +68,8 @@ function ConfirmContent() {
           learnLang(data);
         } else {
           setStatus('error');
-          setMessage(data.error || tr("משהו השתבש"));
+          setMessage(data.error ? tr(data.error) : tr("משהו השתבש"));
+          learnLang(data);
           if (data.businessName) setBrandInfo((b) => ({ ...b, businessName: data.businessName }));
         }
         setContact({ bookUrl: typeof data.bookUrl === 'string' && data.bookUrl.startsWith('/') ? data.bookUrl : '', whatsapp: /^\d{8,15}$/.test(String(data.whatsapp || '')) ? String(data.whatsapp) : '' });
@@ -131,7 +132,7 @@ function ConfirmContent() {
         setStatus('error');
         setRefused(code === 409);
         setTooLate(code === 409 && d.tooLate === true);
-        setMessage(d?.error || tr("משהו השתבש"));
+        setMessage(d?.error ? tr(d.error) : tr("משהו השתבש"));
       })
       .catch(() => { if (!gone && action === 'reschedule') { setStatus('error'); setMessage(tr("לא הצלחנו להתחבר לשרת")); } });
     return () => { gone = true; };
@@ -144,9 +145,17 @@ function ConfirmContent() {
     if (!id || action !== 'cancel') return;
     let gone = false;
     fetch('/api/confirm', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id, action, token, peek: true }) })
-      .then(r => r.json())
-      .then(d => {
-        if (gone || !d?.success || !d.peek) return;
+      .then(r => r.json().then(d => ({ code: r.status, d })))
+      .then(({ code, d }) => {
+        if (gone) return;
+        // A forged, mangled or expired link: say so on load, like a reschedule link does, instead of a "yes, cancel" button
+        // that can only be refused after the tap (found by the e2e suite, 2026-12-26). 5xx and network trouble stay silent.
+        if (!d?.success && code >= 400 && code < 500 && code !== 409 && code !== 429 && !answered.current) {
+          setStatus('error');
+          setMessage(d?.error ? tr(d.error) : tr("משהו השתבש"));
+          return;
+        }
+        if (!d?.success || !d.peek) return;
         setBrandInfo({ businessName: d.businessName || '', logoUrl: d.logoUrl || '', primaryColor: d.primaryColor || '' });
         learnLang(d);
         setPeekAppt(d.appointment || null);

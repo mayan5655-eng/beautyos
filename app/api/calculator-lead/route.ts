@@ -6,7 +6,7 @@
 //
 // ── What happens ────────────────────────────────────────────────────────────
 //   1. A row in public.calculator_leads (service role; the table is RLS deny-all, see
-//      supabase/migrations/pending/add_calculator_leads_2026-12-15.sql).
+//      supabase/migrations/add_calculator_leads_2026-12-15.sql).
 //   2. The owner hears about it on three channels via raiseOpsAlert (log, ops_events at /dashboard/admin, WhatsApp to
 //      NEXT_PUBLIC_SUPPORT_WHATSAPP), at most 10 WhatsApp pings an hour and one per phone a day; past that, logged only.
 //
@@ -84,8 +84,7 @@ export async function POST(request: Request) {
 
   let saved = !error;
   if (error) {
-    const missing = /calculator_leads/i.test(error.message) && /does not exist|schema cache|relation/i.test(error.message);
-    console.error(`[calculator-lead] insert failed (${missing ? 'table missing: run add_calculator_leads_2026-12-15.sql' : error.code}):`, error.message);
+    console.error(`[calculator-lead] insert failed (${error.code}):`, error.message);
     saved = false;
   }
 

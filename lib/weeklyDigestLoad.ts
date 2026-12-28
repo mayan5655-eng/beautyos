@@ -11,6 +11,7 @@
 import { readAllRows } from './pagedRead.js';
 import { liveReceipts } from './till.ts';
 import { isTabVisible } from './featureFlags.ts';
+import { storedStatusesFor } from './leads/statuses.ts';
 import { digestWeeks, addDays, type DigestInput } from './weeklyDigest.ts';
 
 type Db = { from: (table: string) => any }; // eslint-disable-line @typescript-eslint/no-explicit-any
@@ -35,7 +36,7 @@ export async function loadDigestInput(
     readAllRows(db, 'clients', { columns: 'id, name, created_at, birthday', filter: byTenant }),
     db.from('whatsapp_messages').select('id', { count: 'exact', head: true }).eq('tenant_id', tenantId).eq('status', 'pending_manual'),
     isTabVisible(settings as never, 'leads')
-      ? db.from('leads').select('id', { count: 'exact', head: true }).eq('tenant_id', tenantId).eq('status', 'new')
+      ? db.from('leads').select('id', { count: 'exact', head: true }).eq('tenant_id', tenantId).in('status', storedStatusesFor('new')) // old 'no_answer' rows count as new (owner decision 8)
       : Promise.resolve({ count: null, error: { message: 'leads screen is off' } }),
   ]);
   const broken = [rc, ap, cl].find((r) => r.error || !r.complete);

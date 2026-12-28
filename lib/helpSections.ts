@@ -75,10 +75,12 @@ export const tutorialOn = (id: string, on?: Partial<Record<TutorialFlag, boolean
 //     bot            the WhatsApp bot connected to her business (settings.green_api_instance)
 //   her business, ON UNLESS EXPLICITLY FALSE (the platform and tab switches, all of them default on):
 //     waitlist, rebook, vouchers, products, reviews, monthly, skinScan, leads, advisor, packages, reelTemplates
-export type HelpGate = TutorialFlag | "bizReferral" | "annual" | "autoSend" | "voucherOnline" | "bot"
+//     fbConnect      Facebook connect, lead sync and the campaigns view (NEXT_PUBLIC_FB_CONNECT_ENABLED = "1", lib/featureFlags.ts
+//                    fbConnectEnabled). Off until Meta approves the app: the lines that promise it are dropped or reworded.
+export type HelpGate = TutorialFlag | "bizReferral" | "annual" | "autoSend" | "voucherOnline" | "bot" | "fbConnect"
   | "waitlist" | "rebook" | "vouchers" | "products" | "reviews" | "monthly" | "skinScan" | "leads" | "advisor" | "packages" | "reelTemplates";
 export type HelpOn = Partial<Record<HelpGate, boolean>>;
-const STRICT_GATES: readonly HelpGate[] = ["grow", "referral", "bizReferral", "annual", "autoSend", "voucherOnline", "bot"];
+const STRICT_GATES: readonly HelpGate[] = ["grow", "referral", "bizReferral", "annual", "autoSend", "voucherOnline", "bot", "fbConnect"];
 /** Is this gate on? `on` omitted: everything is on (the legacy, ungated text). */
 export const gateOn = (on: HelpOn | undefined, g: HelpGate): boolean =>
   !on || (STRICT_GATES.includes(g) ? on[g] === true : on[g] !== false);
@@ -173,9 +175,9 @@ export const HELP_SECTIONS: HelpSection[] = [
     "### תבניות",
     "תבניות מוכנות, כבר בצבעים שלך: כל תבנית מתמלאת בלוגו, בשם העסק, בצבע המותג ובתמונות מהגלריה. בוחרים אחת, משנים מה שרוצים, ומורידים.",
     "### רילסים",
-    "- **רילס מהצילומים שלי**: בוחרים תמונות וסרטונים שלך מהעבודה, לפני ואחרי, ומקבלים רילס מוכן בעיצוב שלך.",
+    "- **צילום אחרי טיפול** (ב״השבוע״): תמונה אחת נותנת פוסט וסטורי. כמה תמונות וסרטונים שלך מהעבודה, לפני ואחרי, נותנים רילס מוכן בעיצוב שלך, ומשם גם תבניות הרילס.",
     "- **תבניות רילס**: רשימת צילומים מוכנה, מוזיקה, מעברים ואפקטים. מצלמות לפי הרשימה ומקבלות רילס.",
-    "- **תסריט לצילום**: ה-AI כותב תסריט קצר לרילס, סצנה אחרי סצנה, על נושא שתבחרי.",
+    "- **תסריט לצילום** (בכרטיס ה-AI): ה-AI כותב תסריט קצר לרילס, סצנה אחרי סצנה, על נושא שתבחרי.",
     "### עם AI",
     "**מילוי עם AI**: משפט אחד, וה-AI כותב את הטקסטים לתבנית, טקסט לפוסט וכיוונים לתמונה.",
     "טיפולים רפואיים כמו בוטוקס ומילויים מסוננים אוטומטית מהפוסטים.",
@@ -184,19 +186,19 @@ export const HELP_SECTIONS: HelpSection[] = [
   ]},
   { key:"advisor", gate:["advisor"], icon:"robot", title:"יועץ AI", videos:["ai"], body:[
     "צ'אט אישי שמכיר את הנתונים האמיתיים של העסק שלך, התורים, התשלומים, הלקוחות והפניות. שואלת שאלה עסקית, מקבלת תשובה מבוססת על המספרים שלך, לא עצה כללית.",
-    "יש ארבע שאלות מוכנות להתחלה: איך להעלות הכנסות החודש, מה כדאי לתמחר מחדש, איך להחזיר לקוחות רדומות, ורעיון לקמפיין לחודש חלש.",
+    "יש ארבע שאלות מוכנות להתחלה: איך להעלות הכנסות החודש, מה כדאי לתמחר מחדש, איך להחזיר לקוחות שמזמן לא הגיעו, ורעיון לקמפיין לחודש חלש.",
     "הרבה פעמים התשובה תכלול גם הודעה מוכנה לשליחה ללקוחות. השיחה נשמרת, אפשר לחזור אליה בכל זמן.",
   ]},
   { key:"payments", icon:"receipt", title:"תשלומים ואישורי תשלום", videos:["till","morning","grow-refunds"], body:[
     "כשתור מסתיים, בלשונית **קופה** רושמים את התשלום, ומקבלים אישור תשלום. אפשר להגיע לשם גם ישר מהתור, בכפתור **₪ לתשלום**.",
     "- בוחרים לקוחה וטיפול, ואפשר להוסיף **הנחה** (בשקלים או באחוזים) ו**טיפ**",
     "- בוחרים איך שילמה: מזומן, אשראי, ביט, פייבוקס או העברה",
-    "אישור תשלום הוא לא קבלה חוקית. קבלה או חשבונית חוקית יוצאת מתוכנה רשומה, כמו מורנינג. אפשר לחבר אחת בהגדרות, תחת **חיבורים**.",
+    "אישור תשלום הוא לא קבלה חוקית. קבלה או חשבונית חוקית יוצאת מתוכנה רשומה, כמו מורנינג. אפשר לחבר אחת בהגדרות, תחת **תשלומים וקבלות**.",
     "אם ביטלת תשלום בטעות, אפשר לבטל אותו מתוך האישור, והמקור נשמר ברישום.",
   ]},
   { key:"grow", gate:["grow"], icon:"receipt", title:"סליקת אשראי (Grow)", videos:["grow-connect","grow-till","pay-page","deposits","grow-refunds"], body:[
     "הלקוחות משלמות באשראי, בביט, ב-Apple Pay או ב-Google Pay, והכסף נכנס לחשבון ה-Grow שלך. Grow מפיקה את הקבלה החוקית.",
-    "- **חיבור**: בהגדרות, תחת **חיבורים**, בכרטיס **סליקת אשראי (Grow)**. אין לך Grow? בוחרים מסלול, ממלאים תעודת זהות או מספר עוסק ונייד, ו-Grow שולחת SMS עם טופס קצר. יש לך Grow? פונים לשירות הלקוחות של Grow ומדביקים את קוד העסק שמגיע במייל.",
+    "- **חיבור**: בהגדרות, תחת **תשלומים וקבלות**, בכרטיס **סליקת אשראי (Grow)**. אין לך Grow? בוחרים מסלול, ממלאים תעודת זהות או מספר עוסק ונייד, ו-Grow שולחת SMS עם טופס קצר. יש לך Grow? פונים לשירות הלקוחות של Grow ומדביקים את קוד העסק שמגיע במייל.",
     "- **בקופה**: אחרי שבוחרים לקוחה וטיפול, לוחצים **בקשת תשלום** בתיבה של Grow. דף התשלום נפתח, ואפשר לשלוח אותו בוואטסאפ או להראות קוד QR. כשהלקוחה משלמת, אישור התשלום נרשם לבד, אז לא לוחצים גם **רשמי תשלום**.",
     "- **בקשת תשלום בקישור**: בקופה, למקדמה או לסכום מלא, גם בלי תור פתוח. מקדמה ששולמה נשמרת כקרדיט ויורדת בקופה בלחיצה.",
     "- **מקדמה בקביעת תור**: בהגדרות, תחת **תשלומים**, בוחרים **מקדמה בקביעת התור**, ומסמנים **דורש מקדמה** ליד כל טיפול שצריך. התור נשמר ללקוחה 30 דקות עד התשלום.",
@@ -246,18 +248,18 @@ export const HELP_SECTIONS: HelpSection[] = [
   { key:"settings", icon:"settings", title:"הגדרות", videos:["services-hours","morning","grow-connect","referral"], body:[
     "כאן מגדירים את המערכת פעם אחת, ואחר כך כמעט לא נוגעים.",
     "- **העסק שלי**: שם העסק, שם המטפלת, טלפון העסק (גם לביט), סוג העסק (פטור, מורשה או חברה), תחומי העיסוק, יעדים, שוברי מתנה ומוצרים",
-    "- **חברה מביאה חברה** (ב״העסק שלי״): קישור אישי להזמנת בעלת עסק אחרת, וכשהיא משלמת בפעם הראשונה שתיכן מקבלות חודש מנוי במתנה.",
-    "- **המנוי שלך** (ב״העסק שלי״): אפשר לעבור לתשלום שנתי, חודשיים במתנה, והמעבר נכנס לתוקף בחידוש הבא.",
+    "- **מסכים נוספים** (ב״העסק שלי״): אילו מסכים מופיעים בתפריט. מה שכבוי נשאר שמור, ואפשר להחזיר בכל רגע.",
+    "- **חברה מביאה חברה** (ב״חשבון״): קישור אישי להזמנת בעלת עסק אחרת, וכשהיא משלמת בפעם הראשונה שתיכן מקבלות חודש מנוי במתנה.",
+    "- **המנוי שלך** (ב״חשבון״): אפשר לעבור לתשלום שנתי, חודשיים במתנה, והמעבר נכנס לתוקף בחידוש הבא.",
     "- **הדף שלי**: הדף הציבורי שלך: תמונות, צבעים, טקסטים, גלריה ורשתות",
-    "- **יומן ושירותים**: הטיפולים והמחירים שלך, ושעות הפתיחה לכל יום",
-    "- **תשלומים**: כל מה שקשור למקדמה בקביעת תור, במקום אחד: סכום המקדמה ואיך משלמים אותה (למשל בביט). הלקוחה רואה אותה בדף ההזמנה ומאשרת לפני שהתור נקבע",
-    "- **הודעות**: תזכורות ללקוחות, התראות אלייך, מצב שקט, ומתי יוצאות בקשת הביקורת והחזרת הלקוחות הרדומות",
-    "- **לקוחות ופניות**: הקישורים ללקוחות, קישור הביקורות בגוגל, כרטיסיית נאמנות, וייבוא לקוחות ופניות מאקסל או מאנשי הקשר",
+    "- **יומן ושירותים**: הטיפולים והמחירים שלך, שעות הפתיחה לכל יום, והיומן בטלפון",
+    "- **תשלומים וקבלות**: כל מה שקשור למקדמה בקביעת תור, במקום אחד: סכום המקדמה ואיך משלמים אותה (למשל בביט). הלקוחה רואה אותה בדף ההזמנה ומאשרת לפני שהתור נקבע. כאן גם סליקת אשראי דרך Grow וקבלות וחשבוניות חוקיות (מורנינג)",
+    "- **הודעות והתראות**: תזכורות ללקוחות, התראות אלייך (גם התראות דפדפן), מצב שקט, ומתי יוצאות בקשת הביקורת והחזרת הלקוחות שמזמן לא הגיעו",
+    "- **לקוחות ופניות**: הקישורים ללקוחות, קישור הביקורות בגוגל, כרטיסיית נאמנות, ייבוא לקוחות ופניות מאקסל או מאנשי הקשר, פייסבוק ואינסטגרם, ומפתח לקליטת פניות מהאתר",
     "- **כרטיסיית נאמנות** (בקבוצה \"לקוחות ופניות\"): כל כמה ביקורים מגיעה מתנה, מה המתנה, לאילו טיפולים, ותוקף. כבויה עד שתפעילי. הביקורים נספרים לבד מאישורי התשלום, ותשלום שבוטל לא נספר",
-    "- **חיבורים**: סליקת אשראי דרך Grow, קבלות וחשבוניות חוקיות (מורנינג), פייסבוק ואינסטגרם, היומן בטלפון והתראות דפדפן",
     `- **סליקת אשראי (Grow)**: ${growCostLineHe()} ${growCostDetailsHe().slice(0, 3).join(' ')}`,
-    "- **מתקדם**: מסכים נוספים בתפריט, שינוי סיסמה, יציאה מהחשבון, והנתונים שלך",
-    "- **בוט וואטסאפ ושאלות ותשובות** (ב\"מתקדם\"): מופיעים רק בעסק שחיברנו לו בוט בתיאום איתנו. בחשבון חדש אין בוט שעונה ללקוחות, ולכן הם לא מוצגים.",
+    "- **חשבון**: המנוי שלך, חברה מביאה חברה, שינוי סיסמה, יציאה מהחשבון, והנתונים שלך",
+    "- **בוט וואטסאפ ושאלות ותשובות** (ב\"הודעות והתראות\"): מופיעים רק בעסק שחיברנו לו בוט בתיאום איתנו. בחשבון חדש אין בוט שעונה ללקוחות, ולכן הם לא מוצגים.",
     "אל תשכחי ללחוץ **שמירה** בסוף.",
   ]},
 ];
@@ -318,6 +320,8 @@ export const HELP_LINE_GATES: ReadonlyArray<[string, HelpGate]> = [
   ["- **סליקת אשראי (Grow)**", "grow"],
   ["- **בוט וואטסאפ ושאלות ותשובות**", "bot"],
   ["- **תבניות רילס**", "reelTemplates"],
+  ["### קמפיינים", "fbConnect"],
+  ["מתחברים לפייסבוק", "fbConnect"],
 ];
 // While a gate is off, these words are rewritten so the line stops promising it (applied after the drops above).
 const WAITLIST_ONE = "עזרה שמפעילים בהגדרות, תחת **הודעות**. היא כבויה עד שתפעילי.";
@@ -325,6 +329,12 @@ const WAITLIST_TWO = "שתי עזרות שמפעילים בהגדרות, תחת 
 export const HELP_OFF_REPLACE: ReadonlyArray<[HelpGate, string, string]> = [
   ["skinScan", "ארבעה כפתורים בראש הכרטיס: **וואטסאפ**, **✎ עריכה**, **+ קביעת תור**, ו־**סריקת עור AI**.", "שלושה כפתורים בראש הכרטיס: **וואטסאפ**, **✎ עריכה**, ו־**+ קביעת תור**."],
   ["grow", "סליקת אשראי דרך Grow, קבלות", "קבלות"],
+  // The settings tab line since owner decision 1 (tab "תשלומים וקבלות").
+  ["grow", "כאן גם סליקת אשראי דרך Grow וקבלות", "כאן גם קבלות"],
+  // The "חשבון" tab line (owner decision 1): the referral first, then the plan wording.
+  ["bizReferral", "המנוי שלך, חברה מביאה חברה, ", "המנוי שלך, "],
+  ["annual", "**חשבון**: המנוי שלך, ", "**חשבון**: המנוי, "],
+  ["reelTemplates", ", ומשם גם תבניות הרילס.", "."],
   ["voucherOnline", " אם Grow מחובר, אפשר לקנות שובר גם אונליין מהדף שלך, והקונה שולחת אותו בעצמה בוואטסאפ.", ""],
   ["waitlist", WAITLIST_TWO, WAITLIST_ONE],
   ["rebook", WAITLIST_TWO, WAITLIST_ONE],
@@ -333,6 +343,11 @@ export const HELP_OFF_REPLACE: ReadonlyArray<[HelpGate, string, string]> = [
   ["autoSend", "כשתור מתבטל, מי שהתור מתאים לה מקבלת הצעה עם קישור, והראשונה שלוחצת מקבלת.", "כשתור מתבטל, מוכנה לך ב**הודעות מוכנות לשליחה** הצעה עם קישור למי שהתור מתאים לה. את שולחת בלחיצה, והראשונה שלוחצת על הקישור מקבלת."],
   ["autoSend", "לקוחה בלי תור עתידי מקבלת תזכורת חמה כשמגיע הזמן, רק אם הסכימה לקבל הודעות.", "ללקוחה בלי תור עתידי מוכנה תזכורת חמה כשמגיע הזמן, רק אם הסכימה לקבל הודעות. את שולחת אותה בלחיצה, מ**הודעות מוכנות לשליחה**."],
   ["monthly", "### הדוח החודשי והסיכום השבועי", "### הסיכום השבועי"],
+  // Facebook connect (fbConnect): no promise of Facebook leads or campaigns until the app is approved. The landing-page leads stay.
+  ["fbConnect", "מהאתר, מפייסבוק או שהזנת ידנית", "מהאתר או שהזנת ידנית"],
+  ["fbConnect", "- פניות מפייסבוק ומדף נחיתה נכנסות לכאן אוטומטית", "- פניות מדף נחיתה נכנסות לכאן אוטומטית"],
+  ["fbConnect", "בלשונית **תוכן** יש שני חלקים: **פוסטים ותבניות**, ו**קמפיינים**.", "בלשונית **תוכן** יש **פוסטים ותבניות**."],
+  ["fbConnect", ", פייסבוק ואינסטגרם, ומפתח", ", ומפתח"],
   // Settings line and section title: the word goes with its feature (the settings line before the title, which it contains).
   ["vouchers", "יעדים, שוברי מתנה ומוצרים", "יעדים ומוצרים"],
   ["vouchers", "שוברי מתנה ומוצרים", "מוצרים"],
@@ -363,3 +378,30 @@ const helpSectionsForFields = (fields: unknown): HelpSection[] => {
       .split("תוכנית טיפול בקליניקה").join("תוכנית טיפול")
       .split("בקליניקה").join("בעסק"))}));
 };
+
+/**
+ * Every text the help page can show, in every variant (each gate on and off, nails-only or not), so the owner's translation
+ * tables can hold all of them: scripts/i18n-extract.mjs collects these as owner keys, and the help page shows each line through
+ * trv(). A rewritten line is a different Hebrew string, so it is a key of its own.
+ */
+export function allHelpTexts(): string[] {
+  const out = new Set<string>([HELP_TITLE, HELP_INTRO, ...Object.values(TUTORIAL_TITLES)]);
+  const gates = [...new Set<HelpGate>([...HELP_LINE_GATES.map(([, g]) => g), ...HELP_OFF_REPLACE.map(([g]) => g), ...STRICT_GATES,
+    "waitlist", "rebook", "vouchers", "products", "reviews", "monthly", "skinScan", "leads", "advisor", "packages", "reelTemplates"])];
+  for (const fields of [undefined, ["nails"]]) {
+    for (const sec of helpSectionsForFields(fields)) {
+      out.add(sec.title);
+      for (const line of sec.body) {
+        // Only the gates whose rewrites touch this line matter: every on/off combination of those.
+        const rel = gates.filter((g) => HELP_OFF_REPLACE.some(([rg, a]) => rg === g && (line.includes(a) || sec.title.includes(a))));
+        for (let m = 0; m < 1 << rel.length; m++) {
+          const on: HelpOn = Object.fromEntries(gates.map((g) => [g, true]));
+          rel.forEach((g, i) => { if (m & (1 << i)) on[g] = false; });
+          out.add(rewrite(line, on));
+          out.add(rewrite(sec.title, on));
+        }
+      }
+    }
+  }
+  return [...out].filter((t) => /[\u0590-\u05FF]/.test(t));
+}

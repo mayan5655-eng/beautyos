@@ -72,3 +72,15 @@ export function capNoticeHe(a: Allowance): string | null {
   }
   return `השתמשנו כבר ברוב ה-AI שכלול החודש 🌸 הוא מתחדש ${RENEWS_HE} - כדאי לשמור אותו למה שהכי חשוב לך.`;
 }
+
+/**
+ * Every refusal text capRefusalHe can return, for the owner's translation tables (scripts/i18n-extract.mjs): the routes send
+ * them in Hebrew and her app's toast shows trv(message), which translates a message only when it is a key word for word.
+ * (The "נשארו N ..." heads-up carries a live number and stays Hebrew.)
+ */
+export function allCapTexts(): string[] {
+  const out = new Set<string>([capRefusalHe('unreadable', ''), capRefusalHe('dollars', ''), capRefusalHe('calls', '')]);
+  for (const site of Object.keys(NOUN)) out.add(capRefusalHe('calls', site));
+  out.add(capNoticeHe({ near: true, nearWhat: 'dollars' } as Allowance) || '');
+  return [...out].filter(Boolean);
+}

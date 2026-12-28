@@ -28,7 +28,7 @@ ok('Kalmea price is shown: launch price 349 only (owner 2026-11-16: no struck re
   // The numbers live in lib/pricing.ts (test-pricing.ts); the page reads them from there.
   assert.equal(PLAN_PRICES.regular, 499);
   assert.equal(PLAN_PRICES.launch, 349);
-  assert.match(page, /\{priceHe\(PLAN_PRICES\.launch\)\} <span/);
+  assert.match(page, /<bdi>\{priceHe\(PLAN_PRICES\.launch\)\}<\/bdi> <span/);
   assert.ok(page.includes('>מחיר השקה</p>'));
   assert.doesNotMatch(page, /priceHe\(PLAN_PRICES\.regular\)/, 'no regular price beside it');
   assert.doesNotMatch(page, /20\.10\.2026|LAUNCH_PRICE_CUTOFF_ISO|Date\.now\(\)\s*<=/, 'the launch price has no end date and no automatic expiry');
@@ -38,7 +38,7 @@ ok('Kalmea price is shown: launch price 349 only (owner 2026-11-16: no struck re
 });
 
 ok('the terms page matches the landing: launch price 349 only, no end date', () => {
-  const terms = readFileSync('app/terms/page.tsx', 'utf8');
+  const terms = readFileSync('app/terms/TermsDoc.tsx', 'utf8');
   assert.match(terms, /\{priceHe\(PLAN_PRICES\.launch\)\} לחודש/);
   assert.doesNotMatch(terms, /PLAN_PRICES\.regular/);
   assert.doesNotMatch(terms, /20\.10\.2026/);
@@ -67,7 +67,8 @@ ok('who is behind Kalmea has no invented numbers, names or quotes', () => {
 });
 
 ok('FAQ has the five documented answers and the WhatsApp button uses the support number helper', () => {
-  assert.equal((page.match(/q: "/g) || []).length, 6);
+  // 6 in the Hebrew FAQ, plus FAQ_INTL ("will the app be in my language?"), shown on /ar and /en only.
+  assert.equal((page.match(/q: "/g) || []).length, 7);
   assert.match(page, /supportWhatsAppUrl/);
   assert.match(page, /בכל עת/);
   assert.match(page, /תוך 30 יום/);
@@ -104,15 +105,23 @@ ok('owner, 2026-10-30: nothing AI-made on the page, nothing claims more than the
   assert.doesNotMatch(page, /\/defaults\//, 'the /defaults/ pictures are AI-generated');
   assert.doesNotMatch(page, /presenter|PRESENTER|דמות AI/);
   for (const m of page.matchAll(/"\/landing\/([\w-]+\.jpg)"/g)) assert.ok(existsSync(`public/landing/${m[1]}`), m[1]);
-  // Automatic WhatsApp is off (platform_settings), so reminders are "ready to send" until it is switched on.
-  assert.doesNotMatch(page, /תזכורות אוטומטיות/);
-  assert.match(page, /תזכורות מוכנות לשליחה/);
+  // Reminders say "automatic" only while the central number really sends (platform_settings, read per request), and "ready"
+  // otherwise: every automatic claim sits behind autoReminders.
+  const autoClaims = [...page.matchAll(/(תזכורות אוטומטיות|התזכורות יוצאות לבד)/g)];
+  assert.equal(autoClaims.length, 2);
+  for (const m of autoClaims) {
+    const before = page.slice(Math.max(0, m.index! - 30), m.index);
+    assert.match(before, /autoReminders \? (tr\()?"$/, `${m[1]} only behind autoReminders`);
+  }
+  assert.match(page, /const autoReminders = await landingAutoReminders\(\)/);
+  assert.match(page, /התזכורות מוכנות בלחיצה/);
   assert.doesNotMatch(page, /[״"]\s*[א-ת ]+\s*[״"]\s*-\s*[א-ת]+/, 'no quoted testimonial');
   // The workshop draft's samples never reach the page.
   const visible = page.replace(/^\s*(\/\/|\{?\/\*).*$/gm, '');
   assert.doesNotMatch(visible, /4\.9|120\+|\$\d|joined this week|Sapir|Lina Haddad/);
-  // Answering messages is announced, not claimed, until the central number sends.
-  assert.match(page, /מענה להודעות וואטסאפ בזמן טיפול[^<]*<span className="tag">בקרוב<\/span>/);
+  // Owner's rule: no "coming soon". The tile is kept, hidden behind SHOW_SOON_TILE (false).
+  assert.match(page, /const SHOW_SOON_TILE = false;/);
+  assert.match(page, /\{he && SHOW_SOON_TILE && <li className="tile soon">/);
 });
 
 ok('the in-action clips exist and nothing loads before play', () => {
@@ -125,11 +134,13 @@ ok('the in-action clips exist and nothing loads before play', () => {
 
 ok('the landing page leaves out the business line, terms and privacy keep it', () => {
   assert.match(page, /<KalmeaLegalFooter showBusinessLine=\{false\}/);
-  for (const f of ['app/terms/page.tsx', 'app/privacy/page.tsx']) assert.doesNotMatch(rd(f), /showBusinessLine/);
+  for (const f of ['app/terms/TermsDoc.tsx', 'app/privacy/PrivacyDoc.tsx']) assert.doesNotMatch(rd(f), /showBusinessLine/);
 });
 
 ok('the free month without a credit card is said at every call to action', () => {
-  const links = page.split('href="/signup"').length - 1;
+  // The sign-up link is signupHref ("/signup", or /signup/ar and /signup/en on those pages), set once from sitePath.
+  assert.match(page, /const signupHref = sitePath\("\/signup", lang\)/);
+  const links = page.split('href={signupHref}').length - 1;
   assert.equal(links, 4); // header, hero, price card, final
   assert.ok((page.match(/בלי כרטיס אשראי/g) || []).length >= 4);
   assert.match(page, /בלי כרטיס אשראי ובלי התחייבות/);
@@ -154,12 +165,20 @@ console.log(`${n} passed`);
   const hero = page.slice(page.indexOf('HERO: who it is for'), page.indexOf('01 THE PROBLEM'));
   assert.match(page, /נולדה מתוך הקליניקה/, 'the founder section stays');
   // The hero line names the deposit only while deposits are on for everyone; otherwise the same line without it.
-  assert.match(hero, /claims\.deposits \? "יומן, קופה ושיווק במערכת אחת\. הלקוחות קובעות, משלמות מקדמה ומזיזות תור לבד\." : "יומן, קופה ושיווק במערכת אחת\. הלקוחות קובעות ומזיזות תור לבד\."/);
+  assert.match(hero, /claims\.deposits \? (tr\()?"הלקוחות קובעות תור ומשלמות מקדמה לבד מהקישור שלך, גם ב-22:43\."\)? : (tr\()?"הלקוחות קובעות תור לבד מהקישור שלך, גם ב-22:43\."/);
   assert.equal((page.match(/משלמות מקדמה/g) || []).length, 1);
+  // Owner, 2026-12-22: "עובדת לבד? העסק לא חייב לעבוד רק עלייך." (was "את קוסמטיקאית. לא מזכירה."), who it is for, and what
+  // happens after the free month right under the buttons; the clinic check stays the second button (Hebrew and Arabic).
+  assert.match(hero, /עובדת לבד\?("\)\})? <em>(\{tr\(")?העסק לא חייב לעבוד רק עלייך\./);
+  // 2026-12-23 "יש יותר מדי טקסט": the hero line is two short sentences, and no extra paragraph under the buttons.
+  assert.doesNotMatch(hero, /data-testid="hero-after"/);
+  const sub = hero.slice(hero.indexOf('<p className="sub'), hero.indexOf('</p>', hero.indexOf('<p className="sub')));
+  assert.ok((sub.match(/tr\("/g) || []).length <= 4, 'the hero line stays short');
+  assert.match(hero, /data-testid="hero-quiz"/);
   // The Grow requirement is said next to any deposit claim.
   assert.match(page, /\{claims\.deposits && <p className="note" data-testid="deposit-note"[^>]*>[^<]*Grow[^<]*<\/p>\}/);
-  // Not claimed: automatic reminders (off).
-  assert.doesNotMatch(page, /תזכורות אוטומטיות|נשלחות אוטומטית/);
+  // Automatic reminders are claimed only behind autoReminders (checked above); never the "נשלחות אוטומטית" wording.
+  assert.doesNotMatch(page, /נשלחות אוטומטית/);
   // The patch test is never called digital.
   assert.match(page, /הצהרת בריאות דיגיטלית ותזכורת לבדיקת רגישות/);
   assert.doesNotMatch(page, /בדיקת רגישות דיגיטלית/);

@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs';
 import { eveningSummaryOn, withEveningSummary, moveEveningSummaryOnSave, stripPrivateBranding } from './lib/eveningSummarySetting.ts';
 import { mergeStoredBags } from './lib/settingsColumns.ts';
 import { publicSettingsRow } from './lib/branding.js';
-import { fetchPublicPage, resetPublicPageMemo } from './lib/publicPage.js';
+import { fetchPublicPage } from './lib/publicPage.js';
 import { runEveningSummaries } from './lib/eveningRun.js';
 
 let passed = 0;
@@ -52,7 +52,6 @@ ok(stripPrivateBranding(clean) === clean, 'a clean bag passes through untouched'
 eq(stripPrivateBranding(null), null, 'null passes through');
 eq(publicSettingsRow({ business_name: 'b', branding: { evening_summary: true, x: 1 } }), { business_name: 'b', branding: { x: 1 } }, 'the public settings row');
 {
-  resetPublicPageMemo();
   const client = { rpc: async () => ({ data: { tenant: { id: 't1', name: 'n' }, settings: { branding: { evening_summary: true, logo_url: 'l' } }, services: [] }, error: null }) };
   const r: any = await fetchPublicPage(client, 'slug');
   eq(r.settings.branding, { logo_url: 'l' }, 'the one-call public page reader strips it too');

@@ -27,7 +27,7 @@ import { APP_URL } from '@/lib/appUrl';
 import { botAccessFor } from '@/lib/botAccess';
 import { readCredentials, writeToken, clearToken } from '@/lib/greenApi/credentials';
 import {
-  botConnectBase, cleanInstanceId, cleanApiToken, cleanApiUrl, instanceState, pointWebhook, webhookSettings, CONNECT_MSG,
+  botConnectBase, cleanInstanceId, cleanApiToken, cleanApiUrl, instanceState, pointWebhook, webhookSettings, creationSettings, CONNECT_MSG,
   DEFAULT_GREEN_API_URL, pairingPhone, pairingCode, qrCode, partnerEnabled, partnerCreateInstance, partnerDeleteInstance, partnerInstanceIds, LINK_MSG,
 } from '@/lib/greenApi/connect';
 
@@ -60,6 +60,33 @@ async function saveInstance(tenantId: string, id: string, token: string, apiUrl:
   const { error } = await admin().from('settings').update({ green_api_instance: id, green_api_url: apiUrl }).eq('tenant_id', tenantId);
   if (error) { await clearToken(tenantId); return false; }
   return true;
+}
+
+/**
+ * She switched to another instance: the old one must not keep running on Kalmea's bill (a partner instance, ~$0.40/day) or keep
+ * delivering to us. A partner instance (one the partner account lists) is logged out and deleted; her own account's instance only
+ * stops sending to us. When it cannot be told whose it is (the partner list unreadable) nothing is deleted and the log names it for
+ * cleanup by hand. Never fails the connect that already succeeded.
+ */
+async function retirePrevious(tenantId: string, previous: { idInstance: string; apiToken: string; apiUrl?: string | null }) {
+  try {
+    const oldUrl = previous.apiUrl || DEFAULT_GREEN_API_URL;
+    const partner = partnerEnabled(process.env);
+    const ours = partner ? await partnerInstanceIds(process.env) : null;
+    if (partner && !ours) {
+      console.error(`[settings/whatsapp] CLEANUP NEEDED: tenant ${tenantId} replaced instance ${previous.idInstance}; the partner list could not be read, so it was not deleted. Delete it in the GreenAPI partner console if it is Kalmea's.`);
+      await pointWebhook(oldUrl, previous.idInstance, previous.apiToken, { webhookUrl: '', webhookUrlToken: '' });
+      return;
+    }
+    if (ours && ours.has(String(previous.idInstance))) {
+      const deleted = await partnerDeleteInstance(process.env, oldUrl, previous.idInstance, previous.apiToken);
+      if (deleted) { console.log(`[settings/whatsapp] tenant ${tenantId}: old partner instance ${previous.idInstance} deleted`); return; }
+      console.error(`[settings/whatsapp] CLEANUP NEEDED: tenant ${tenantId} old partner instance ${previous.idInstance} could not be deleted. Delete it in the GreenAPI partner console.`);
+    }
+    await pointWebhook(oldUrl, previous.idInstance, previous.apiToken, { webhookUrl: '', webhookUrlToken: '' });
+  } catch (e) {
+    console.error(`[settings/whatsapp] tenant ${tenantId}: retiring instance ${previous.idInstance} failed:`, e instanceof Error ? e.message : String(e));
+  }
 }
 
 export async function GET() {
@@ -114,8 +141,19 @@ export async function POST(request: Request) {
     if (!partnerEnabled(process.env)) return fail(CONNECT_MSG.off, 403);
     // Never a second billed instance for one business.
     if (await readCredentials(t.tenantId)) return NextResponse.json({ success: true, connected: true, existing: true });
-    const made = await partnerCreateInstance(process.env, `kalmea-${t.tenantId.slice(0, 8)}`, webhookSettings(APP_URL, secret()));
+    // Its webhook token is made from its own id (lib/greenApi/connect.ts instanceWebhookToken), so it is created with no webhook
+    // and pointed at us right after. A new instance that will not take the settings is deleted, never left billed and mute.
+    const made = await partnerCreateInstance(process.env, `kalmea-${t.tenantId.slice(0, 8)}`, creationSettings());
     if (!made.ok) return fail(LINK_MSG.createFailed, 502);
+    let madePointed = await pointWebhook(made.apiUrl, made.idInstance, made.apiToken, webhookSettings(APP_URL, secret(), made.idInstance));
+    if (!madePointed) {
+      await new Promise((r) => setTimeout(r, 2000));
+      madePointed = await pointWebhook(made.apiUrl, made.idInstance, made.apiToken, webhookSettings(APP_URL, secret(), made.idInstance));
+    }
+    if (!madePointed) {
+      await partnerDeleteInstance(process.env, made.apiUrl, made.idInstance, made.apiToken);
+      return fail(LINK_MSG.createFailed, 502);
+    }
     if (!(await saveInstance(t.tenantId, made.idInstance, made.apiToken, made.apiUrl))) {
       await partnerDeleteInstance(process.env, made.apiUrl, made.idInstance, made.apiToken); // do not leave a billed orphan
       return fail(CONNECT_MSG.saveFailed, 500);
@@ -140,11 +178,14 @@ export async function POST(request: Request) {
   const st = await instanceState(apiUrl, id, token);
   if (!st.ok) return fail(st.reason === 'bad_credentials' ? CONNECT_MSG.badCredentials : CONNECT_MSG.unreachable, 400);
 
-  const pointed = await pointWebhook(apiUrl, id, token, webhookSettings(APP_URL, secret()));
+  const pointed = await pointWebhook(apiUrl, id, token, webhookSettings(APP_URL, secret(), id));
   if (!pointed) return fail(CONNECT_MSG.webhookFailed, 502);
 
+  // The instance she had before (audit 2026-12-15, bugs-booking #5): read before it is overwritten below.
+  const previous = await readCredentials(t.tenantId).catch(() => null);
   if (!(await saveInstance(t.tenantId, id, token, apiUrl))) return fail(CONNECT_MSG.saveFailed, 500);
   console.log(`[settings/whatsapp] tenant ${t.tenantId} connected instance ${id} (${st.state})`);
+  if (previous && String(previous.idInstance) !== id) await retirePrevious(t.tenantId, previous);
   return NextResponse.json({ success: true, connected: true, idInstance: id, state: st.state });
 }
 

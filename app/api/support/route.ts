@@ -10,7 +10,7 @@
 // because the body's opinion of who she is is never read.
 //
 // The insert runs on the service role because support_messages is RLS deny-all
-// with zero policies (see supabase/migrations/pending/support-messages.sql):
+// with zero policies (see supabase/migrations/support-messages.sql):
 // she must be able to add to it through here, and never to read it.
 //
 // ── What is stored ─────────────────────────────────────────────────────────
@@ -76,14 +76,11 @@ export async function POST(request: Request) {
       // "we got your message" that reached nobody is worse than an error,
       // because she stops asking and waits for a reply that is never coming.
       console.error('[support] insert failed:', error.code, error.message);
-      const missingTable =
-        /support_messages/i.test(error.message) &&
-        /does not exist|schema cache|relation/i.test(error.message);
       return NextResponse.json(
         {
           success: false,
           error: 'לא הצלחנו לשלוח את ההודעה',
-          reason: missingTable ? 'table-missing' : 'insert-failed',
+          reason: 'insert-failed',
         },
         { status: 500 }
       );

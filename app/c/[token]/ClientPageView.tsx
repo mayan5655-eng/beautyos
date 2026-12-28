@@ -6,6 +6,7 @@ import { firstName } from '@/lib/clientPage';
 import s from './page.module.css';
 import { trFor } from "@/lib/i18n/publicTr";
 import { normalizeLang, localeOf, type Lang } from "@/lib/i18n/core";
+import { DocumentLang } from "@/lib/i18n/react";
 
 const MONTHS = ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'];
 const dateIn = (iso: string, lang: Lang) => {
@@ -23,6 +24,8 @@ export default function ClientPageView({ page, children }: { page: PublicClientP
   const first = firstName(page.clientName);
   return (
     <PublicPage primary={page.accent} maxWidth={440} lang={lang}>
+      {/* <html lang dir> follows her business's language (a client component that renders nothing). */}
+      <DocumentLang lang={lang} />
       <BusinessHeader logoUrl={page.logoUrl} name={page.businessName} lang={lang} />
       <div className={s.wrap}>
         <div className={s.hello}>

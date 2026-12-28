@@ -1,4 +1,4 @@
-// The WhatsApp bot as a paid monthly add-on, 149 ₪ (owner 2026-12-13: "כן תבנה את מסך הרכישה ב-149"): lib/pricing.ts BOT_ADDON,
+// The WhatsApp bot as a paid monthly add-on, 149 ₪ (owner 2026-12-13: "כן תבנה את מסך הרכישה ב-149"): lib/pricing.ts BOT_ADDON,
 // lib/botAddon.ts, lib/billing/service.ts buyBotAddon / cancelBotAddon / renewBotAddons, lib/botAccess.ts, app/api/billing/bot,
 // app/BotAddon.jsx, the webhook stop and the daily renewal.
 import assert from 'node:assert/strict';
@@ -148,12 +148,12 @@ function shop(opts: { card?: boolean; charge?: any; rows?: BotAddonRow[]; table?
   const other = '99999999-3333-4444-5555-666666666666';
   const s = shop({ rows: [row('active', '2026-12-13'), { ...row('active', '2027-01-02'), tenant_id: other }, { ...row('canceled', '2026-12-10'), tenant_id: 'c' }] });
   const r = await renewBotAddons(s.d);
-  assert.deepEqual(r, { due: 1, renewed: 1, lapsed: 0, waiting: 0 });
+  assert.deepEqual(r, { due: 1, renewed: 1, lapsed: 0, waiting: 0, closed: 0 });
   assert.equal(s.charges.length, 1);
   assert.equal(s.payments[0].request_id, `bot-renew-${T}-2026-12-13`);
   assert.equal(s.recurring.get(T)!.current_period_end, '2027-01-13');
   // the run again the same day: nothing is due any more
-  assert.deepEqual(await renewBotAddons(s.d), { due: 0, renewed: 0, lapsed: 0, waiting: 0 });
+  assert.deepEqual(await renewBotAddons(s.d), { due: 0, renewed: 0, lapsed: 0, waiting: 0, closed: 0 });
   assert.equal(s.charges.length, 1);
 }
 { // a run that died after the charge: the same period's request id finds the charge, no second one, the row moves
@@ -168,13 +168,30 @@ function shop(opts: { card?: boolean; charge?: any; rows?: BotAddonRow[]; table?
 }
 { // a declined renewal stops the bot; an unknown outcome waits
   const s = shop({ rows: [row('active', '2026-12-13')], charge: { ok: false, code: 'declined', error: 'no' } });
-  assert.deepEqual(await renewBotAddons(s.d), { due: 1, renewed: 0, lapsed: 1, waiting: 0 });
+  assert.deepEqual(await renewBotAddons(s.d), { due: 1, renewed: 0, lapsed: 1, waiting: 0, closed: 0 });
   assert.equal(s.recurring.get(T)!.status, 'lapsed');
   assert.equal(botAddonExpired(s.recurring.get(T)!, today), true);
   const w = shop({ rows: [row('active', '2026-12-13')], charge: { ok: false, code: 'unreachable', error: 'timeout' } });
   (w.d.payments as any).lookup = async () => ({ ok: true, found: true, status: 'pending' });
-  assert.deepEqual(await renewBotAddons(w.d), { due: 1, renewed: 0, lapsed: 0, waiting: 1 });
+  assert.deepEqual(await renewBotAddons(w.d), { due: 1, renewed: 0, lapsed: 0, waiting: 1, closed: 0 });
   assert.equal(w.recurring.get(T)!.status, 'active');
+}
+
+{ // 2026-12-15 audit: a closed business (expired, an elapsed trial, paused) is never charged for the bot; its add-on lapses, no charge
+  for (const t of [{ plan_status: 'expired' }, { plan_status: 'paused' }, { plan_status: 'trial', trial_ends_at: '2026-12-01T00:00:00Z' }]) {
+    const s = shop({ rows: [row('active', '2026-12-13')] });
+    (s.d.repo as any).getTenant = async (id: string) => ({ id, name: 'בדיקה', phone: '0500000000', plan_price: 349, ...t });
+    assert.deepEqual(await renewBotAddons(s.d), { due: 1, renewed: 0, lapsed: 0, waiting: 0, closed: 1 }, JSON.stringify(t));
+    assert.equal(s.charges.length, 0, 'nothing charged');
+    assert.equal(s.recurring.get(T)!.status, 'lapsed');
+  }
+  // an active one (and a live trial) is renewed as before
+  for (const t of [{ plan_status: 'active' }, { plan_status: 'trial', trial_ends_at: '2027-02-01T00:00:00Z' }]) {
+    const s = shop({ rows: [row('active', '2026-12-13')] });
+    (s.d.repo as any).getTenant = async (id: string) => ({ id, name: 'בדיקה', phone: '0500000000', ...t });
+    assert.equal((await renewBotAddons(s.d)).renewed, 1);
+    assert.equal(s.charges.length, 1);
+  }
 }
 
 // ── wiring ──
@@ -263,7 +280,7 @@ assert.match(raw('app/BotAddon.jsx'), /st\.releaseOn &&/);
       if (lang === 'ar') assert.ok(/[؀-ۿ]/.test(n.title), `${lang}.${k}: Arabic`);
     }
   }
-  assert.match(botNotice('renew_tomorrow', r0, 'ar').body, /149 ₪/);
+  assert.match(botNotice('renew_tomorrow', r0, 'ar').body, /149 ₪/);
   assert.match(botNotice('release_soon', r0, 'he').body, /15\.12\.2026/, 'the release date is the end + 7 days');
   assert.equal(botNotice('lapsed', r0, 'xx' as never).title, botNotice('lapsed', r0, 'he').title, 'unknown language: Hebrew');
   assert.equal(renewsTomorrow(row('active', '2026-12-14'), today), true);
@@ -301,7 +318,7 @@ assert.match(cd, /sendScheduledBotNotices\(db, process\.env, tell\)/);
   assert.ok(up.indexOf('callerIsOwner(admin(), tenantId, user.id)') < up.indexOf('out.bot = {'), 'owner only');
   assert.match(raw('app/UpgradesStore.jsx'), /data-testid="upgrade-card-bot"/);
   assert.match(app, /onOpenBot=\{\(\)=>\{setSelectedClient\(null\);openAddonsRef\.current\?\.\("bot-addon"\);\}\}/);
-  assert.match(app, /setSettingsGroup\(target === "bot-addon" \? "advanced" : "business"\)/);
+  assert.match(app, /setSettingsGroup\(target === "bot-addon" && viewAllowsSettingsGroup\(settings, "messages"\) \? "messages" : "account"\)/);
   assert.match(raw('app/BotAddon.jsx'), /id="bot-addon"/);
 }
 
@@ -318,7 +335,7 @@ assert.equal(monthStartIso(new Date('2026-12-13T10:00:00Z')), '2026-11-30T21:00:
   assert.match(st, /if \(!on\) return NextResponse\.json\(HIDE\)/, 'bot not on: no card');
   assert.match(st, /s\.replies > 0 \|\| bookings > 0 \? \{ success: true, show: true/, 'nothing yet: no card');
   assert.match(st, /\.eq\('source', 'bot'\)/, 'only bookings the bot link proves');
-  assert.match(st, /appts\.error \? 0/, 'no source column: no bookings tile');
+  assert.match(st, /appts\.error \|\| typeof appts\.count !== 'number' \? 0/, 'no source column: no bookings tile');
   assert.match(app, /\(settings\.bot_active===true\|\|settings\.bot_active==="true"\)&&<BotResultsCard /);
   assert.match(raw('app/BotResultsCard.jsx'), /s\.bookings > 0 && <div/, 'bookings tile only when there is one');
 }

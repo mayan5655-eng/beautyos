@@ -55,9 +55,22 @@ const firstName = (name: string) => (name.trim().split(/\s+/)[0] || '').replace(
  * The review request. With the signed link (her own review form) it points there; without it, at her Google review
  * link when she set one; with neither, the polite ask alone (the card says how to add a link).
  */
-export function reviewMessage(o: { name: string; businessName?: string; link?: string | null; googleUrl?: string | null }): string {
+export function reviewMessage(o: { name: string; businessName?: string; link?: string | null; googleUrl?: string | null; lang?: string | null }): string {
   const first = firstName(o.name);
   const biz = String(o.businessName || '').trim();
+  // A business that chose Arabic or English (settings.branding.language): in that language. Hebrew below, unchanged.
+  if (o.lang === 'ar' || o.lang === 'en') {
+    const ar = o.lang === 'ar';
+    const named = biz && biz !== 'העסק שלי';
+    const l = String(o.link || '').trim() || String(o.googleUrl || '').trim();
+    const out = ar
+      ? [`مرحبا${first ? ` ${first}` : ''}! 🌸`, `شكرًا لزيارتك${named ? ` إلى ${biz}` : ''}، سعدت جدًا بلقائك.`]
+      : [`Hi${first ? ` ${first}` : ''}! 🌸`, `Thank you for coming${named ? ` to ${biz}` : ''}, it was lovely to meet you.`];
+    if (l) out.push(ar ? 'إذا كان لديك دقيقة، يسعدني كثيرًا أن تكتبي بضع كلمات عن العلاج:' : 'If you have a minute, I would really appreciate a few words about your treatment:', l);
+    else out.push(ar ? 'إذا كان لديك دقيقة، يسعدني كثيرًا أن أسمع كيف كانت تجربتك.' : 'If you have a minute, I would love to hear how it was for you.');
+    out.push(ar ? 'شكرًا! 💛' : 'Thank you! 💛');
+    return out.join('\n');
+  }
   const lines = [`היי${first ? ` ${first}` : ''}! 🌸`, `תודה שהגעת${biz && biz !== 'העסק שלי' ? ` ל${biz}` : ''}, היה לי כיף לפגוש אותך.`];
   const link = String(o.link || '').trim() || String(o.googleUrl || '').trim();
   if (link) {

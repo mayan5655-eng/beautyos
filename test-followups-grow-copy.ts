@@ -114,7 +114,7 @@ ok('help: the Settings section uses the tab names Settings shows today', () => {
   const m = app.match(/\{\[(\{k:"business",l:"[^\]]+)\]\.map\(t=>\(/);
   assert.ok(m, 'found the Settings groups');
   const labels = [...m![1].matchAll(/l:"([^"]+)"/g)].map((x) => x[1]);
-  assert.deepEqual(labels, ['העסק שלי', 'הדף שלי', 'יומן ושירותים', 'תשלומים', 'הודעות', 'לקוחות ופניות', 'חיבורים', 'מתקדם']);
+  assert.deepEqual(labels, ['העסק שלי', 'הדף שלי', 'יומן ושירותים', 'תשלומים וקבלות', 'הודעות והתראות', 'לקוחות ופניות', 'חשבון']);
   const body = HELP_SECTIONS.find((x) => x.key === 'settings')!.body.join('\n');
   for (const l of labels) assert.ok(body.includes(`**${l}**`), `help names ${l}`);
   const all = HELP_SECTIONS.map((x) => x.body.join('\n')).join('\n');

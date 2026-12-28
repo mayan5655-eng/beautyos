@@ -5,7 +5,7 @@
 // BILLING_UI_ENABLED is off or while no provider is configured, so deploying it changes nothing until billing is switched on.
 import { NextResponse } from 'next/server';
 import { isAuthorizedCron, cronUnauthorized } from '../../../../lib/cronAuth';
-import { markCronRun } from '../../../../lib/cronHeartbeat.js';
+import { markCronRun, withCronFinish } from '../../../../lib/cronHeartbeat.js';
 import { billingUiEnabled } from '@/lib/billing/adapter';
 import { runDue, renewBotAddons } from '@/lib/billing/service';
 import { supabaseBillingRepo } from '@/lib/billing/repo';
@@ -16,13 +16,22 @@ import { releaseUnpaidBotInstances } from '@/lib/botRelease';
 import { botNoticeSender, sendScheduledBotNotices } from '@/lib/botNoticesRun';
 import { notifyOwner } from '@/lib/ownerNotify.js';
 import { readCredentials, clearToken } from '@/lib/greenApi/credentials';
+import { expireLapsedManualPlans } from '@/lib/manualPlans';
 
 export const maxDuration = 300;
 
-export async function POST(request: Request) {
+async function cronPost(request: Request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('billing-charge-due');
-  if (!billingUiEnabled()) return NextResponse.json({ success: true, skipped: 'billing-off' });
+  // Plans the admin activated by hand (paid by WhatsApp) close once their paid_until + grace has passed (lib/manualPlans.ts). Runs
+  // whether or not subscription billing is on; does nothing before the paid_until column exists. Never fails the run.
+  const manual = await expireLapsedManualPlans(admin()).catch(async (e) => {
+    console.error('[billing] manual plan sweep threw:', (e as Error)?.message);
+    await moneyAlert('billing:manual-plans', 'closing lapsed manually-activated plans failed', null, { severity: 'warning', key: 'manual-plans' }).catch(() => {});
+    return null;
+  });
+  if (manual && manual.expired) console.log(`[billing] manual plans closed: ${JSON.stringify(manual)}`);
+  if (!billingUiEnabled()) return NextResponse.json({ success: true, skipped: 'billing-off', ...(manual ? { manual } : {}) });
   const b = billing();
   if (!b.configured || !b.payments || !b.invoicing) return NextResponse.json({ success: true, skipped: 'not-configured' });
   try {
@@ -68,6 +77,10 @@ export async function POST(request: Request) {
   }
 }
 
-export async function GET(request: Request) {
+async function cronGet(request: Request) {
   return POST(request);
 }
+
+// Each run's outcome (finished, ok, counts) goes to cron_runs for the hourly watchdog (lib/cronHeartbeat.js withCronFinish).
+export const GET = withCronFinish('billing-charge-due', cronGet);
+export const POST = withCronFinish('billing-charge-due', cronPost);

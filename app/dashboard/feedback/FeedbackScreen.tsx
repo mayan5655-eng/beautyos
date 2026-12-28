@@ -4,8 +4,11 @@
 // The frame around VisitFeedbackPanel: same chrome as /dashboard/digest (Kalmea --brand-*, her own dashboard).
 import VisitFeedbackPanel from '../../VisitFeedbackPanel';
 import { tr, uiDir } from "@/lib/i18n/tr";
+import { useOwnerLang } from "@/app/useOwnerLang";
 
 export default function FeedbackScreen() {
+  // Her language, also when this page is opened straight from a notification (app/useOwnerLang.ts).
+  useOwnerLang();
   return (
     <div style={{ background: 'var(--bg)', minHeight: '100dvh' }}>
       <main data-testid="feedback-screen" style={{ maxWidth: 560, margin: '0 auto', padding: '20px 16px 48px', direction: uiDir(), color: 'var(--ink)', fontFamily: 'var(--sans)' }}>

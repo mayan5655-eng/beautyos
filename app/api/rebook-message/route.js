@@ -87,7 +87,7 @@ export async function POST(request) {
 
     if (mode === "preview") return Response.json({ success: true, text, waLink });
 
-    const result = await sendWhatsApp(phone, text, { name: appt.name, type: "booking_confirm", tenantId, forceManual: true });
+    const result = await sendWhatsApp(phone, text, { name: appt.name, type: "booking_confirm", tenantId, forceManual: true, appointmentId: appt.id });
     if (result.demoBlocked) return Response.json({ success: false, error: result.error }, { status: 403 });
     if (!result.queued) return Response.json({ success: false, error: "לא הצלחנו לשמור את ההודעה" }, { status: 502 });
     return Response.json({ success: true, queued: true, messageId: result.messageId || null, waLink });

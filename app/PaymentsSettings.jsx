@@ -4,7 +4,7 @@
 //
 // Settings > תשלומים: the ONE place for deposits. Before this, a deposit was set in three screens that did not mention each other:
 //   1. the deposit she takes herself (Bit, cash), in "יומן ושירותים" > booking rules (branding.booking_rules.deposit_amount / deposit_note);
-//   2. the deposit charged by card through Grow, inside the Grow card in "חיבורים" (CancelPolicyCard, /api/grow/policy);
+//   2. the deposit charged by card through Grow, inside the Grow card in "תשלומים וקבלות" (CancelPolicyCard, /api/grow/policy);
 //   3. which treatments ask for the Grow deposit, on each service (services.requires_deposit).
 // Now 1 and 2 are edited here, and the other screens link here. Same stored fields as before: no schema change. The per-service
 // switch stays on each service (it is a property of the treatment) and this screen points to it.

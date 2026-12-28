@@ -52,6 +52,9 @@ const SECRET = 'test-confirm-secret';
 const LIVE = {
   WA_AUTO_ENABLED: 'true', WA_CLOUD_MODE: 'live', WA_CLOUD_PHONE_NUMBER_ID: '123', WA_CLOUD_ACCESS_TOKEN: 'tok',
   WA_CLOUD_APP_SECRET: 'appsecret', WA_CLOUD_VERIFY_TOKEN: 'verify', CONFIRM_LINK_SECRET: SECRET,
+  // The cross-business recipient guard is 10 by default (2026-12-26: the 4 became per business AND recipient). The recipient
+  // tests below were written against a cross-business 4, so they set the guard there; the default is tested on its own.
+  WHATSAPP_PUBLIC_RECIPIENT_GLOBAL_CAP: '4',
 };
 const DRY = { WA_AUTO_ENABLED: 'true', WA_CLOUD_MODE: 'mock', CONFIRM_LINK_SECRET: SECRET };
 // Tuesday 2026-11-10, 12:00 in Israel (IST, UTC+2).
@@ -636,9 +639,28 @@ await ok('recipient ceiling: distinct bookings in distinct businesses to one num
   const r = await sendAutoMessage({ ...baseInput(mixed.db), kind: 'booking_confirm', adapter: a });
   assert.ok(r.outcome === 'fallback' && r.reason === 'recipient_capped');
   // And the ceiling's env is the same one (WHATSAPP_PUBLIC_RECIPIENT_CAP).
-  const one = memDb({ whatsapp_messages: [{ tenant_id: tid(30), recipient_phone: PHONE, message_type: 'booking_confirm', status: 'sent', created_at: '2026-11-10T07:00:00.000Z' }] });
+  // (the per-business cap: the earlier message is from THIS business)
+  const one = memDb({ whatsapp_messages: [{ tenant_id: T, recipient_phone: PHONE, message_type: 'booking_confirm', status: 'sent', created_at: '2026-11-10T07:00:00.000Z' }] });
   const r1 = await sendAutoMessage({ ...baseInput(one.db), kind: 'booking_confirm', env: { ...LIVE, WHATSAPP_PUBLIC_RECIPIENT_CAP: '1' }, adapter: a });
   assert.ok(r1.outcome === 'fallback' && r1.reason === 'recipient_capped');
+});
+
+await ok('recipient ceiling, defaults: 4 per business, 10 across businesses, so a client of two businesses still gets each confirmation', async () => {
+  const DEF = { ...LIVE } as Record<string, string>;
+  delete DEF.WHATSAPP_PUBLIC_RECIPIENT_GLOBAL_CAP;
+  const { db } = memDb();
+  const a = stub();
+  const outs = [];
+  for (let i = 1; i <= 12; i++) {
+    outs.push(await sendAutoMessage({ ...baseInput(db), env: DEF, tenantId: tid(i), appointmentId: aid(i), kind: 'booking_confirm', apptDate: '2026-11-20', adapter: a }));
+  }
+  assert.deepEqual(outs.map((o) => o.outcome), [...Array(10).fill('sent'), 'fallback', 'fallback'], 'ten businesses, then the cross-business guard');
+  // Four from one business already: the fifth from the same business waits; another business still sends.
+  const same = memDb({ whatsapp_messages: Array.from({ length: 4 }, () => ({ tenant_id: T, recipient_phone: PHONE, message_type: 'booking_confirm', status: 'sent', created_at: '2026-11-10T07:00:00.000Z' })) });
+  const rs = await sendAutoMessage({ ...baseInput(same.db), env: DEF, kind: 'booking_confirm', adapter: a });
+  assert.ok(rs.outcome === 'fallback' && rs.reason === 'recipient_capped');
+  const other = await sendAutoMessage({ ...baseInput(same.db), env: DEF, tenantId: tid(60), appointmentId: aid(60), kind: 'booking_confirm', adapter: a });
+  assert.equal(other.outcome, 'sent');
 });
 
 await ok('recipient ceiling: hourly reminders across hourly windows count and are limited, and go to her queue', async () => {

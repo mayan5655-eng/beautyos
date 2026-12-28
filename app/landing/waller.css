@@ -29,6 +29,8 @@
 .wl h1{font-size:clamp(40px,5.6vw,88px);line-height:1.04;letter-spacing:-.01em;font-weight:800;margin:0;max-width:15ch}
 .wl h1 em{font-style:normal;color:var(--acc)}
 .wl .hero p.sub{font-size:clamp(18px,1.6vw,22px);line-height:1.55;max-width:44ch;margin:26px 0 32px;color:rgba(255,255,255,.88)}
+.wl .hero p.sig{font-size:16px;line-height:1.5;max-width:44ch;margin:-14px 0 28px;color:rgba(255,255,255,.82);font-style:italic}.wl .hero p.sig b{font-style:normal;font-weight:700;color:#fff}
+.wl .hero p.after{font-size:14px;line-height:1.55;max-width:46ch;margin:16px 0 0;color:rgba(255,255,255,.86)}
 .wl .acts{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .wl .trust{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px 26px;font-size:15px;font-weight:600;color:rgba(255,255,255,.9)}
 .wl .trust span{display:inline-flex;align-items:center;gap:8px}.wl .trust span:before{content:"✓";color:var(--acc)}
@@ -79,6 +81,11 @@
 
 /* 03 see it work */
 .wl .uc{padding:14vh 0}
+.wl .calcband{padding:9vh 0;background:#FBEDE9;text-align:center}
+.wl .calcband .in{max-width:720px}
+.wl .calcband .eb{justify-content:center}
+.wl .calcband h2{font-size:clamp(28px,3.4vw,46px);font-weight:800;line-height:1.2;margin:0 auto 2vh;max-width:22ch}
+.wl .calcband p{font-size:18px;line-height:1.6;color:var(--mute);margin:0 auto 4vh;max-width:40ch}
 .wl .uc h2,.wl .pricing h2,.wl .faq h2,.wl .founder h2{font-size:clamp(30px,3.6vw,52px);font-weight:800;margin:0 0 3vh;max-width:20ch;line-height:1.15}
 .wl .see{font-size:clamp(18px,1.6vw,22px);color:var(--mute);margin:0 0 5vh;max-width:56ch;line-height:1.55}
 .wl .stage{padding:5vh 2vw;border-radius:40px;background:radial-gradient(70% 60% at 50% 40%,#f6d9d4,var(--paper));display:grid;grid-template-columns:repeat(3,1fr);gap:3vw;align-items:start}
@@ -255,3 +262,13 @@
   .wl .last{padding:56px 0 48px}.wl .last h2{margin-bottom:24px}
   .wl .eb{margin-bottom:14px}
 }
+
+/* Language links in the bar (/, /ar, /en): each language in its own script, kept on a phone where the other links hide. */
+.wl .nav .lng{display:flex;align-items:center;gap:10px;font-size:13px;opacity:.9;white-space:nowrap}
+.wl .nav .lng a{color:#fff;text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+@media(max-width:820px){.wl .nav .r{gap:10px}.wl .nav .lng{gap:8px;font-size:12px}}
+/* Arabic (/ar): the Hebrew display and handwriting fonts have no Arabic letters, so headings use a real Arabic face. */
+.wl:lang(ar){font-family:var(--font-assistant),"Assistant","Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif}
+.wl:lang(ar) h1,.wl:lang(ar) h2,.wl:lang(ar) h3,.wl:lang(ar) em,.wl:lang(ar) .pr,.wl:lang(ar) blockquote{font-family:"Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif;letter-spacing:0}
+/* The clinic check band (2026-12-20): after .calcband, so its own background wins next to the calculator's. */
+.wl .calcband.quizband{background:#F6F1EA;border-top:1px solid rgba(31,58,49,.08)}

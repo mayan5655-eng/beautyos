@@ -62,6 +62,10 @@ export const SETTINGS_EDITABLE_COLUMNS = [
   // When she actually chose it (add_business_tax_status_set_at.sql). The live column defaults to 'exempt', so the type alone
   // cannot say whether she picked it. Optional: the save route drops it when the column is not there yet.
   'business_tax_status_set_at',
+  // Her own ad pixels (add_tracking_pixels.sql). Format-checked again in the save route.
+  'meta_pixel_id',
+  'tiktok_pixel_id',
+  'google_tag_id',
   // Automation toggles
   'bot_active',
   'bot_mode',

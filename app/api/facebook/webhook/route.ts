@@ -15,6 +15,8 @@ import { decryptToken } from '../../../../lib/facebook/encryption';
 import crypto from 'crypto';
 import { scoreLead, UNSCORED_LEAD } from '../../../../lib/ai/scoreLeads';
 import { tenantIsBlocked } from '../../../../lib/tenantActive';
+import { kalmeaLeadsPageId } from '../../../../lib/kalmeaLeads';
+import { handleKalmeaLeads } from '../../../../lib/kalmeaLeadsWebhook';
 
 // Service-role client (bypasses RLS). Only ever constructed after the HMAC
 // signature has been verified.
@@ -141,6 +143,22 @@ export async function POST(request: NextRequest) {
     if (!verifyFacebookSignature(rawBody, signature)) {
       // Guard: this is the only authentication on this endpoint.
       console.warn('[fb-webhook] signature valid: NO - rejecting request');
+      // A delivery that really comes from Meta but fails the check means FACEBOOK_APP_SECRET is not this app's secret,
+      // and every lead is lost silently (2026-12-21: a lead sat in Leads Center, nothing here). Record it for the admin
+      // panel, at most once an hour, and only for Meta's own user agent with a signature header, so a stranger cannot
+      // make this endpoint write.
+      if (signature && /facebookexternalua/i.test(request.headers.get('user-agent') || '')) {
+        try {
+          const db = admin();
+          const since = new Date(Date.now() - 3600_000).toISOString();
+          const prior = await db.from('ops_events').select('id').eq('source', 'fb-webhook:bad-signature').gte('created_at', since).limit(1);
+          if (!prior.error && !(prior.data || []).length) {
+            await db.from('ops_events').insert({ source: 'fb-webhook:bad-signature', severity: 'error', message: 'פייסבוק שלח ליד והחתימה לא עברה: FACEBOOK_APP_SECRET ב-Vercel לא תואם לאפליקציה. הלידים לא נשמרים.', details: { secret_set: Boolean(process.env.FACEBOOK_APP_SECRET) }, whatsapp_delivery: 'no_operator_number' });
+          }
+        } catch (e) {
+          console.error('[fb-webhook] could not record the bad signature:', (e as Error)?.message || String(e));
+        }
+      }
       return new NextResponse('Unauthorized', { status: 401 });
     }
     console.log('[fb-webhook] signature valid: YES');
@@ -164,6 +182,17 @@ export async function POST(request: NextRequest) {
 
     for (const entry of payload.entry) {
       const pageId = entry.id;
+
+      // Kalmea's OWN Page (its ads for cosmeticians): handled apart from every business, before the facebook_pages
+      // lookup, so these leads never enter a clinic's lead list (lib/kalmeaLeads.ts).
+      if (pageId === kalmeaLeadsPageId()) {
+        const kalmeaChanges = entry.changes.filter((c) => c.field === 'leadgen');
+        if (kalmeaChanges.length > 0) {
+          const r = await handleKalmeaLeads(supabase, pageId, kalmeaChanges, logEvent);
+          if (r.transient) transientFailure = true;
+        }
+        continue;
+      }
 
       const { data: pageData, error: pageError } = await supabase
         .from('facebook_pages')

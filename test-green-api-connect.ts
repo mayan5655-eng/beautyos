@@ -2,8 +2,10 @@
 // app/WhatsAppConnect.jsx (owner 2026-12-13: "תכין את המסך לחיבור Green API").
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { createHmac } from 'node:crypto';
 import {
   botConnectEnabled, cleanInstanceId, cleanApiToken, cleanApiUrl, instanceState, pointWebhook, webhookSettings, DEFAULT_GREEN_API_URL,
+  instanceWebhookToken, creationSettings,
   pairingPhone, pairingCode, qrCode, partnerEnabled, partnerCreateInstance, partnerDeleteInstance,
 } from './lib/greenApi/connect.ts';
 import { deployFlagsFor } from './lib/deployFlags.ts';
@@ -50,11 +52,19 @@ assert.deepEqual(await instanceState('https://api.green-api.com', '1', 't', fake
 const boom = (async () => { throw new Error('net'); }) as unknown as typeof fetch;
 assert.deepEqual(await instanceState('https://api.green-api.com', '1', 't', boom), { ok: false, reason: 'unreachable' });
 
-const ws = webhookSettings('https://kalmea.app/', 'sec');
-assert.deepEqual(ws, { webhookUrl: 'https://kalmea.app/api/whatsapp-webhook', webhookUrlToken: 'sec', incomingWebhook: 'yes', outgoingMessageWebhook: 'no', outgoingAPIMessageWebhook: 'no' });
+// Each instance gets its own token, HMAC-SHA256(secret, idInstance) (audit 2026-12-15): never the platform-wide secret itself.
+const ws = webhookSettings('https://kalmea.app/', 'sec', '1');
+const TOK1 = createHmac('sha256', 'sec').update('1').digest('hex');
+assert.equal(instanceWebhookToken('sec', '1'), TOK1);
+assert.notEqual(instanceWebhookToken('sec', '2'), TOK1, 'another instance, another token');
+assert.equal(instanceWebhookToken('', '1'), '', 'no secret, no token');
+assert.equal(instanceWebhookToken('sec', 'x1'), '', 'only a numeric instance id');
+assert.deepEqual(ws, { webhookUrl: 'https://kalmea.app/api/whatsapp-webhook', webhookUrlToken: TOK1, incomingWebhook: 'yes', outgoingMessageWebhook: 'yes', outgoingAPIMessageWebhook: 'no' });
+assert.ok(!Object.values(ws).includes('sec'), 'the raw secret is never written into an instance');
+assert.equal(creationSettings().webhookUrl, '', 'a partner instance is created with no webhook until its id is known');
 assert.equal(await pointWebhook('https://api.green-api.com', '1', 't', ws, fake(200, { saveSettings: true })), true);
 assert.equal(calls.at(-1)!.url, 'https://api.green-api.com/waInstance1/setSettings/t');
-assert.equal(JSON.parse(String(calls.at(-1)!.init!.body)).webhookUrlToken, 'sec');
+assert.equal(JSON.parse(String(calls.at(-1)!.init!.body)).webhookUrlToken, TOK1);
 assert.equal(await pointWebhook('https://api.green-api.com', '1', 't', ws, fake(200, { saveSettings: false })), false);
 assert.equal(await pointWebhook('https://api.green-api.com', '1', 't', ws, boom), false);
 
@@ -107,7 +117,7 @@ const made = await partnerCreateInstance(P, 'kalmea-aaaaaaaa', ws, fake(200, { i
 assert.deepEqual(made, { ok: true, idInstance: '1101000001', apiToken: 'b'.repeat(50), apiUrl: 'https://1101.api.green-api.com' });
 assert.equal(calls.at(-1)!.url, `${U}/partner/createInstance/gac.ptok`);
 const sent = JSON.parse(String(calls.at(-1)!.init!.body));
-assert.equal(sent.name, 'kalmea-aaaaaaaa'); assert.equal(sent.webhookUrlToken, 'sec'); assert.equal(sent.incomingWebhook, 'yes');
+assert.equal(sent.name, 'kalmea-aaaaaaaa'); assert.equal(sent.webhookUrlToken, TOK1); assert.equal(sent.incomingWebhook, 'yes');
 assert.deepEqual(await partnerCreateInstance(P, 'n', {}, fake(200, { code: 401, description: 'Unauthorized' })), { ok: false });
 assert.deepEqual(await partnerCreateInstance(P, 'n', {}, fake(200, { idInstance: 1101000001, apiTokenInstance: 'b'.repeat(50), apiUrl: 'https://evil.example.com' })),
   { ok: true, idInstance: '1101000001', apiToken: 'b'.repeat(50), apiUrl: DEFAULT_GREEN_API_URL }, 'a foreign apiUrl is never stored');
@@ -123,6 +133,18 @@ assert.match(route, /hit\(`wa-link:/);
 assert.ok(route.indexOf("if (!partnerEnabled(process.env)) return fail(CONNECT_MSG.off, 403)") < route.indexOf('partnerCreateInstance('));
 assert.ok(route.indexOf('existing: true') < route.indexOf('partnerCreateInstance('), 'an existing instance is reused, not doubled');
 assert.match(route, /if \(!\(await saveInstance\(t\.tenantId, made\.idInstance[^\n]*\n\s*await partnerDeleteInstance/);
+// Created with no webhook, then pointed with ITS OWN token; an instance that will not take it is deleted, not left billed and mute.
+assert.match(route, /partnerCreateInstance\(process\.env, `kalmea-\$\{t\.tenantId\.slice\(0, 8\)\}`, creationSettings\(\)\)/);
+assert.match(route, /webhookSettings\(APP_URL, secret\(\), made\.idInstance\)/);
+assert.match(route, /if \(!madePointed\) \{\s*await partnerDeleteInstance/);
+assert.match(route, /webhookSettings\(APP_URL, secret\(\), id\)/, 'connect writes the per-instance token');
+// Switching to another instance retires the old one (audit 2026-12-15 #5): a partner one is deleted only when the partner list
+// says it is Kalmea's; an unreadable list deletes nothing and logs it for cleanup; her own is only un-pointed.
+assert.ok(route.indexOf('const previous = await readCredentials') < route.indexOf('saveInstance(t.tenantId, id,'), 'the old instance is read before it is overwritten');
+assert.match(route, /if \(previous && String\(previous\.idInstance\) !== id\) await retirePrevious/);
+const retire = route.slice(route.indexOf('async function retirePrevious'), route.indexOf('export async function GET'));
+assert.match(retire, /if \(partner && !ours\) \{[^}]*CLEANUP NEEDED/);
+assert.match(retire, /if \(ours && ours\.has\(String\(previous\.idInstance\)\)\)/);
 assert.ok(!/json\(\{[^}]*apiToken/.test(route) && !/json\(\{[^}]*made\.apiToken/.test(route) && !/\.\.\.made/.test(route), 'the partner instance token never goes out');
 assert.match(scr, /data:image\/png;base64,/);
 assert.match(scr, /setInterval\(loadQr, 20000\)/);

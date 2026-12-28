@@ -12,6 +12,8 @@ import { eraseClientData } from '../../../../lib/clientData'
 
 const admin = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, { auth: { persistSession: false, autoRefreshToken: false } })
 const UUID = /^[0-9a-f-]{8,64}$/i
+import { isEraseWord } from '@/lib/eraseConfirm'
+// A card with no name: the word in any of the three languages (lib/eraseConfirm.ts), since the screen asks in hers.
 const sameName = (a: unknown, b: unknown) => String(a ?? '').replace(/\s+/g, ' ').trim() === String(b ?? '').replace(/\s+/g, ' ').trim() && String(a ?? '').trim() !== ''
 
 export async function POST(request: Request) {
@@ -33,7 +35,7 @@ export async function POST(request: Request) {
     const { data: client } = await admin.from('clients').select('id, name').eq('tenant_id', tenantId).eq('id', clientId).maybeSingle()
     if (!client) return Response.json({ success: false, error: 'הלקוחה לא נמצאה' }, { status: 404 })
     const storedName = String((client as { name?: string }).name ?? '').trim()
-    const typedOk = storedName ? sameName(body?.confirmName, storedName) : sameName(body?.confirmName, 'מחיקה')
+    const typedOk = storedName ? sameName(body?.confirmName, storedName) : isEraseWord(body?.confirmName)
     if (!typedOk) {
       return Response.json({ success: false, error: storedName ? 'כדי למחוק צריך להקליד את שם הלקוחה בדיוק' : 'כדי למחוק צריך להקליד את המילה מחיקה' }, { status: 400 })
     }

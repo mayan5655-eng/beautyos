@@ -352,7 +352,7 @@ await ok('the migration: the number is the primary key, normalized shape only, d
 });
 
 await ok('the signup page asks the server, shows the phone step first, and stores number + ticket in the new account', () => {
-  const page = rd('app/signup/page.tsx');
+  const page = rd('app/signup/SignupForm.tsx');
   assert.match(page, /fetch\('\/api\/phone\/config'/);
   assert.match(page, /<PhoneVerifyForm purpose="signup"/);
   assert.match(page, /phone_e164: phoneOk\.phone, phone_ticket: phoneOk\.ticket/);
@@ -360,7 +360,7 @@ await ok('the signup page asks the server, shows the phone step first, and store
   assert.match(form, /href="\/login"/);
   assert.match(form, /href="\/login\?forgot=1"/);
   assert.match(form, /autoComplete="one-time-code"/);
-  assert.match(rd('app/login/page.tsx'), /q\.get\('forgot'\) === '1'\) setMode\('forgot'\)/);
+  assert.match(rd('app/login/LoginForm.tsx'), /q\.get\('forgot'\) === '1'\) setMode\('forgot'\)/);
 });
 
 await ok('the prompt is mounted on every way into the app, and "later" exists only for the gentle prompt', () => {

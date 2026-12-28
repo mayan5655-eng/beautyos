@@ -24,6 +24,7 @@
 import { cache } from "react";
 import { notFound } from "next/navigation";
 import BookingPage from "../BookingPage";
+import TenantPixels from "../TenantPixels";
 import BookingClosed from "../BookingClosed";
 import { publicBookingClosed } from "@/lib/publicBookingGate";
 import { APP_URL } from "@/lib/appUrl";
@@ -69,5 +70,5 @@ export default async function BookRoute({ searchParams }) {
   // Her business's language (lib/i18n), from the same lookup. Hebrew when the lookup failed.
   const lang = found?.brand?.language || "he";
   if (await publicBookingClosed(t)) return <><DocumentLang lang={lang} /><BookingClosed brand={found?.brand} fallbackName={found?.tenantName || ""} /></>;
-  return <LangProvider lang={lang}><DocumentLang lang={lang} /><BookingPage /></LangProvider>;
+  return <LangProvider lang={lang}><DocumentLang lang={lang} /><TenantPixels tenantId={t} lang={lang} /><BookingPage /></LangProvider>;
 }

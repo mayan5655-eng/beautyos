@@ -12,9 +12,9 @@ ok('/book: today\'s hours are an LTR island (it read "19:00–09:00")', () => {
 });
 
 ok('/login: a heading, named inputs, an announced error, readable error red', () => {
-  const l = raw('app/login/page.tsx');
+  const l = raw('app/login/LoginForm.tsx');
   assert.ok(/<h1 style=\{\{ margin: 0, color: MUTED/.test(l));
-  assert.ok(l.includes('aria-label="אימייל"') && l.includes('aria-label="סיסמה"'));
+  assert.ok(l.includes('aria-label={tr("אימייל")}') && l.includes('aria-label={tr("סיסמה")}'));
   assert.ok(l.includes("{error && <div role=\"alert\" style={noticeStyle('error')}>{error}</div>}"));
   assert.ok(l.includes("'#9D4A42'") && !l.includes("'#B25B52'"));
 });
@@ -36,7 +36,7 @@ ok('claim page: her language, a calendar date, no dead end, a retry', () => {
 
 ok('gift page (offline): the picked voucher goes into the WhatsApp message', () => {
   const g = raw('app/[slug]/gift/GiftPurchase.tsx');
-  assert.ok(g.includes('data-testid="gift-offline-wa"') && g.includes('היי, אשמח לקנות שובר מתנה: ${chosen.kind'));
+  assert.ok(g.includes('data-testid="gift-offline-wa"') && g.includes('היי, אשמח לקנות שובר מתנה: {0}", [chosen.kind'), 'the pick goes into the message, in the business language (audit 2026-12-15)');
 });
 
 ok('before/after photos: an unguessable name, and files removed when replaced, cancelled or deleted', () => {

@@ -13,11 +13,16 @@ import { createClient } from "@supabase/supabase-js";
 import { createClient as createServerClient } from "../../../../lib/supabase/server";
 import { requireActiveTenant } from "../../../../lib/planGuard";
 import { sendWhatsApp } from "../../../../lib/whatsapp";
-import { LEAD_STATUS_KEYS } from "../../../../lib/leads/statuses";
+import { LEAD_STATUS_KEYS, OLD_LEAD_STATUS_MAP, normalizeLeadStatus, storedStatusesFor } from "../../../../lib/leads/statuses";
 import { renderLeadTemplate } from "../../../../lib/leads/templates";
 import { withMarketingFooter } from "../../../../lib/marketingConsent";
 import { phoneVariants } from "../../../../lib/clientData";
 import { IMPORT_SOURCE } from "../../../../lib/leads/buildRows";
+import { readAllRows } from "../../../../lib/pagedRead";
+
+// One batch at most this many leads: the run then always ends well inside the time limit.
+const MAX_BULK = 200;
+export const maxDuration = 60;
 
 // Service-role client for reading the tenant's leads (bypasses RLS; always
 // filtered by the session-derived tenant_id below).
@@ -28,7 +33,10 @@ const admin = createClient(
 
 // The canonical manual statuses a bulk send may target. Imported so the API can
 // never drift from what the UIs offer - the failure mode this refactor removes.
-const ALLOWED_STATUSES = LEAD_STATUS_KEYS;
+// Since the five statuses (owner decision 8, 2026-12-15) an old value is still accepted from a page opened before the
+// change: it is mapped to its new status, and the send reaches every stored value of that status (storedStatusesFor),
+// because old rows keep their old value until she changes them.
+const ALLOWED_STATUSES = [...LEAD_STATUS_KEYS, ...Object.keys(OLD_LEAD_STATUS_MAP)];
 
 export async function POST(request) {
   try {
@@ -54,7 +62,7 @@ export async function POST(request) {
 
     // 3. Validate the request body.
     const body = await request.json().catch(() => ({}));
-    const status = body.status;
+    const status = typeof body.status === "string" ? body.status : "";
     const message = typeof body.message === "string" ? body.message.trim() : "";
     // Optional: restrict this send to specific leads (the per-lead one-click
     // send). Applied AFTER the tenant and status filters below, so it can only
@@ -76,18 +84,18 @@ export async function POST(request) {
       return Response.json({ success: false, error: "לא נבחרו פניות" }, { status: 400 });
     }
 
-    // 4. Load only THIS tenant's leads in the requested status.
-    let query = admin
-      .from("leads")
-      // contact_attempts + first_contacted_at are read so the contact trail
-      // below can be computed per row without a second query.
-      .select("id, name, phone, status, source")
-      .eq("tenant_id", tenantId)
-      .eq("status", status);
-
-    if (leadIds) query = query.in("id", leadIds);
-
-    const { data: leads, error } = await query;
+    // 4. Load only THIS tenant's leads in the requested status - all of them, paged to the end (lib/pagedRead: the server caps
+    //    one read at 1,000 rows, so a big list read in one go would silently reach only its first 1,000).
+    const leadsRead = await readAllRows(admin, "leads", {
+      columns: "id, name, phone, status, source",
+      filter: (q) => {
+        let query = q.eq("tenant_id", tenantId).in("status", storedStatusesFor(normalizeLeadStatus(status)));
+        if (leadIds) query = query.in("id", leadIds);
+        return query;
+      },
+    });
+    const leads = leadsRead.data;
+    const error = leadsRead.error || (leadsRead.complete ? null : { message: `leads not fully read (${leadsRead.fetched}/${leadsRead.total})` });
 
     if (error) {
       console.error("[leads/send-bulk] read failed:", error.message);
@@ -101,8 +109,15 @@ export async function POST(request) {
     // A read that FAILED is not "nobody opted out": the batch stops instead of reaching people who asked to stop (2026-10-20 audit).
     // Only a column that does not exist yet counts as an empty list.
     const missingCol = (e) => /marketing_opted_out_at|schema cache|does not exist/i.test(e?.message || "");
-    const { data: oc, error: ocErr } = await admin.from("clients").select("phone").eq("tenant_id", tenantId).not("marketing_opted_out_at", "is", null).limit(10000);
-    const { data: ol, error: olErr } = await admin.from("leads").select("id").eq("tenant_id", tenantId).not("marketing_opted_out_at", "is", null).limit(10000);
+    // Both lists paged to the end (lib/pagedRead). A list that could not be read IN FULL is a failed read: one opted-out person
+    // past the 1,000-row page must never be messaged.
+    const [ocRead, olRead] = await Promise.all([
+      readAllRows(admin, "clients", { columns: "id, phone", filter: (q) => q.eq("tenant_id", tenantId).not("marketing_opted_out_at", "is", null) }),
+      readAllRows(admin, "leads", { columns: "id", filter: (q) => q.eq("tenant_id", tenantId).not("marketing_opted_out_at", "is", null) }),
+    ]);
+    const incomplete = (r) => (r.error ? null : r.complete ? null : { message: `opt-out list not fully read (${r.fetched}/${r.total})` });
+    const oc = ocRead.data, ocErr = ocRead.error || incomplete(ocRead);
+    const ol = olRead.data, olErr = olRead.error || incomplete(olRead);
     if ((ocErr && !missingCol(ocErr)) || (olErr && !missingCol(olErr))) {
       console.error("[leads/send-bulk] opt-out read failed:", (ocErr || olErr).message);
       return Response.json({ success: false, error: "משהו נתקע אצלנו, אפשר לנסות שוב בעוד רגע" }, { status: 503 });
@@ -111,6 +126,20 @@ export async function POST(request) {
     for (const l of olErr ? [] : ol || []) optedOutLeadIds.add(l.id);
     const leadList = (leads || []).filter((l) => !optedOutLeadIds.has(l.id) && !phoneVariants(l.phone).some((v) => optedOutPhones.has(v)));
     const optedOutCount = (leads || []).length - leadList.length;
+
+    // A double tap, or a second device, must not fill her queue twice (2026-12-27 audit): a lead whose bulk message is already
+    // waiting in her queue from the last 15 minutes is skipped. And one batch is at most MAX_BULK, so a run always finishes.
+    if (leadList.length > MAX_BULK) {
+      return Response.json({ success: false, error: "אפשר לשלוח עד 200 מתעניינות בפעם אחת. כדאי לסנן ולשלוח בכמה פעמים." }, { status: 400 });
+    }
+    const alreadyQueued = new Set();
+    {
+      const since = new Date(Date.now() - 15 * 60_000).toISOString();
+      const { data: recent, error: recentErr } = await admin.from("whatsapp_messages").select("recipient_phone")
+        .eq("tenant_id", tenantId).eq("message_type", "lead_bulk").eq("status", "pending_manual").gte("created_at", since).limit(1000);
+      if (recentErr) console.error("[leads/send-bulk] recent queue read failed:", recentErr.message);
+      for (const r of recent || []) for (const v of phoneVariants(r.recipient_phone)) alreadyQueued.add(v);
+    }
 
     // The business name, for {clinic}. One read for the whole batch; a missing
     // row just means the neutral fallback, which is what renderLeadTemplate
@@ -144,12 +173,18 @@ export async function POST(request) {
     let failed = 0;
     let skipped_no_phone = 0;
     let skipped_no_consent = 0;
+    let skipped_already_queued = 0;
     const results = [];
 
     for (const lead of leadList) {
       if (!lead.phone) {
         skipped_no_phone++;
         results.push({ name: lead.name || null, status: "אין טלפון" });
+        continue;
+      }
+      if (phoneVariants(lead.phone).some((v) => alreadyQueued.has(v))) {
+        skipped_already_queued++;
+        results.push({ name: lead.name || null, status: "כבר בתור השליחה" });
         continue;
       }
       if (lead.source === IMPORT_SOURCE && !confirmedConsent) {
@@ -187,6 +222,7 @@ export async function POST(request) {
       queued: queued_count,
       failed,
       skipped_no_phone,
+      skipped_already_queued,
       skipped_no_consent,
       skipped_opted_out: optedOutCount,
       results,

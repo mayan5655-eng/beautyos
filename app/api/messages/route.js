@@ -1,7 +1,9 @@
 // app/api/messages/route.js
 // WhatsApp messages of the LOGGED-IN cosmetician's tenant only:
 //   GET                          the log (last 100, any status)
-//   GET ?status=pending_manual   the manual send queue, with the exact count
+//   GET ?status=pending_manual   the manual send queue, with the exact count. A reminder / booking confirmation whose
+//                                appointment was cancelled, removed or moved, and a waiting-list offer whose slot is no
+//                                longer open, is left out and marked dismissed (lib/queueSupersede.js pruneStaleQueue).
 //   PATCH { id }                 she opened a queued message in WhatsApp: mark it sent
 //
 // SECURITY: the tenant is resolved from the AUTHENTICATED session
@@ -18,6 +20,7 @@
 
 import { createClient } from "@supabase/supabase-js";
 import { createClient as createServerClient } from "../../../lib/supabase/server";
+import { pruneStaleQueue } from "../../../lib/queueSupersede.js";
 
 const admin = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -61,7 +64,11 @@ export async function GET(request) {
     const { data, error, count } = await q.order("created_at", { ascending: false }).limit(100);
 
     if (error) return failed("read", error);
-    return Response.json(status ? { success: true, messages: data, count } : { success: true, messages: data });
+    if (!status) return Response.json({ success: true, messages: data });
+    // Never a message about a visit that no longer stands (audit 2026-12-15): checked against the appointment as it is now.
+    const pruned = await pruneStaleQueue(admin, tenantId, data || []).catch(() => ({ rows: data || [], removed: 0 }));
+    const left = typeof count === "number" ? Math.max(pruned.rows.length, count - pruned.removed) : count;
+    return Response.json({ success: true, messages: pruned.rows, count: left });
   } catch (err) {
     return failed("read", err);
   }

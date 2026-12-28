@@ -11,7 +11,9 @@
 //                      her leads and slot offers, the owner's notifications about her bookings, then the client card itself
 //   anonymised         appointments and payment records (receipts, packages, client memberships: billing stopped, link revoked): a business must keep its accounting records for years,
 //                      so the amounts and dates stay, but the name, phone, note and the link to her card are removed
-//   NOT covered        published before/after results (treatment_results has no link to a client in the database): the result says so
+//   deleted too        her before/after results (treatment_results linked to her card by client_id) and their photo files, in the
+//                      private bucket and, once published, the public one (audit 2026-12-27, MD-13)
+//   NOT covered        results never linked to her card (client_id empty: the owner did not pick a client for them): the result says so
 //
 // The business is always the one named by the caller (taken from the signed-in session by the route, never from the request body), and
 // every query carries tenant_id. Nothing here talks to another business's rows.
@@ -30,6 +32,7 @@ export type Db = { from: (table: string) => any; storage: { from: (bucket: strin
 
 export const ANONYMOUS_NAME_HE = 'לקוחה שנמחקה'
 const PRIVATE_BUCKET = 'client-images'
+const PUBLIC_BUCKET = 'community-images'
 
 type Step = { table: string; action: 'deleted' | 'anonymised' | 'skipped' | 'none' | 'failed'; count?: number; note?: string }
 export type EraseResult = { ok: boolean; steps: Step[]; error?: string }
@@ -74,12 +77,15 @@ const BY_CLIENT_ID: Array<[string, string]> = [
   ['auto_reminders_log', 'automatic_reminders'],
   ['leads', 'leads'],
   ['slot_offers', 'slot_offers'],
+  ['treatment_results', 'before_after_results'],
 ]
 /** Tables that hold only a phone, with the column it is in. */
 const BY_PHONE: Array<[string, string, string]> = [
   ['whatsapp_messages', 'recipient_phone', 'whatsapp_messages'],
   ['waitlist', 'phone', 'waitlist'],
   ['leads', 'phone', 'leads_by_phone'],
+  // what she wrote to the business on WhatsApp (the central number and the bot): her words, sometimes about her health (2026-12-27 audit)
+  ['whatsapp_inbound', 'phone', 'whatsapp_inbound'],
 ]
 
 /** Another card in the same business with the same phone: then the phone is not ONLY hers, and phone-based deletes must not run. */
@@ -114,7 +120,7 @@ export async function exportClientData(db: Db, tenantId: string, clientId: strin
   if (apptIds.length) await read('owner_notifications', db.from('owner_notifications').select('*').eq('tenant_id', tenantId).in('appointment_id', apptIds))
   const receiptIds = (sections.payments || []).map((r) => r.id).filter(Boolean)
   if (receiptIds.length) await read('payment_cancellations', db.from('receipt_voids').select('*').eq('tenant_id', tenantId).in('receipt_id', receiptIds))
-  notes.push('treatment_results: published before/after results are not linked to a client in the database, so they are not included')
+  notes.push('treatment_results: only before/after results linked to this client card are included; results saved without choosing a client are not')
   return { ok: true, data: { exportedAt: new Date().toISOString(), businessId: tenantId, client: scrub(client as Record<string, unknown>), sections, notes } }
 }
 
@@ -203,6 +209,51 @@ async function eraseMemberships(db: Db, tenantId: string, clientId: string): Pro
   const c = await db.from('membership_redemptions').update({ client_id: null }).eq('tenant_id', tenantId).eq('client_id', clientId).select('id')
   out.push(c.error ? { table: 'membership_redemptions', action: isTableMissing(c.error) ? 'skipped' : 'failed' } : { table: 'membership_redemptions', action: (c.data || []).length ? 'anonymised' : 'none', count: (c.data || []).length })
   return out
+}
+
+/** The storage object a stored result photo value names, and in which bucket; null for anything not in her results folder. */
+export function resultPhotoRef(tenantId: string, value: unknown): { bucket: string; path: string } | null {
+  const v = String(value ?? '').trim()
+  if (!v) return null
+  const pub = v.match(new RegExp(`/object/public/${PUBLIC_BUCKET}/([^?#]+)`))
+  const isUrl = /^https?:\/\//i.test(v)
+  if (isUrl && !pub) return null
+  let path = v
+  if (isUrl) { try { path = decodeURIComponent(pub![1]) } catch { return null } }
+  if (!path.startsWith(`${tenantId}/results/`) || path.includes('..')) return null
+  return { bucket: isUrl ? PUBLIC_BUCKET : PRIVATE_BUCKET, path }
+}
+
+/** Her before/after results (linked by client_id) and their files: files first, so a failure leaves the rows to find again. */
+async function eraseResults(db: Db, tenantId: string, clientId: string): Promise<Step[]> {
+  const read = await db.from('treatment_results').select('id, before_url, after_url').eq('tenant_id', tenantId).eq('client_id', clientId)
+  if (read.error) {
+    if (isTableMissing(read.error)) return [{ table: 'treatment_results', action: 'skipped', note: 'table not on this install' }]
+    // add_client_pages_2026-10-25.sql not run: no result can be linked to a client, so there is nothing of hers to find
+    if (isColumnMissing(read.error)) return [{ table: 'treatment_results', action: 'skipped', note: 'results cannot be linked to a client on this install (client_id missing)' }]
+    return [{ table: 'treatment_results', action: 'failed', note: 'read' }]
+  }
+  const rows: Array<{ id: string; before_url?: unknown; after_url?: unknown }> = read.data || []
+  const steps: Step[] = []
+  const byBucket = new Map<string, Set<string>>()
+  for (const r of rows) for (const v of [r.before_url, r.after_url]) {
+    const ref = resultPhotoRef(tenantId, v)
+    if (ref) { if (!byBucket.has(ref.bucket)) byBucket.set(ref.bucket, new Set()); byBucket.get(ref.bucket)!.add(ref.path) }
+  }
+  let removed = 0, filesOk = true
+  for (const [bucket, set] of byBucket) {
+    try {
+      const { error } = await db.storage.from(bucket).remove([...set])
+      if (error) filesOk = false; else removed += set.size
+    } catch { filesOk = false }
+  }
+  steps.push(filesOk ? { table: 'result photos', action: removed ? 'deleted' : 'none', count: removed } : { table: 'result photos', action: 'failed' })
+  if (!filesOk) return steps // the rows stay, so a retry finds the files again
+  if (!rows.length) { steps.push({ table: 'treatment_results', action: 'none', count: 0, note: 'results saved without choosing a client are not covered' }); return steps }
+  const del = await db.from('treatment_results').delete().eq('tenant_id', tenantId).eq('client_id', clientId).select('id')
+  if (del.error) steps.push({ table: 'treatment_results', action: 'failed', note: String(del.error.code || 'error') })
+  else steps.push({ table: 'treatment_results', action: 'deleted', count: (del.data || []).length, note: 'results saved without choosing a client are not covered' })
+  return steps
 }
 
 export async function eraseClientData(db: Db, tenantId: string, clientId: string): Promise<EraseResult> {
@@ -316,8 +367,11 @@ export async function eraseClientData(db: Db, tenantId: string, clientId: string
   const membershipSteps = await eraseMemberships(db, tenantId, clientId)
   if (membershipSteps.some((x) => x.action === 'failed')) failed = true
   steps.push(...(await Promise.all(jobs)), ...membershipSteps)
-  // the database cannot link published before/after results to a client, so they are not touched: said plainly in the result
-  steps.push({ table: 'treatment_results', action: 'skipped', note: 'not linked to a client in the database; remove published results in the results screen' })
+  // her before/after results and their photos (public ones are on her business page): before the card goes, because the link
+  // (treatment_results.client_id, on delete set null) is the only way to find them
+  const resultSteps = await eraseResults(db, tenantId, clientId)
+  if (resultSteps.some((x) => x.action === 'failed')) failed = true
+  steps.push(...resultSteps)
 
   // 3b. someone who asked to stop messages must not become messageable again because her card is gone: keep a hash of the number, not the number
   try {

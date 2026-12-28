@@ -11,7 +11,9 @@ import { pickTrialNudge, nudgeCopy, nudgeStorageKey } from "@/lib/trialNudges";
 import { supportWhatsAppUrl } from "@/lib/support";
 import { tr, trv } from "@/lib/i18n/tr";
 
-export default function TrialNudge({ plan, tenantId, counts, suppress, quietKeys, onCopyLink, onOpenCashier, onContact, pc, pcDeep, pcTint, pcGrad }) {
+// onWant / blocked: at most one account banner at a time (lib/accountBanner.ts, owner decision 3). It reports whether it has something
+// to show, and waits while a more urgent banner is on screen.
+export default function TrialNudge({ plan, tenantId, counts, suppress, quietKeys, onCopyLink, onOpenCashier, onContact, pc, pcDeep, pcTint, pcGrad, onWant, blocked = false }) {
   const nudge = plan ? pickTrialNudge({ status: plan.status, trialStartedAt: plan.trialStartedAt }) : null;
   const storageKey = nudge ? nudgeStorageKey(tenantId, nudge.key) : null;
   // Hidden until we know: reading localStorage on the server would differ from the browser and flash the card.
@@ -21,10 +23,10 @@ export default function TrialNudge({ plan, tenantId, counts, suppress, quietKeys
     try { setDismissed(window.localStorage.getItem(storageKey) === "1"); } catch { setDismissed(false); }
   }, [storageKey]);
 
-  if (!nudge || dismissed || suppress) return null;
   // The day-1 and day-10 nudges say "send your link", which the 3-step card on Today already says (app/FirstBookingCard.jsx).
-  if (Array.isArray(quietKeys) && quietKeys.includes(nudge.key)) return null;
-  if (nudge.key === "day23" && plan.tone === "urgent") return null;
+  const wants = !!nudge && !dismissed && !suppress && !(Array.isArray(quietKeys) && quietKeys.includes(nudge.key)) && !(nudge.key === "day23" && plan.tone === "urgent");
+  useEffect(() => { onWant?.("trialNudge", wants); }, [wants, onWant]);
+  if (!wants || blocked) return null;
   const copy = nudgeCopy(nudge.key, counts || { appointments: 0, clients: 0 });
 
   const close = () => {

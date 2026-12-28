@@ -21,7 +21,7 @@ ok('the connect link redirects a signed-out browser to login with next, and logi
   const start = rd('app/api/facebook/oauth/start/route.ts');
   assert.match(start, /\/login\?next=\$\{encodeURIComponent\(back\)\}/);
   assert.match(start, /includes\('text\/html'\)/);
-  const login = rd('app/login/page.tsx');
+  const login = rd('app/login/LoginForm.tsx');
   assert.match(login, /^'use client'/);
   assert.match(login, /safeNext\(new URLSearchParams\(window\.location\.search\)\.get\('next'\), ''\)/);
 });

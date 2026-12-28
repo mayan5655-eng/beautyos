@@ -63,6 +63,16 @@ animation; everything on screen is a function of the clock, and the script steps
 it, so every run is identical. The rows are read from `app/LandingPage.jsx` (the video cannot drift from the page) and it
 refuses to render unless they total 10,068, the number its copy says. `--frame=16.5` writes one still for checking.
 
+## calculator-ad
+
+`node calculator-ad.mjs` writes a 20 s vertical ad for the public money calculator in each of the app's three languages:
+`out/calculator-ad-he.mp4`, `-ar.mp4`, `-en.mp4` (1080x1920, H.264, 30 fps). The hook ("clients who haven't been back in 3 months?"),
+the sum building up (20 x 250 ₪ = 5,000 ₪ waiting in your calendar), the monthly line (about 3,610 ₪), and the calculator's own
+address in that language. The numbers are the calculator's defaults run through `lib/moneyCalc.ts`, so the ad always shows what
+the page shows. `--lang=ar` renders one language; `--frame=8.8` writes one still per language. Stops if a brand font (or, for
+Arabic, Noto Sans Arabic from Google Fonts) did not load, or if any line runs off the frame. Put `?utm_source=instagram` (or
+`facebook`, `tiktok`) on the link you post, and leads and sign-ups from it are counted by source.
+
 ## welcome-motion
 
 `node welcome-motion.mjs --shots` captures real demo screens (AI calls blocked), then `node welcome-motion.mjs` renders the animated

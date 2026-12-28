@@ -104,10 +104,10 @@ ok('payments settings: a direct deposit AND a Grow deposit policy show a warning
 });
 
 // ── 4. help: the new tab is described ──────────────────────────────────────
-ok('help: Settings lists the new תשלומים tab', () => {
+ok('help: Settings lists the תשלומים וקבלות tab (renamed in owner decision 1)', () => {
   const settings = HELP_SECTIONS.find((s) => s.key === 'settings');
   assert.ok(settings);
-  const line = settings!.body.find((l) => l.includes('**תשלומים**'));
+  const line = settings!.body.find((l) => l.includes('**תשלומים וקבלות**'));
   assert.ok(line, 'a line for the תשלומים tab');
   assert.match(line!, /מקדמה/);
   noEmDash(line!, 'help line');

@@ -7,7 +7,11 @@
 // scopes every read by the tenant and client stored on the link's own row; nothing from the request but the token is used.
 // The script this page ships is one small beacon (OpenBeacon); the rest is server-rendered HTML.
 
+import type { Metadata } from 'next';
+import { cache } from 'react';
 import { createClient } from '@supabase/supabase-js';
+import { linkMetadata } from '@/lib/publicMeta';
+import { normalizeLang } from '@/lib/i18n/core';
 import { notFound } from 'next/navigation';
 import { loadPublicClientPage } from '@/lib/clientPageData';
 import { PublicPage, LineIcon } from '@/app/PublicChrome';
@@ -20,9 +24,20 @@ export const dynamic = 'force-dynamic';
 const admin = () =>
   createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, { auth: { persistSession: false, autoRefreshToken: false } });
 
+// One read per request: the metadata (the link preview's language) and the page share it.
+const loadOnce = cache((token: string) => loadPublicClientPage(admin(), token));
+
+/** The tab title and WhatsApp preview in her business's language; robots/referrer stay in layout.tsx. Hebrew when unreadable. */
+export async function generateMetadata({ params }: { params: Promise<{ token: string }> }): Promise<Metadata> {
+  try {
+    const res = await loadOnce(decodeURIComponent((await params).token));
+    return linkMetadata('clientPage', res.kind === 'ok' ? normalizeLang(res.page.lang) : 'he');
+  } catch { return linkMetadata('clientPage', 'he'); }
+}
+
 export default async function ClientResultsPage({ params }: { params: Promise<{ token: string }> }) {
   const { token } = await params;
-  const res = await loadPublicClientPage(admin(), decodeURIComponent(token));
+  const res = await loadOnce(decodeURIComponent(token));
   if (res.kind === 'gone') notFound();
   if (res.kind === 'error') {
     return (

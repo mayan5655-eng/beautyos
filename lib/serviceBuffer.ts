@@ -1,6 +1,6 @@
 // lib/serviceBuffer.ts
 //
-// "זמן הפסקה אחרי הטיפול": minutes she keeps free AFTER a treatment, to clean the bed, wash her hands, glance at the
+// "זמן בין טיפולים" (was "זמן הפסקה אחרי הטיפול" until owner decision 6, 2026-12-15): minutes she keeps free AFTER a treatment, to clean the bed, wash her hands, glance at the
 // next card. Without it the public page sold back-to-back slots and lib/scheduleGaps.ts could only WARN about them.
 //
 // ── Where the number comes from ────────────────────────────────────────────
@@ -110,6 +110,7 @@ export function clashesWithBuffer(
 
 /** Said when she set a per-service buffer before add_service_buffer_2026-11-05.sql ran: the save kept everything else. */
 export const SERVICE_BUFFER_PENDING_HE =
-  'זמן ההפסקה לשירות יישמר אחרי עדכון קטן במערכת שעוד לא הותקן. בינתיים אפשר לקבוע זמן הפסקה כללי ב״כללי קביעת תור״.';
-/** The label on every service row. */
-export const SERVICE_BUFFER_LABEL_HE = 'זמן הפסקה אחרי הטיפול (דקות)';
+  'הזמן בין טיפולים לשירות הזה יישמר אחרי עדכון קטן במערכת שעוד לא הותקן. בינתיים אפשר לקבוע זמן כללי בין טיפולים ב״כללי קביעת תור״.';
+/** The label on every service row. "זמן בין טיפולים", not "הפסקה" (owner decision 6, 2026-12-15): "הפסקה" also means her lunch
+ *  break and a pause of the whole business. The screen shows it through tr("זמן בין טיפולים (דקות)") with the same words. */
+export const SERVICE_BUFFER_LABEL_HE = 'זמן בין טיפולים (דקות)';

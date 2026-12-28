@@ -147,7 +147,7 @@ await ok('"תשלום חדש" offers "מכירת שובר מתנה" only while s
 // ── 10. one place for deposits ─────────────────────────────────────────────
 await ok('Settings > תשלומים is the one place for deposits; booking rules and the Grow card link there; same stored fields', () => {
   const app = read('app/beautyos.jsx');
-  assert.match(app, /\{k:"booking",l:"יומן ושירותים"\},\{k:"payments",l:"תשלומים"\}/);
+  assert.match(app, /\{k:"booking",l:"יומן ושירותים"\},\{k:"payments",l:"תשלומים וקבלות"\}/);
   assert.equal(screenFromSearch('?tab=settings&section=payments').section, 'payments', 'the section has its own link');
   assert.match(app, /\{inG\("payments"\)&&\(\(\)=>\{/);
   assert.match(app, /<PaymentsSettings rules=\{r\} setRule=\{setRule\}/);

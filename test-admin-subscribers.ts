@@ -129,10 +129,11 @@ ok('the page and the note route are gated first; non-admins get a plain 404', ()
 ok('the loader never reads a cosmetician\'s clients; the route writes only the notes table and never deletes', () => {
   // Since 2026-10-20 the reads live in lib/subscribersData.ts (shared with the morning digest); the loader only gates and sorts.
   const loader = strip(rd('app/dashboard/admin/subscribers/loader.ts')) + '\n' + strip(rd('lib/subscribersData.ts'));
-  const from = [...loader.matchAll(/\.from\('([^']+)'\)/g)].map((m) => m[1]).sort();
+  const from = [...loader.matchAll(/(?:\.from\(|readAllRows\(db, )'([^']+)'/g)].map((m) => m[1]).sort();
   assert.deepEqual([...new Set(from)], ['admin_tenant_contacts', 'billing_subscriptions', 'platform_admins', 'product_feedback', 'settings', 'tenants', 'wa_cloud_messages', 'whatsapp_messages']);
   // The two-week test counts the bot's replies (lib/pilotTest.ts): which business and what happened, never the text, phone or name.
-  assert.match(loader, /\.from\('whatsapp_messages'\)\.select\('tenant_id, status'\)\.eq\('type', 'ai_agent_reply'\)/);
+  // Paged (lib/pagedRead) and on the real column, message_type (2026-12-26: 'type' does not exist, so the read always failed).
+  assert.match(loader, /readAllRows\(db, 'whatsapp_messages', \{ columns: 'id, tenant_id, status',\s*filter: \(q: any\) => q\.eq\('message_type', 'ai_agent_reply'\)/);
   assert.doesNotMatch(loader, /message_body|recipient_phone|recipient_name/);
   assert.doesNotMatch(loader, /select\('\*'\)|\.insert\(|\.update\(|\.upsert\(|\.delete\(/);
   for (const line of loader.split('\n').filter((l) => /console\./.test(l))) assert.doesNotMatch(line, /phone|email|\$\{/, line);

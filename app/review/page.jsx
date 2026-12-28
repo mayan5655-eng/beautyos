@@ -94,7 +94,7 @@ export default function ReviewPage() {
       });
       const d = await res.json().catch(() => ({}));
       if (d?.success) { setState(d.alreadyReviewed ? "already" : "sent"); return; }
-      setErrorMsg(d?.error || tr("לא הצלחנו לשמור את הביקורת"));
+      setErrorMsg(d?.error ? tr(d.error) : tr("לא הצלחנו לשמור את הביקורת"));
     } catch {
       setErrorMsg(tr("לא הצלחנו לשמור את הביקורת. נא לנסות שוב."));
     } finally {
@@ -113,7 +113,7 @@ export default function ReviewPage() {
       });
       const d = await res.json().catch(() => ({}));
       if (res.status === 503 || d?.needsMigration) return "unavailable";
-      return d?.success ? "ok" : (d?.error || tr("לא הצלחנו לשמור. נא לנסות שוב."));
+      return d?.success ? "ok" : (d?.error ? tr(d.error) : tr("לא הצלחנו לשמור. נא לנסות שוב."));
     } catch {
       return tr("לא הצלחנו לשמור. נא לנסות שוב.");
     }

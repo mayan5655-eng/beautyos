@@ -14,7 +14,9 @@ import { createClient as createSessionClient } from '@/lib/supabase/server';
 import { requireActiveTenant } from '@/lib/planGuard';
 import { isDemoTenantId } from '@/lib/demoTenants';
 import { loadMonthFull } from '@/lib/monthlyFullLoad';
-import { parseMonthKey, defaultReportMonth, monthAllowed, availableMonths, monthlyPageOn, monthlyNoticeOn } from '@/lib/monthlyFull';
+import { parseMonthKey, defaultReportMonth, monthAllowed, availableMonths, monthlyPageOn, monthlyNoticeOn, withMonthLang } from '@/lib/monthlyFull';
+import { ownerTrFor } from '@/lib/i18n/ownerServerTr';
+import { langOfSettings } from '@/lib/i18n/core';
 
 export const dynamic = 'force-dynamic';
 
@@ -36,13 +38,15 @@ export async function GET(request: Request) {
     if (!month || !monthAllowed(month, now)) return NextResponse.json({ success: false, error: 'אפשר לפתוח רק את 12 החודשים האחרונים' }, { status: 400 });
 
     const admin = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, { auth: { autoRefreshToken: false, persistSession: false } });
-    const { data: settings, error: sErr } = await admin.from('settings').select('tenant_id, automations, business_tax_status').eq('tenant_id', tenantId).maybeSingle();
+    const { data: settings, error: sErr } = await admin.from('settings').select('tenant_id, automations, business_tax_status, branding').eq('tenant_id', tenantId).maybeSingle();
     if (sErr) throw new Error(`settings read failed: ${sErr.message}`);
     if (!monthlyPageOn(settings)) return NextResponse.json({ success: false, error: 'הדוח החודשי לא פעיל אצלך כרגע' }, { status: 404 });
 
-    const report = await loadMonthFull(admin, String(tenantId), settings, month, now);
+    // Her language for the sentences and month names (settings.branding.language).
+    const t = ownerTrFor(langOfSettings(settings));
+    const report = await loadMonthFull(admin, String(tenantId), settings, month, now, t);
     return NextResponse.json({
-      success: true, report, months: availableMonths(now),
+      success: true, report, months: withMonthLang(t, () => availableMonths(now)),
       noticeOn: monthlyNoticeOn(settings), needsStatus: !settings?.business_tax_status,
     }, { headers: { 'Cache-Control': 'no-store' } });
   } catch (e) {

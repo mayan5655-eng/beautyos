@@ -6,6 +6,7 @@ import MoneyCalculator from "../MoneyCalculator";
 import PublicAnalytics from "../../PublicAnalytics";
 import { COPY } from "@/lib/moneyCalc";
 import "../calculator.css";
+import { DocumentLang } from "@/lib/i18n/react";
 
 const c = COPY.ar;
 
@@ -19,6 +20,8 @@ export const metadata = {
 export default function CalculatorPageAr() {
   return (
     <>
+      {/* <html lang dir> follows the page (app/layout.tsx renders it Hebrew/RTL). */}
+      <DocumentLang lang="ar" />
       <PublicAnalytics />
       <MoneyCalculator lang="ar" />
     </>

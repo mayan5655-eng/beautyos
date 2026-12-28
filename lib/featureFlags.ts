@@ -116,7 +116,7 @@ const asObject = (v: unknown): Flags =>
 export function tenantFlags(settings: SettingsLike): Flags {
   const automations = asObject(settings?.automations);
   return {
-    ...asObject(automations.screens),
+    ...screensFlags(automations.screens),
     ...asObject(automations.feature_flags),
     ...asObject(settings?.feature_flags),
   };
@@ -218,6 +218,25 @@ export function voiceBookingVisible(settings: SettingsLike): boolean {
   return tenantFlags(settings).voice_booking === true;
 }
 
+/**
+ * Facebook connect, lead sync and the campaigns view: off until Meta approves the Facebook app (owner decision 2026-12-15).
+ * NEXT_PUBLIC_FB_CONNECT_ENABLED = "1" turns it on for every business. Hidden, not deleted: the help text that promises it is
+ * gated by this (lib/helpSections.ts gate "fbConnect"), and so are the connect button and the campaigns tab.
+ * The default reads process.env.NEXT_PUBLIC_FB_CONNECT_ENABLED literally, so Next inlines it in the browser.
+ */
+export function fbConnectEnabled(v: string | undefined = process.env.NEXT_PUBLIC_FB_CONNECT_ENABLED): boolean {
+  return String(v ?? '').trim() === '1';
+}
+
+/**
+ * Facebook connection for ONE business: on for everyone with NEXT_PUBLIC_FB_CONNECT_ENABLED=1, or for a single business with
+ * settings.automations.feature_flags.facebook_connect = true. The per-business switch is how the owner tests the Facebook
+ * features (My ads, campaign templates) on a test business while nobody else sees them.
+ */
+export function fbConnectVisible(settings: SettingsLike, env: string | undefined = process.env.NEXT_PUBLIC_FB_CONNECT_ENABLED): boolean {
+  return fbConnectEnabled(env) || tenantFlags(settings).facebook_connect === true;
+}
+
 export function legacyCampaignTextsVisible(settings: SettingsLike): boolean {
   return tenantFlags(settings).legacy_campaign_texts === true;
 }
@@ -236,3 +255,33 @@ export function legacyCampaignTextsVisible(settings: SettingsLike): boolean {
  *
  * Set the value back to false, or drop the key, to hide it again.
  */
+
+/**
+ * Campaign templates ("קמפיין חדש מתבנית", stage 3 of "המודעות שלי"): creating a paused campaign in HER ad account from a
+ * ready template. Needs ads_management, which Meta grants only to people with a role on the app until App Review approves
+ * it. So it is OFF for everyone, and turned on for one business by automations.feature_flags.campaign_templates = true (or the
+ * settings.feature_flags column) to test on the owner's own account, and for every business by
+ * NEXT_PUBLIC_CAMPAIGN_TEMPLATES = "1" only after Meta approves. Always also needs the Facebook connection itself (fbConnectEnabled).
+ */
+export function campaignTemplatesVisible(
+  settings: SettingsLike,
+  env: string | undefined = process.env.NEXT_PUBLIC_CAMPAIGN_TEMPLATES,
+  fbOn: boolean = fbConnectVisible(settings),
+): boolean {
+  if (!fbOn) return false;
+  return String(env ?? '').trim() === '1' || tenantFlags(settings).campaign_templates === true;
+}
+
+/**
+ * automations.screens is written by the tenant herself (the settings save lets her), so it may only HIDE a screen, or turn ON one of the
+ * few switches that are hers to turn on (the switchable tabs, the skin scan, the old texts). Any other true there is ignored: before
+ * 2026-12-26 a hand-made save with screens.facebook_connect / content_plan / voice_booking = true opened features the platform keeps off.
+ */
+const SCREENS_MAY_TURN_ON = new Set<string>(['packages', 'advisor', 'leads', 'protocols', 'community', 'skin_scan', 'legacy_campaign_texts']);
+function screensFlags(v: unknown): Flags {
+  const out: Flags = {};
+  for (const [k, val] of Object.entries(asObject(v))) {
+    if (val === false || SCREENS_MAY_TURN_ON.has(k)) out[k] = val;
+  }
+  return out;
+}

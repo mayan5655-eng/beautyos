@@ -8,6 +8,7 @@ import InAppBrowserBanner from "./in-app-browser-banner";
 import InstallPromptBanner from "./install-prompt-banner";
 import UpdateBanner from "./UpdateBanner";
 import { APP_URL } from "@/lib/appUrl";
+import { SKIP_LINK_TEXT } from "@/lib/i18n/core";
 import { preconnect } from "react-dom";
 
 // ── Self-hosted, not next/font/google ───────────────────────────────────────
@@ -270,6 +271,9 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
+/** Kalmea pages that also exist at <page>/ar and <page>/en (the homepage is /ar and /en itself). */
+const LANG_PAGES = ["signup", "login", "terms", "privacy", "accessibility", "calculator", "protocols", "bdika"];
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -287,6 +291,9 @@ export default function RootLayout({
     <html
       lang="he"
       dir="rtl"
+      // page-lang (below) sets lang/dir on Kalmea's Arabic and English pages before React hydrates; without this React would warn
+      // about the attribute it did not render. Only <html> attributes: the page content itself is rendered in its language already.
+      suppressHydrationWarning
       className={[
         cormorant.variable,
         heebo.variable,
@@ -299,6 +306,18 @@ export default function RootLayout({
       ].join(" ")}
     >
       <body className="min-h-full flex flex-col relative">
+        {/* The root layout is static and shared, so its <html> says Hebrew on every page. Kalmea's own Arabic and English pages
+            (sitePath: /ar, /en, /signup/ar, /terms/en, ...) get their language and direction here, while the page is still being
+            parsed: before the first paint, before any bundle, so screen readers and search engines' renderers read the right
+            language from the start (2026-12-16; before this, a hook set it only after hydration). Reading the request in the layout
+            instead would make every page dynamic. One sub-page is allowed (/protocols/welcome/ar). LANG_PAGES must list every Kalmea page that has an ar/en version
+            (test-site-i18n-lang.ts checks it against app/). Business pages set their language on their own. */}
+        <script
+          id="page-lang"
+          dangerouslySetInnerHTML={{
+            __html: `(function(){var m=location.pathname.match(/^\\/(?:(?:${LANG_PAGES.join("|")})(?:\\/[a-z-]+)?\\/)?(ar|en)\\/?$/);if(!m)return;var h=document.documentElement;h.lang=m[1];h.dir=m[1]==="en"?"ltr":"rtl"})();`,
+          }}
+        />
         <AttributionCapture />
         {/* Chromium fires beforeinstallprompt early - routinely before React
             has hydrated - and the event is gone the moment it goes unhandled.
@@ -340,7 +359,14 @@ export default function RootLayout({
             and were changed to <div>). flex-1 + flex-col keep it a drop-in
             for the body's own column, so a page that fills the screen still
             does. The install banners stay outside it: they are chrome. */}
-        <a href="#main-content" className="skip-link">דלגי לתוכן הראשי</a>
+        {/* suppressHydrationWarning: on Kalmea's ar/en pages the script below has already put the link's words in that language. */}
+        <a href="#main-content" className="skip-link" id="skip-link" suppressHydrationWarning>{SKIP_LINK_TEXT.he}</a>
+        <script
+          id="skip-link-lang"
+          dangerouslySetInnerHTML={{
+            __html: `(function(){var t=${JSON.stringify({ ar: SKIP_LINK_TEXT.ar, en: SKIP_LINK_TEXT.en })}[document.documentElement.lang];if(t)document.getElementById("skip-link").textContent=t})();`,
+          }}
+        />
         <main id="main-content" tabIndex={-1} className="flex flex-1 flex-col" style={{ outline: "none" }}>{children}</main>
         <InAppBrowserBanner />
         <IOSInstallBanner />

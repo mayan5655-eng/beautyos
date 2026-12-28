@@ -8,7 +8,7 @@
 
 import { createClient } from '@supabase/supabase-js';
 import { isAuthorizedCron, cronUnauthorized } from '@/lib/cronAuth';
-import { markCronRun } from '@/lib/cronHeartbeat.js';
+import { markCronRun, withCronFinish } from '@/lib/cronHeartbeat.js';
 import { autoConfig } from '@/lib/waCloud/autoConfig';
 import { runAutoMessages } from '@/lib/waCloud/autoRun';
 import { sendWhatsApp } from '@/lib/whatsapp';
@@ -21,7 +21,7 @@ import { APP_URL } from '@/lib/appUrl';
 export const dynamic = 'force-dynamic';
 export const maxDuration = 300;
 
-export async function GET(request: Request) {
+async function cronGet(request: Request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('wa-auto-messages');
   if (!autoConfig().enabled) return Response.json({ success: true, dormant: true });
@@ -59,6 +59,10 @@ export async function GET(request: Request) {
   }
 }
 
-export async function POST(request: Request) {
+async function cronPost(request: Request) {
   return GET(request);
 }
+
+// Each run's outcome (finished, ok, counts) goes to cron_runs for the hourly watchdog (lib/cronHeartbeat.js withCronFinish).
+export const GET = withCronFinish('wa-auto-messages', cronGet);
+export const POST = withCronFinish('wa-auto-messages', cronPost);

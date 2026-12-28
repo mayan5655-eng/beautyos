@@ -5,7 +5,7 @@
 import { createClient } from "@supabase/supabase-js";
 import { notifyOwner } from "../../../lib/ownerNotify.js";
 import { isAuthorizedCron, cronUnauthorized } from "../../../lib/cronAuth";
-import { markCronRun } from '../../../lib/cronHeartbeat.js';
+import { markCronRun, withCronFinish } from '../../../lib/cronHeartbeat.js';
 import { startMinute, endMinute } from "../../../lib/apptTime";
 import { isPersonal } from "../../../lib/calendarKind";
 import { isMissingColumnError } from "../../../lib/pgError";
@@ -15,8 +15,9 @@ import { describeMissed } from "../../../lib/cronFanout.js";
 import { sendWhatsApp } from "../../../lib/whatsapp";
 import { raiseOpsAlert } from "../../../lib/opsAlert.js";
 
-// 120 s ceiling: stop starting tenants at 60 s, none may run past 30 s.
-export const maxDuration = 120;
+// 180 s ceiling: stop starting tenants at 90 s (lib/eveningRun.js), none may run past 30 s, so it ends by 120 s and the alert
+// still has time (2026-12-26 scale audit: raised from 120 s / 60 s).
+export const maxDuration = 180;
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -37,7 +38,7 @@ async function alertOperator(text, severity = "error", details = null) {
   });
 }
 
-export async function POST(request) {
+async function cronPost(request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('send-owner-evening');
   try {
@@ -63,6 +64,10 @@ export async function POST(request) {
   }
 }
 
-export async function GET(request) {
+async function cronGet(request) {
   return POST(request);
 }
+
+// Each run's outcome (finished, ok, counts) goes to cron_runs for the hourly watchdog (lib/cronHeartbeat.js withCronFinish).
+export const GET = withCronFinish('send-owner-evening', cronGet);
+export const POST = withCronFinish('send-owner-evening', cronPost);

@@ -17,13 +17,13 @@ import { suggestPosts } from "@/lib/design/suggestions";
 import { holidayTemplates } from "@/lib/design/holidayTemplates";
 import { businessFieldsOf } from "@/lib/businessFields";
 import { reviewTargets, reviewMessage, todaysPost } from "@/lib/marketingToday";
-import { tr, trv } from "@/lib/i18n/tr";
+import { tr, trv, getActiveLang } from "@/lib/i18n/tr";
 
 const row = { display: "flex", alignItems: "center", gap: 10, padding: "11px 0", borderTop: "1px solid var(--line)" };
 const label = { flex: 1, minWidth: 0, fontSize: 14, color: "var(--ink)", lineHeight: 1.5 };
 const sub = { display: "block", fontSize: 12.5, color: "var(--brand-muted)" };
 
-export default function MarketingToday({ settings, appointments, clients, services, today, historyReady, coldCount, winbackDays, pageUrl, pc, pcTint, onOpenWinback, onOpenContent, toast }) {
+export default function MarketingToday({ settings, appointments, clients, services, today, historyReady, coldCount, winbackDays, pageUrl, pc, pcTint, onOpenWinback, onOpenContent, toast, style }) {
   const branding = settings?.branding && typeof settings.branding === "object" ? settings.branding : {};
   const businessName = String(settings?.business_name || "").trim();
   const googleUrl = /^https:\/\//i.test(String(settings?.review_url || "").trim()) ? String(settings.review_url).trim() : "";
@@ -91,7 +91,7 @@ export default function MarketingToday({ settings, appointments, clients, servic
   const hasAnyLink = (links && Object.keys(links).length > 0) || !!googleUrl;
 
   return (
-    <section className="glass-card card-boxed" aria-label={tr("שיווק היום")} data-testid="marketing-today" style={{ padding: "14px 17px 6px", marginBottom: 12, maxWidth: 1180, marginInline: "auto" }}>
+    <section className="glass-card card-boxed" aria-label={tr("שיווק היום")} data-testid="marketing-today" style={{ padding: "14px 17px 6px", marginBottom: 12, maxWidth: 1180, marginInline: "auto", ...style }}>
       <p style={{ fontFamily: "var(--font-frank),'Frank Ruhl Libre',serif", fontWeight: 700, fontSize: 17, color: "var(--ink)", margin: "0 0 4px" }}>{tr("שיווק היום")}</p>
 
       {showWinback && (
@@ -130,7 +130,7 @@ export default function MarketingToday({ settings, appointments, clients, servic
                 </p>
               )}
               {!linksBusy && links !== null && (showAll ? targets : targets.slice(0, REVIEWS_FIRST)).map((t) => {
-                const href = waLink(t.phone, reviewMessage({ name: t.name, businessName, link: links[t.appointmentId] || null, googleUrl }));
+                const href = waLink(t.phone, reviewMessage({ name: t.name, businessName, link: links[t.appointmentId] || null, googleUrl, lang: getActiveLang() }));
                 return (
                   <div key={t.clientId} style={{ display: "flex", alignItems: "center", gap: 8, padding: "6px 0" }}>
                     <span style={{ flex: 1, minWidth: 0, fontSize: 14, color: "var(--ink)", overflowWrap: "anywhere" }}>{t.name || tr("לקוחה")}</span>

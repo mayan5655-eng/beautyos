@@ -16,19 +16,25 @@
 import { createClient } from "@supabase/supabase-js";
 import { notifyOwner } from "../../../lib/ownerNotify.js";
 import { isAuthorizedCron, cronUnauthorized } from "../../../lib/cronAuth";
-import { markCronRun } from '../../../lib/cronHeartbeat.js';
-import { fanOut } from "../../../lib/cronFanout.js";
+import { markCronRun, withCronFinish } from '../../../lib/cronHeartbeat.js';
+import { fanOut, describeMissed } from "../../../lib/cronFanout.js";
+import { raiseOpsAlert } from "../../../lib/opsAlert.js";
 import { readAllRows } from "../../../lib/pagedRead.js";
+import { closedTenantIds } from "../../../lib/tenantActive.ts";
 import { liveReceipts } from "../../../lib/till";
 import { resolveGoals, goalProgress } from "../../../lib/goals";
 import { buildWeeklyReport } from "../../../lib/weeklyReport";
 import { sourceLabelHe } from "../../../lib/leadSources";
 import { isPersonal } from "../../../lib/calendarKind";
-import { buildDigest, digestCronSlot, DIGEST_TITLE } from "../../../lib/weeklyDigest";
+import { buildDigest, digestCronSlot, DIGEST_TITLE, withDigestLang } from "../../../lib/weeklyDigest";
+import { ownerTrFor } from "../../../lib/i18n/ownerServerTr.ts";
+import { langOfSettings } from "../../../lib/i18n/core.ts";
 import { loadDigestInput } from "../../../lib/weeklyDigestLoad";
 import { isYomTov } from "../../../lib/greetings/calendar.ts";
 
-export const maxDuration = 120;
+// 180 s ceiling: stop starting businesses at 90 s, none may run past 30 s, so the run ends by 120 s on its own terms and the
+// alert below still has time (2026-12-26 scale audit: was 120 s with a 60 s budget and no alert).
+export const maxDuration = 180;
 
 const supabase = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY);
 
@@ -116,14 +122,15 @@ async function alreadySent(tenantId, now) {
 async function digestFor(row, now) {
   if (await alreadySent(row.tenant_id, now)) return "duplicate";
   const input = await loadDigestInput(supabase, row.tenant_id, row, now, isYomTov);
-  const d = buildDigest(input);
+  // In her language (settings.branding.language, read with the row): the push body; the title is translated by notifyOwner.
+  const d = withDigestLang(ownerTrFor(langOfSettings(row)), () => buildDigest(input));
   if (!d) return "empty";
   // whatsapp: false, the digest never goes out as a WhatsApp, whatever owner_alert_whatsapp says.
   await notifyOwner({ tenantId: row.tenant_id, kind: "weekly_report", title: DIGEST_TITLE, body: d.body, settingsRow: row, url: "/dashboard/digest", whatsapp: false });
   return "sent";
 }
 
-export async function POST(request) {
+async function cronPost(request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('send-weekly-report');
   try {
@@ -134,7 +141,9 @@ export async function POST(request) {
     const s = await readAllRows(supabase, "settings", { columns: "tenant_id, business_phone, branding, automations, business_hours, working_days, working_hours_start, working_hours_end", order: "tenant_id" });
     if (s.error) throw new Error(`settings read failed: ${s.error.message}`);
     if (!s.complete) throw new Error(`settings could not be read completely (${s.fetched}/${s.total})`);
+    const closed = await closedTenantIds(supabase, (s.data || []).map((r) => r.tenant_id));
     const wanted = (s.data || []).filter((r) => {
+      if (closed.has(String(r.tenant_id))) return false;
       const a = r.automations && typeof r.automations === "object" ? r.automations : {};
       return a.weekly_report === true && a.paused !== true;
     });
@@ -147,7 +156,16 @@ export async function POST(request) {
       if (!body) return "empty";
       await notifyOwner({ tenantId: r.tenant_id, kind: "weekly_report", title: "השבוע שעבר בקצרה", body, settingsRow: r });
       return "sent";
-    }, { keyOf: (r) => r.tenant_id, concurrency: 4, budgetMs: 60_000, itemTimeoutMs: 30_000, now: () => Date.now() });
+    }, { keyOf: (r) => r.tenant_id, concurrency: 4, budgetMs: 90_000, itemTimeoutMs: 30_000, now: () => Date.now() });
+
+    const missed = describeMissed("סיכום שבועי", summary);
+    if (missed) {
+      console.error(`[weekly-report] INCOMPLETE ${JSON.stringify(summary)}`);
+      // Log + admin panel only: this route never touches WhatsApp (the digest is in-app and push).
+      await raiseOpsAlert({
+        db: supabase, source: "send-weekly-report", severity: "error", message: missed, details: { fanout: summary },
+      });
+    }
 
     return Response.json({ success: summary.complete, sent: outcomes.filter((o) => o.value === "sent").length, fanout: summary }, { status: summary.complete ? 200 : 207 });
   } catch (e) {
@@ -156,6 +174,10 @@ export async function POST(request) {
   }
 }
 
-export async function GET(request) {
+async function cronGet(request) {
   return POST(request);
 }
+
+// Each run's outcome (finished, ok, counts) goes to cron_runs for the hourly watchdog (lib/cronHeartbeat.js withCronFinish).
+export const GET = withCronFinish('send-weekly-report', cronGet);
+export const POST = withCronFinish('send-weekly-report', cronPost);

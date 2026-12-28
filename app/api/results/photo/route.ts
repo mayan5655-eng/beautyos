@@ -1,8 +1,10 @@
 // POST /api/results/photo  { action: 'sign' | 'publish' | 'remove', paths: string[], bucket?: 'private' | 'public' }
 // Before/after photos (app/ResultsManager.jsx, 2026-11-16 audit). A new photo is uploaded from the browser to the PRIVATE bucket,
-// under <her tenant>/results/. Everything after that runs here, with the service role, because the storage policies do not let a
-// signed-in owner read back or delete those objects from the browser (checked against production 2026-11-16: upload works, sign /
-// download / remove find nothing):
+// under <her tenant>/results/. Everything after that runs here, with the service role. Written when the storage policies did not let a
+// signed-in owner read back or delete those objects from the browser (production 2026-11-16: upload works, sign / download / remove
+// find nothing). supabase/migrations/client_images_tenant_folder_2026-12-27.sql adds tenant-folder SELECT/DELETE policies, so the
+// browser can now sign and remove in its own folder too (SignedImage in app/beautyos.jsx); this route stays the path for results
+// because `publish` copies into the PUBLIC bucket and `remove` deletes there, and the public bucket has no browser delete policy:
 //   sign     a short-lived link to show her a private draft photo
 //   publish  her consent record is complete: the photo moves to the public bucket (same name), the private copy goes
 //   remove   a photo that was replaced, cancelled or deleted is removed (private or public bucket)

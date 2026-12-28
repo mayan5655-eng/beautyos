@@ -4,9 +4,11 @@
 // "שובר מתנה" on her public page. Asks /api/vouchers/public?shop= AFTER the page has loaded, so her page never waits on it, and
 // renders nothing unless gift vouchers can be bought online right now (the platform flag, her switch, Grow connected).
 import { useEffect, useState } from 'react';
-import { tr } from "@/lib/i18n/tr";
+// useTr: her business's language from the page's <LangProvider> (the owner's global tr() is never set on a public page).
+import { useTr } from "@/lib/i18n/useTr";
 
 export default function GiftVoucherLink({ tenantId }: { tenantId: string }) {
+  const tr = useTr();
   const [href, setHref] = useState<string | null>(null);
   useEffect(() => {
     let live = true;

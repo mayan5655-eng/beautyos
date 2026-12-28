@@ -18,6 +18,20 @@ import { incomeTotals } from './incomePeriod.js';
 import { isVoucherSaleReceipt } from './giftVouchers.ts';
 import { isProductOnlyReceipt, productShares } from './products.ts';
 import { tenantFlags } from './featureFlags.ts';
+import { trWith, type Args } from "./i18n/tr.ts";
+// Her words in HER language (i18n audit 2026-12-15). The API route and the cron run the build inside withMonthLang(ownerTrFor(lang), ...)
+// (lib/i18n/ownerServerTr.ts), which sets the language for the length of that SYNCHRONOUS call only, so no other request can
+// see it; anywhere else this file speaks Hebrew, exactly as before. tr() keys are collected by scripts/i18n-extract.mjs.
+type LangT = (he: string, args?: Args) => string;
+const HE_T: LangT = (he, args) => trWith(null, he, args);
+let current: LangT = HE_T;
+const tr = (he: string, args?: Args): string => current(he, args);
+/** Runs `fn` (synchronous) with this file's words in the language of `t`. */
+export function withMonthLang<R>(t: LangT | null | undefined, fn: () => R): R {
+  const prev = current;
+  current = t || HE_T;
+  try { return fn(); } finally { current = prev; }
+}
 
 export const MONTHS_HE = ['ינואר', 'פברואר', 'מרץ', 'אפריל', 'מאי', 'יוני', 'יולי', 'אוגוסט', 'ספטמבר', 'אוקטובר', 'נובמבר', 'דצמבר'];
 /** "Haven't come back": last visit between 60 days and a year ago, and nothing booked ahead. */
@@ -30,7 +44,7 @@ export const MONTHLY_FLAG = 'monthly_report_page';
 export type MonthRef = { year: number; month: number }; // month 0-based
 
 export const monthKey = (m: MonthRef) => `${m.year}-${String(m.month + 1).padStart(2, '0')}`;
-export const monthLabel = (m: MonthRef) => `${MONTHS_HE[m.month]} ${m.year}`;
+export const monthLabel = (m: MonthRef) => `${tr(MONTHS_HE[m.month])} ${m.year}`;
 
 export function parseMonthKey(v: unknown): MonthRef | null {
   const r = /^(\d{4})-(\d{2})$/.exec(String(v ?? '').trim());
@@ -55,7 +69,7 @@ export function availableMonths(now: Date, back = MONTHS_BACK): { key: string; l
   const out: { key: string; label: string; current: boolean }[] = [];
   let m = currentMonth(now);
   for (let i = 0; i <= back; i++) {
-    out.push({ key: monthKey(m), label: i === 0 ? `${MONTHS_HE[m.month]} עד היום` : monthLabel(m), current: i === 0 });
+    out.push({ key: monthKey(m), label: i === 0 ? tr("{0} עד היום", [tr(MONTHS_HE[m.month])]) : monthLabel(m), current: i === 0 });
     m = previousMonth(m.year, m.month);
   }
   return out;
@@ -122,7 +136,8 @@ export type MonthFull = {
   headline: string;
 };
 
-const nis = (x: number) => `₪${Math.round(x).toLocaleString('he-IL')}`;
+// en-US grouping: Western digits with commas, the same as he-IL gave, in every language.
+const nis = (x: number) => `₪${Math.round(x).toLocaleString('en-US')}`;
 const notAVisit = (r: ReportReceipt) => isVoucherSaleReceipt(r) || isProductOnlyReceipt(r);
 const isVisit = (a: FullAppt) => a.kind !== 'personal' && a.confirmation_status !== 'cancelled' && a.confirmation_status !== 'no_show';
 const dayN = (key: string) => israelDay(`${key.slice(0, 10)}T12:00:00Z`)?.n ?? NaN;
@@ -224,7 +239,7 @@ export function buildMonthFull(i: {
     if (!c || c.status === 'archived' || bookedAhead.has(cid)) continue;
     const ago = today.n - dayN(last);
     // More than her win-back period, the same rule as the win-back list (isColdClient: days > period).
-    if (ago > lapsedMin && ago <= LAPSED_MAX_DAYS) lapsedAll.push({ id: cid, name: String(c.name || '').trim() || 'לקוחה', phone: String(c.phone || ''), lastVisit: last, days: ago });
+    if (ago > lapsedMin && ago <= LAPSED_MAX_DAYS) lapsedAll.push({ id: cid, name: String(c.name || '').trim() || tr("לקוחה"), phone: String(c.phone || ''), lastVisit: last, days: ago });
   }
   lapsedAll.sort((a, b) => a.days - b.days || a.name.localeCompare(b.name, 'he'));
 
@@ -252,22 +267,22 @@ export function buildMonthFull(i: {
     vouchers = { soldCount: sold.length, soldAmount: Math.round(sum(sold)), redeemedCount, redeemedAmount };
   }
 
-  const monthName = MONTHS_HE[m.month];
-  const prevName = MONTHS_HE[prev.month];
+  const monthName = tr(MONTHS_HE[m.month]);
+  const prevName = tr(MONTHS_HE[prev.month]);
   const netOfVat = i.status !== 'exempt';
   const hasData = income.cur > 0 || visits > 0;
-  const where = isCurrent ? `מתחילת ${monthName}` : `ב${monthName}`;
-  const vatNote = netOfVat ? ' (לפני מע"מ)' : '';
+  const where = isCurrent ? tr("מתחילת {0}", [monthName]) : tr("ב{0}", [monthName]);
+  const vatNote = netOfVat ? tr(" (לפני מע\"מ)") : '';
   let headline: string;
-  if (!hasData) headline = isCurrent ? `עוד לא נרשמו ביקורים או תשלומים ב${monthName}.` : `ב${monthName} לא נרשמו ביקורים או תשלומים.`;
-  else if (income.pct === null) headline = `${where} הכנסת ${nis(income.cur)}${vatNote}.`;
-  else if (income.dir === 'same') headline = `${where} הכנסת ${nis(income.cur)}${vatNote}, בערך כמו ${isCurrent ? `באותם ימים ב${prevName}` : `ב${prevName}`}.`;
-  else headline = `${where} הכנסת ${nis(income.cur)}${vatNote}, ${income.pct}% ${income.dir === 'up' ? 'יותר' : 'פחות'} ${isCurrent ? `מאותם ימים ב${prevName}` : `מ${prevName}`}.`;
+  if (!hasData) headline = isCurrent ? tr("עוד לא נרשמו ביקורים או תשלומים ב{0}.", [monthName]) : tr("ב{0} לא נרשמו ביקורים או תשלומים.", [monthName]);
+  else if (income.pct === null) headline = tr("{0} הכנסת {1}{2}.", [where, nis(income.cur), vatNote]);
+  else if (income.dir === 'same') headline = tr("{0} הכנסת {1}{2}, בערך כמו {3}.", [where, nis(income.cur), vatNote, isCurrent ? tr("באותם ימים ב{0}", [prevName]) : tr("ב{0}", [prevName])]);
+  else headline = tr("{0} הכנסת {1}{2}, {3}% {4} {5}.", [where, nis(income.cur), vatNote, income.pct, income.dir === 'up' ? tr('יותר') : tr('פחות'), isCurrent ? tr("מאותם ימים ב{0}", [prevName]) : tr("מ{0}", [prevName])]);
 
   return {
     key: monthKey(m), monthName, year: m.year, label: monthLabel(m), isCurrent, days,
-    prevLabel: isCurrent ? `${days === 1 ? 'היום הראשון' : `${days} הימים הראשונים`} של ${prevName}` : prevName,
-    prevName, inPrev: isCurrent ? `באותם ימים ב${prevName}` : `ב${prevName}`,
+    prevLabel: isCurrent ? tr("{0} של {1}", [days === 1 ? tr('היום הראשון') : tr('{0} הימים הראשונים', [days]), prevName]) : prevName,
+    prevName, inPrev: isCurrent ? tr("באותם ימים ב{0}", [prevName]) : tr("ב{0}", [prevName]),
     prevIsPartial: isCurrent, netOfVat, hasData, income,
     visits: compareMonths(visits, prevVisits), newClients, returningClients, noShows, avgPerVisit, top,
     lapsed: { count: lapsedAll.length, minDays: lapsedMin, clients: lapsedAll.slice(0, LAPSED_SHOWN) },
@@ -278,12 +293,12 @@ export function buildMonthFull(i: {
 /** The note on the 1st: one paragraph, only for a month with something in it. */
 export function monthlyNotice(r: MonthFull): { title: string; body: string } | null {
   if (!r.hasData) return null;
-  const parts = [`ב${r.monthName} הכנסת ${nis(r.income.cur)}${r.netOfVat ? ' (לפני מע"מ)' : ''}, ${r.visits.cur === 1 ? 'ביקור אחד' : `${r.visits.cur} ביקורים`}.`];
-  if (r.top[0]) parts.push(`הטיפול שהכניס הכי הרבה: ${r.top[0].name}.`);
-  if (r.bot) parts.push(r.bot.bookings === 1 ? 'בוט הווטסאפ הביא תור אחד.' : `בוט הווטסאפ הביא ${r.bot.bookings} תורים.`);
-  if (r.lapsed.count > 0) parts.push(r.lapsed.count === 1 ? `לקוחה אחת לא חזרה כבר יותר מ-${r.lapsed.minDays} ימים.` : `${r.lapsed.count} לקוחות לא חזרו כבר יותר מ-${r.lapsed.minDays} ימים.`);
-  parts.push('הדוח המלא מחכה לך 🌸');
-  return { title: `הדוח החודשי שלך: ${r.monthName}`, body: parts.join(' ') };
+  const parts = [tr("ב{0} הכנסת {1}{2}, {3}.", [r.monthName, nis(r.income.cur), r.netOfVat ? tr(' (לפני מע"מ)') : '', r.visits.cur === 1 ? tr('ביקור אחד') : tr('{0} ביקורים', [r.visits.cur])])];
+  if (r.top[0]) parts.push(tr("הטיפול שהכניס הכי הרבה: {0}.", [r.top[0].name]));
+  if (r.bot) parts.push(r.bot.bookings === 1 ? tr("בוט הווטסאפ הביא תור אחד.") : tr("בוט הווטסאפ הביא {0} תורים.", [r.bot.bookings]));
+  if (r.lapsed.count > 0) parts.push(r.lapsed.count === 1 ? tr("לקוחה אחת לא חזרה כבר יותר מ-{0} ימים.", [r.lapsed.minDays]) : tr("{0} לקוחות לא חזרו כבר יותר מ-{1} ימים.", [r.lapsed.count, r.lapsed.minDays]));
+  parts.push(tr("הדוח המלא מחכה לך 🌸"));
+  return { title: tr("הדוח החודשי שלך: {0}", [r.monthName]), body: parts.join(' ') };
 }
 
 type FlagSettings = { automations?: unknown; feature_flags?: unknown } | null | undefined;

@@ -8,6 +8,7 @@
 // Multi-tenant: business context is loaded from the logged-in user's tenant.
 
 import { capNoticeOf } from '@/lib/ai/capMessages'
+import { ownerLangOf, aiLanguageLine } from '@/lib/i18n/ownerServerTr'
 import { MODELS, EFFORT } from '@/lib/ai/models'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
@@ -84,6 +85,8 @@ export async function POST(request: NextRequest) {
     // Tenant scoping lives inside loadBusinessProfile: every query there is
     // .eq('tenant_id', tenantId), and it returns {} for a null tenantId.
     const profile = await loadBusinessProfile(supabase, tenantId)
+    // The script and caption in her business's language (aiLanguageLine is '' for Hebrew: the prompt is unchanged).
+    const langLine = aiLanguageLine(await ownerLangOf(supabase, tenantId))
 
     const businessName = profile.business_name || 'העסק'
     const servicesText = (profile.services || []).map((s) => `- ${s}`).join('\n')
@@ -176,7 +179,7 @@ ${GROUNDING_RULES}
         model: MODELS.writer,
         max_tokens: 16000,
         output_config: { effort: EFFORT.writer },
-        messages: [{ role: 'user', content: prompt + (correction ? `\n\n${correction}` : '') }],
+        messages: [{ role: 'user', content: prompt + langLine + (correction ? `\n\n${correction}` : '') }],
       }, { tenantId, callSite: 'marketing/reel' })
       const textBlock = message.content.find((b) => b.type === 'text')
       let reel: unknown = null

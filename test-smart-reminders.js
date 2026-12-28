@@ -29,6 +29,7 @@ import {
   pooled,
   dateNDaysAgo,
   DEFAULT_CAPS,
+  runCapFor,
   TYPE_PRIORITY,
   computeLastVisits,
   winbackLogRow,
@@ -52,6 +53,7 @@ const group = (n) => console.log(`\n── ${n} ${'─'.repeat(Math.max(0, 56 - 
 
 function makeDb(tables) {
   const counts = { total: 0, byTable: {} };
+  let seq = 0;
   const api = {
     counts,
     from(table) {
@@ -63,11 +65,21 @@ function makeDb(tables) {
         order() { return chain; },
         eq(col, val) { rows = rows.filter((r) => r[col] === val); return chain; },
         in(col, vals) { rows = rows.filter((r) => vals.includes(r[col])); return chain; },
+        gte(col, val) { rows = rows.filter((r) => String(r[col]) >= String(val)); return chain; },
         range(from, to) {
           const slice = rows.slice(from, to + 1);
           return Promise.resolve({ data: slice, error: null, count: rows.length });
         },
-        insert(row) { tables[table] = tables[table] || []; tables[table].push(row); return Promise.resolve({ error: null }); },
+        // insert: awaitable as before, or .select('id').maybeSingle() for the claim-before-send (each row gets an id).
+        insert(row) {
+          tables[table] = tables[table] || [];
+          const stored = { id: `${table}-${++seq}`, ...row };
+          tables[table].push(stored);
+          const done = Promise.resolve({ error: null });
+          return { then: (res, rej) => done.then(res, rej), select: () => ({ maybeSingle: () => Promise.resolve({ data: { id: stored.id }, error: null }) }) };
+        },
+        limit(n) { return Promise.resolve({ data: rows.slice(0, n), error: null }); },
+        delete() { let gone = (r) => true; const d = { eq(col, val) { const prev = gone; gone = (r) => prev(r) && r[col] === val; return d; }, then(res) { const arr = tables[table] || []; for (let i = arr.length - 1; i >= 0; i--) if (gone(arr[i])) arr.splice(i, 1); return Promise.resolve({ error: null }).then(res); } }; return d; },
         then(res) { return Promise.resolve({ data: rows, error: null }).then(res); },
       };
       return chain;
@@ -122,7 +134,8 @@ group('selectWithCaps');
   const mk = (tenant, i, type = 'winback') => ({ tenantId: tenant, clientId: `${tenant}-${i}`, type, referenceId: 'r', client: {} });
   const many = [];
   for (let t = 0; t < 50; t++) for (let i = 0; i < 100; i++) many.push(mk(`t${String(t).padStart(2, '0')}`, i));
-  const { selected, deferred } = selectWithCaps(many, DEFAULT_CAPS);
+  // A run bounded at 200 (maxPerRun): the global cap still binds and is still spread.
+  const { selected, deferred } = selectWithCaps(many, { ...DEFAULT_CAPS, maxPerRun: 200 });
   eq('global cap respected', selected.length, 200);
   eq('nothing lost - selected + deferred = input', selected.length + deferred.length, many.length);
 
@@ -205,9 +218,12 @@ group('50 tenants x 200 clients, live send path');
 
   console.log(`     candidates ${stats.considered}, selected ${stats.selected}, deferred ${stats.deferredByCap}, sent ${stats.sent}, queries ${stats.queries}, ${ms} ms`);
   eq('4,000 winback candidates found', stats.candidates.winback, 4000);
-  eq('sends capped at 200', sender.calls.length, DEFAULT_CAPS.perRun);
-  eq('stats.sent matches actual sends', stats.sent, DEFAULT_CAPS.perRun);
-  eq('the rest deferred, not dropped', stats.deferredByCap, 4000 - 200);
+  // The global cap scales with the businesses that have candidates (2026-12-26): 50 x 20 = 1000, bounded at maxPerRun.
+  const cap = runCapFor(DEFAULT_CAPS, 50);
+  eq('global cap scales with businesses, bounded', cap, Math.min(DEFAULT_CAPS.maxPerRun, 50 * DEFAULT_CAPS.perTenant));
+  eq('sends capped at the run cap', sender.calls.length, cap);
+  eq('stats.sent matches actual sends', stats.sent, cap);
+  eq('the rest deferred, not dropped', stats.deferredByCap, 4000 - cap);
   eq('selected + deferred = eligible', stats.selected + stats.deferredByCap, 4000);
 
   const perTenant = {};
@@ -216,7 +232,7 @@ group('50 tenants x 200 clients, live send path');
   eq('all 50 tenants got some', Object.keys(perTenant).length, 50);
   ok('every send had a phone number', sender.calls.every((c) => !!c.phone));
   ok('every send is tagged auto_*', sender.calls.every((c) => String(c.type).startsWith('auto_')));
-  eq('log rows written = sends', w.auto_reminders_log.length, DEFAULT_CAPS.perRun);
+  eq('log rows written = sends', w.auto_reminders_log.length, cap);
 }
 
 // ── 5. idempotency: a second run does not re-send ──────────────────────────

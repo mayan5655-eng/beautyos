@@ -14,7 +14,8 @@ import { createCharge } from '@/lib/grow/service';
 import { supabaseGrowRepo } from '@/lib/grow/repo';
 import { walletAsCreds } from '@/lib/grow/wallet';
 import { isPayMethod } from '@/lib/grow/methods';
-import { isRequestKind, requestDescription, requestMessageHe, requestWaLink } from '@/lib/grow/paymentRequest';
+import { isRequestKind, requestDescription, requestMessage, requestWaLink } from '@/lib/grow/paymentRequest';
+import { langOfSettings } from '@/lib/i18n/core';
 import { admin, caller, tableMissing, DEMO_NOTE } from '../_shared';
 
 export async function POST(request: Request) {
@@ -33,7 +34,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ success: false, error: 'שגיאה, נסי שוב' }, { status: 500 });
   }
   if (!acc.data || acc.data.enabled !== true) {
-    return NextResponse.json({ success: false, code: 'account-not-connected', error: 'כדי לשלוח בקשת תשלום צריך לחבר ולהפעיל את Grow בהגדרות > חיבורים.' }, { status: 409 });
+    return NextResponse.json({ success: false, code: 'account-not-connected', error: 'כדי לשלוח בקשת תשלום צריך לחבר ולהפעיל את Grow בהגדרות > תשלומים וקבלות.' }, { status: 409 });
   }
 
   const b = (await request.json().catch(() => ({}))) as Record<string, unknown>;
@@ -42,7 +43,7 @@ export async function POST(request: Request) {
   if (!clientId) return NextResponse.json({ success: false, error: 'בחרי לקוחה' }, { status: 400 });
   const [{ data: client }, { data: st }] = await Promise.all([
     db.from('clients').select('id, name, phone').eq('tenant_id', c.tenantId).eq('id', clientId).maybeSingle(),
-    db.from('settings').select('business_name').eq('tenant_id', c.tenantId).maybeSingle(),
+    db.from('settings').select('business_name, branding').eq('tenant_id', c.tenantId).maybeSingle(),
   ]);
   if (!client) return NextResponse.json({ success: false, error: 'הלקוחה לא נמצאה' }, { status: 404 });
 
@@ -70,6 +71,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ success: false, code: result.code, error: result.message }, { status });
   }
   const amount = Number(b.amount);
-  const message = requestMessageHe({ clientName: client.name, businessName: st?.business_name, amount, kind: b.kind, url: result.url });
+  // In the business's language (settings.branding.language): the client reads it. Hebrew is the message it always was.
+  const message = requestMessage({ clientName: client.name, businessName: st?.business_name, amount, kind: b.kind, url: result.url, lang: langOfSettings(st) });
   return NextResponse.json({ success: true, paymentId: result.paymentId, url: result.url, message, waLink: requestWaLink(client.phone, message) });
 }

@@ -444,7 +444,7 @@ await ok('security: owner routes resolve her tenant and plan before any service-
     assert.ok(src.includes('isDemoTenantId(String(tenantId))'), `${f}: demo tenant exception pattern`);
   }
   const cron = rd('app/api/send-monthly-report/route.js');
-  const post = cron.slice(cron.indexOf('export async function POST'));
+  const post = cron.slice(cron.indexOf('async function cronPost'));
   assert.ok(post.indexOf('if (!isAuthorizedCron(request)) return cronUnauthorized();') < post.indexOf('markCronRun'), 'auth before anything else');
   assert.ok(cron.includes('whatsapp: false') && !/phone/.test(post.replace(/business_phone/g, '')), 'no client phone in the note');
   assert.ok(post.includes('error: "internal"'), 'no error detail in the response');

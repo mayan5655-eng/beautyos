@@ -38,7 +38,7 @@ ok('the fee logic honours it: no fee, and a deposit goes back in money, never as
 });
 
 ok('terms: the cancellation right and tips', () => {
-  const t = raw('app/terms/page.tsx');
+  const t = raw('app/terms/TermsDoc.tsx');
   assert.ok(t.includes('לא יעלו על 5% מהמחיר') && t.includes('או 100 ₪, הנמוך מביניהם'));
   assert.ok(t.includes('טיפ שנרשם בתשלום שייך לעסק'));
   assert.ok(t.includes('A tip added to a payment'));
@@ -65,7 +65,7 @@ console.log(`audit four: ${n} ok`);
 
 // The privacy policy gaps (2026-11-16 audit): where the data is, how long it is kept, and who to complain to.
 {
-  const p = (fs.readFileSync('app/privacy/page.tsx', { encoding: 'utf8', raw: true } as never) as unknown as string).replace(/\r\n/g, '\n');
+  const p = (fs.readFileSync('app/privacy/PrivacyDoc.tsx', { encoding: 'utf8', raw: true } as never) as unknown as string).replace(/\r\n/g, '\n');
   assert.ok(p.includes('id="abroad"') && p.includes('בסינגפור') && p.includes('התשס&quot;א-2001'), 'transfer abroad');
   assert.ok(p.includes('שום דבר לא נמחק') && p.includes('נשמרות 7 שנים'), 'retention as it really works');
   assert.ok(p.includes('לרשות להגנת הפרטיות במשרד המשפטים') && p.includes('Privacy Protection Authority'), 'the regulator');

@@ -106,7 +106,7 @@ await ok('payment link: https only, nothing when unset', () => {
   assert.equal(planPayUrl('javascript:alert(1)'), null);
   assert.equal(planPayUrl('not a url'), null);
   assert.equal(planPayUrl(' https://www.bitpay.co.il/app/me/ABC '), 'https://www.bitpay.co.il/app/me/ABC');
-  assert.equal(planPayCtaHe(349), 'לתשלום המנוי, 349 ₪ לחודש');
+  assert.equal(planPayCtaHe(349), 'לתשלום המנוי, 349 ₪ לחודש');
   assert.match(PLAN_PAY_HINT_HE, /וואטסאפ/);
 });
 
@@ -114,10 +114,10 @@ await ok('closed screen and banner show the pay button only when the link is set
   const s = read('app/PlanBlockedScreen.jsx');
   assert.match(s, /const payUrl = showPrice \? planPayUrl\(\) : null;/);
   assert.match(s, /\{payUrl \? \(\s*<a\s+href=\{payUrl\}/);
-  assert.match(s, /blockedClientsNoteHe\(plan \? publicGraceEndsAt\(plan\) : null\)/);
+  assert.match(s, /blockedClients(NoteHe|NoteText)\(plan \? publicGraceEndsAt\(plan\) : null\)/);
   const b = read('app/TrialBanner.jsx');
   assert.match(b, /\{!blocked && planPayUrl\(\) && \(/);
-  assert.match(b, /trialUrgentBodyHe\(plan\.trialEndsAt, publicGraceDays\(\)\)/);
+  assert.match(b, /trialUrgentBody(He|Text)\(plan\.trialEndsAt, publicGraceDays\(\)\)/);
 });
 
 await ok('owner trials screen: who is in the grace period, soonest first', () => {
@@ -151,7 +151,7 @@ await ok('every reminder copy and the booking confirmation carry the move link',
     const s = read(f);
     assert.match(s, /rescheduleUrl: moveLink/, f);
     // The daily reminder leaves both links out inside her cancellation window (2026-11-18 audit): there they would only refuse.
-    if (f.includes('dailyReminders')) assert.match(s, /lateForLinks \? null : moveLineFor\(moveLink, brandJson, lang\),\n\s*lateForLinks \? say\('writeDirect', lang, \{ biz: bizName \}\) : say\('cancelHere', lang, \{ url: cancelLink \}\)/, f);
+    if (f.includes('dailyReminders')) assert.match(s, /lateForLinks \? null : moveLineFor\(moveLink, brandJson, lang\),\n\s*(?:\/\/.*\n\s*)*lateForLinks \? writeDirectFor\(bizName, s\.business_phone, lang\) : say\('cancelHere', lang, \{ url: cancelLink \}\)/, f);
     else assert.match(s, /moveLine\(moveLink, brandJson\),\n\s*`אם צריך לבטל, אפשר כאן: \$\{cancelLink\}`/, f);
   }
   const app = read('app/beautyos.jsx');

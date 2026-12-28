@@ -46,6 +46,11 @@
 import { metaPixelId, META_PIXEL_SCRIPT_ORIGIN, META_PIXEL_BEACON_ORIGIN } from './metaPixel.ts';
 import { academyEnabled, ACADEMY_FRAME_ORIGINS } from './academy.ts';
 
+// The hosts the three ad tags load from and report to (app/PixelScripts.tsx).
+export const TENANT_PIXEL_SCRIPT_ORIGINS = ['https://connect.facebook.net', 'https://analytics.tiktok.com', 'https://www.googletagmanager.com'];
+export const TENANT_PIXEL_CONNECT_ORIGINS = ['https://connect.facebook.net', 'https://www.facebook.com', 'https://analytics.tiktok.com', 'https://analytics-ipv6.tiktokw.us', 'https://www.googletagmanager.com', 'https://www.google-analytics.com', 'https://*.google-analytics.com', 'https://*.analytics.google.com', 'https://googleads.g.doubleclick.net', 'https://www.google.com'];
+export const TENANT_PIXEL_FRAME_ORIGINS = ['https://td.doubleclick.net', 'https://www.googletagmanager.com'];
+
 export type HeaderPair = { key: string; value: string };
 
 function supabaseOrigin(env: Record<string, string | undefined>): string | null {
@@ -79,7 +84,7 @@ export function growRegisterFrameOrigin(env: Record<string, string | undefined> 
   return /^https:\/\/([a-z0-9-]+\.)+(meshulam\.co\.il|grow\.business|grow\.link)$/.test(v) ? v : null;
 }
 
-export function buildCsp(opts: { dev?: boolean; env?: Record<string, string | undefined>; grow?: boolean; pixel?: boolean; academy?: boolean } = {}): string {
+export function buildCsp(opts: { dev?: boolean; env?: Record<string, string | undefined>; grow?: boolean; pixel?: boolean; academy?: boolean; tenantPixels?: boolean } = {}): string {
   const dev = !!opts.dev;
   const env = opts.env || process.env;
   const supabase = supabaseOrigin(env);
@@ -135,6 +140,14 @@ export function buildCsp(opts: { dev?: boolean; env?: Record<string, string | un
     directives['connect-src'].push(META_PIXEL_BEACON_ORIGIN, META_PIXEL_SCRIPT_ORIGIN);
     directives['img-src'].push(META_PIXEL_BEACON_ORIGIN);
   }
+  // A cosmetician's OWN ad pixels (app/PixelScripts.tsx): only on her public page and booking page (next.config.ts passes
+  // tenantPixels for /book and a business's /<slug>), never the dashboard, admin, payment or Kalmea's own pages. The tags still load
+  // only when she set an id AND her visitor agreed.
+  if (opts.tenantPixels) {
+    directives['script-src'].push(...TENANT_PIXEL_SCRIPT_ORIGINS);
+    directives['connect-src'].push(...TENANT_PIXEL_CONNECT_ORIGINS);
+    directives['frame-src'] = [...directives['frame-src'].filter((v) => v !== "'none'"), ...TENANT_PIXEL_FRAME_ORIGINS];
+  }
   // Kalmea Academy lesson videos: the two embed origins parseVideoUrl ever produces, on the Academy pages, while the flag is on.
   if (opts.academy && academyEnabled(env)) {
     directives['frame-src'] = [...directives['frame-src'].filter((v) => v !== "'none'"), ...ACADEMY_FRAME_ORIGINS];
@@ -145,7 +158,7 @@ export function buildCsp(opts: { dev?: boolean; env?: Record<string, string | un
 }
 
 /** Every header, for next.config.ts's headers(). */
-export function securityHeaders(opts: { dev?: boolean; env?: Record<string, string | undefined>; grow?: boolean; pixel?: boolean; academy?: boolean } = {}): HeaderPair[] {
+export function securityHeaders(opts: { dev?: boolean; env?: Record<string, string | undefined>; grow?: boolean; pixel?: boolean; academy?: boolean; tenantPixels?: boolean } = {}): HeaderPair[] {
   const dev = !!opts.dev;
   const headers: HeaderPair[] = [
     { key: 'Content-Security-Policy', value: buildCsp(opts) },

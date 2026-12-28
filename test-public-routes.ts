@@ -21,10 +21,11 @@ assert.ok(/robots: \{ index: false/.test(page), 'and its metadata says noindex')
 
 // ── a FAILED lookup is not a missing business ─────────────────────────────────────────────
 const resolve = page.slice(page.indexOf('const resolveTenant'), page.indexOf('const loadPublicSettings'));
-assert.ok(/if \(error\) throw new Error/.test(resolve), 'an RPC error is thrown (a 500 the error page handles)...');
+// The one call (lib/publicPage.js fetchPublicPage) throws on any RPC error; resolveTenant rethrows it.
+assert.ok(/if \(error\) throw new Error/.test(raw('lib/publicPage.js')), 'an RPC error is thrown (a 500 the error page handles)...');
 assert.ok(/throw err instanceof Error/.test(resolve), '...including a thrown one');
-assert.ok(!/return null;\s*\n\s*}\s*catch/.test(resolve) && !/error\) \{[^}]*return null/.test(resolve), 'and neither path returns null, which would read as "no such business"');
-assert.ok(/return row \|\| null/.test(resolve), 'null still means exactly: the lookup worked and there is no such business');
+assert.ok(!/\}\s*catch[^{]*\{[^}]*return null/.test(resolve), 'and the catch never returns null, which would read as "no such business"');
+assert.ok(/page\.kind === 'found' \? \(page\.tenant[^)]*\) : null/.test(resolve), 'null still means exactly: the lookup worked and there is no such business');
 
 // ── sitemap and robots: call the real functions ─────────────────────────────────────────────
 const sitemap = (await import('./app/sitemap.ts')).default();
@@ -34,7 +35,7 @@ assert.ok(urls.length >= 4 && urls.every((u: URL) => u.protocol === 'https:' || 
 assert.equal(new Set(urls.map((u: URL) => u.origin)).size, 1, 'all on one origin');
 const paths = urls.map((u: URL) => u.pathname);
 for (const p of ['/', '/signup', '/privacy', '/terms', '/accessibility']) assert.ok(paths.includes(p), `the sitemap lists ${p}`);
-assert.ok(!paths.some((p: string) => p.length > 1 && !['/signup', '/demo', '/privacy', '/terms', '/accessibility', '/tutorials'].includes(p)), "and nothing else: a business's page is not listed (that is hers to opt into)");
+assert.ok(!paths.some((p: string) => p.length > 1 && !['/signup', '/demo', '/privacy', '/terms', '/accessibility', '/tutorials', '/ar', '/en', '/signup/ar', '/signup/en', '/terms/ar', '/terms/en', '/privacy/ar', '/privacy/en', '/accessibility/ar', '/accessibility/en', '/calculator', '/calculator/ar', '/calculator/en', '/bdika', '/bdika/ar'].includes(p) && !/^\/protocols(\/ar)?(\/q(\/[a-z0-9-]+)?)?$/.test(p)), "and nothing else (the book and its question pages, while it is on sale): a business's page is not listed (that is hers to opt into)");
 assert.equal(new URL(robots.sitemap).pathname, '/sitemap.xml', 'robots.txt points at the sitemap');
 assert.equal(new URL(robots.sitemap).origin, urls[0].origin, 'on the same origin as the entries');
 

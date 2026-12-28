@@ -67,7 +67,8 @@ assert.ok(/setDeferred\(prev => \(\{\s*\.\.\.prev,\s*forms:/.test(src), 'loadDef
 }
 assert.ok(src.includes('(!historyReady||deferred.leads!=="ok")return(') || src.includes('(!historyReady||deferred.leads!=="ok"))return('), 'the "everything is handled" queue message is not shown before the leads and history are known');
 assert.ok(src.includes('<option value="cold" disabled={!historyReady}>') && src.includes('disabled={!historyReady&&(a.k==="active"||a.k==="cold")}'), 'the cold/active filters and broadcast audiences wait for the history');
-assert.ok(src.includes('setLeads(prev => mergeById(prev, ld.data))'), 'the leads merge keeps what is on screen, like the other two');
+// Rows are mapped to the five lead statuses on the way in (owner decision 8).
+assert.ok(src.includes('setLeads(prev => mergeById(prev, ld.data.map(normalizeLeadRow)))'), 'the leads merge keeps what is on screen, like the other two');
 assert.ok(src.includes('readAllRows(supabase, "service_prices", { filter: (q) => q.eq("tenant_id", myTenantId) })') && /readAllRows\(supabase, "forms"\)/.test(src), 'reads that used to stop silently at 1,000 rows are paged');
 assert.ok(src.includes('setForms(prev=>prev.filter(f=>!same(f.client_id)))') && src.includes('setLeads(prev=>prev.filter(l=>!same(l.client_id)))'), 'after an erase the screen forgets her forms, waitlist rows, leads and package name too');
 

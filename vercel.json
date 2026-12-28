@@ -13,19 +13,23 @@
     },
     {
       "path": "/api/send-smart-reminders",
-      "schedule": "0 14 * * *"
+      "schedule": "30 14 * * *"
     },
     {
       "path": "/api/send-smart-reminders",
-      "schedule": "0 10 * * *"
+      "schedule": "30 10 * * *"
     },
     {
       "path": "/api/send-reminders",
       "schedule": "0 17,18 * * *"
     },
     {
+      "path": "/api/send-reminders",
+      "schedule": "40 10,14,17,18 * * *"
+    },
+    {
       "path": "/api/send-smart-reminders",
-      "schedule": "0 17,18 * * *"
+      "schedule": "30 17,18 * * *"
     },
     {
       "path": "/api/send-greetings",
@@ -102,6 +106,18 @@
     {
       "path": "/api/memberships/run",
       "schedule": "23 6 * * *"
+    },
+    {
+      "path": "/api/kalmea-leads/run",
+      "schedule": "17 * * * *"
+    },
+    {
+      "path": "/api/watchdog",
+      "schedule": "47 * * * *"
+    },
+    {
+      "path": "/api/wa-inbound/purge",
+      "schedule": "23 2 * * *"
     }
   ]
 }

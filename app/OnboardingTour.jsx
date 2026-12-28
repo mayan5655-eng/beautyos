@@ -39,23 +39,50 @@ function usePrefersReducedMotion() {
   return reduced;
 }
 
+// Where a step points, in the order tried. Language-safe first: a `data-tour` attribute never changes with her language,
+// while the bottom bar's aria-label is translated ("היום" is "Today" in English), so a selector written with the Hebrew
+// label finds nothing in Arabic or English. Then the step's own selector, then that selector with each Hebrew
+// aria-label / title in it looked up in her language. Exported for test-onboarding-tour.ts.
+export function tourCandidates(step) {
+  if (!step) return [];
+  const out = [];
+  const tourId = step.tour || step.id;
+  if (tourId) out.push(`[data-tour="${String(tourId).replace(/"/g, "")}"]`);
+  if (step.selector) {
+    out.push(step.selector);
+    const localized = step.selector.replace(/\[(aria-label|title)="([^"]*[\u0590-\u05FF][^"]*)"\]/g, (m, attr, he) => `[${attr}="${String(trv(he)).replace(/"/g, '\\"')}"]`);
+    if (localized !== step.selector) out.push(localized);
+  }
+  return [...new Set(out)];
+}
+
 // The target can take a beat to exist (step 6's button is inside Settings,
 // which is still animating open) or to settle (a tab switch re-renders the
 // screen under it). Polled rather than assumed-present-next-tick.
-function useTargetRect(selector, enabled) {
+function useTargetRect(selectors, enabled) {
+  const key = selectors.join("\n");
   const [rect, setRect] = useState(null);
   const rafRef = useRef(null);
   const triesRef = useRef(0);
 
   useEffect(() => {
-    if (!enabled || !selector) { setRect(null); return; }
+    if (!enabled) { setRect(null); return; }
     triesRef.current = 0;
     setRect(null);
+    // Nothing visible to point at: the card in the middle of the screen, never a dim scrim with no card and no way out.
+    const center = () => setRect({ top: window.innerHeight * 0.4, left: window.innerWidth / 2, width: 0, height: 0 });
+    if (!selectors.length) { center(); return; }
 
     const measure = () => {
       // The first match that is actually on screen: the bottom bar's buttons exist (hidden) on desktop too, and a hidden
       // one measures 0x0 at the corner, which put the highlight in the wrong place.
-      const el = [...document.querySelectorAll(selector)].find((n) => { const b = n.getBoundingClientRect(); return b.width > 0 && b.height > 0; });
+      let el = null;
+      for (const sel of selectors) {
+        let list = [];
+        try { list = [...document.querySelectorAll(sel)]; } catch { list = []; } // a selector her language broke: the next one
+        el = list.find((n) => { const b = n.getBoundingClientRect(); return b.width > 0 && b.height > 0; });
+        if (el) break;
+      }
       if (el) {
         el.scrollIntoView({ block: "center", behavior: "instant" in document.documentElement.style ? "instant" : "auto" });
         const r = el.getBoundingClientRect();
@@ -73,8 +100,7 @@ function useTargetRect(selector, enabled) {
       if (triesRef.current < 120) {
         rafRef.current = requestAnimationFrame(tick);
       } else {
-        // Nothing visible to point at: show the card in the middle of the screen rather than a dim scrim with no way out.
-        setRect({ top: window.innerHeight * 0.4, left: window.innerWidth / 2, width: 0, height: 0 });
+        center();
       }
     };
     tick();
@@ -87,7 +113,8 @@ function useTargetRect(selector, enabled) {
       window.removeEventListener("resize", onReflow);
       window.removeEventListener("scroll", onReflow, true);
     };
-  }, [selector, enabled]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key, enabled]);
 
   return rect;
 }
@@ -105,13 +132,14 @@ export default function OnboardingTour({
   const active = stepIndex != null && stepIndex >= 0 && stepIndex < steps.length;
   const step = active ? steps[stepIndex] : null;
   const reducedMotion = usePrefersReducedMotion();
-  const rect = useTargetRect(step?.selector, active);
+  const rect = useTargetRect(tourCandidates(step), active);
   const isLast = stepIndex === steps.length - 1;
 
   if (!active) return null;
 
   const PAD = 8;
-  const highlightStyle = rect
+  // A centred card (no target found) has no highlight ring.
+  const highlightStyle = rect && rect.width > 0
     ? {
         position: "fixed",
         top: rect.top - PAD,
@@ -209,7 +237,7 @@ export default function OnboardingTour({
                   fontWeight: 700, cursor: "pointer", fontFamily: "inherit",
                 }}
               >
-                {isLast ? step.cta : tr("הבא ←")}
+                {isLast ? trv(step.cta) : tr("הבא ←")}
               </button>
             </div>
           </div>

@@ -42,3 +42,15 @@ export async function deleteFacebookUserData(db: FbDb, fbUserId: string): Promis
   }
   return { matched: (data || []).length, columnMissing: false };
 }
+
+/**
+ * She pressed "ניתוק" in Settings: every Facebook connection of HER business is removed, tokens included. The rows go
+ * (nothing references facebook_pages), so no Page token or user token of hers is left in Kalmea. Leads already in her
+ * list stay: they are her clients' records, not the connection. Scoped to the one tenant, never by Facebook user.
+ */
+export async function disconnectTenantFacebook(db: FbDb, tenantId: string): Promise<{ removed: number }> {
+  if (!tenantId) throw new Error('no tenant');
+  const { data, error } = await db.from('facebook_pages').delete().eq('tenant_id', tenantId).select('id');
+  if (error) throw new Error(error.message);
+  return { removed: (data || []).length };
+}

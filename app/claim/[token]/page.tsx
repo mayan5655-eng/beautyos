@@ -17,6 +17,7 @@ import { useParams } from "next/navigation";
 import { PublicPage, BusinessHeader, LineIcon } from "../../PublicChrome";
 import { trFor, type Tr } from "@/lib/i18n/publicTr";
 import { normalizeLang } from "@/lib/i18n/core";
+import { useDocumentLang } from "@/lib/i18n/react";
 import { dateLabel } from "@/lib/i18n/dates";
 
 import { PC_SOFT, MUTED, ICON_CALENDAR, ICON_HEART, ICON_SPARKLE, ICON_QUESTION } from '@/lib/brand';
@@ -56,6 +57,8 @@ export default function ClaimPage() {
 
   const lang = normalizeLang(details.language);
   const tr = trFor(lang);
+  // <html lang dir> follows her page's language once it is known.
+  useDocumentLang(details.language ? lang : null);
 
   useEffect(() => {
     if (!token) { setState("invalid"); return; }

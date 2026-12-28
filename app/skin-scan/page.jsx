@@ -315,7 +315,7 @@ export default function SkinScanPage() {
   // Her colour (safe-resolved in resolveBranding); null until branding loads,
   // which accentStyle renders as the default family.
   const accent = brand?.primary || null;
-  const ctaText = tr(brand?.ctaLabel || "קביעת תור לטיפול");
+  const ctaText = (brand?.ctaLabel || tr("קביעת תור"));
   const wa = normalizeWa(brand?.whatsappNumber);
 
   // Booking-intent capture: when she proceeds to Book WITH a phone already on

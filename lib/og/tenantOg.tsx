@@ -20,6 +20,8 @@ import { ImageResponse } from 'next/og';
 import { createClient } from '@supabase/supabase-js';
 import { fetchPublicSettings, resolveBranding } from '@/lib/branding';
 import { rtlLines, visualRtl } from './visualRtl';
+// The pill's words by her language (Arabic draws English: no Arabic font or shaping, lib/voucherWords.ts).
+import { ogCtaOf } from '../voucherWords';
 
 export const OG_SIZE = { width: 1200, height: 630 } as const;
 
@@ -56,7 +58,9 @@ export async function brandFor(key: string): Promise<{ id: string; brand: Brand;
 
 /** A short stable hash of what the image shows: goes in the URL so a change is a new URL. */
 export function ogVersion(brand: Brand, name: string): string {
-  const s = [name, brand.portraitOgUrl, brand.portraitUrl, brand.heroImageUrl, brand.logoUrl, brand.primary].join('|');
+  // Her language changes the pill's words (ogCtaOf): a non-Hebrew language is part of the version, Hebrew keeps the old hashes.
+  const lang = String((brand as { language?: unknown }).language || 'he');
+  const s = [name, brand.portraitOgUrl, brand.portraitUrl, brand.heroImageUrl, brand.logoUrl, brand.primary, ...(lang !== 'he' ? [lang] : [])].join('|');
   let h = 5381;
   for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0;
   return h.toString(36);
@@ -145,6 +149,7 @@ export async function renderTenantOg(origin: string, found: { brand: Brand; tena
   const accent = brand?.primary || '#1F3A30';
   const deep = brand?.deep || '#1F3A30';
   const onAccent = brand?.onPrimary || '#FFFFFF';
+  const cta = ogCtaOf((brand as { language?: unknown } | undefined)?.language);
 
   // ── nothing uploaded (or no such business): the Kalmea banner, her name across the top ──
   if (!photo) {
@@ -182,11 +187,11 @@ export async function renderTenantOg(origin: string, found: { brand: Brand; tena
             <img src={logo} width={104} height={104} style={{ objectFit: 'contain' }} alt="" />
           </div>
         ) : null}
-        <div style={{ position: 'absolute', right: 64, left: 64, bottom: 56, display: 'flex', flexDirection: 'column', alignItems: 'flex-end' }}>
+        <div style={{ position: 'absolute', right: 64, left: 64, bottom: 56, display: 'flex', flexDirection: 'column', alignItems: cta.rtl ? 'flex-end' : 'flex-start' }}>
           {lines.map((l, i) => (
             <div key={i} style={{ fontFamily: 'Frank', fontWeight: 700, fontSize: size, color: '#FFFFFF', lineHeight: 1.12, display: 'flex' }}>{l}</div>
           ))}
-          <div style={{ marginTop: 26, display: 'flex', alignItems: 'center', padding: '12px 30px', borderRadius: 40, background: accent, color: onAccent, fontFamily: 'Assistant', fontWeight: 600, fontSize: 30 }}>{visualRtl('קביעת תור אונליין')}</div>
+          <div style={{ marginTop: 26, display: 'flex', alignItems: 'center', padding: '12px 30px', borderRadius: 40, background: accent, color: onAccent, fontFamily: 'Assistant', fontWeight: 600, fontSize: 30 }}>{visualRtl(cta.text)}</div>
         </div>
       </div>
     ),

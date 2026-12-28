@@ -29,7 +29,7 @@
 // she would ever see. Rotation, if it is ever needed, is by changing the
 // secret, which invalidates every link at once and is a deliberate act.
 
-import { createHmac, timingSafeEqual } from 'crypto';
+import { createHmac, randomBytes, timingSafeEqual } from 'crypto';
 
 // The signing key: SCAN_LINK_SECRET if set, else CONFIRM_LINK_SECRET (the
 // historical choice, namespaced by PURPOSE below), else the service-role key
@@ -107,9 +107,17 @@ export function buildScanUrl(baseUrl: string, tenantId: string): string {
 // and sends it within minutes; a token found in a log tomorrow is dead. Namespaced like the
 // link signature so neither can be replayed as the other.
 //
-// What this does NOT do: stop one genuine report being sent to several numbers. That needs the
-// report stored and marked used (a table); the caps in lib/outboundCap.js and lib/rateLimit.ts
-// bound it, and what could be sent is a real AI report, not chosen text.
+// Bound to the BROWSER that ran the scan (2026-12-26 audit): until then the token was bound to the
+// tenant and the report but not to the client it was issued to, so a report + token copied out of
+// a log, a shared screenshot of the network tab or a forwarded request body could be sent from
+// anywhere, by anyone, for six hours. Now /api/skin-scan sets a random, HttpOnly, path-scoped
+// cookie (SCAN_BIND_COOKIE) on the visitor's browser and folds it into the MAC; /send reads the
+// cookie from the request and the token verifies only with it. Page script cannot read the cookie,
+// so the token alone is useless anywhere but the browser it was issued to.
+//
+// What this still does NOT do: stop the holder of that browser sending her own report to several
+// numbers. That needs the report stored and marked used (a table); the caps in lib/outboundCap.js
+// and lib/rateLimit.ts bound it, and what could be sent is a real AI report, not chosen text.
 
 const REPORT_PURPOSE = 'skin-scan-report';
 export const REPORT_TOKEN_TTL_MS = 6 * 60 * 60 * 1000;
@@ -124,16 +132,54 @@ export function canonicalJson(v: unknown): string {
   return JSON.stringify(v) ?? 'null';
 }
 
-const reportMac = (key: string, tenantId: string, iat: string, report: unknown) =>
-  createHmac('sha256', key).update(`${REPORT_PURPOSE}:${tenantId}:${iat}:${canonicalJson(report)}`).digest('base64url').slice(0, 32);
+/** The cookie that binds a report token to the browser that ran the scan. HttpOnly, scoped to /api/skin-scan. */
+export const SCAN_BIND_COOKIE = 'k_scan_bind';
+const BINDING_RE = /^[A-Za-z0-9_-]{24,64}$/;
 
-export function signScanReport(tenantId: string, report: unknown, now: number = Date.now()): string {
-  const iat = Math.floor(now / 1000).toString(36);
-  return `${iat}.${reportMac(secret(), tenantId, iat, report)}`;
+/** True for a value this module could have minted as a binding (shape only; the MAC does the rest). */
+export function isScanBinding(v: unknown): v is string {
+  return typeof v === 'string' && BINDING_RE.test(v);
 }
 
-export function verifyScanReport(tenantId: string, report: unknown, token: string | null | undefined, now: number = Date.now()): boolean {
+/** A fresh, unguessable binding for one visitor's browser. */
+export function newScanBinding(): string {
+  return randomBytes(24).toString('base64url');
+}
+
+/** The binding from a Cookie header, or null when absent or malformed. */
+export function bindingFromCookieHeader(header: string | null | undefined): string | null {
+  for (const part of String(header || '').split(';')) {
+    const eq = part.indexOf('=');
+    if (eq < 0) continue;
+    if (part.slice(0, eq).trim() !== SCAN_BIND_COOKIE) continue;
+    const v = part.slice(eq + 1).trim();
+    return isScanBinding(v) ? v : null;
+  }
+  return null;
+}
+
+/** The Set-Cookie value that hands a binding to the scanning browser, alive as long as a report token is. */
+export function scanBindingSetCookie(binding: string): string {
+  return `${SCAN_BIND_COOKIE}=${binding}; Path=/api/skin-scan; Max-Age=${Math.floor(REPORT_TOKEN_TTL_MS / 1000)}; HttpOnly; Secure; SameSite=Strict`;
+}
+
+// A bound token folds the binding into the message; an unbound one (binding '') signs the old message, which /send no
+// longer accepts because lib/skinScanGuard.ts checkSendPayload refuses a request without a valid binding.
+const reportMac = (key: string, tenantId: string, iat: string, report: unknown, binding = '') =>
+  createHmac('sha256', key)
+    .update(binding
+      ? `${REPORT_PURPOSE}:${tenantId}:${iat}:b=${binding}:${canonicalJson(report)}`
+      : `${REPORT_PURPOSE}:${tenantId}:${iat}:${canonicalJson(report)}`)
+    .digest('base64url').slice(0, 32);
+
+export function signScanReport(tenantId: string, report: unknown, now: number = Date.now(), binding = ''): string {
+  const iat = Math.floor(now / 1000).toString(36);
+  return `${iat}.${reportMac(secret(), tenantId, iat, report, binding)}`;
+}
+
+export function verifyScanReport(tenantId: string, report: unknown, token: string | null | undefined, now: number = Date.now(), binding = ''): boolean {
   if (!tenantId || !report || typeof token !== 'string') return false;
+  if (binding && !isScanBinding(binding)) return false;
   const dot = token.indexOf('.');
   if (dot < 1) return false;
   const iat = token.slice(0, dot);
@@ -143,7 +189,7 @@ export function verifyScanReport(tenantId: string, report: unknown, token: strin
   let keys: string[];
   try { keys = allSecrets(); } catch { return false; }
   for (const key of keys) {
-    const a = Buffer.from(reportMac(key, tenantId, iat, report));
+    const a = Buffer.from(reportMac(key, tenantId, iat, report, binding));
     if (a.length === b.length && timingSafeEqual(a, b)) return true;
   }
   return false;

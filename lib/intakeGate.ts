@@ -114,7 +114,26 @@ const firstName = (name: unknown) => String(name ?? '').trim().split(/\s+/)[0] |
  * The message that waits in her manual queue. Her voice, to her own client. No "sent automatically" anywhere: she sends it.
  * No em dashes.
  */
-export function intakeFormMessage(p: { name?: string | null; businessName?: string | null; service?: string | null; when?: string | null; url: string }): string {
+export function intakeFormMessage(p: { name?: string | null; businessName?: string | null; service?: string | null; when?: string | null; url: string; lang?: string | null }): string {
+  // A business that chose Arabic or English (settings.branding.language): her client gets it in that language. `when` is then the
+  // bare date in that language (lib/clientMessages.ts dateFor), where Hebrew gets "ב..." from the caller. Hebrew below, unchanged.
+  if (p.lang === 'ar' || p.lang === 'en') {
+    const f = firstName(p.name);
+    const s = String(p.service || '').trim();
+    const w = String(p.when || '').trim();
+    const biz = String(p.businessName || '').trim();
+    return (p.lang === 'ar' ? [
+      f ? `مرحبا ${f} 🌸` : 'مرحبا 🌸',
+      `استعدادًا ${s ? `لموعد ${s}` : 'لموعدك'}${w ? ` يوم ${w}` : ''}، يسعدني أن تملئي نموذجًا قصيرًا قبل قدومك. يستغرق ذلك بضع دقائق، ويساعدني على ملاءمة العلاج لك تمامًا:`,
+      p.url,
+      `شكرًا، ${biz || 'بانتظار رؤيتك'}`,
+    ] : [
+      f ? `Hi ${f} 🌸` : 'Hi 🌸',
+      `Ahead of your ${s || 'treatment'}${w ? ` on ${w}` : ''}, please fill in a short form before you come. It takes a few minutes and helps me tailor the treatment to you:`,
+      p.url,
+      `Thank you, ${biz || 'looking forward to seeing you'}`,
+    ]).join('\n');
+  }
   const hi = firstName(p.name) ? `היי ${firstName(p.name)} 🌸` : 'היי 🌸';
   const svc = String(p.service || '').trim();
   const when = String(p.when || '').trim();

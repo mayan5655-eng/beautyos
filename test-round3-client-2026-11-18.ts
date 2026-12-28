@@ -11,7 +11,10 @@ const raw = (f: string) => (fs.readFileSync(f, { encoding: 'utf8', raw: true } a
 ok('a deposit paid for a booking that is gone is refunded, not confirmed', () => {
   const f = raw('lib/grow/cancelFees.ts');
   assert.ok(f.includes('const confirmed = await d.repo.confirmAppointment(i.tenantId, i.appointmentId);'));
-  assert.ok(/if \(!confirmed\) \{[\s\S]{0,900}doRefund\(d, i\.tenantId, item, dep\)/.test(f));
+  // 2026-12-15: the refund moved into returnUnwantedDeposit (shared with the slot-taken path); behaviour is tested in test-grow-cancel.ts.
+  // 2026-12-27: the consent is marked deposit_paid only AFTER the refund ran, so a run that fails half way is finished by the next one.
+  assert.ok(/if \(!confirmed\) \{\s*const back = await returnUnwantedDeposit\(d, i, consent\);/.test(f));
+  assert.ok(/async function returnUnwantedDeposit[\s\S]{0,2000}doRefund\(d, i\.tenantId, item, dep\)/.test(f));
 });
 
 ok('waitlist: a freed-again slot releases old claims, and holidays are quiet', () => {

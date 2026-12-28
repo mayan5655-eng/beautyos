@@ -111,6 +111,8 @@ export async function POST(request) {
         .from("clients")
         .select("phone")
         .eq("id", appt.client_id)
+        // Her own business only (2026-12-27 audit): an appointment pointing at another business's client id gets no phone from it.
+        .eq("tenant_id", tenantId)
         .limit(1);
       phone = (cl && cl[0]?.phone ? String(cl[0].phone) : "").trim();
     }
@@ -190,6 +192,7 @@ export async function POST(request) {
       name: appt.name,
       type: "reminder",
       tenantId,
+      appointmentId: appt.id,
     });
 
     // queued (manual mode, or the central number fell back) is not a

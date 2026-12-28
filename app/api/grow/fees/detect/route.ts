@@ -22,8 +22,12 @@ export async function POST(request: Request) {
     const r = await detect(deps, { tenantId: c.tenantId, appointmentId, event, actor: 'owner' });
     return NextResponse.json({ success: true, status: r.status });
   } catch (e) {
-    // A missing table (migration not run) or any other failure must never break her cancel or no-show: it only means no question appears.
-    console.warn('[grow] fee detection failed:', (e as Error)?.message);
-    return NextResponse.json({ success: true, status: 'no-policy' });
+    // A missing table (migration not run) means there can be no policy: nothing to do. Any OTHER failure is a real error (2026-12-27 audit
+    // HI-04): it used to be answered as success, so a deposit was neither returned nor kept and nobody knew. Her cancel itself is already
+    // saved; the app retries once and tells her, and the release-holds cron's deposit sweep (sweepPaidDeposits) finishes a paid deposit.
+    const msg = (e as Error)?.message || '';
+    if (/does not exist|schema cache/i.test(msg)) return NextResponse.json({ success: true, status: 'no-policy' });
+    console.error('[grow] fee detection failed:', msg);
+    return NextResponse.json({ success: false, error: 'בדיקת דמי הביטול לא הושלמה' }, { status: 500 });
   }
 }

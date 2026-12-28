@@ -28,14 +28,15 @@ function Row({ label, p, value, target, accent, pctLabel }) {
   );
 }
 
-export default function GoalsCard({ goals, revenue, bookings, now, accent, onSetGoals, hasActivity = true }) {
+// embedded: a section inside the home screen's one money card (owner decision 2, 2026-12-15), without a card of its own.
+export default function GoalsCard({ goals, revenue, bookings, now, accent, onSetGoals, hasActivity = true, embedded = false }) {
   const rev = goalProgress(revenue, goals.revenue);
   const bok = goalProgress(bookings, goals.bookings);
   if (!rev && !bok) {
     // A day-one account has nothing to measure yet: no invitation until there is some activity.
     if (!hasActivity) return null;
     return (
-      <div style={{ maxWidth: 1180, marginInline: 'auto', marginBottom: 12, textAlign: 'start' }}>
+      <div style={embedded ? { textAlign: 'start' } : { maxWidth: 1180, marginInline: 'auto', marginBottom: 12, textAlign: 'start' }}>
         <button type="button" onClick={onSetGoals} style={{ background: 'none', border: 'none', color: 'var(--brand-muted)', fontSize: 13, cursor: 'pointer', fontFamily: 'inherit', padding: 0, textDecoration: 'underline' }}>
           {tr("להגדיר יעד חודשי")}
         </button>
@@ -44,7 +45,7 @@ export default function GoalsCard({ goals, revenue, bookings, now, accent, onSet
   }
   const status = (p) => (p.reached ? 'היעד הושג' : `${p.pct}% · ${trv(PACE_LABEL[pace(p, now)])}`);
   return (
-    <div className="glass-card card-boxed" data-testid="goals-card" style={{ padding: '14px 17px', marginBottom: 12, maxWidth: 1180, marginInline: 'auto' }}>
+    <div className={embedded ? undefined : 'glass-card card-boxed'} data-testid="goals-card" style={embedded ? undefined : { padding: '14px 17px', marginBottom: 12, maxWidth: 1180, marginInline: 'auto' }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <p style={{ fontSize: 12.5, color: 'var(--brand-muted)' }}>{tr("היעדים של החודש")}</p>
         <button type="button" onClick={onSetGoals} style={{ background: 'none', border: 'none', color: 'var(--brand-muted)', fontSize: 12, cursor: 'pointer', fontFamily: 'inherit', padding: 0 }}>{tr("עריכה")}</button>

@@ -105,11 +105,12 @@ let them separate.
 
 ## 5. Migrations
 
-- Nothing runs automatically against the live database in this project — no
-  service-role credentials are available in-session. Every migration is
-  **handed to the user as a file to run by hand** in the Supabase SQL editor,
-  typically written to her desktop as a plain `.txt`, with verify queries
-  included at the bottom so she can confirm it applied.
+- Since 2026-12-21 (her decision, see CLAUDE.md): Claude writes every migration
+  as a file in `supabase/migrations` with verify queries at the bottom, then
+  **runs it itself** through the Supabase connector (project
+  bpenguefwgygxiydabmk) and runs the verify queries. She no longer runs SQL by
+  hand. Ask her first before anything that deletes or overwrites existing data,
+  and never touch her real tenant.
 - A migration file's own "STATUS: pending/applied" header is **never**
   trusted as proof of the live database state — if it matters, check the
   database directly (query the table/column), don't infer from a comment.

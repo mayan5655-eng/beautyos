@@ -62,9 +62,12 @@ const rd = (p: string) => readFileSync(p, 'utf8');
 const crons = JSON.parse(rd('vercel.json')).crons as Array<{ path: string; schedule: string }>;
 const has = (path: string, schedule: string) => crons.some((c) => c.path === path && c.schedule === schedule);
 // The reminder runs: early (an eve), regular, and a night entry every day (yom tov ends on any weekday); reminderCronSlot picks one.
-for (const p of ['/api/send-reminders', '/api/send-smart-reminders']) {
-  assert.ok(has(p, '0 10 * * *') && has(p, '0 14 * * *') && has(p, '0 17,18 * * *'), `${p}: early, regular and night entries`);
+// send-smart-reminders runs 30 minutes after send-reminders (2026-12-26 scale audit: not both at once on the shared number),
+// and send-reminders has a catch-up entry 40 minutes after each run for businesses the first one did not reach.
+for (const [p, m] of [['/api/send-reminders', '0'], ['/api/send-smart-reminders', '30']]) {
+  assert.ok(has(p, `${m} 10 * * *`) && has(p, `${m} 14 * * *`) && has(p, `${m} 17,18 * * *`), `${p}: early, regular and night entries`);
 }
+assert.ok(has('/api/send-reminders', '40 10,14,17,18 * * *'), 'send-reminders: catch-up entry 40 minutes after each run');
 assert.ok(has('/api/send-owner-evening', '0 17 * * *') && has('/api/send-owner-evening', '0 18 * * 6'), 'evening summary: daily + Saturday 18Z');
 for (const p of ['app/api/send-reminders/route.js', 'app/api/send-smart-reminders/route.js']) {
   const src = rd(p);

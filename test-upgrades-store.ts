@@ -6,6 +6,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { importApp, renderApp, textOf, buttonsOf } from './testkit/render.mjs';
+// textOf folds every space (the no-break space in a price too, lib/pricing.ts priceHe) into a plain one; compare the same way.
+const flat = (s: string) => s.replace(/\s+/g, ' ').trim();
 import { ADDON_PACKS, ADDON_PACK_KEYS, addonButtonHe, type AddonPackKey } from './lib/pricing.ts';
 import {
   usageLevel, usagePct, usageLineHe, pageChipHe, confirmChargeHe, priceNoteHe, annualSavingHe, successHe, storeCards, packFor, homeNudgePack,
@@ -66,11 +68,11 @@ await ok('every line starts with a Hebrew letter (RTL), and none has an em dash'
 });
 
 await ok('the confirm line names the price and the card; the price note follows Kalmea\'s tax status', () => {
-  assert.equal(confirmChargeHe(39, '4242'), '39 ₪ יחויבו בכרטיס שמסתיים ב-4242');
+  assert.equal(confirmChargeHe(39, '4242'), '39 ₪ יחויבו בכרטיס שמסתיים ב-4242');
   assert.equal(priceNoteHe('exempt'), 'מחיר סופי, בלי תוספות', 'an exempt dealer adds nothing on top');
   assert.equal(priceNoteHe('licensed'), 'כולל מע״מ');
-  assert.equal(annualSavingHe(349), 'חוסכת 698 ₪ בשנה', 'two months free');
-  assert.equal(annualSavingHe(499), 'חוסכת 998 ₪ בשנה');
+  assert.equal(annualSavingHe(349), 'חוסכת 698 ₪ בשנה', 'two months free');
+  assert.equal(annualSavingHe(499), 'חוסכת 998 ₪ בשנה');
   assert.equal(successHe('reels', 20), 'החבילה נוספה. עכשיו יש לך 20 רילסים החודש');
 });
 
@@ -218,16 +220,16 @@ await ok('the chip renders on each metered page\'s pack, quiet, and points at th
     assert.match(html, new RegExp(`data-testid="upgrade-chip-${k}"`), `${k}: the chip renders`);
     assert.match(html, new RegExp(`data-pack="${k}"`), `${k}: it opens its own pack`);
     assert.match(html, /data-level="quiet"/);
-    assert.ok(textOf(html).includes(pageChipHe(k, 'quiet')), `${k}: the quiet copy`);
+    assert.ok(textOf(html).includes(flat(pageChipHe(k, 'quiet'))), `${k}: the quiet copy`);
     assert.ok(textOf(html).includes('השתמשת ב-'), `${k}: the meter`);
   }
 }));
 
 await ok('the chip turns into the stronger nudge at 80% and at the cap; a fresher count from the screen wins', () => withFlags(ON, () => {
   primeUpgrades(data({ packs: [usage('reels', 8), usage('posts', 9)] }));
-  assert.ok(textOf(renderApp(UpgradeChip, { pack: 'reels' })).includes(pageChipHe('reels', 'near')));
-  assert.ok(textOf(renderApp(UpgradeChip, { pack: 'posts' })).includes(pageChipHe('posts', 'full')), '9 of 9 posts');
-  assert.ok(textOf(renderApp(UpgradeChip, { pack: 'posts', used: 1, cap: 9 })).includes(pageChipHe('posts', 'quiet')), 'the generator\'s own count wins');
+  assert.ok(textOf(renderApp(UpgradeChip, { pack: 'reels' })).includes(flat(pageChipHe('reels', 'near'))));
+  assert.ok(textOf(renderApp(UpgradeChip, { pack: 'posts' })).includes(flat(pageChipHe('posts', 'full'))), '9 of 9 posts');
+  assert.ok(textOf(renderApp(UpgradeChip, { pack: 'posts', used: 1, cap: 9 })).includes(flat(pageChipHe('posts', 'quiet'))), 'the generator\'s own count wins');
 }));
 
 await ok('the chip is hidden with packs off, with billing off, and before the server answered', () => {
@@ -250,12 +252,12 @@ await ok('the store list: warm cards, each with what she gets, the price with th
     assert.match(html, new RegExp(`data-testid="upgrade-card-${k}"`));
     assert.ok(t.includes(packWhatHe(k)) && t.includes(`${ADDON_PACKS[k].price} ₪`), `${k}: what and how much`);
   }
-  assert.ok(t.includes(priceNoteHe()), 'the price note');
-  assert.ok(t.includes('תשלום שנתי, חודשיים מתנה') && t.includes(annualSavingHe(349)), 'the yearly card shows the saving');
+  assert.ok(t.includes(flat(priceNoteHe())), 'the price note');
+  assert.ok(t.includes('תשלום שנתי, חודשיים מתנה') && t.includes(flat(annualSavingHe(349))), 'the yearly card shows the saving');
   assert.ok(t.includes('חברה מביאה חברה'), 'the referral card');
   const btns = buttonsOf(html);
   assert.ok(btns.includes('לעבור לשנתי ולחסוך') && btns.includes('להזמנת חברה'));
-  for (const k of ADDON_PACK_KEYS) assert.ok(btns.includes(addonButtonHe(ADDON_PACKS[k])), `${k}: one button`);
+  for (const k of ADDON_PACK_KEYS) assert.ok(btns.includes(flat(addonButtonHe(ADDON_PACKS[k]))), `${k}: one button`);
 }));
 
 await ok('the confirm sheet: price, last four, one "confirm"; nothing charges from the list', () => withFlags(ON, () => {
@@ -744,7 +746,7 @@ await ok('wiring: the app sets the identity from supabase auth and clears at sig
   const app = read('app/beautyos.jsx');
   assert.match(app, /supabase\.auth\.onAuthStateChange\(\(event, session\) => \{\s*if \(event === "SIGNED_OUT"\) clearUpgrades\(\);\s*else setUpgradesIdentity\(session\?\.user\?\.id \|\| null\);/, 'only an explicit sign-out clears; no session yet is "unknown"');
   assert.match(app, /supabase\.auth\.getSession\(\)\.then\(\(\{ data \}\) => \{ if \(alive\) setUpgradesIdentity\(data\?\.session\?\.user\?\.id \|\| null\); \}\)/);
-  assert.ok(app.indexOf('clearUpgrades();') > 0 && app.indexOf('clearUpgrades();') < app.indexOf('await supabase.auth.signOut();'), 'cleared before signing out');
+  assert.ok(app.indexOf('clearUpgrades();') > 0 && app.indexOf('clearUpgrades();') < app.indexOf('await supabase.auth.signOut({ scope: "local" });'), 'cleared before signing out');
   assert.match(read('app/api/billing/upgrades/route.ts'), /identity: \{ userId: user\.id, tenantId \},/);
   const ui = read('app/UpgradesStore.jsx');
   assert.match(ui, /if \(mine !== seq \|\| asked !== identity\) return null;/);

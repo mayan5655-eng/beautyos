@@ -48,16 +48,29 @@ export function admitScan(a: { tenantId: unknown; signatureValid: boolean; sessi
   return no(403, 'not_admitted', INVALID_LINK_HE);
 }
 
-/** The "send me my report" request: a real tenant, a mobile number, and a report WE signed. */
+/** Shown when the report token arrives without the browser it was issued to (lib/scanToken.ts SCAN_BIND_COOKIE). */
+export const REPORT_OTHER_BROWSER_HE = 'הדוח הזה נוצר בדפדפן אחר. כדי לקבל אותו לוואטסאפ, אפשר לסרוק שוב מהטלפון שלך.';
+
+/**
+ * The "send me my report" request: a real tenant, a mobile number, and a report WE signed FOR THIS BROWSER.
+ * `binding` is the value of the HttpOnly scan cookie the scan route set (null when the request carries none); the
+ * token verifies only together with it, so a report + token lifted from anywhere else is refused (2026-12-26).
+ */
 export function checkSendPayload(
-  p: { report?: unknown; clientPhone?: unknown; tenantId?: unknown; reportToken?: unknown },
-  verifyReport: (tenantId: string, report: unknown, token: string) => boolean
+  p: { report?: unknown; clientPhone?: unknown; tenantId?: unknown; reportToken?: unknown; binding?: string | null },
+  verifyReport: (tenantId: string, report: unknown, token: string, binding: string) => boolean
 ): Verdict & { phone?: string } {
   if (!isTenantId(p.tenantId)) return no(400, 'no_tenant', 'קישור הסורק אינו תקין (חסר מזהה עסק)');
   if (!p.report || typeof p.report !== 'object' || Array.isArray(p.report)) return no(400, 'no_report', 'חסרים פרטים');
   const phone = normalizeIsraeliMobile(typeof p.clientPhone === 'string' ? p.clientPhone : '');
   if (!phone.ok) return no(400, 'bad_phone', 'מספר הטלפון לא תקין. צריך מספר נייד ישראלי, למשל 0501234567.');
-  if (typeof p.reportToken !== 'string' || !verifyReport(p.tenantId, p.report, p.reportToken)) {
+  if (typeof p.reportToken !== 'string' || !p.reportToken) {
+    return no(403, 'report_not_signed', 'הדוח לא אומת או שפג תוקפו. אפשר לסרוק שוב ולשלוח.');
+  }
+  if (typeof p.binding !== 'string' || !/^[A-Za-z0-9_-]{24,64}$/.test(p.binding)) {
+    return no(403, 'not_bound', REPORT_OTHER_BROWSER_HE);
+  }
+  if (!verifyReport(p.tenantId, p.report, p.reportToken, p.binding)) {
     return no(403, 'report_not_signed', 'הדוח לא אומת או שפג תוקפו. אפשר לסרוק שוב ולשלוח.');
   }
   return { ok: true, phone: phone.e164 };

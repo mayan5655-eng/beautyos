@@ -6,6 +6,9 @@
 import { createClient } from "@/lib/supabase/server";
 import { verifiedUserFromSession } from "@/lib/supabase/sessionGate";
 import LandingPage from "./LandingPage";
+import LandingV2 from "./landing/LandingV2";
+import { LANDING_V2 } from "@/lib/landingVersion";
+import { siteAlternates } from "@/lib/i18n/siteTr";
 
 // Only meaningfully seen by a crawler or a social-share unfurl, both of
 // which hit this route with no session - so this describes the landing
@@ -14,6 +17,8 @@ import LandingPage from "./LandingPage";
 export const metadata = {
   title: "קלמיה: ניהול העסק לקוסמטיקאיות ולמניקוריסטיות",
   description: "יומן תורים, לקוחות, תשלומים ותוכן שיווקי במקום אחד, לקוסמטיקאיות ולמניקוריסטיות עצמאיות. חודש ראשון חינם.",
+  // The same page in Arabic (/ar) and English (/en), app/LandingPage.jsx with lang.
+  alternates: siteAlternates("/", "he"),
   openGraph: {
     title: "קלמיה: ניהול העסק לקוסמטיקאיות ולמניקוריסטיות",
     description: "יומן, לקוחות, תשלומים ותוכן שיווקי במקום אחד. חודש ראשון חינם.",
@@ -33,5 +38,5 @@ export default async function Page() {
   // (lib/supabase/sessionGate.ts) instead of a round trip to the Auth server.
   const supabase = await createClient();
   const user = await verifiedUserFromSession(supabase);
-  return <LandingPage signedIn={!!user} />;
+  return LANDING_V2 ? <LandingV2 signedIn={!!user} /> : <LandingPage signedIn={!!user} />;
 }

@@ -22,7 +22,7 @@
 create table if not exists public.billing_subscriptions (
   id              uuid primary key default gen_random_uuid(),
   tenant_id       uuid not null unique references public.tenants(id) on delete cascade,
-  price           numeric(10,2) not null check (price > 0),
+  price           numeric(10,2) not null check (price >= 0),  -- 0 = a founder (lib/founder.ts), card for add-ons only
   currency        text not null default 'ILS',
   status          text not null default 'active' check (status in ('trialing', 'active', 'past_due', 'canceled')),
   next_charge_at  timestamptz,

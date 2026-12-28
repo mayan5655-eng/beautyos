@@ -9,7 +9,8 @@
 
 import { useEffect, useRef, useState } from "react";
 
-export default function DemoVideo({ mp4, webm, poster, label, width = 260, sound = false }) {
+// playLabel: the play button's name for a screen reader, in the page's language (Hebrew by default).
+export default function DemoVideo({ mp4, webm, poster, label, width = 260, sound = false, playLabel = "" }) {
   const boxRef = useRef(null);
   const [near, setNear] = useState(false);
   const [started, setStarted] = useState(false);
@@ -43,7 +44,7 @@ export default function DemoVideo({ mp4, webm, poster, label, width = 260, sound
           <button
             type="button"
             onClick={() => setStarted(true)}
-            aria-label={`לנגן: ${label}`}
+            aria-label={playLabel || `לנגן: ${label}`}
             style={{ position: "relative", width: "100%", height: "100%", padding: 0, border: "none", cursor: "pointer", background: "none", display: "block" }}
           >
             {/* A plain image, not the video's poster: some browsers leave a preload="none" video blank until play. */}

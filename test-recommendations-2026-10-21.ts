@@ -63,7 +63,7 @@ await ok('the platform webhook (no secret) still requires the stored process id'
 await ok('reminders go to the manual queue when GreenAPI says the session is not logged in, and the operator is told', () => {
   const r = rd('app/api/send-reminders/route.js');
   assert.match(r, /const state = await checkInstanceState\(\);/);
-  assert.match(r, /const sessionDown = state\.ok && !state\.authorized;/);
+  assert.match(r, /const sessionDown = \(state\.ok && !state\.authorized\) \|\| checkTimedOut;/); // 2026-12-27 audit: a hung check counts as down
   assert.match(r, /forceManual: true/);
   assert.ok(r.indexOf('const sessionDown') < r.indexOf('const run = await runDailyReminders'));
   assert.match(r, /push: opsPush\(supabase\)/);

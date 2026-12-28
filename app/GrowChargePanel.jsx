@@ -13,24 +13,33 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { METHOD_LABEL_HE, methodProblem } from '@/lib/grow/methods';
-import { tr } from "@/lib/i18n/tr";
+import { tr, trv, getActiveLang } from "@/lib/i18n/tr";
+import { chargeLinkMessage } from "@/lib/clientTexts";
 
 // The client's number as a wa.me link (Israeli 05x becomes 9725x), with the payment link already typed in. She presses send herself.
 const waHref = (phone, name, amount, url) => {
   const d = String(phone || '').replace(/\D/g, '');
   if (d.length < 9) return null;
   const intl = d.startsWith('0') ? '972' + d.slice(1) : d;
-  const msg = `שלום${name ? ' ' + name : ''}, הנה קישור מאובטח לתשלום ${money(amount)}: ${url}`;
+  // To her client, in the business's language (her app runs in it; lib/clientTexts.ts). Hebrew is the text it always was.
+  const msg = chargeLinkMessage({ lang: getActiveLang(), clientName: name, amount, url });
   return `https://wa.me/${intl}?text=${encodeURIComponent(msg)}`;
 };
 
-const money = (n) => `₪${Math.round(Number(n) || 0).toLocaleString('he-IL')}`;
+const money = (n) => `₪${Math.round(Number(n) || 0).toLocaleString('en-US')}`;
 
 // loyalty: { reward, stampsUsed } when the loyalty card's reward is applied to this visit, else null. It travels WITH the charge, so the
 // server consumes the reward when the link is paid (lib/grow/service.ts); onPaid is no longer what keeps the reward from being reused.
 // membership: { membershipId, service } when a client membership credit took a treatment off this amount (app/MembershipTill.jsx). It
 // travels WITH the charge: the server holds the credit while the link is payable and uses it when Grow says paid, however late.
-export default function GrowChargePanel({ amount, description, client, appointmentId, loyalty = null, membership = null, pc, pcTint, toast, onPaid }) {
+// onWaiting(true|false): while a link waits for the client (owner decision 11, 2026-12-15) the till's "רשמי תשלום" is off, so the
+// same treatment is never recorded twice. Back to false when the payment arrives, after ~4 minutes with no answer, or on close.
+// onLinkOpen(true|false): a link for this visit exists and is not known paid (waiting OR stale). After the ~4 minutes the button is on
+// again (decision 11 keeps it), so the till asks before recording by hand while this is true (audit 2026-12-15, finding 6).
+// creditUsed / depositUsed: the client's credit and the booking deposit taken off this amount. They travel WITH the charge
+// (audit 2026-12-15, fix-money-server): the server checks and stores them, and uses them when the link is paid. Its answer's
+// serverConsumes ({ credit, deposit }) goes to onPaid(receiptId, serverConsumes), so the till does not mark them a second time.
+export default function GrowChargePanel({ amount, description, client, appointmentId, loyalty = null, membership = null, packageId = null, creditUsed = 0, depositUsed = 0, pc, pcTint, toast, onPaid, onWaiting, onLinkOpen }) {
   const [ready, setReady] = useState(false);
   const [mock, setMock] = useState(false);
   const [qr, setQr] = useState('');
@@ -41,6 +50,7 @@ export default function GrowChargePanel({ amount, description, client, appointme
   const [methods, setMethods] = useState(['card']);
   const [method, setMethod] = useState('card');
   const timer = useRef(null);
+  const serverConsumesRef = useRef(null);
 
   useEffect(() => {
     let alive = true;
@@ -49,6 +59,13 @@ export default function GrowChargePanel({ amount, description, client, appointme
     }).catch(() => {});
     return () => { alive = false; if (timer.current) clearInterval(timer.current); };
   }, []);
+
+  const waiting = state === 'waiting' && !!link;
+  useEffect(() => { onWaiting?.(waiting); }, [waiting]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => () => onWaiting?.(false), []); // eslint-disable-line react-hooks/exhaustive-deps
+  const linkOpen = !!link && (state === 'waiting' || state === 'stale');
+  useEffect(() => { onLinkOpen?.(linkOpen); }, [linkOpen]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => () => onLinkOpen?.(false), []); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!ready) return null;
 
@@ -65,7 +82,7 @@ export default function GrowChargePanel({ amount, description, client, appointme
           clearInterval(timer.current);
           setState('paid');
           toast?.('התשלום התקבל ואישור התשלום נרשם בקופה');
-          onPaid?.(p.receipt_id);
+          onPaid?.(p.receipt_id, serverConsumesRef.current);
         }
       } catch { /* try again on the next tick */ }
     }, 4000);
@@ -78,10 +95,12 @@ export default function GrowChargePanel({ amount, description, client, appointme
       const r = await fetch('/api/grow/charge', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ amount, description, clientName: client?.name || '', phone: client?.phone || '', clientId: client?.id ?? null, appointmentId: appointmentId ?? null, method, loyalty: loyalty || null, membership: membership || null }),
+        body: JSON.stringify({ amount, description, clientName: client?.name || '', phone: client?.phone || '', clientId: client?.id ?? null, appointmentId: appointmentId ?? null, method, loyalty: loyalty || null, membership: membership || null, package: packageId ? { packageId } : null,
+          credit: Number(creditUsed) > 0 ? Number(creditUsed) : null, deposit: Number(depositUsed) > 0 ? { used: Number(depositUsed) } : null }),
       });
       const j = await r.json().catch(() => null);
-      if (!r.ok || !j?.success) { toast?.(j?.error || 'לא הצלחנו לפתוח דף תשלום', 'error'); return; }
+      if (!r.ok || !j?.success) { toast?.(j?.error ? trv(j.error) : tr('לא הצלחנו לפתוח דף תשלום'), 'error'); return; }
+      serverConsumesRef.current = j.serverConsumes && typeof j.serverConsumes === 'object' ? { credit: !!j.serverConsumes.credit, deposit: !!j.serverConsumes.deposit, package: !!j.serverConsumes.package } : null;
       setLink({ url: j.url, paymentId: j.paymentId });
       // Card details never touch Kalmea: the QR only encodes Grow's own payment page address.
       import('qrcode').then((m) => m.toDataURL(j.url, { margin: 1, width: 180 })).then(setQr).catch(() => setQr(''));

@@ -72,7 +72,7 @@ await ok('help page: a brand-new tenant (nothing stored, deployment switches off
 
 await ok('help page: every flag ON -> the text and videos are exactly the original', () => {
   const on = helpGatesFor({ business_fields: ['cosmetics'], green_api_instance: '1101', automations: { feature_flags: { skin_scan: true } } }, { grow: true, billing: true, autoSend: true },
-    { NEXT_PUBLIC_REFERRALS: '1', NEXT_PUBLIC_ANNUAL_PLAN: '1' });
+    { NEXT_PUBLIC_REFERRALS: '1', NEXT_PUBLIC_ANNUAL_PLAN: '1', NEXT_PUBLIC_FB_CONNECT_ENABLED: '1' });
   for (const [k, v] of Object.entries(on)) assert.equal(v, true, `${k} on`);
   assert.deepEqual(helpSectionsFor(['cosmetics'], on).map((s) => ({ ...s })), HELP_SECTIONS.map((s) => ({ ...s })));
   assert.deepEqual(tutorialIdsFor(['cosmetics'], on), Object.keys(TUTORIAL_TITLES));
@@ -160,7 +160,8 @@ await ok('no "not active yet / coming soon" text is reachable on the settings ca
   assert.match(billing, /if \(!s \|\| s\.hidden \|\| s\.tableReady === false\) return null;/);
   assert.ok(!billing.includes('כשיהיה זמין תוכלי להוסיף כרטיס'), 'no card promise while card payment is not configured');
   assert.match(billing, /\{an && an\.ready && \(/, 'the yearly plan block only once it is ready');
-  assert.match(billing, /s\.configured \? 'כדי שלא תהיה הפסקה, אפשר להוסיף כרטיס כבר עכשיו/);
+  // 2026-12-15: the line is a tr() key now (owner i18n); the test view reads tr("X") as "X".
+  assert.match(billing, /s\.configured \? ["']כדי שלא תהיה הפסקה, אפשר להוסיף כרטיס כבר עכשיו/);
   assert.match(rd('app/BusinessReferralCard.jsx'), /if \(!on \|\| !s \|\| s\.hidden \|\| s\.ready === false\) return null;/);
   assert.match(rd('app/CancelPolicyCard.jsx'), /state\.tableReady === false\) return null;/);
   assert.ok(!rd('app/community/page.tsx').includes('בקרוב'), 'the community feed promises nothing');

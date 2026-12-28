@@ -11,6 +11,7 @@ import { cancelDeps } from '@/app/api/grow/_cancel';
 import { hebrewDate } from '@/lib/messages.js';
 import { fmtApptTime } from '@/lib/apptTime';
 import { runWaitlistOffer } from '@/lib/waitlistRuntime';
+import { supersedeQueuedForAppointment } from '@/lib/queueSupersede';
 import { publicContactFor, type PublicContact } from '@/lib/publicContact';
 import { langOfSettings, DEFAULT_LANG, type Lang } from '@/lib/i18n/core';
 import { dateLabel } from '@/lib/i18n/dates';
@@ -81,6 +82,8 @@ const reject = () =>
   NextResponse.json({ error: 'הקישור אינו תקין או שפג תוקפו' }, { status: 404 });
 
 export async function POST(request: NextRequest) {
+  // The business's language once its settings are read (lib/i18n); Hebrew until then, and for every answer before the signature check.
+  let trOut = trFor(DEFAULT_LANG);
   try {
     const body = await request.json().catch(() => ({} as Record<string, unknown>));
     const appointmentId = String(body.id ?? '').trim();
@@ -106,7 +109,7 @@ export async function POST(request: NextRequest) {
 
     const { data: appt, error: fetchError } = await supabase
       .from('appointments')
-      .select('id, client_id, confirmation_status, tenant_id, name, service, date, start_minute, hour, duration')
+      .select('id, client_id, client_phone, confirmation_status, tenant_id, name, service, date, start_minute, hour, duration')
       .eq('id', appointmentId)
       .single();
 
@@ -133,6 +136,7 @@ export async function POST(request: NextRequest) {
       };
     } catch { /* unbranded, not broken */ }
     const tr = trFor(brand.language);
+    trOut = tr;
 
     // Her cancellation window: inside it the client's own link no longer cancels. She can still cancel in the
     // app, and the client is told to contact her. Only the CLIENT path is restricted; confirming is never blocked.
@@ -218,21 +222,17 @@ export async function POST(request: NextRequest) {
     const newStatus = action === 'confirm' ? 'confirmed' : 'cancelled';
     // A cancellation carries WHEN it happened: that is what separates a late
     // cancellation from an on-time one on the client's card. The audit columns
-    // are added by hand (add_till_and_calendar_small_things.sql); until they
-    // exist the update is retried without them, as the app's own cancel does.
+    // are live (appointment-cancel-audit.sql, verified 2026-12-26).
     const patch: Record<string, unknown> = { confirmation_status: newStatus };
     if (newStatus === 'cancelled') { patch.cancelled_at = new Date().toISOString(); patch.cancelled_by = 'client'; }
     // Only from the status this request read (competitor audit 2026-11-16): if she cancelled in the app meanwhile, the
     // client's late "confirm" must not bring the appointment back.
     const fromRead = (q: any) => (appt.confirmation_status == null ? q.is('confirmation_status', null) : q.eq('confirmation_status', appt.confirmation_status)); // eslint-disable-line @typescript-eslint/no-explicit-any
-    let { data: changed, error } = await fromRead(supabase.from('appointments').update(patch).eq('id', appointmentId)).select('id');
-    if (error && /cancelled_at|cancelled_by|schema cache|does not exist/i.test(String(error.message || ''))) {
-      ({ data: changed, error } = await fromRead(supabase.from('appointments').update({ confirmation_status: newStatus }).eq('id', appointmentId)).select('id'));
-    }
+    const { data: changed, error } = await fromRead(supabase.from('appointments').update(patch).eq('id', appointmentId)).select('id');
 
     if (error) {
       console.error('confirm: update failed', error.message);
-      return NextResponse.json({ error: 'לא הצלחנו לעדכן את התור' }, { status: 500 });
+      return NextResponse.json({ error: tr('לא הצלחנו לעדכן את התור'), language: brand.language || DEFAULT_LANG }, { status: 500 });
     }
     if (!changed || changed.length === 0) {
       return NextResponse.json({ success: false, businessName: brand.businessName || '', ...contact, error: tr('התור עודכן בינתיים על ידי העסק. לפרטים אפשר לפנות לעסק ישירות.') }, { status: 409 });
@@ -250,6 +250,9 @@ export async function POST(request: NextRequest) {
       }));
     }
     if (newStatus === 'cancelled') {
+      // Her queue must not offer a reminder or confirmation for the visit the client just cancelled (lib/queueSupersede.js).
+      after(() => supersedeQueuedForAppointment(supabase, { tenantId: appt.tenant_id, appointmentId, reason: 'client cancelled', before: appt })
+        .then(() => undefined).catch(() => undefined));
       after(() =>
         notifyOwnerOfCancellation({ supabase, tenantId: appt.tenant_id, appt }).catch((e) => {
           console.error('confirm: owner notify failed', e instanceof Error ? e.message : String(e));
@@ -267,7 +270,7 @@ export async function POST(request: NextRequest) {
     return okResponse(action, false, brand, when, contact);
   } catch (error) {
     console.error('confirm: unexpected error', error);
-    return NextResponse.json({ error: 'שגיאה בשרת' }, { status: 500 });
+    return NextResponse.json({ error: trOut('שגיאה בשרת') }, { status: 500 });
   }
 }
 

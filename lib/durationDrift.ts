@@ -4,7 +4,7 @@
 // or a service's configured default. Nothing has ever recorded what actually
 // happened, so "this gel fill always runs 15 minutes over" lived only in her
 // memory. These functions turn two timestamps (captured by a "started" /
-// "finished" button pair - see supabase/migrations/pending/
+// "finished" button pair - see supabase/migrations/
 // appointment-actual-duration.sql) into the one sentence worth saying, once,
 // right when she taps "finished" - not a report she has to go find.
 //

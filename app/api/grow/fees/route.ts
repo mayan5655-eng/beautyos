@@ -22,7 +22,9 @@ export async function GET(request: Request) {
     return NextResponse.json({ success: false, error: 'לא הצלחנו לטעון' }, { status: 500 });
   }
   const items = (data || []).map((r) => ({
-    id: r.id, kind: r.kind, status: r.status, amount: Number(r.amount), client_name: r.client_name, client_id: r.client_id, appointment_id: r.appointment_id, service: r.service,
+    // A duplicate deposit's refund (lib/grow/cancelFees.ts deposit_duplicate) is shown like any deposit refund that did not go through
+    // (the same "retry" button, the same retry route): her screen knows only deposit_return. duplicate says which one it is.
+    id: r.id, kind: r.kind === 'deposit_duplicate' ? 'deposit_return' : r.kind, duplicate: r.kind === 'deposit_duplicate', status: r.status, amount: Number(r.amount), client_name: r.client_name, client_id: r.client_id, appointment_id: r.appointment_id, service: r.service,
     question: feeQuestion({ kind: r.kind, amount: Number(r.amount), client_name: r.client_name }), error: r.error,
   }));
   return NextResponse.json({ success: true, tableReady: true, items });

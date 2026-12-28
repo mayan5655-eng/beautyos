@@ -14,6 +14,7 @@ import { sortSubscribers } from '@/lib/subscribers'
 import type { SubscriberRow } from '@/lib/subscribers'
 import type { FeedbackRow } from '@/lib/feedbackBanner'
 import { botDraftSummary, PILOT_DAYS } from '@/lib/pilotTest'
+import { readAllRows } from '@/lib/pagedRead'
 import type { BotDrafts, BotDraftRow } from '@/lib/pilotTest'
 
 export type SubscribersPage =
@@ -43,8 +44,11 @@ export async function loadSubscribers(): Promise<SubscribersPage> {
   // The two-week test (lib/pilotTest.ts): the bot's replies, reduced to which business and what happened to them. Her own business
   // is included on purpose, since the pilot runs on her clinic number. No message body, phone or client name is selected.
   const since = new Date(now.getTime() - PILOT_DAYS * 86_400_000).toISOString()
-  const bot = await db.from('whatsapp_messages').select('tenant_id, status').eq('type', 'ai_agent_reply').gte('created_at', since).limit(5000)
-  if (bot.error) console.error('[subscribers] bot draft counts unavailable:', bot.error.message)
-  const botDrafts = bot.error ? null : botDraftSummary((bot.data || []) as BotDraftRow[])
+  // The column is message_type (lib/whatsapp.js logMessage); 'type' does not exist, so this read always failed. Paged to the end
+  // (lib/pagedRead): the server caps one read at 1,000 rows. Incomplete shows no counts rather than short ones.
+  const bot = await readAllRows(db, 'whatsapp_messages', { columns: 'id, tenant_id, status',
+    filter: (q: any) => q.eq('message_type', 'ai_agent_reply').gte('created_at', since) })
+  if (bot.error || !bot.complete) console.error('[subscribers] bot draft counts unavailable:', bot.error?.message || 'incomplete read', bot.fetched, bot.total)
+  const botDrafts = bot.error || !bot.complete ? null : botDraftSummary((bot.data || []) as BotDraftRow[])
   return { ok: true, rows: sortSubscribers(r.rows, now), notesAvailable: r.notesAvailable, metricsAvailable: r.metricsAvailable, feedback, feedbackAvailable: !fb.error, now: now.toISOString(), botDrafts }
 }

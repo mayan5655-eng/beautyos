@@ -14,14 +14,14 @@ const raw = (f: string) => (fs.readFileSync(f, { encoding: 'utf8', raw: true } a
 await ok('/data-deletion answers (it was a 404): it sends people to the deletion instructions', () => {
   const p = raw('app/data-deletion/page.tsx');
   assert.ok(p.includes("redirect('/privacy#data-deletion')"));
-  assert.ok(raw('app/privacy/page.tsx').includes('id="data-deletion"'), 'the anchor it points at exists');
+  assert.ok(raw('app/privacy/PrivacyDoc.tsx').includes('id="data-deletion"'), 'the anchor it points at exists');
 });
 
 await ok('demo: reset every hour, and what a visitor added (results, files) goes with it', async () => {
   const crons = JSON.parse(fs.readFileSync('vercel.json', 'utf8')).crons as Array<{ path: string; schedule: string }>;
   assert.equal(crons.find((c) => c.path === '/api/demo/reset')?.schedule, '37 * * * *');
   const seed = raw('lib/demoSeed.ts');
-  assert.ok(seed.includes("await db.from('treatment_results').delete().eq('tenant_id', tenantId);"));
+  assert.ok(seed.includes("'treatment_results'") && seed.includes("await db.from(table).delete().eq('tenant_id', tenantId);"), 'results are in the wipe list (DEMO_WIPE_STAGES, test-demo-reset-2026-12-27.ts)');
   assert.ok(seed.includes('await wipeDemoFiles(db, tenantId);'));
 
   // Files: every level of the demo folder, in both buckets; never another business's folder.

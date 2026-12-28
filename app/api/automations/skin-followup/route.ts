@@ -25,6 +25,7 @@ import { canMarket } from '@/lib/marketingConsent.js'
 import { NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { buildSkinFollowupSuggestions } from '@/lib/skinFollowup'
+import { langOfSettings } from '@/lib/i18n/core'
 
 function ymd(d: Date) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
@@ -49,7 +50,8 @@ export async function GET() {
     // Read automation control defensively (columns may not exist yet -> defaults).
     const { data: settingsRows } = await supabase
       .from('settings')
-      .select('*')
+      // Named columns: a session client cannot read '*' on settings (the encrypted tokens are not granted to it, audit LO-10).
+      .select('automations, branding')
       .eq('tenant_id', tenantId)
       .limit(1)
     const settings: Record<string, unknown> = settingsRows?.[0] || {}
@@ -103,7 +105,7 @@ export async function GET() {
 
     const queue = buildSkinFollowupSuggestions(
       { clients, scans, lastVisitByClient },
-      { todayStr: ymd(now), reassessDays: 30, maintenanceDays: 60 }
+      { todayStr: ymd(now), reassessDays: 30, maintenanceDays: 60, lang: langOfSettings(settings) }
     )
 
     return NextResponse.json({

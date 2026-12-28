@@ -72,7 +72,10 @@ function openOccasions(fields) {
   return out;
 }
 
-export default function DesignStudio({ settings, readOnly, toast, appointments = [], services = [], onOpenScript, bookingUrl = '' }) {
+// onPhotoPost: opens "צילום אחרי טיפול" (app/design/PhotoToPost.jsx, which also leads to the own-photos reel and the reel templates).
+// With it, the content tab has two ways to a reel (owner decision 13, 2026-12-15): that card, and the AI card (Generate, which now also
+// holds the shooting script through onOpenScript). Without it (the studio on its own) the own-photos reel card shows as before.
+export default function DesignStudio({ settings, readOnly, toast, appointments = [], services = [], onOpenScript, onPhotoPost, bookingUrl = '' }) {
   const [view, setView] = useState('week'); // the door's views: week | templates | mine
   const [preset, setPreset] = useState(null); // a brief handed to the AI card, e.g. a filming idea as a reel
   const [presetKey, setPresetKey] = useState(0);
@@ -354,6 +357,18 @@ export default function DesignStudio({ settings, readOnly, toast, appointments =
     </div>
   );
 
+  // "צילום אחרי טיפול" in the content tab (owner decision 13), in place of "רילס מהצילומים שלי": one photo makes a post and a story,
+  // several photos or a clip make a reel, and the reel templates are there too. Same button test id as on the home screen before.
+  const photoCard = onPhotoPost ? (
+    <button type="button" onClick={onPhotoPost} data-testid="photo-to-post-open" style={{ display: 'flex', alignItems: 'center', gap: 12, width: '100%', padding: '12px 16px', marginBottom: 14, background: 'var(--surface)', border: '1px solid var(--line)', borderRadius: 'var(--r-md)', textAlign: 'start', cursor: 'pointer', fontFamily: 'inherit', color: 'inherit' }}>
+      <Icon name="camera" size={18} />
+      <span style={{ flex: 1, minWidth: 0 }}>
+        <span style={{ display: 'block', fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)' }}>צילום אחרי טיפול</span>
+        <span style={{ display: 'block', fontSize: 'var(--t-xs)', color: 'var(--ink-2)', lineHeight: 1.5, marginTop: 2 }}>תמונה אחת ← פוסט וסטורי. כמה תמונות וסרטונים ← רילס</span>
+      </span>
+    </button>
+  ) : ownReelCard;
+
   const viewChip = (k, l, n) => (
     <button key={k} onClick={() => setView(k)} style={{ ...chip(view === k), display: 'flex', gap: 6, alignItems: 'center' }}>{l}{typeof n === 'number' ? <span style={{ fontSize: 'var(--t-xs)', opacity: 0.8 }}>{n}</span> : null}</button>
   );
@@ -369,9 +384,12 @@ export default function DesignStudio({ settings, readOnly, toast, appointments =
 
       {view === 'week' && (
         <>
+          {/* "מה מפרסמים השבוע" first: the one clear start of the tab (owner decision 13). */}
+          <WeekView part="posts" settings={settings} appointments={appointments} services={services} designs={designs || []} readOnly={readOnly} creating={creating} toast={toast}
+            onCreate={(t, values) => create(t, values)} />
+          {photoCard}
           {/* Her weekly content plan (behind the content_plan flag: renders nothing when the server says it is off). */}
           <ContentPlan settings={settings} readOnly={readOnly} toast={toast} onCreate={(t, values) => create(t, values)} />
-          {ownReelCard}
           {lastDesign && (
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap', padding: '12px 16px', marginBottom: 14, background: 'var(--surface)', border: '1px solid var(--line)', borderRadius: 'var(--r-md)' }}>
               <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', flex: 1, minWidth: 160 }}><Icon name="refresh" size={13} /> כמו בפעם הקודמת: <b style={{ color: 'var(--ink)' }}>{lastDesign.name || 'העיצוב האחרון שלך'}</b></p>
@@ -380,8 +398,6 @@ export default function DesignStudio({ settings, readOnly, toast, appointments =
               </button>
             </div>
           )}
-          <WeekView part="posts" settings={settings} appointments={appointments} services={services} designs={designs || []} readOnly={readOnly} creating={creating} toast={toast}
-            onCreate={(t, values) => create(t, values)} />
 
           {/* EVERYTHING that uses AI, in one marked place. The posts above, the templates and her designs need no AI
               and no connection to one; she should be able to tell, at a glance, which is which - and when the AI
@@ -392,16 +408,7 @@ export default function DesignStudio({ settings, readOnly, toast, appointments =
             <WeekView part="ai" settings={settings} appointments={appointments} services={services} designs={designs || []} readOnly={readOnly} creating={creating} toast={toast}
               onCreate={(t, values) => create(t, values)}
               onReel={(brief) => { setPreset({ brief, format: 'reel' }); setPresetKey((k) => k + 1); toast?.('הרעיון נכנס לכרטיס ה-AI למטה'); }} />
-            {onOpenScript && (
-              <div className="glass-card" style={{ padding: '14px 16px', marginBottom: 14, display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
-                <div style={{ flex: 1, minWidth: 200 }}>
-                  <p style={{ fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)', marginBottom: 2 }}><Icon name="film" size={14} /> תסריט לצילום</p>
-                  <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-2)', lineHeight: 1.5 }}>ה-AI כותב תסריט קצר לרילס, סצנה אחרי סצנה, על נושא שתבחרי.</p>
-                </div>
-                <button onClick={onOpenScript} disabled={readOnly} style={{ padding: '9px 14px', borderRadius: 'var(--r-sm)', border: '1px solid var(--line-2)', background: 'var(--surface)', color: 'var(--pc-deep)', fontSize: 'var(--t-sm)', fontWeight: 600, cursor: 'pointer', fontFamily: 'inherit', minHeight: 40 }}>לכתוב תסריט</button>
-              </div>
-            )}
-            <Generate key={presetKey} preset={preset} settings={settings} readOnly={readOnly} toast={toast} onCreated={(list) => { setDesigns((p) => [...list, ...(p || [])]); }} onOpen={(d) => setOpen(d)} />
+            <Generate key={presetKey} onScript={onOpenScript} preset={preset} settings={settings} readOnly={readOnly} toast={toast} onCreated={(list) => { setDesigns((p) => [...list, ...(p || [])]); }} onOpen={(d) => setOpen(d)} />
           </div>
           {error && <p style={{ fontSize: 'var(--t-sm)', color: 'var(--danger)', marginBottom: 12 }}>{error}</p>}
         </>
@@ -446,7 +453,8 @@ export default function DesignStudio({ settings, readOnly, toast, appointments =
               </p>
             </div>
             <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-3)', marginBottom: 10 }}>רצף מוכן של 3 עד 5 סצנות: מלאי תמונות וכיתובים, והסרטון נבנה אצלך בדפדפן.</p>
-            {ownReelCard}
+            {/* With the photo card on השבוע, the own-photos reel is reached from there (owner decision 13). */}
+            {onPhotoPost ? null : ownReelCard}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(170px, 1fr))', gap: 14 }}>
               {orderedReels.map(reelCard)}
             </div>

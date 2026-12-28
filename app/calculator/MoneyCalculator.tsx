@@ -15,6 +15,8 @@ import {
   CALC_LANGS, CALC_PATH, type CalcLang,
 } from "@/lib/moneyCalc";
 import { LANG_LABELS, dirOf } from "@/lib/i18n/core";
+import MetaPixel from "../MetaPixel";
+import { trackLead } from "@/lib/metaPixel";
 
 const digits = (v: string) => v.replace(/\D/g, "").slice(0, 5);
 
@@ -77,6 +79,8 @@ export default function MoneyCalculator({ lang }: { lang: CalcLang }) {
       const j = await res.json().catch(() => ({}));
       if (res.status === 400 && j?.field) { setErr({ field: j.field, text: j.error || c.errGeneric }); return; }
       if (res.status === 429) { setErr({ text: j?.error || c.errGeneric }); return; }
+      // The server took the lead: Kalmea's own pixel counts one Lead (after consent only, no parameters, lib/metaPixel.ts).
+      if (res.ok) trackLead();
       // Anything else (a server hiccup included) still opens her result.
       const d = phone.replace(/\D/g, "");
       setPhoneE164(d.startsWith("972") ? d : d.startsWith("0") ? "972" + d.slice(1) : null);
@@ -94,6 +98,8 @@ export default function MoneyCalculator({ lang }: { lang: CalcLang }) {
 
   return (
     <div className="calc" dir={dirOf(lang)} lang={lang}>
+      {/* Kalmea's own Meta Pixel: nothing loads before the visitor accepts its bar, nothing at all while the id is empty. */}
+      <MetaPixel lang={lang} />
       <nav className="top">
         <Image src="/kalmea-wordmark.png" alt="Kalmea" width={600} height={176} priority className="wm" />
         <span className="lngs">

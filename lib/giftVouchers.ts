@@ -27,6 +27,7 @@
 
 import { tenantFlags } from './featureFlags.ts';
 import { sanitizeDesign, type VoucherDesign } from './giftVoucherDesign.ts';
+import { localeOf, type Lang } from './i18n/core.ts';
 
 export const GV_FLAG = 'gift_vouchers';
 // Five years: Israeli consumer rules do not let a gift voucher expire sooner (competitor audit 2026-11-16). Shorter
@@ -286,6 +287,19 @@ export function expiryFrom(soldAt: Date, months: number): string {
   return `${first.toISOString().slice(0, 10)}T21:59:59Z`;
 }
 
+/** The status and dates on the voucher page, in the business's language. Hebrew: STATUS_HE and dateHe, unchanged. */
+const STATUS_BY_LANG: Record<'ar' | 'en', Record<VoucherStatus, string>> = {
+  ar: { active: 'فعّالة', used: 'استُخدمت بالكامل', expired: 'انتهت صلاحيتها', void: 'ملغاة' },
+  en: { active: 'Active', used: 'Fully used', expired: 'Expired', void: 'Cancelled' },
+};
+export const statusFor = (status: VoucherStatus, lang: Lang): string => (lang === 'he' ? STATUS_HE[status] : STATUS_BY_LANG[lang][status]);
+export const voucherDateFor = (iso: unknown, lang: Lang): string => {
+  if (lang === 'he') return dateHe(iso);
+  const t = Date.parse(String(iso ?? ''));
+  if (!Number.isFinite(t)) return '';
+  return new Intl.DateTimeFormat(localeOf(lang), { timeZone: 'Asia/Jerusalem', day: 'numeric', month: 'numeric', year: 'numeric' }).format(new Date(t));
+};
+
 export const dateHe = (iso: unknown) => {
   const t = Date.parse(String(iso ?? ''));
   if (!Number.isFinite(t)) return '';
@@ -397,8 +411,13 @@ export function publicVoucherView(v: VoucherRow, note = '', now: Date = new Date
   };
 }
 
-/** The text the BUYER sends herself, from her own WhatsApp (wa.me with no number: she picks the friend). Never sent by us. */
-export function voucherShareText(o: { businessName: string; recipientName: string; url: string }): string {
+/**
+ * The text the BUYER sends herself, from her own WhatsApp (wa.me with no number: she picks the friend). Never sent by us.
+ * In the business's language (settings.branding.language); Hebrew is the text it always was.
+ */
+export function voucherShareText(o: { businessName: string; recipientName: string; url: string }, lang: Lang = 'he'): string {
+  if (lang === 'ar') return `${o.recipientName ? `${o.recipientName}، ` : ''}لديكِ هدية 🎁 قسيمة في ${o.businessName || 'المصلحة'}. كل التفاصيل والرمز هنا:\n${o.url}`;
+  if (lang === 'en') return `${o.recipientName ? `${o.recipientName}, ` : ''}you have a gift 🎁 a voucher at ${o.businessName || 'the business'}. All the details and the code are here:\n${o.url}`;
   const hi = o.recipientName ? `${o.recipientName}, ` : '';
   return `${hi}יש לך מתנה 🎁 שובר אצל ${o.businessName || 'העסק'}. כל הפרטים והקוד כאן:\n${o.url}`;
 }

@@ -1,5 +1,5 @@
 // "512 פרוטוקולים" in the app (lib/protocolBook.ts, app/api/protocol-book/[id], app/ProtocolBook512.jsx, app/BookCountdownCard.jsx):
-//   * a paying business opens everything; the free month, a closed account and an unreadable row open only the 12 samples
+//   * a paying business opens everything; the free month, a closed account and an unreadable row open only the 5 samples
 //   * the samples exist, are varied (a different chapter each) and every one has its content on disk
 //   * the API route checks the plan on the server before reading a file, and refuses ids that are not in the index
 //   * no client code imports the protocol content (only the titles)
@@ -30,15 +30,15 @@ ok('the index has all 512 protocols, unique ids, every one with a Hebrew title a
   }
 });
 
-ok('12 samples, each in the index, each from a different chapter, each with English', () => {
-  assert.equal(SAMPLE_IDS.length, 12);
+ok('5 samples, each in the index, each from a different chapter, each with English', () => {
+  assert.equal(SAMPLE_IDS.length, 5);
   const chapters = SAMPLE_IDS.map((id) => {
     const p = INDEX.protocols.find((x) => x.id === id);
     assert.ok(p, `sample ${id} is in the index`);
     assert.ok(p!.en, `sample ${id} has an English title`);
     return p!.ch;
   });
-  assert.equal(new Set(chapters).size, 12, 'one sample per chapter');
+  assert.equal(new Set(chapters).size, 5, 'one sample per chapter');
 });
 
 ok('access: paying = full; trial, expired, paused and an unreadable row = sample', () => {
@@ -52,7 +52,7 @@ ok('access: paying = full; trial, expired, paused and an unreadable row = sample
   assert.equal(protocolOpen(locked, 'sample'), false);
   assert.equal(protocolOpen(locked, 'full'), true);
   assert.equal(protocolOpen(SAMPLE_IDS[0], 'sample'), true);
-  assert.equal(INDEX.protocols.filter((p) => protocolOpen(p.id, 'sample')).length, 12);
+  assert.equal(INDEX.protocols.filter((p) => protocolOpen(p.id, 'sample')).length, 5);
 });
 
 ok('ids: only "NN-NN-words" pass (no path tricks)', () => {
@@ -63,7 +63,7 @@ ok('ids: only "NN-NN-words" pass (no path tricks)', () => {
 ok('edition: English for an English app, Hebrew for Hebrew and Arabic', () => {
   assert.equal(editionFor('en'), 'en');
   assert.equal(editionFor('he'), 'he');
-  assert.equal(editionFor('ar'), 'he');
+  assert.equal(editionFor('ar'), 'ar');
 });
 
 ok('book text: <b>, [[term]], {{form:id}} only; anything else escaped', () => {
@@ -76,10 +76,14 @@ ok('book text: <b>, [[term]], {{form:id}} only; anything else escaped', () => {
 
 ok('the API route reads the plan from the session business and checks access before reading any file', () => {
   const src = fs.readFileSync('app/api/protocol-book/[id]/route.ts', 'utf8');
-  assert.match(src, /resolveViewer/);
-  assert.match(src, /\.eq\('id', viewer\.tenantId\)/);
+  // The access decision lives in ../access.ts (plan of the session's business, OR a granted book purchase of the session's user).
+  const acc = fs.readFileSync('app/api/protocol-book/access.ts', 'utf8');
+  assert.match(acc, /get_user_tenant_id/);
+  assert.match(acc, /\.eq\('id', tenantId\)/);
+  assert.match(acc, /if \(bookAccess\(row\) === 'full'\) return \{ access: 'full', \.\.\.base \};/, 'the plan decides first, exactly as before');
+  assert.match(acc, /hasBookAccess\(userId,/, 'a purchase can only add access');
   assert.match(src, /IDS\.has\(id\)/);
-  const check = src.indexOf('protocolOpen(id, bookAccess(row))');
+  const check = src.indexOf('protocolOpen(id, access)');
   assert.ok(check > 0);
   assert.ok(src.indexOf('readFile(') > check, 'no file is read before the plan check');
   assert.match(src, /status: 403/);
@@ -122,6 +126,33 @@ ok('every new word has Arabic and English', () => {
     }
   }
   assert.ok(ar['512 פרוטוקולים'] && en['512 פרוטוקולים']);
+});
+
+ok('the Arabic edition is whole: every protocol, chapter and form, and no Hebrew inside', () => {
+  const idx = JSON.parse(fs.readFileSync('lib/protocolBook/index.json', 'utf8'));
+  const HE = /[\u0590-\u05FF]/;
+  assert.equal(idx.protocols.length, BOOK_COUNT);
+  for (const c of idx.chapters) assert.ok(c.ar && !HE.test(c.ar), `chapter ${c.n}`);
+  for (const p of idx.protocols) {
+    assert.ok(p.ar && !HE.test(p.ar), `title ${p.id}`);
+    const he = JSON.parse(fs.readFileSync(`data/protocol-book/he/${p.id}.json`, 'utf8'));
+    const raw = fs.readFileSync(`data/protocol-book/ar/${p.id}.json`, 'utf8');
+    assert.ok(!HE.test(raw), `Hebrew left in ar/${p.id}`);
+    const ar = JSON.parse(raw);
+    assert.equal(ar.id, he.id); assert.equal(ar.number, he.number); assert.equal(ar.chapter, he.chapter);
+    assert.deepEqual(ar.forms || null, he.forms || null, `forms ${p.id}`);
+  }
+  const forms = JSON.parse(fs.readFileSync('data/protocol-book/forms.json', 'utf8'));
+  for (const [id, f] of Object.entries(forms)) assert.ok((f as { ar?: string }).ar, `form ${id}`);
+});
+
+ok('the API serves the Arabic edition and the screen offers it', () => {
+  const route = fs.readFileSync('app/api/protocol-book/[id]/route.ts', 'utf8');
+  assert.match(route, /want === 'en' \|\| want === 'ar'/);
+  const scr = fs.readFileSync('app/ProtocolBook512.jsx', 'utf8');
+  assert.match(scr, /\["ar", "العربية"\]/);
+  assert.doesNotMatch(scr, /הספר זמין כרגע בעברית ובאנגלית/);
+  assert.match(fs.readFileSync('next.config.ts', 'utf8'), /data\/protocol-book\/\*\*\/\*/);
 });
 
 console.log(`\n${n} protocol-book trial checks passed`);

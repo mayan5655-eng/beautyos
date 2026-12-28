@@ -59,9 +59,11 @@ assert.equal(nudgeCopy('day1', { appointments: 1, clients: 1 }).title, 'התור
 
 // ── Lead statuses speak about her ───────────────────────────────────────────
 assert.equal(LEAD_STATUS_LABELS.new, 'חדשה');
-assert.equal(LEAD_STATUS_LABELS.no_show, 'לא הגיעה');
-assert.equal(LEAD_STATUS_LABELS.closed, 'נסגרה');
-assert.equal(LEGACY_LEAD_STATUS_LABELS.converted, 'הפכה ללקוחה ✓');
+assert.equal(LEAD_STATUS_LABELS.irrelevant, 'לא רלוונטית');
+assert.equal(LEAD_STATUS_LABELS.closed, 'הפכה ללקוחה');
+// Five statuses since owner decision 8 (2026-12-15): an old stored value shows under its new status's label.
+assert.equal(LEGACY_LEAD_STATUS_LABELS.converted, 'הפכה ללקוחה');
+assert.equal(LEGACY_LEAD_STATUS_LABELS.no_show, 'למעקב בהמשך');
 
 // ── Content suggestions ─────────────────────────────────────────────────────
 assert.equal(serviceSubline({ description: 'חידוש העור בחומצות מקצועיות — מחליק טקסטורה ומבהיר כתמים' }), 'חידוש העור בחומצות מקצועיות');
@@ -86,7 +88,7 @@ assert.ok(src('app/onboarding/page.tsx').includes('color: contrastOn(pc)'));
 assert.ok(!src('app/onboarding/page.tsx').includes('צבע ראשי של המערכת'));
 
 // ── Words ───────────────────────────────────────────────────────────────────
-assert.ok(src('app/login/page.tsx').includes('label="מתחברת"'));
+assert.ok(src('app/login/LoginForm.tsx').includes('label="מתחברת"'));
 const booking = src('app/BookingPage.jsx');
 assert.ok(!booking.includes('>התור נקבע. אישור אמור להגיע'), 'no "booked" before she booked');
 assert.ok(booking.includes('label="קובעת את התור"'));

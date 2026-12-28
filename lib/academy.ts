@@ -22,6 +22,7 @@
 
 type Env = Record<string, string | undefined>;
 
+import { tr } from "./i18n/tr.ts";
 export function academyEnabled(env: Env = { NEXT_PUBLIC_ACADEMY: process.env.NEXT_PUBLIC_ACADEMY }): boolean {
   const v = String(env.NEXT_PUBLIC_ACADEMY || '').trim().toLowerCase();
   return v === '1' || v === 'true';
@@ -345,7 +346,8 @@ export function courseStats(courses: readonly CourseRow[], lessons: readonly Les
 /** "12 דקות" / "דקה אחת" */
 export function minutesHe(n: number | null | undefined): string {
   if (!n || n < 1) return '';
-  return n === 1 ? 'דקה אחת' : `${n} דקות`;
+  // In the owner's language on her screens (lib/i18n/tr.ts); Hebrew on the server, where nothing sets another.
+  return n === 1 ? tr('דקה אחת') : tr('{0} דקות', [n]);
 }
 
 /** The certificate date, written the Israeli way: 11.11.2026 */

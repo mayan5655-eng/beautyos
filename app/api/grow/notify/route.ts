@@ -14,7 +14,7 @@ import { approveCredsFor } from '@/lib/grow/wallet';
 import { randomBytes } from 'node:crypto';
 import { admin } from '../_shared';
 import { clientIp, ipAllowed, ipCheckEnforced } from '@/lib/grow/webhook';
-import { afterPaidHook } from '../_cancel';
+import { afterPaidHook, tillAdjustHook } from '../_cancel';
 import { moneyAlert } from '@/lib/moneyAlert.js';
 
 export const maxDuration = 30;
@@ -48,7 +48,7 @@ export async function POST(request: Request) {
     const result = await applyNotification(
       raw,
       token,
-      { repo: supabaseGrowRepo(admin()), creds: creds || { apiKey: '', pageCode: '', apiBase: '' }, fetchImpl: grow.fetchImpl, appUrl: APP_URL, newToken: () => randomBytes(24).toString('hex'), afterPaid: afterPaidHook() },
+      { repo: supabaseGrowRepo(admin()), creds: creds || { apiKey: '', pageCode: '', apiBase: '' }, fetchImpl: grow.fetchImpl, appUrl: APP_URL, newToken: () => randomBytes(24).toString('hex'), afterPaid: afterPaidHook(), onReceipt: tillAdjustHook() },
       // Approved with the page code of the page the client paid on (wallet or card page), decided by the payment (lib/grow/wallet.ts).
       (n, p) => { const c = approveCredsFor(p, grow); return c ? approveTransaction(n, c, grow.fetchImpl) : Promise.resolve(); },
     );

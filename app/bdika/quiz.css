@@ -1,0 +1,25 @@
+/* app/bdika/quiz.css - the clinic check (app/bdika). Builds on app/calculator/calculator.css (same .calc page, cards, tag, button). */
+.calc.quiz .prog { height: 6px; border-radius: 999px; background: var(--pt); overflow: hidden; margin: 4px 0 14px; }
+.calc.quiz .prog i { display: block; height: 100%; background: var(--g); border-radius: 999px; transition: width .25s ease; }
+.calc.quiz .stepn { font-size: 14px; font-weight: 700; color: var(--mu); margin: 0 0 6px; }
+.calc.quiz .qq { font-size: 24px; line-height: 1.25; margin: 0 0 6px; }
+.calc.quiz .qh { font-size: 14px; color: var(--mu); margin: 0 0 12px; }
+.calc.quiz .opts { display: grid; gap: 10px; margin: 12px 0 0; }
+.calc.quiz .opt { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 12px 14px; border-radius: 16px; border: 1px solid var(--line); background: var(--cr); color: var(--g); font-size: 17px; font-weight: 700; text-align: start; cursor: pointer; font-family: inherit; }
+.calc.quiz .opt .bx { flex: 0 0 22px; height: 22px; border-radius: 50%; border: 2px solid var(--g); display: inline-flex; align-items: center; justify-content: center; }
+.calc.quiz .opt.multi .bx { border-radius: 6px; }
+.calc.quiz .opt.on { background: var(--g); color: var(--cr); border-color: var(--g); }
+.calc.quiz .opt.on .bx { border-color: var(--cr); background: var(--cr); }
+.calc.quiz .opt.on .bx::after { content: ""; width: 10px; height: 10px; border-radius: inherit; background: var(--g); }
+.calc.quiz .nav { display: flex; gap: 10px; align-items: center; margin-top: 16px; }
+.calc.quiz .nav .go { margin: 0; flex: 1; }
+.calc.quiz .bk { background: none; border: 0; color: var(--mu); font-size: 16px; font-weight: 700; padding: 10px 6px; cursor: pointer; font-family: inherit; text-decoration: underline; }
+/* the result card: a "diagnosis" card */
+.calc.quiz .dx { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 20px 16px; margin: 0 0 16px; }
+.calc.quiz .dx h2 { font-size: 30px; line-height: 1.15; margin: 8px 0 12px; }
+.calc.quiz .dx p { font-size: 17px; margin: 0 0 10px; }
+.calc.quiz .dx .why { font-weight: 800; }
+.calc.quiz .hope { background: var(--pt); border-radius: 16px; padding: 14px; font-size: 18px; font-weight: 700; margin: 14px 0 0; }
+.calc.quiz .close { font-size: 17px; text-align: center; margin: 6px 0 0; }
+.calc.quiz .ok { background: #e7f3df; border-radius: 16px; padding: 14px; font-size: 17px; font-weight: 700; text-align: center; margin: 10px 0 0; }
+.calc.quiz .again { display: block; margin: 18px auto 0; }

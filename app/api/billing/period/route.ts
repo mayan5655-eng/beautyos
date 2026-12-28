@@ -13,7 +13,7 @@ import { isDemoTenantId } from '@/lib/demoTenants';
 import { annualPlanEnabled, annualPriceOf } from '@/lib/pricing';
 import { requestPeriodSwitch } from '@/lib/billing/service';
 import { supabaseBillingRepo } from '@/lib/billing/repo';
-import { billingAnnualConsentTextHe, billingMonthlyConsentTextHe, BILLING_ANNUAL_CONSENT_VERSION } from '@/lib/billing/consent';
+import { billingAnnualConsentBody, billingMonthlyConsentBody, withTerms, consentLang, BILLING_ANNUAL_CONSENT_VERSION } from '@/lib/billing/consent';
 import { trialEndDateHe } from '@/lib/planCopy';
 import { checkTenantLimit } from '@/lib/rateLimit';
 import { admin, billing, caller, callerIsOwner, NOT_OWNER_HE, tableMissing } from '../_shared';
@@ -29,7 +29,8 @@ export async function POST(request: Request) {
   if (limited) return limited;
   if (!(await callerIsOwner(admin(), c.tenantId, c.userId))) return NextResponse.json({ success: false, code: 'not-owner', error: NOT_OWNER_HE }, { status: 403 });
 
-  const body = (await request.json().catch(() => ({}))) as { period?: unknown; consent?: unknown };
+  const body = (await request.json().catch(() => ({}))) as { period?: unknown; consent?: unknown; lang?: unknown };
+  const lang = consentLang(body.lang);
   const period = body.period === 'annual' ? 'annual' : body.period === 'monthly' ? 'monthly' : null;
   if (!period) return NextResponse.json({ success: false, error: 'בחירה לא תקינה' }, { status: 400 });
   if (body.consent !== true) return NextResponse.json({ success: false, code: 'consent-required', error: 'כדי לשנות את המסלול צריך לסמן את האישור' }, { status: 400 });
@@ -50,7 +51,7 @@ export async function POST(request: Request) {
   const { data: { user } } = await c.session.auth.getUser();
   const consent = await db.from('billing_card_consents').insert({
     tenant_id: c.tenantId, user_id: user?.id || null,
-    consent_text: period === 'annual' ? billingAnnualConsentTextHe(annualPriceOf(monthly), from) : billingMonthlyConsentTextHe(monthly, from),
+    consent_text: withTerms(period === 'annual' ? billingAnnualConsentBody(annualPriceOf(monthly), from, lang) : billingMonthlyConsentBody(monthly, from, lang), lang),
     consent_version: BILLING_ANNUAL_CONSENT_VERSION, price: period === 'annual' ? annualPriceOf(monthly) : monthly,
   });
   if (consent.error && !tableMissing(consent.error)) {

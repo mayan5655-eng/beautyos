@@ -11,6 +11,9 @@
 import { ImageResponse } from 'next/og';
 import { rtlLines, visualRtl } from './visualRtl';
 import { ornaments, FONT_TTF, type VoucherLook } from '../giftVoucherDesign';
+// The image's words: Hebrew, or English for an English or Arabic business (no Arabic font or shaping, lib/voucherWords.ts).
+import { IMAGE_TEXT, put, type ImageLang } from '../voucherWords';
+export { IMAGE_TEXT, imageLangOf } from '../voucherWords';
 import { contrastOn } from '../theme';
 
 export const VOUCHER_IMG = { width: 1080, height: 1350 } as const;
@@ -65,6 +68,7 @@ export type ImageContent = {
   amounts?: string[];           // story: "₪200", "₪300"...
   tagline?: string;             // story
   address?: string;             // story: "kalmea.app/studio-noa/gift"
+  lang?: ImageLang;             // the words and the direction (imageLangOf); Hebrew when missing
 };
 
 const LtrBox = ({ text, size, color, weight = 700, family }: { text: string; size: number; color: string; weight?: number; family: string }) => (
@@ -76,7 +80,9 @@ const HebLine = ({ text, size, color, family, weight = 700 }: { text: string; si
 const isMoney = (s: string) => /^₪[\d,.]+$/.test(s);
 
 export async function renderVoucherImage(origin: string, lookIn: VoucherLook, cIn: ImageContent, kind: 'voucher' | 'story', headers: Record<string, string>) {
-  const look = { ...lookIn, headline: ogText(lookIn.headline) || 'שובר מתנה' };
+  const L = IMAGE_TEXT[cIn.lang || 'he'] || IMAGE_TEXT.he;
+  const rtl = (cIn.lang || 'he') === 'he';
+  const look = { ...lookIn, headline: ogText(lookIn.headline) || L.headline };
   const c: ImageContent = {
     ...cIn,
     businessName: ogText(cIn.businessName), recipientName: ogText(cIn.recipientName), title: ogText(cIn.title), sub: ogText(cIn.sub) || undefined,
@@ -97,7 +103,7 @@ export async function renderVoucherImage(origin: string, lookIn: VoucherLook, cI
   // The story's title is "שובר מתנה", which is also the default headline: drawn once, not twice (logo walk, 2026-11-08).
   const sameAsHeadline = c.title.trim() === look.headline.trim();
   const titleLines = sameAsHeadline ? [] : isMoney(c.title) ? [c.title] : rtlLines(c.title, 18, 2);
-  const msgLines = c.message ? rtlLines(`״${c.message.replace(/\n/g, ' ')}״`, 30, 3) : [];
+  const msgLines = c.message ? rtlLines(`${L.quote[0]}${c.message.replace(/\n/g, ' ')}${L.quote[1]}`, 30, 3) : [];
   const headlineLines = rtlLines(look.headline, 18, 2);
   const orn = ornaments(look, card.w, card.h);
 
@@ -121,20 +127,20 @@ export async function renderVoucherImage(origin: string, lookIn: VoucherLook, cI
         ) : c.businessName ? <HebLine text={c.businessName} size={14 * k} color={look.sub} family="Assistant" /> : null}
         {headlineLines.map((l, i) => <div key={i} style={{ display: 'flex', fontFamily: head.name, fontWeight: 700, fontSize: 30 * k, color: look.ink, lineHeight: 1.15 }}>{l}</div>)}
         <div style={{ display: 'flex', width: 44 * k, height: 3 * k, borderRadius: 3, background: look.accent, margin: `${8 * k}px 0` }} />
-        {c.recipientName ? <HebLine text={`ל${c.recipientName}`} size={18 * k} color={look.ink} family="Assistant" /> : null}
+        {c.recipientName ? <HebLine text={put(L.to, c.recipientName)} size={18 * k} color={look.ink} family="Assistant" /> : null}
         {titleLines.map((l, i) => isMoney(c.title)
           ? <LtrBox key={i} text={l} size={titleSize} color={look.ink} family={head.name} />
           : <div key={i} style={{ display: 'flex', fontFamily: head.name, fontWeight: 700, fontSize: titleSize, color: look.ink, lineHeight: 1.12 }}>{l}</div>)}
         {c.sub ? (
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 * k, marginTop: 4 * k }}>
             {/* "בשווי ₪280": the amount is its own LTR box, to the LEFT of the Hebrew word in an RTL line */}
-            {c.sub.split(/(₪[\d,.]+)/).filter(Boolean).reverse().map((part, i) => isMoney(part)
+            {(rtl ? c.sub.split(/(₪[\d,.]+)/).filter(Boolean).reverse() : c.sub.split(/(₪[\d,.]+)/).filter(Boolean)).map((part, i) => isMoney(part)
               ? <LtrBox key={i} text={part} size={14 * k} color={look.sub} family="Assistant" />
               : <div key={i} style={{ display: 'flex', fontFamily: 'Assistant', fontWeight: 700, fontSize: 14 * k, color: look.sub }}>{visualRtl(part.trim())}</div>)}
           </div>
         ) : null}
         {c.amounts && c.amounts.length ? (
-          <div style={{ display: 'flex', flexDirection: 'row-reverse', gap: 10 * k, marginTop: 12 * k, flexWrap: 'wrap', justifyContent: 'center' }}>
+          <div style={{ display: 'flex', flexDirection: rtl ? 'row-reverse' : 'row', gap: 10 * k, marginTop: 12 * k, flexWrap: 'wrap', justifyContent: 'center' }}>
             {c.amounts.map((a, i) => (
               <div key={i} style={{ display: 'flex', padding: `${6 * k}px ${12 * k}px`, borderRadius: 999, border: `${1.5 * k}px solid ${look.accent}`, background: look.panel }}>
                 <LtrBox text={a} size={18 * k} color={look.panelInk} family={head.name} />
@@ -143,10 +149,10 @@ export async function renderVoucherImage(origin: string, lookIn: VoucherLook, cI
           </div>
         ) : null}
         {msgLines.map((l, i) => <div key={i} style={{ display: 'flex', fontFamily: 'Assistant', fontWeight: 700, fontSize: 15 * k, color: look.ink, lineHeight: 1.45, marginTop: i === 0 ? 8 * k : 0 }}>{l}</div>)}
-        {c.fromName ? <HebLine text={`באהבה, ${c.fromName}`} size={14 * k} color={look.sub} family="Assistant" /> : null}
+        {c.fromName ? <HebLine text={put(L.from, c.fromName)} size={14 * k} color={look.sub} family="Assistant" /> : null}
         {c.code ? (
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: 10 * k, padding: `${8 * k}px ${14 * k}px`, borderRadius: 12 * k, border: `${1.5 * k}px dashed ${look.accent}`, background: look.panel }}>
-            <HebLine text="הקוד למימוש" size={11 * k} color={look.panelInk} family="Assistant" />
+            <HebLine text={L.code} size={11 * k} color={look.panelInk} family="Assistant" />
             <LtrBox text={c.code.split('').join(' ')} size={20 * k} color={look.panelInk} family="Heebo" />
           </div>
         ) : null}
@@ -157,7 +163,7 @@ export async function renderVoucherImage(origin: string, lookIn: VoucherLook, cI
   if (kind === 'voucher') return new ImageResponse(Card, { ...size, fonts, headers });
 
   // The story: her card in the middle, a line above, the address below, on a soft wash of the card's own colours.
-  const tagline = rtlLines(c.tagline || 'המתנה המושלמת למי שאת אוהבת', 24, 2);
+  const tagline = rtlLines(c.tagline || L.tagline, 24, 2);
   return new ImageResponse(
     (
       <div style={{ width: W, height: H, display: 'flex', position: 'relative', background: look.bg }}>
@@ -167,7 +173,7 @@ export async function renderVoucherImage(origin: string, lookIn: VoucherLook, cI
         </div>
         {Card}
         <div style={{ position: 'absolute', top: card.top + card.h + 60, left: 0, width: W, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14 }}>
-          <HebLine text="לרכישת שובר מתנה" size={44} color={look.ink} family="Assistant" />
+          <HebLine text={L.buy} size={44} color={look.ink} family="Assistant" />
           {c.address ? <div style={{ display: 'flex', padding: '14px 34px', borderRadius: 999, background: look.accent }}><LtrBox text={c.address} size={36} color={contrastOn(look.accent)} family="Heebo" /></div> : null}
         </div>
       </div>

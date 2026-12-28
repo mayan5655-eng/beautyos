@@ -35,3 +35,10 @@ export const FOUNDER_CONSENT_VERSION = 'billing-card-founder-v1'
 export function founderConsentTextHe(): string {
   return `אני מאשרת לשמור את פרטי האשראי שלי עבור חיובים עתידיים של תוספות שאבחר בעצמי, דרך חברת הסליקה Grow. על המנוי עצמו אין חיוב, הוא חינם לכל החיים. כל תוספת נגבית רק אחרי שאאשר אותה, ועל כל חיוב תישלח קבלה. ${BILLING_TERMS_SENTENCE_HE}`
 }
+
+/** The founder consent body in her app's language, without the closing sentence (lib/billing/consent.ts withTerms adds it). */
+export function founderConsentBody(l: 'he' | 'ar' | 'en'): string {
+  if (l === 'ar') return 'أوافق على حفظ بيانات بطاقتي الائتمانية لعمليات خصم مستقبلية لإضافات أختارها بنفسي، عبر شركة المقاصّة Grow. لا يوجد خصم على الاشتراك نفسه، فهو مجاني مدى الحياة. لا تُخصم أي إضافة إلا بعد أن أوافق عليها، ويُرسَل إيصال عن كل خصم.'
+  if (l === 'en') return 'I authorise saving my card details for future charges for add-ons I choose myself, through the payment company Grow. There is no charge for the subscription itself; it is free for life. Each add-on is charged only after I approve it, and a receipt is sent for every charge.'
+  return founderConsentTextHe().replace(BILLING_TERMS_SENTENCE_HE, '').trim()
+}

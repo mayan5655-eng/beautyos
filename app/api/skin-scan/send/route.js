@@ -11,43 +11,17 @@ import { sendWhatsApp } from "../../../../lib/whatsapp";
 import { notifyOwner } from "../../../../lib/ownerNotify.js";
 import { upsertScanLead } from "../../../../lib/leads";
 import { checkIpLimit, checkTenantLimit } from "../../../../lib/rateLimit";
-import { verifyScanReport } from "../../../../lib/scanToken";
+import { verifyScanReport, bindingFromCookieHeader } from "../../../../lib/scanToken";
 import { checkSendPayload, INVALID_LINK_HE } from "../../../../lib/skinScanGuard";
+import { skinReportMessage } from "../../../../lib/clientTexts.ts";
+import { langOfSettings } from "../../../../lib/i18n/core.ts";
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
   process.env.SUPABASE_SERVICE_ROLE_KEY
 );
 
-// Build the client's nicely formatted report message
-function buildClientMessage(report, businessName) {
-  const lines = [];
-  lines.push(`✨ *דוח העור שלך* ✨`);
-  if (businessName) lines.push(`מ-${businessName}`);
-  lines.push("");
-  lines.push(`💯 *ציון העור:* ${report.score}/100`);
-  lines.push(`🧴 *סוג עור:* ${report.skin_type}`);
-  if (report.summary) { lines.push(""); lines.push(`💗 ${report.summary}`); }
-
-  if (report.concerns?.length) {
-    lines.push(""); lines.push(`🔍 *מה שזיהינו:*`);
-    report.concerns.forEach((c) => lines.push(`• ${c}`));
-  }
-  if (report.routine_morning?.length) {
-    lines.push(""); lines.push(`☀️ *שגרת בוקר:*`);
-    report.routine_morning.forEach((t, i) => lines.push(`${i + 1}. ${t}`));
-  }
-  if (report.routine_evening?.length) {
-    lines.push(""); lines.push(`🌙 *שגרת ערב:*`);
-    report.routine_evening.forEach((t, i) => lines.push(`${i + 1}. ${t}`));
-  }
-  if (report.clinical_treatment) {
-    lines.push(""); lines.push(`💉 *הטיפול המומלץ:* ${report.clinical_treatment}`);
-    if (report.matched_service) lines.push(`   (אצלנו: ${report.matched_service})`);
-  }
-  lines.push(""); lines.push(`⚠️ הערכה קוסמטית כללית בלבד, אינה תחליף לייעוץ מקצועי.`);
-  return lines.join("\n");
-}
+// The client's report message is lib/clientTexts.ts skinReportMessage, in the business's language.
 
 // Build the owner's lead-notification message
 function buildOwnerMessage(report, clientName, clientPhone, queued = false, sent = true) {
@@ -89,9 +63,11 @@ export async function POST(request) {
     // have the Kalmea WhatsApp number send text of their choosing, labelled with any business's name.
     // Now the message below can only ever be built from what the model wrote for a real scan.
     // (lib/skinScanGuard.ts; tested in test-skin-scan-guard.ts)
+    // Since 2026-12-26 the token is also bound to the browser that ran the scan: /api/skin-scan set an HttpOnly cookie
+    // and signed it into the token, so a report + token copied out of this browser cannot be sent from anywhere else.
     const checked = checkSendPayload(
-      { report, clientPhone: body.clientPhone, tenantId, reportToken },
-      verifyScanReport
+      { report, clientPhone: body.clientPhone, tenantId, reportToken, binding: bindingFromCookieHeader(request.headers.get("cookie")) },
+      (t, r, tok, b) => verifyScanReport(t, r, tok, Date.now(), b)
     );
     if (!checked.ok) {
       return Response.json({ success: false, error: checked.error }, { status: checked.status });
@@ -110,7 +86,7 @@ export async function POST(request) {
     // automations.owner_alert_whatsapp).
     const { data: settingsRows } = await supabase
       .from("settings")
-      .select("business_name, business_phone, automations")
+      .select("business_name, business_phone, automations, branding")
       .eq("tenant_id", tenantId)
       .limit(1);
     const settingsRow = settingsRows && settingsRows.length > 0 ? settingsRows[0] : null;
@@ -123,7 +99,7 @@ export async function POST(request) {
     //    asked for this and is waiting for it - so it sends automatically
     //    once the admin toggle is on, and falls back to the owner's manual
     //    queue (not lost) if the central number can't deliver it right now.
-    const clientMsg = buildClientMessage(report, businessName);
+    const clientMsg = skinReportMessage(report, businessName, langOfSettings(settingsRow));
     const clientResult = await sendWhatsApp(clientPhone, clientMsg, {
       name: clientName || "לקוחה",
       type: "skin_report",

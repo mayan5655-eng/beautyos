@@ -383,3 +383,8 @@ Screencast for the reviewer (one take, test Page + test Instagram professional a
 3. "להכין לי תוכנית לשבוע" -> a post with its picture and its Instagram and Facebook texts -> edit a word -> "מאשרת ומתזמנת".
 4. Move its time to two minutes from now ("שינוי זמן"); wait; the post shows "פורסם" with the link; open the link on Facebook and on Instagram.
 5. Show "ביטול האישור" on another post (nothing is published), and the notification she receives.
+
+## Campaign templates (added 2026-12-20, stage 3 of "המודעות שלי")
+Permissions `ads_management` and `pages_manage_ads`, asked ONLY with `?create=1` and only when the campaign-templates
+switch is on for the business. Use case, safety rules, test-without-spending steps and the screencast script:
+docs/specs/campaign-templates.md. Do not submit them before the paused test on the owner's own account passed.

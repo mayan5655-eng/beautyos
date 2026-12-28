@@ -22,6 +22,13 @@ export const TEMPLATES = ['elegant', 'floral', 'minimal', 'festive', 'birthday']
 export type TemplateKey = (typeof TEMPLATES)[number];
 export const TEMPLATE_LABELS: Record<TemplateKey, string> = { elegant: 'אלגנטי', floral: 'פרחוני', minimal: 'מינימליסטי', festive: 'חגיגי', birthday: 'יום הולדת' };
 export const TEMPLATE_HEADLINES: Record<TemplateKey, string> = { elegant: 'שובר מתנה', floral: 'פינוק במתנה', minimal: 'שובר מתנה', festive: 'חג שמח, מתנה בשבילך', birthday: 'יום הולדת שמח!' };
+export type VoucherLang = 'he' | 'ar' | 'en';
+/** The default headline in the business's language (settings.branding.language). One she typed herself is shown as she typed it. */
+export const TEMPLATE_HEADLINES_BY_LANG: Record<VoucherLang, Record<TemplateKey, string>> = {
+  he: TEMPLATE_HEADLINES,
+  ar: { elegant: 'قسيمة هدية', floral: 'هدية دلال', minimal: 'قسيمة هدية', festive: 'عيد سعيد، هدية لكِ', birthday: 'عيد ميلاد سعيد!' },
+  en: { elegant: 'Gift voucher', floral: 'A pampering gift', minimal: 'Gift voucher', festive: 'Happy holidays, a gift for you', birthday: 'Happy birthday!' },
+};
 
 export const BACKGROUNDS = ['template', 'cream', 'blush', 'sage', 'night', 'gold', 'image'] as const;
 export type BackgroundKey = (typeof BACKGROUNDS)[number];
@@ -143,7 +150,7 @@ const readable = (fg: string, bg: string) => (contrastRatio(fg, bg) >= 4.5 ? fg 
 /**
  * Everything both renderers need, decided once. `brandPrimary` is HER colour (settings.primary_color), never Kalmea's.
  */
-export function voucherLook(d: VoucherDesign, brandPrimary: string): VoucherLook {
+export function voucherLook(d: VoucherDesign, brandPrimary: string, lang?: VoucherLang | null): VoucherLook {
   const main = d.color || cleanHex(brandPrimary) || '#B5838D';
   const t = d.template;
   const accentDefault = t === 'festive' ? '#D4AF37' : t === 'minimal' ? main : t === 'birthday' ? lighten(main, 0.25) : darken(main, 0.15);
@@ -172,7 +179,7 @@ export function voucherLook(d: VoucherDesign, brandPrimary: string): VoucherLook
     panel: dark || bgKey === 'image' ? 'rgba(255,255,255,0.10)' : 'rgba(255,255,255,0.72)',
     panelInk: dark || bgKey === 'image' ? '#FFFFFF' : darken(main, 0.6),
     font: d.font,
-    headline: d.headline || TEMPLATE_HEADLINES[t],
+    headline: d.headline || (TEMPLATE_HEADLINES_BY_LANG[lang || 'he'] || TEMPLATE_HEADLINES)[t],
     logoPlate: dark || bgKey === 'image' ? 'rgba(255,255,255,0.92)' : null,
   };
 }

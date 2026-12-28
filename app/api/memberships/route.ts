@@ -31,6 +31,9 @@ const notFound = () => NextResponse.json({ success: false, error: 'not found' },
 const bad = (error: string, status = 400) => NextResponse.json({ success: false, error }, { status });
 const unavailable = (migration = true) => NextResponse.json({ success: true, available: false, ...(migration ? {} : { needsMigration: true }) });
 
+// The numbers behind the Hebrew label, so her screen can say it in her language (lib/membershipText.ts creditsText).
+const creditParts = (c: { rows: unknown[]; currentLeft: number; currentCredits: number; carried: number }) => ({ none: !c.rows.length, left: c.currentLeft, of: c.currentCredits, carried: c.carried });
+
 function memberView(m: Membership, periods: Period[], reds: Redemption[], today: string) {
   const mine = periods.filter((p) => p.membership_id === m.id);
   const credits = creditsOf(m, mine, reds, today, new Date().toISOString());
@@ -39,7 +42,7 @@ function memberView(m: Membership, periods: Period[], reds: Redemption[], today:
     id: m.id, clientId: m.client_id, clientName: m.client_name, plan: m.plan, planLine: planLineHe(m.plan), status: m.status, statusHe: STATUS_HE[m.status],
     pauseReason: m.pause_reason, nextChargeOn: m.next_charge_on, nextRetryOn: m.next_retry_on, failedAttempts: m.failed_attempts, startedOn: m.started_on,
     consentedAt: m.consented_at, consentText: m.consent_text, cancelledAt: m.cancelled_at, cancelledBy: m.cancelled_by,
-    paidMonths: mine.filter((p) => p.status === 'paid').length, credits: { available: credits.available, label: credits.labelHe },
+    paidMonths: mine.filter((p) => p.status === 'paid').length, credits: { available: credits.available, label: credits.labelHe, ...creditParts(credits) },
     lastFailed: lastFailed && m.status !== 'active' ? { on: lastFailed.first_failed_on || lastFailed.period_start, attempts: lastFailed.attempts, status: lastFailed.status } : null,
     clientCancelFrom: clientCancelFrom(m, mine),
   };
@@ -85,10 +88,10 @@ export async function GET(request: Request) {
         const ended = mine.ms.find((m) => m.status === 'cancelled' && creditsOf(m, mine.periods, mine.reds, today, new Date().toISOString()).available > 0);
         if (!ended) return NextResponse.json({ success: true, available: true, membership: null });
         const credits = creditsOf(ended, mine.periods, mine.reds, today, new Date().toISOString());
-        return NextResponse.json({ success: true, available: true, membership: { id: ended.id, planName: ended.plan.name, services: ended.plan.services, available: credits.available, label: credits.labelHe } });
+        return NextResponse.json({ success: true, available: true, membership: { id: ended.id, planName: ended.plan.name, services: ended.plan.services, available: credits.available, label: credits.labelHe, ...creditParts(credits) } });
       }
       const credits = creditsOf(live, mine.periods, mine.reds, today, new Date().toISOString());
-      return NextResponse.json({ success: true, available: true, membership: { id: live.id, planName: live.plan.name, services: live.plan.services, available: credits.available, label: credits.labelHe, status: live.status } });
+      return NextResponse.json({ success: true, available: true, membership: { id: live.id, planName: live.plan.name, services: live.plan.services, available: credits.available, label: credits.labelHe, ...creditParts(credits), status: live.status } });
     }
 
     if (view === 'client') {

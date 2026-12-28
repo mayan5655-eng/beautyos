@@ -3,7 +3,7 @@ import { createClient } from '@supabase/supabase-js';
 import { verifyConfirm, confirmLinks } from '@/lib/confirmToken';
 import { APP_URL } from '@/lib/appUrl';
 import { publicAccent } from '@/lib/branding';
-import { resolveBookingRules, clientLinkRefusal, wallClockNow } from '@/lib/bookingPolicy';
+import { resolveBookingRules, clientLinkRefusal, linkRefusalText, wallClockNow } from '@/lib/bookingPolicy';
 import { hebrewDate } from '@/lib/messages.js';
 import { langOfSettings, type Lang } from '@/lib/i18n/core';
 import { dateLabel } from '@/lib/i18n/dates';
@@ -12,16 +12,18 @@ import { fmtApptTime, fmtTime, startMinute as apptStart, endMinute as apptEnd, s
 import { resolveLunch } from '@/lib/lunchBreak';
 import { bufferLookup, businessBufferDefault, serviceBufferMinutes, bufferedRange } from '@/lib/serviceBuffer';
 import { isMissingColumnError, missingColumnName } from '@/lib/pgError';
+import { readAllRows } from '@/lib/pagedRead';
 import { checkIpLimit, checkTenantLimit, checkRescheduleLinkLimit } from '@/lib/rateLimit';
 import { tenantPublicClosed } from '@/lib/tenantActive';
 import { notifyOwner } from '@/lib/ownerNotify';
 import { askGapFillAfterClientCancel } from '@/lib/ownerQuestions';
 import { runWaitlistOffer } from '@/lib/waitlistRuntime';
+import { supersedeQueuedForAppointment } from '@/lib/queueSupersede';
 import { publicContactFor } from '@/lib/publicContact';
 import { staffIdOfAppointment, resolveScope, staffHoursSettings, mineOnly } from '@/lib/teamGuard';
 import {
-  maxMovesFrom, cleanMoveCount, rescheduleDays, moveSlotProblem, addDays, movesUsedHe, ownerMoveMessage,
-  consentReadFrom, moveWindowHours, moveConsentUnreadableHe,
+  maxMovesFrom, cleanMoveCount, rescheduleDays, moveSlotProblem, addDays, movesUsedIn, ownerMoveMessage,
+  consentReadFrom, moveWindowHours, moveConsentUnreadableIn,
   MOVE_HELD_HE, RESCHEDULE_COPY, type BusyRange,
 } from '@/lib/reschedule';
 
@@ -62,6 +64,8 @@ const whenIn = (lang: Lang, date: string, start: number | null) => {
 };
 
 export async function POST(request: NextRequest) {
+  // The business's language once its settings are read (lib/i18n); Hebrew until then (nothing is known about the link before that).
+  let trOut = trFor('he');
   try {
     const ipLimited = checkIpLimit(request, 'reschedule');
     if (ipLimited) return ipLimited;
@@ -105,6 +109,7 @@ export async function POST(request: NextRequest) {
     };
     const lang = brand.language;
     const tr = trFor(lang);
+    trOut = tr;
     const contact = await publicContactFor(db, tenantId, st as never);
     const rules = resolveBookingRules(settings.branding);
     const oldStart = apptStart(appt);
@@ -122,25 +127,25 @@ export async function POST(request: NextRequest) {
     // row, its snapshot and its status are never written by a move, so a fee that applies keeps applying. Unreadable = refuse.
     const consent = consentReadFrom(await db.from('appointment_policy_consents').select('status, snapshot').eq('appointment_id', id).eq('tenant_id', tenantId).maybeSingle());
     const windowHours = moveWindowHours(rules.cancelWindowHours, consent);
-    if (windowHours === null) return refuse(moveConsentUnreadableHe(brand.businessName), { tooLate: true });
+    if (windowHours === null) return refuse(moveConsentUnreadableIn(tr, brand.businessName), { tooLate: true });
     const refusal = clientLinkRefusal({
       action: 'reschedule', status: appt.confirmation_status, date: oldDate, startMinute: oldStart,
       cancelWindowHours: windowHours, businessName: brand.businessName,
     });
-    if (refusal) return refuse(refusal.error, refusal.tooLate ? { tooLate: true } : {});
+    if (refusal) return refuse(linkRefusalText(refusal, tr), refusal.tooLate ? { tooLate: true } : {});
     // A row without a start time, or one whose day is already behind her, is not moved from a link: clientLinkRefusal can only
     // see "past" when it knows the start, and the guarded update below needs the old start to pin the row it changes.
     if (oldStart == null || !/^\d{4}-\d{2}-\d{2}$/.test(oldDate) || oldDate < wallClockNow().date) {
       return refuse(tr('כדי לשנות את התור הזה אפשר ליצור קשר ישירות עם {0}.', [brand.businessName || tr('העסק')]), { tooLate: true });
     }
-    if (consent.state === 'row' && consent.row.status === 'awaiting_deposit') return refuse(MOVE_HELD_HE);
+    if (consent.state === 'row' && consent.row.status === 'awaiting_deposit') return refuse(tr(MOVE_HELD_HE));
     const maxMoves = maxMovesFrom(settings.branding);
     const hasCountColumn = Object.prototype.hasOwnProperty.call(appt, 'reschedule_count');
     // The column (add_reschedule_intake_2026-11-09.sql), and her 'reschedule' notifications for this appointment: before the
     // migration the notifications are the only count, and after it they still hold the moves made before it ran.
     const { count: notified } = await db.from('owner_notifications').select('id', { count: 'exact', head: true }).eq('tenant_id', tenantId).eq('appointment_id', id).eq('kind', 'reschedule');
     const used = Math.max(cleanMoveCount(appt.reschedule_count), cleanMoveCount(notified));
-    if (used >= maxMoves) return refuse(movesUsedHe(maxMoves, brand.businessName), { tooLate: true });
+    if (used >= maxMoves) return refuse(movesUsedIn(tr, maxMoves, brand.businessName), { tooLate: true });
 
     // ── Her calendar, without this appointment ───────────────────────────────────────────────────────────────
     const duration = Number(appt.duration) > 0 ? Number(appt.duration) : 60;
@@ -150,9 +155,15 @@ export async function POST(request: NextRequest) {
     const buffer = serviceBufferMinutes(svcRow, bufferDefault);
     const bufferOf = bufferLookup(menu || [], bufferDefault);
     const today = wallClockNow().date;
-    const { data: rows, error: calErr } = await db.from('appointments').select('*')
-      .eq('tenant_id', tenantId).gte('date', today).lte('date', addDays(today, rules.maxDaysAhead))
-      .neq('confirmation_status', 'cancelled').neq('id', id).limit(2000);
+    // Paged to the end (lib/pagedRead): the server caps one read at 1,000 rows, so a busy calendar read in one go could miss bookings
+    // and offer a taken time. Incomplete is treated exactly like a failed read.
+    const cal = await readAllRows(db, 'appointments', {
+      order: ['date', 'id'],
+      filter: (q: any) => q.eq('tenant_id', tenantId).gte('date', today).lte('date', addDays(today, rules.maxDaysAhead))
+        .neq('confirmation_status', 'cancelled').neq('id', id),
+    });
+    const rows = cal.complete ? cal.data : null;
+    const calErr = cal.error || (cal.complete ? null : { message: 'appointments not fully read' });
     // "Nothing is booked" and "I could not find out" are different answers: an unreadable calendar offers nothing.
     if (calErr) return NextResponse.json({ error: tr('לא הצלחנו לטעון את היומן, אפשר לנסות שוב בעוד רגע?') }, { status: 503 });
 
@@ -191,7 +202,7 @@ export async function POST(request: NextRequest) {
     const newStart = typeof body.startMinute === 'number' && Number.isInteger(body.startMinute) ? body.startMinute : Number.NaN;
     const problem = moveSlotProblem({ ...q, date, start: newStart });
     if (problem === 'bad') return NextResponse.json({ success: false, error: tr('השעה שנבחרה לא תקינה, אפשר לבחור שוב?') }, { status: 400 });
-    if (problem === 'taken') return NextResponse.json({ success: false, code: 'slot_taken', error: RESCHEDULE_COPY.taken }, { status: 409 });
+    if (problem === 'taken') return NextResponse.json({ success: false, code: 'slot_taken', error: tr(RESCHEDULE_COPY.taken) }, { status: 409 });
     if (problem) return NextResponse.json({ success: false, code: 'slot_unavailable', error: tr('השעה הזו כבר לא פנויה להזזה, אפשר לבחור שעה אחרת?') }, { status: 409 });
     if (date === oldDate && newStart === oldStart) return NextResponse.json({ success: false, error: tr('זו השעה שכבר קבועה לך. אפשר לבחור שעה אחרת.') }, { status: 400 });
 
@@ -217,7 +228,7 @@ export async function POST(request: NextRequest) {
     }
     if (res.error) {
       const code = (res.error as { code?: string }).code;
-      if (code === '23505' || code === '23P01') return NextResponse.json({ success: false, code: 'slot_taken', error: RESCHEDULE_COPY.taken }, { status: 409 });
+      if (code === '23505' || code === '23P01') return NextResponse.json({ success: false, code: 'slot_taken', error: tr(RESCHEDULE_COPY.taken) }, { status: 409 });
       console.error('reschedule: update failed', (res.error as { message?: string }).message);
       return NextResponse.json({ success: false, error: tr('לא הצלחנו להזיז את התור, אפשר לנסות שוב בעוד רגע?') }, { status: 500 });
     }
@@ -229,6 +240,9 @@ export async function POST(request: NextRequest) {
     // The same paths a client cancel takes (app/api/confirm): the owner is told, her "offer it?" card, and the waiting list
     // offer when she turned it on (off by default). The freed slot is the OLD date and time.
     const freed = { ...appt };
+    // The reminder / confirmation waiting in her queue still names the OLD day and time: off the list (lib/queueSupersede.js).
+    after(() => supersedeQueuedForAppointment(db, { tenantId, appointmentId: String(id), reason: 'client moved', before: freed })
+      .then(() => undefined).catch(() => undefined));
     after(() => notifyOwner({
       tenantId, kind: 'reschedule', title: 'תור הוזז', appointmentId: id, settingsRow: st,
       body: ownerMoveMessage({ name: appt.name, service: appt.service, fromWhen, toWhen }),
@@ -250,7 +264,7 @@ export async function POST(request: NextRequest) {
     });
   } catch (err) {
     console.error('reschedule: unexpected error', err);
-    return NextResponse.json({ error: 'שגיאה בשרת' }, { status: 500 });
+    return NextResponse.json({ error: trOut('שגיאה בשרת') }, { status: 500 });
   }
 }
 

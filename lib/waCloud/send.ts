@@ -27,6 +27,7 @@ import { templateForType, buildTemplate } from './templates.ts';
 import { allowedNow, israelDayStartIso } from './policy.ts';
 import { resolveWaCloudAdapter, type WaCloudAdapter } from './adapter.ts';
 import { checkCaps } from './caps.ts';
+import { langOfSettings, normalizeLang, type Lang } from '../i18n/core.ts';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Db = { from: (table: string) => any };
@@ -41,6 +42,19 @@ export type CloudVerdict =
 /** A phone's key in the log: hashed, so the cost log never holds a client's number, yet an inbound "הסר" can be matched. */
 export function recipientHash(digits: string): string {
   return createHash('sha256').update(`wa-cloud:${String(digits).replace(/\D/g, '')}`).digest('hex');
+}
+
+/**
+ * The business's language (settings.branding.language). Every Meta template is Hebrew (templates.ts, language 'he'); an Arabic or
+ * English business must not get them in place of the text already built in its language. Unreadable: Hebrew, i.e. today's behaviour.
+ */
+export async function tenantLang(db: Db, tenantId: string): Promise<Lang> {
+  try {
+    const { data, error } = await db.from('settings').select('branding').eq('tenant_id', tenantId).maybeSingle();
+    return error ? 'he' : langOfSettings(data);
+  } catch {
+    return 'he';
+  }
 }
 
 /** Template sends counted against today's cap (Israel day), in the given mode. null = could not read. */
@@ -78,12 +92,18 @@ export async function routeThroughCloud(p: {
   now?: Date;
   env?: WaCloudEnv;
   adapter?: WaCloudAdapter;
+  /** The business's language when the caller knows it; otherwise read from her settings. */
+  lang?: Lang | string | null;
 }): Promise<CloudVerdict> {
   const env = p.env || process.env;
   if (!waCloudEnabled(env)) return { route: 'greenapi' };
   const tpl = templateForType(p.type);
   // No template for this type, or the caller did not pass its parameters (an older call site): unchanged behaviour.
   if (!tpl || !Array.isArray(p.params) || !p.tenantId) return { route: 'greenapi' };
+  // Hebrew-only templates (no ar/en registered at Meta): a business in another language keeps the normal path, which sends the
+  // message already built in its language. Nothing is logged: Cloud was never a candidate for it.
+  const lang = p.lang ? normalizeLang(p.lang) : await tenantLang(p.db, p.tenantId);
+  if (lang !== 'he') return { route: 'greenapi' };
 
   const now = p.now || new Date();
   const mode = waCloudMode(env);

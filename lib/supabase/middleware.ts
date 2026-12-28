@@ -25,7 +25,12 @@ const PUBLIC_PREFIXES = [
   '/c', // /c/<token>: a client's personal results page, opened from a link her cosmetician sent her (app/c/[token]); the signed, revocable token is the authorisation
   '/claim', // /claim/<token>: the gap-fill offer a client opens from a WhatsApp link. It was missing, so every such link answered 307 -> /login (found 2026-10-06)
   '/data-deletion', // Meta's data deletion status page (app/data-deletion/status), opened from a Facebook link with no session
+  '/accessibility', // /accessibility AND /accessibility/ar, /accessibility/en (app/accessibility)
+  '/terms', // /terms AND /terms/ar, /terms/en (app/terms): Kalmea's terms in three languages, read before signing up
+  '/privacy', // /privacy AND /privacy/ar, /privacy/en, the same
+  '/protocols', // "512 פרוטוקולים" sold on its own (app/protocols): the sale page and the welcome page after Grow have no session; /protocols/read sends to the login itself
   '/calculator', // the public money calculator AND /calculator/ar (app/calculator): two path segments, a lead magnet for beauticians with no account
+  '/bdika', // the public clinic check AND /bdika/ar (app/bdika): two path segments, a lead magnet for beauticians with no account
   '/demo', // the public demo chooser AND /demo/cosmetics, /demo/nails (lib/demoTenants.ts) - two path segments, so the single-top-level-segment rule below does not already cover it
   '/api',
   '/logo', // her logo with a white background taken out (app/logo/[key]); public pages draw it, so no session

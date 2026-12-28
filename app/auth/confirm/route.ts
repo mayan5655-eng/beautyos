@@ -8,6 +8,7 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import type { EmailOtpType } from '@supabase/supabase-js';
 import { createClient } from '@/lib/supabase/server';
+import { normalizeLang } from '@/lib/i18n/core';
 
 const TYPES: EmailOtpType[] = ['signup', 'email', 'recovery', 'invite', 'magiclink', 'email_change'];
 
@@ -26,6 +27,8 @@ export async function GET(request: NextRequest) {
     }
   }
 
-  // Expired, already used, or malformed: login explains it (her email may well be confirmed already).
-  return NextResponse.redirect(`${origin}/login?error=auth`);
+  // Expired, already used, or malformed: login explains it (her email may well be confirmed already), in the language she
+  // signed up in (the email template adds &lang={{ .Data.kl_lang }}; Hebrew when it is missing).
+  const lang = normalizeLang(searchParams.get('lang'));
+  return NextResponse.redirect(lang === 'he' ? `${origin}/login?error=auth` : `${origin}/login/${lang}?error=auth`);
 }

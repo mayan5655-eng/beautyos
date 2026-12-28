@@ -22,22 +22,29 @@
 //              protects her WhatsApp balance - that bill is per tenant, not per
 //              attacker.
 //
-// ── What this is NOT ─────────────────────────────────────────────────────────
-// Deliberately in-memory and dependency-free, per the brief. On Vercel each
-// serverless instance has its own memory, so the real ceiling is
-// `limit x number of warm instances`, not `limit`. That is a genuine weakening
-// under a distributed flood and it is stated here rather than hidden: this
-// stops the casual script and the accidental retry loop, which is the actual
-// beta threat, and it costs nothing - no Redis, no extra table, no round trip
-// on the happy path.
+// ── Shared across instances (audit 2026-12-27, MD-03) ─────────────────────────
+// On Vercel each serverless instance has its own memory, so an in-memory Map alone caps at `limit x warm instances`.
+// Every hit is now ALSO counted in Postgres (public.rate_limit_counters, atomic increment in rate_limit_hit(),
+// supabase/migrations/rate_limit_counters_2026-12-27.sql, service role only), and the total every instance has counted
+// is folded back into this instance's bucket.
 //
-// The upgrade path when it is needed is a `rate_limits` table with an atomic
-// increment RPC, keyed the same way. The policy table below is the part worth
-// keeping; only the counter underneath it would change.
+// The API stays synchronous (dozens of routes call it before reading a body, and none of them await it), so the shared
+// count is write-behind: the request that hits is decided on the local bucket at once, the RPC runs after it (kept
+// alive past the response with next/server after()), and its answer raises the local count for the NEXT request on this
+// instance. So a distributed flood is refused one request later than a local one, never missed for a whole window.
+//
+// Fails toward the old behaviour, never toward an outage: no service key / a test environment -> memory only; an RPC
+// that errors (the migration not run yet, the database busy) switches the shared counter off for a few minutes and the
+// Map keeps counting alone. Keys are hashed before they leave the process, so no IP or phone is stored.
+
+import { createHash } from 'node:crypto';
+// next/server.js, not next/server: the test runner loads this file in plain Node, which needs the file name (no exports map).
+import { after } from 'next/server.js';
+import { createClient } from '@supabase/supabase-js';
 
 export type RateRule = { limit: number; windowMs: number };
 
-type Bucket = { count: number; resetAt: number };
+type Bucket = { count: number; resetAt: number; blocked?: boolean };
 
 const MINUTE = 60_000;
 const HOUR = 60 * MINUTE;
@@ -53,16 +60,30 @@ const HOUR = 60 * MINUTE;
  */
 export const RATE_POLICIES = {
   'book-appointment': {
-    // 8 in 10 minutes from one device: room to lose the slot race several times
-    // over and still succeed, nowhere near enough to fill a day.
+    // 8 in 10 minutes from one device AT ONE BUSINESS (the key carries the business id, checkIpLimit's scopeId): room to lose the
+    // slot race several times over and still succeed, nowhere near enough to fill a day. Unrelated clients behind one carrier
+    // address (CGNAT) booking at different businesses no longer share this bucket; 'book-appointment-ip-global' is the looser
+    // cap on the address itself.
     perIp: { limit: 8, windowMs: 10 * MINUTE },
-    // A solo cosmetician has roughly 8-10 bookable slots in a day. Twelve public
-    // bookings into one business inside ten minutes is not a busy afternoon.
-    perTenant: { limit: 12, windowMs: 10 * MINUTE },
+    // SUCCESSFUL public bookings into one business in ten minutes (checkTenantBudget before, recordTenantHit after the insert):
+    // a slot-taken retry never spends it, so a promo that sends many clients at once is not refused for their lost races. An
+    // attacker making real bookings is still stopped here. 40 is a very busy promo launch; 12 refused real clients.
+    perTenant: { limit: 40, windowMs: 10 * MINUTE },
     ipMessage: (m: string) =>
       `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}, או להתקשר לעסק ולקבוע טלפונית.`,
     tenantMessage: (m: string) =>
       `יומן ההזמנות של העסק עמוס כרגע בבקשות. אפשר לנסות שוב ${m}, או ליצור קשר עם העסק ישירות.`,
+  },
+
+  // The address itself, across every business (checked before the body is read, so a flood is refused unparsed). Loose on
+  // purpose: Israeli carriers put many unrelated clients behind one address; the tight cap is per address AND business above.
+  'book-appointment-ip-global': {
+    perIp: { limit: 40, windowMs: 10 * MINUTE },
+    perTenant: { limit: 40, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) =>
+      `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}, או להתקשר לעסק ולקבוע טלפונית.`,
+    tenantMessage: (m: string) =>
+      `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}, או להתקשר לעסק ולקבוע טלפונית.`,
   },
 
   // Paying for a visit just booked (app/api/grow/booking-pay): each press opens a Grow page. A client retrying a few times is fine;
@@ -72,6 +93,22 @@ export const RATE_POLICIES = {
     perTenant: { limit: 30, windowMs: 10 * MINUTE },
     ipMessage: (m: string) => `נשלחו יותר מדי בקשות תשלום מהמכשיר הזה. אפשר לנסות שוב ${m}, או לשלם בעסק.`,
     tenantMessage: (m: string) => `יש כרגע עומס בבקשות תשלום לעסק. אפשר לנסות שוב ${m}, או לשלם בעסק.`,
+  },
+
+  // Her personal PDF copy of "512 פרוטוקולים" (app/api/protocol-book/pdf): each request builds a stamped copy of a large file.
+  'book-pdf': {
+    perIp: { limit: 12, windowMs: 60 * MINUTE },
+    perTenant: { limit: 1000, windowMs: 60 * MINUTE },
+    ipMessage: (m: string) => `הורדת יותר מדי פעמים מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `הורדת יותר מדי פעמים. אפשר לנסות שוב ${m}.`,
+  },
+
+  // "512 פרוטוקולים" sold on its own (app/api/book-sale/start, /claim): each press opens a Grow page or tries a password link.
+  'book-sale': {
+    perIp: { limit: 8, windowMs: 10 * MINUTE },
+    perTenant: { limit: 1000, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `יש כרגע עומס. אפשר לנסות שוב ${m}.`,
   },
 
   // Buying a gift voucher on her public page (app/api/vouchers/buy): each press opens a Grow payment page. A buyer retrying is fine.
@@ -220,6 +257,14 @@ export const RATE_POLICIES = {
     tenantMessage: (m: string) => `נשלחו כבר כמה פעמים. אפשר לנסות שוב ${m}.`,
   },
 
+  // The public clinic check's "call me back" (app/api/quiz-lead): same shape as the calculator's lead.
+  'quiz-lead': {
+    perIp: { limit: 8, windowMs: 10 * MINUTE },
+    perTenant: { limit: 8, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `נשלחו כבר כמה פעמים מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `נשלחו כבר כמה פעמים. אפשר לנסות שוב ${m}.`,
+  },
+
   // Asking for help. She is already stuck, so the cap is only here to stop a
   // stuck-and-hammering loop, never to be the thing that blocks her.
   support: {
@@ -293,16 +338,26 @@ export const RATE_POLICIES = {
   // was added to remove. The cap is here to stop somebody scraping a
   // cosmetician's whole diary in a loop, not to police browsing.
   //
-  // 60 per IP per 10 minutes is roughly a page load every ten seconds, sustained.
-  // 400 per tenant covers every visitor a beta business could plausibly have at
-  // once, several times over.
+  // 60 per IP per BUSINESS per 10 minutes (the key carries the business id) is roughly a page load every ten seconds, sustained.
+  // 2000 per business covers a popular business's promo (a story with a booking link sends hundreds of visitors at once, each
+  // loading the page and changing days a few times); 400 would have turned real clients away exactly then.
   availability: {
     perIp: { limit: 60, windowMs: 10 * MINUTE },
-    perTenant: { limit: 400, windowMs: 10 * MINUTE },
+    perTenant: { limit: 2000, windowMs: 10 * MINUTE },
     ipMessage: (m: string) =>
       `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
     tenantMessage: (m: string) =>
       `יומן העסק עמוס כרגע בבקשות. אפשר לנסות שוב ${m}.`,
+  },
+
+  // The address itself across every business, before the business is known. Loose: carriers share addresses (CGNAT).
+  'availability-ip-global': {
+    perIp: { limit: 600, windowMs: 10 * MINUTE },
+    perTenant: { limit: 600, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) =>
+      `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) =>
+      `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
   },
 
   // The review form. GET on page load, POST once - a real client generates two
@@ -582,6 +637,41 @@ export const RATE_POLICIES = {
     tenantMessage: (m: string) => `נשלחו יותר מדי בקשות שיוך ברצף. אפשר לנסות שוב ${m}.`,
   },
 
+  // The homepage's "leave your number and I'll get back to you on WhatsApp" (app/api/site-lead): same shape as the quiz lead.
+  // Sending a phone code (app/api/phone/send): the "number taken" answer came before any limit, so a script could test which numbers
+  // belong to a business owner for free (2026-12-26 audit). A person signing up needs a few tries at most.
+  'phone-send': {
+    perIp: { limit: 8, windowMs: 10 * MINUTE },
+    perTenant: { limit: 8, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `נשלחו יותר מדי בקשות קוד מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `נשלחו יותר מדי בקשות קוד. אפשר לנסות שוב ${m}.`,
+  },
+
+  'site-lead': {
+    perIp: { limit: 6, windowMs: 10 * MINUTE },
+    perTenant: { limit: 6, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `נשלחו כבר כמה פעמים מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `נשלחו כבר כמה פעמים. אפשר לנסות שוב ${m}.`,
+  },
+
+  // The shareable demo link (app/demo/[field]/route.ts, audit 2026-12-27 MD-15): each press mints a real auth session for the
+  // shared demo user. A prospect opens it a few times; a campaign sends many prospects, each from her own address. A script
+  // minting sessions from one address is what this stops. The route redirects to /demo?error=busy instead of showing this text.
+  'demo-session': {
+    perIp: { limit: 12, windowMs: 10 * MINUTE },
+    perTenant: { limit: 1000, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `נפתחו הרבה דמואים מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `הדמו עמוס כרגע. אפשר לנסות שוב ${m}.`,
+  },
+
+  // The public pages' step counter (app/api/funnel): a visit is a handful of steps; this only stops a script flooding the table.
+  'funnel': {
+    perIp: { limit: 60, windowMs: 10 * MINUTE },
+    perTenant: { limit: 60, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `too many events, retry ${m}`,
+    tenantMessage: (m: string) => `too many events, retry ${m}`,
+  },
+
 } as const;
 
 export type PolicyName = keyof typeof RATE_POLICIES;
@@ -653,6 +743,9 @@ export function hit(key: string, rule: RateRule): { ok: boolean; retryAfterSec: 
     sweep(now);
   }
 
+  // Counted in the shared store too (write-behind, see the header): its answer raises this bucket for the next request.
+  countShared(key, rule);
+
   const existing = buckets.get(key);
   if (!existing || existing.resetAt <= now) {
     buckets.set(key, { count: 1, resetAt: now + rule.windowMs });
@@ -662,10 +755,86 @@ export function hit(key: string, rule: RateRule): { ok: boolean; retryAfterSec: 
   existing.count += 1;
   if (existing.count > rule.limit) {
     // `first`: this is the request that tipped the key over, so a caller that logs blocks writes ONE row per window instead of one
-    // per refused request (a flood must not become a flood of database writes).
-    return { ok: false, retryAfterSec: Math.max(1, Math.ceil((existing.resetAt - now) / 1000)), first: existing.count === rule.limit + 1 };
+    // per refused request (a flood must not become a flood of database writes). A flag rather than count === limit + 1: the
+    // shared count can lift the bucket past that number in one step.
+    const first = !existing.blocked;
+    existing.blocked = true;
+    return { ok: false, retryAfterSec: Math.max(1, Math.ceil((existing.resetAt - now) / 1000)), first };
   }
   return { ok: true, retryAfterSec: 0 };
+}
+
+// ── The shared counter (MD-03) ───────────────────────────────────────────────
+
+/** One atomic increment in the shared store: the total for this key's current window, or null when there is none. */
+export type SharedCounter = (key: string, windowMs: number) => Promise<{ count: number; resetAt: number } | null>;
+
+let sharedCounter: SharedCounter | null | undefined; // undefined: not built yet
+let sharedOffUntil = 0;
+const SHARED_OFF_MS = 5 * MINUTE;
+
+function defaultSharedCounter(): SharedCounter | null {
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  // No real database (tests run with placeholder values) or switched off by hand: memory only, exactly as before.
+  if (!url || !serviceKey || /placeholder/i.test(url) || process.env.RATE_LIMIT_SHARED === 'off') return null;
+  let client: ReturnType<typeof createClient> | null = null;
+  return async (key, windowMs) => {
+    client ??= createClient(url, serviceKey, { auth: { persistSession: false, autoRefreshToken: false } });
+    type Rpc = (fn: string, args: Record<string, unknown>) => PromiseLike<{ data: unknown; error: { message?: string; code?: string } | null }>;
+    const rpc = client.rpc.bind(client) as unknown as Rpc;
+    const { data, error } = await rpc('rate_limit_hit', { p_key: key, p_window_ms: windowMs });
+    if (error) throw new Error(error.message || String(error.code || 'rpc failed'));
+    const row = (Array.isArray(data) ? data[0] : data) as { hits?: unknown; reset_at?: unknown } | null;
+    if (!row) return null;
+    const resetAt = Date.parse(String(row.reset_at));
+    return { count: Number(row.hits) || 0, resetAt: Number.isFinite(resetAt) ? resetAt : Date.now() + windowMs };
+  };
+}
+
+/** Tests only: put a fake shared store in (or null for memory only, or undefined to go back to the real one). */
+export function __setSharedCounterForTests(counter: SharedCounter | null | undefined): void {
+  sharedCounter = counter;
+  sharedOffUntil = 0;
+}
+
+/** The key as stored: the policy name readable, the rest (an IP, a phone, an id) hashed. */
+export function sharedKeyOf(key: string): string {
+  const i = key.indexOf(':');
+  const policy = i > 0 ? key.slice(0, Math.min(i, 60)) : 'k';
+  return `${policy}:${createHash('sha256').update(key).digest('base64url').slice(0, 32)}`;
+}
+
+/** Fold another instance's hits into this one's bucket: never lowers a count, never extends a window. */
+function mergeShared(key: string, shared: { count: number; resetAt: number }): void {
+  const now = Date.now();
+  if (shared.resetAt <= now) return;
+  const b = buckets.get(key);
+  if (!b || b.resetAt <= now) {
+    buckets.set(key, { count: shared.count, resetAt: shared.resetAt });
+    return;
+  }
+  if (shared.count > b.count) b.count = shared.count;
+}
+
+function countShared(key: string, rule: RateRule): void {
+  if (sharedCounter === undefined) sharedCounter = defaultSharedCounter();
+  const counter = sharedCounter;
+  if (!counter || Date.now() < sharedOffUntil) return;
+  const work = counter(sharedKeyOf(key), rule.windowMs)
+    .then((r) => { if (r) mergeShared(key, r); })
+    .catch((e) => {
+      sharedOffUntil = Date.now() + SHARED_OFF_MS;
+      console.error('[rateLimit] shared counter unavailable, counting in memory for a few minutes:', e instanceof Error ? e.message : e);
+    });
+  // Keep the serverless function alive until the increment is written. Outside a request (a script, a test) after() throws:
+  // the promise then simply runs on its own.
+  try { after(() => work); } catch { /* not in a request scope */ }
+}
+
+/** Tests only: wait for the write-behind increments started so far. */
+export async function __flushSharedForTests(): Promise<void> {
+  await new Promise((r) => setTimeout(r, 0));
 }
 
 /**
@@ -727,11 +896,15 @@ function limited(message: string, retryAfterSec: number): Response {
  * Returns a ready-to-return Response when the caller is over the limit, or
  * null when the request may proceed.
  */
-export function checkIpLimit(request: Request, policy: PolicyName, onBlock?: BlockListener): Response | null {
+/**
+ * `scopeId` (optional): a business id. With it the bucket is per address AND business, so unrelated clients behind one carrier
+ * address (CGNAT) booking at different businesses do not share a bucket. Pair it with a looser unscoped policy on the address.
+ */
+export function checkIpLimit(request: Request, policy: PolicyName, onBlock?: BlockListener, scopeId?: string | null): Response | null {
   const p = policyOrNull(policy);
   if (!p) return null;
   const ip = clientIp(request);
-  const verdict = hit(`${policy}:ip:${ip}`, p.perIp);
+  const verdict = hit(scopeId ? `${policy}:ip:${scopeId}:${ip}` : `${policy}:ip:${ip}`, p.perIp);
   if (verdict.ok) return null;
   onBlock?.({ scope: 'ip', policy, key: ip, first: !!verdict.first, retryAfterSec: verdict.retryAfterSec });
   return limited(p.ipMessage(retryPhrase(verdict.retryAfterSec)), verdict.retryAfterSec);
@@ -789,4 +962,41 @@ export function checkTenantLimit(tenantId: string | null | undefined, policy: Po
   if (verdict.ok) return null;
   onBlock?.({ scope: 'tenant', policy, key: tenantId, first: !!verdict.first, retryAfterSec: verdict.retryAfterSec });
   return limited(p.tenantMessage(retryPhrase(verdict.retryAfterSec)), verdict.retryAfterSec);
+}
+
+/** How many hits `key` already has in its live window, without counting one. */
+function peek(key: string, rule: RateRule): { ok: boolean; retryAfterSec: number } {
+  const now = Date.now();
+  const b = buckets.get(key);
+  if (!b || b.resetAt <= now || b.count < rule.limit) return { ok: true, retryAfterSec: 0 };
+  return { ok: false, retryAfterSec: Math.max(1, Math.ceil((b.resetAt - now) / 1000)) };
+}
+
+/**
+ * Per-tenant gate in two halves, for a cap that should count only what SUCCEEDED (public booking): checkTenantBudget refuses
+ * once the business's bucket is full but spends nothing; recordTenantHit spends one after the action really happened. A slot-taken
+ * retry therefore never uses up the business's allowance, while a caller making real bookings still fills it. Two requests racing
+ * past a nearly full bucket can overshoot by the handful in flight; the per-address caps bound that.
+ */
+export function checkTenantBudget(tenantId: string | null | undefined, policy: PolicyName, onBlock?: BlockListener): Response | null {
+  if (!tenantId) return null;
+  const p = policyOrNull(policy);
+  if (!p) return null;
+  const key = `${policy}:tenant:${tenantId}`;
+  const verdict = peek(key, p.perTenant);
+  if (verdict.ok) return null;
+  // One block event per window: the first refusal after the bucket filled (the counter itself is not touched by a refusal).
+  const flagKey = `${key}:blocked`;
+  const flag = buckets.get(flagKey);
+  const first = !flag || flag.resetAt <= Date.now();
+  if (first) buckets.set(flagKey, { count: 1, resetAt: Date.now() + verdict.retryAfterSec * 1000 });
+  onBlock?.({ scope: 'tenant', policy, key: tenantId, first, retryAfterSec: verdict.retryAfterSec });
+  return limited(p.tenantMessage(retryPhrase(verdict.retryAfterSec)), verdict.retryAfterSec);
+}
+
+export function recordTenantHit(tenantId: string | null | undefined, policy: PolicyName): void {
+  if (!tenantId) return;
+  const p = policyOrNull(policy);
+  if (!p) return;
+  hit(`${policy}:tenant:${tenantId}`, p.perTenant);
 }

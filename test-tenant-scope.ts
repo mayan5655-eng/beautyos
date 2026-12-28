@@ -127,16 +127,30 @@ for (const leaky of [false, true]) {
   assert.equal(res.status, 200); assert.ok(!tables.campaigns.some((c) => c.id === CAMP_A) && tables.campaigns.some((c) => c.id === CAMP_B));
 }
 
-// ── marketing/campaigns (the Facebook token): B's connected page is never A's, even if the policy leaks it ──
+// ── marketing/campaigns (the Facebook token): B's connected page is never A's, even if the tenant filter is lost ──
+// The page row is read with the service role (the token columns are not readable by a session, audit LO-10), so the
+// "database" here is a stubbed PostgREST behind fetch. `leaky` = the tenant_id filter is ignored and every row comes back.
 const fbRoute: any = await import('./app/api/marketing/campaigns/route.js');
+const realFetch = globalThis.fetch;
 for (const leaky of [false, true]) {
-  const mode = leaky ? 'policy BROKEN' : 'policy working';
+  const mode = leaky ? 'tenant filter LOST' : 'tenant filter applied';
   const tables = { facebook_pages: [{ tenant_id: B, page_id: 'p-b', page_name: 'דף של אחרת', page_access_token_encrypted: 'SECRET-B', is_active: true }] };
-  use(makeDb({ tenant: A, tables, leaky }));
+  use(makeDb({ tenant: A, tables: {} }));
+  const asked: string[] = [];
+  globalThis.fetch = (async (input: any) => {
+    const url = new URL(typeof input === 'string' ? input : input.url);
+    if (url.pathname !== '/rest/v1/facebook_pages') throw new Error('unexpected fetch ' + url.href);
+    const f = [...url.searchParams.entries()].filter(([k]) => k !== 'select' && k !== 'limit');
+    asked.push(f.map(([k, v]) => `${k}=${v}`).sort().join('&'));
+    const hit = tables.facebook_pages.filter((r: any) => f.every(([k, v]) => (leaky && k === 'tenant_id') || `eq.${r[k]}` === v));
+    return new Response(JSON.stringify(hit), { status: 200, headers: { 'content-type': 'application/json' } });
+  }) as any;
   const res = await fbRoute.GET(new Request('http://localhost/api/marketing/campaigns') as any);
   const j = await show(`A asks for campaigns; only B has a page [${mode}]`, res);
   assert.ok(j.notConnected === true && !JSON.stringify(j).includes('SECRET-B') && !JSON.stringify(j).includes('דף של אחרת'), "A sees 'not connected', never B's page or token");
+  assert.deepEqual(asked, [`is_active=eq.true&tenant_id=eq.${A}`], 'the service-role read is filtered by her tenant');
 }
+globalThis.fetch = realFetch;
 use(makeDb({ tenant: null, tables: { facebook_pages: [] } }));
 assert.equal((await fbRoute.GET(new Request('http://localhost/api/marketing/campaigns') as any)).status, 403, 'no tenant: 403');
 

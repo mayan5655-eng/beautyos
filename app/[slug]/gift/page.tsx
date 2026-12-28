@@ -19,6 +19,7 @@ import { ICON_HEART } from '@/lib/brand';
 import { ogVersion } from '@/lib/og/tenantOg';
 import { LangProvider, DocumentLang } from '@/lib/i18n/react';
 import { trFor } from '@/lib/i18n/publicTr';
+import { ogLocaleOf } from '@/lib/i18n/core';
 
 export const dynamic = 'force-dynamic';
 
@@ -47,13 +48,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   let brand: ReturnType<typeof resolveBranding> | null = null;
   if (t) { try { const { data } = await admin().from('settings').select('*').eq('tenant_id', t.id).maybeSingle(); if (data) brand = resolveBranding(data); } catch { /* the tenant name then */ } }
   const name = String(brand?.businessName || t?.name || '').trim();
-  const title = name ? `שובר מתנה · ${name}` : 'שובר מתנה';
-  const description = name ? `שובר מתנה לטיפול אצל ${name}, או בסכום לבחירתך` : 'שובר מתנה לטיפול או בסכום לבחירתך';
+  // The link preview in her business's language (settings.branding.language).
+  const lang = brand?.language || 'he';
+  const tr = trFor(lang);
+  const title = name ? `${tr('שובר מתנה')} · ${name}` : tr('שובר מתנה');
+  const description = name ? tr('שובר מתנה לטיפול אצל {0}, או בסכום לבחירתך', [name]) : tr('שובר מתנה לטיפול או בסכום לבחירתך');
   const url = `${APP_URL}/${encodeURIComponent(slug)}/gift`;
   const image = brand ? `${APP_URL}/og/${encodeURIComponent(slug)}?v=${ogVersion(brand, name)}` : undefined;
   return {
     metadataBase: new URL(APP_URL), title, description, robots: { index: false, follow: true }, alternates: { canonical: `/${slug}/gift` },
-    openGraph: { type: 'website', locale: 'he_IL', url, title, description, siteName: name || undefined, ...(image ? { images: [{ url: image, width: 1200, height: 630, alt: title }] } : {}) },
+    openGraph: { type: 'website', locale: ogLocaleOf(lang), url, title, description, siteName: name || undefined, ...(image ? { images: [{ url: image, width: 1200, height: 630, alt: title }] } : {}) },
     twitter: { card: 'summary_large_image', title, description, ...(image ? { images: [image] } : {}) },
   };
 }

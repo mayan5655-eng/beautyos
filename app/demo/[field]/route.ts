@@ -28,6 +28,7 @@ import { createClient as createServiceClient } from '@supabase/supabase-js';
 import { createClient as createSessionClient } from '@/lib/supabase/server';
 import { DEMO_AUTH_EMAILS, type DemoField } from '@/lib/demoTenants';
 import { APP_URL } from '@/lib/appUrl';
+import { checkIpLimit } from '@/lib/rateLimit';
 
 const admin = createServiceClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -35,10 +36,16 @@ const admin = createServiceClient(
   { auth: { persistSession: false, autoRefreshToken: false } }
 );
 
-export async function GET(_request: Request, { params }: { params: Promise<{ field: string }> }) {
+export async function GET(request: Request, { params }: { params: Promise<{ field: string }> }) {
   const { field } = await params;
   if (field !== 'cosmetics' && field !== 'nails') {
     return NextResponse.redirect(`${APP_URL}/demo`);
+  }
+  // Each press mints a real auth session (two Auth API calls): per address, on the shared counter (lib/rateLimit.ts), so a
+  // script cannot flood Auth or pile up sessions during a campaign (audit 2026-12-27, MD-15). A person who hits it is sent
+  // back to the chooser with a short note instead of a JSON error.
+  if (checkIpLimit(request, 'demo-session')) {
+    return NextResponse.redirect(`${APP_URL}/demo?error=busy`);
   }
   const email = DEMO_AUTH_EMAILS[field as DemoField];
 
