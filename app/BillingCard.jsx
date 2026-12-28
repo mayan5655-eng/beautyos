@@ -20,12 +20,16 @@ import { isFinalRefusal, requestVerdict, requestStateHe, LOST_ANSWER_HE } from '
 import { purchaseIntent, settleIntent, requestStatus } from './UpgradesStore';
 import { tr, trv, getActiveLang } from "@/lib/i18n/tr";
 import { FOUNDER_BILLING_HE, founderConsentBody } from "@/lib/founder";
+import { useDeployFlags } from './useDeployFlags';
+import { CardSkeleton } from './CardLoadState';
 
 const money = (n) => `₪${Math.round(Number(n) * 100) / 100}`;
 const day = (iso) => (iso ? trialEndDateHe(new Date(iso)) : '');
 
 export default function BillingCard({ pc, pcTint, toast, isDemo }) {
   const [s, setS] = useState(null);
+  // Billing known to be on for this deployment: a skeleton while the status loads (never for a switch that may be off).
+  const billingOn = useDeployFlags().billing;
   const [busy, setBusy] = useState(false);
   // Shown under the button, not only as a toast: on the blocked screen (PlanBlockedScreen) there is no toast stack, so a failed card
   // page was a button that did nothing (2026-11-02 audit).
@@ -58,6 +62,7 @@ export default function BillingCard({ pc, pcTint, toast, isDemo }) {
   }, [load]);
 
   // Not active yet (the migration has not run) is hidden, never explained (2026-11-09 owner rule).
+  if (!s) return billingOn ? <CardSkeleton lines={3} testid="billing-card-loading" /> : null;
   if (!s || s.hidden || s.tableReady === false) return null;
   if (s.failed) {
     return (

@@ -1747,6 +1747,14 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                     {intakeInfo.patchTest && <p data-testid="intake-patch-test" style={{ fontSize: "var(--t-md)", color: ink, marginTop: intakeInfo.formFromBusiness ? 12 : 0 }}>{patchTestConfirmIn(tr, bizName)}</p>}
                   </div>
                 )}
+                {/* "לפני הטיפול": her own prep words for this treatment (service_prices.prep_note, add_service_prep_note_2026-12-28.sql).
+                    Nothing when she wrote none: Kalmea never invents care instructions. */}
+                {String(selectedService?.prep_note || "").trim() !== "" && (
+                  <div data-testid="prep-note" style={{ background: cream, borderRadius: "var(--r-card)", padding: "14px 18px", border: `1px solid ${hair}`, textAlign: "start", marginBottom: 18, lineHeight: 1.7 }}>
+                    <p style={{ fontSize: "var(--t-md)", fontWeight: 700, color: ink, marginBottom: 4 }}>{tr("לפני הטיפול")}</p>
+                    <p style={{ fontSize: "var(--t-md)", color: ink, whiteSpace: "pre-line", margin: 0 }}>{String(selectedService.prep_note).trim()}</p>
+                  </div>
+                )}
                 {/* The manual deposit and how to pay it. It sat in step 1's social links, which are gone by step 4, so the client never saw it. */}
                 {depositInfo && depositInfo.amount > 0 && (
                   <div data-testid="deposit-info" style={{ background: cream, borderRadius: "var(--r-card)", padding: "14px 18px", border: `1px solid ${hair}`, textAlign: "start", marginBottom: 18, lineHeight: 1.7, fontSize: "var(--t-md)", color: ink }}>

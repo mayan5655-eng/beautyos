@@ -29,6 +29,7 @@ import { NextResponse } from 'next/server';
 import { createClient as createSessionClient } from '@/lib/supabase/server';
 import { checkIpLimit, checkTenantLimit } from '@/lib/rateLimit';
 import { requireActiveTenant } from '@/lib/planGuard';
+import { isDemoTenantId } from '@/lib/demoTenants';
 import { readUpload } from '@/lib/leads/readUpload';
 import { readAllRows } from '@/lib/pagedRead';
 import { isMissingColumnError } from '@/lib/pgError';
@@ -80,6 +81,9 @@ export async function POST(request: Request) {
 
     const { data: tenantId, error: rpcErr } = await session.rpc('get_user_tenant_id');
     if (rpcErr || !tenantId) return fail('לא זיהינו את העסק שלך. אפשר לרענן ולנסות שוב.', 400);
+    // The demo is shared by every visitor: a real client list uploaded there would be shown to the next one. Refused before
+    // anything is read or written (2026-12-28, when the tool was turned on by default).
+    if (isDemoTenantId(String(tenantId))) return fail('בדמו אי אפשר לייבא קובץ. אחרי ההרשמה אפשר לייבא את הרשימה שלך לחשבון שלך.', 403);
     const tid = String(tenantId);
 
     const tenantLimited = checkTenantLimit(tid, 'file-import');

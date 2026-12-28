@@ -89,8 +89,10 @@ assert.match(src('./app/api/automations/skin-followup/route.ts'), /canMarket\(c\
   assert.match(s, /handleSendConfirmation = \(appt\) => runOnce\(/);
   assert.match(s, /if \(!opened\) \{/);
   assert.match(s, /const ok = await handleSendConfirmation\(appt\);\s*if \(!ok\) break;/);
-  // D4: a refused replacement puts the old personal event back.
-  assert.match(s, /insert\(existing\)\.select\(\)/);
+  // D4: a refused replacement can no longer lose the personal event. Since 2026-12-28 nothing is deleted before the new
+  // dates are written (rows are updated in place, leftovers deleted last; test-personal-event-move.ts), so the restore
+  // that put deleted rows back is gone with the delete-first path it repaired.
+  assert.match(s, /const plan = planPersonalReplace\(existing, dates\);/);
 }
 
 // F3: the iPhone banner survives blocked storage.

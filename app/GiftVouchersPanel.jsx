@@ -93,10 +93,12 @@ export default function GiftVouchersPanel({ settings, services, pc, pcTint, toas
   const primary = { ...btn, background: pc, color: 'var(--pc-contrast, #1F3A30)', border: 'none' };
 
   const amountOk = form.option || (Number(form.amount) >= MIN_AMOUNT && Number(form.amount) <= MAX_AMOUNT);
-  const canSell = !busy && amountOk && form.buyerName.trim() && !isDemo;
+  // Not gated on the demo: the button looks and taps as it does for her, and the demo says why nothing is written (the route refuses).
+  const canSell = !busy && amountOk && form.buyerName.trim();
 
   const sell = async () => {
     if (!canSell) return;
+    if (isDemo) { toast?.(tr("בדמו אפשר להסתכל, במערכת שלך זה נשמר באמת")); return; }
     setBusy(true);
     try {
       const r = await fetch('/api/vouchers', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({

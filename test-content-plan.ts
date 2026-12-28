@@ -71,9 +71,9 @@ ok('labels and the morning reminder in Hebrew', () => {
 });
 
 ok('flag: off unless explicitly true', () => {
-  assert.equal(contentPlanVisible({}), false);
+  assert.equal(contentPlanVisible({}, ''), false);
   assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: true } } } as never), true);
-  assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: 'yes' } } } as never), false);
+  assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: 'yes' } } } as never, ''), false);
   assert.equal(isMissingContentTable({ code: 'PGRST205', message: 'x' }), true);
   assert.equal(isMissingContentTable({ code: '23505', message: 'dup' }), false);
 });
@@ -126,3 +126,13 @@ ok('the screen renders nothing when the flag is off, and promises no auto-publis
 });
 
 console.log(`${n} passed`);
+
+// 2026-12-28: the platform switch turns the plan on for everyone; an explicit false still hides it; publishing stays separate.
+{
+  const { contentPlanVisible: v, contentPublishVisible: pub } = await import('./lib/featureFlags.ts');
+  assert.equal(v({}, '1'), true);
+  assert.equal(v({}, ''), false);
+  assert.equal(v({ automations: { feature_flags: { content_plan: false } } } as never, '1'), false);
+  assert.equal(pub({} as never), false);
+  console.log('ok   CONTENT_PLAN_ENABLED switch');
+}

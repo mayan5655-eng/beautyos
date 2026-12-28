@@ -24,6 +24,14 @@ import { ownerLangOf, aiLanguageLine } from '@/lib/i18n/ownerServerTr'
 import { isServiceActive } from '@/lib/serviceActive'
 import { normalizeLeadStatus } from '@/lib/leads/statuses'
 import type { BusinessProfile } from '@/lib/ai/marketingAI'
+import { editionFor } from '@/lib/protocolBook'
+import { protocolDocsFor } from '@/lib/protocolBookDocs'
+import { protocolContextForQuestion } from '@/lib/advisor/protocolContext'
+import { CARDS_INSTRUCTION, CardStreamFilter, splitAnswer, withCounts, type ActionCard } from '@/lib/advisor/actionCards'
+import { lapsedCount, rebookReadyCount } from '@/lib/advisor/cardCounts'
+import { readAdvisorHistory, insertAssistantMessage } from '@/lib/advisor/messagesStore'
+import { createAdminClient } from '@/lib/adminGuard'
+import { bookAccessForSession } from '@/app/api/protocol-book/access'
 
 const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY })
 
@@ -37,6 +45,10 @@ const MAX_QUESTION_CHARS = 2000
 // Short on purpose: she asks about today's numbers and acts on the answer.
 const SNAPSHOT_TTL_MS = 3 * 60 * 1000
 const snapshotCache = new Map<string, { at: number; text: string }>()
+
+// The gap-fill queue (app/api/gap-autopilot/queue) is built separately. Until it ships, a gap_fill card opens the calendar
+// (lib/advisor/actionCards.ts targetFor). Flip to true in the same change that ships the queue.
+const GAP_QUEUE_AVAILABLE = false
 
 // Resolve the logged-in user's tenant, or return an error response.
 async function resolveTenant(supabase: Awaited<ReturnType<typeof createClient>>) {
@@ -56,12 +68,8 @@ export async function GET() {
     const r = await resolveTenant(supabase)
     if ('error' in r) return r.error
 
-    const { data, error } = await supabase
-      .from('advisor_messages')
-      .select('id, role, content, created_at')
-      .eq('tenant_id', r.tenantId)
-      .order('created_at', { ascending: true })
-      .limit(100)
+    // With the action cards when advisor_messages.cards exists; the old columns until its migration runs (lib/advisor/messagesStore.ts).
+    const { data, error } = await readAdvisorHistory(supabase, r.tenantId)
     if (error) return (console.error("[advisor] failed:", error?.message), NextResponse.json({ error: "משהו נתקע אצלנו, אפשר לנסות שוב בעוד רגע" }, { status: 500 }))
     return NextResponse.json({ messages: data || [] })
   } catch (err: any) {
@@ -230,7 +238,7 @@ export async function POST(request: NextRequest) {
     // Her app's language (settings.branding.language): the prompt below says "עברית בלבד" for a Hebrew business, and
     // aiLanguageLine() at its end turns that into Arabic or English for hers (i18n audit 2026-12-15).
     const answerLang = await ownerLangOf(supabase, tenantId)
-    const [snapshot, profile] = await Promise.all([
+    const [snapshot, profile, protocolBlock] = await Promise.all([
       cached && Date.now() - cached.at < SNAPSHOT_TTL_MS
         ? Promise.resolve(cached.text)
         : buildBusinessSnapshot(supabase, tenantId).then((text: string) => {
@@ -239,6 +247,9 @@ export async function POST(request: NextRequest) {
             return text
           }),
       loadBusinessProfile(supabase, tenantId),
+      // "512 פרוטוקולים" excerpts, only for a treatment question and only what her book access opens
+      // (lib/advisor/protocolContext.ts). '' otherwise, and then the prompt is exactly what it was.
+      protocolContextForQuestion(message, editionFor(answerLang), { getAccess: bookAccessForSession, getDocs: protocolDocsFor }),
     ])
     const identity = renderBrandIdentity(profile)
     const { data: history } = await supabase
@@ -265,7 +276,9 @@ ${identity ? `\nזהות ומיתוג העסק (מה שהיא בנתה במער�
 - כשמתאים, התאימי את הסגנון, השפה והמסרים לזהות המותג של המשתמשת (תיאור העסק, משפט המפתח וטון הפנייה שהיא כתבה) — כך העצות והטקסטים יישמעו כמו המותג שלה.
 - אל תמציאי נתונים שאינם למעלה. אם חסר מידע — אמרי זאת והצעי מה לבדוק.
 - שמרי על תשובות ממוקדות; פסקאות קצרות או רשימות, לא קיר טקסט.
-- טקסט רגיל בלבד: בלי כוכביות (**), בלי סולמיות (#) ובלי קווי הפרדה. הצג כאן אינו מעבד עיצוב, וסימנים כאלה מופיעים כמו שהם. לרשימה - מקף בתחילת שורה; להדגשה - מילים, לא סימנים.`
+- טקסט רגיל בלבד: בלי כוכביות (**), בלי סולמיות (#) ובלי קווי הפרדה. הצג כאן אינו מעבד עיצוב, וסימנים כאלה מופיעים כמו שהם. לרשימה - מקף בתחילת שורה; להדגשה - מילים, לא סימנים.
+
+${CARDS_INSTRUCTION}`
 
     // STREAMED: she is waiting on this, and the model thinks before it writes, so
     // a whole answer takes 13-18 s. The text is sent as it is written (newline-
@@ -281,7 +294,11 @@ ${identity ? `\nזהות ומיתוג העסק (מה שהיא בנתה במער�
       output_config: { effort: EFFORT.advisor },
       // One cached block: within a conversation the snapshot, the identity and the rules are identical for every
       // question, so after the first one the prompt is read from the cache at a tenth of the input price.
-      system: [{ type: 'text', text: systemPrompt + aiLanguageLine(answerLang), cache_control: { type: 'ephemeral' } }] as any,
+      // The protocol excerpts, when there are any, come AFTER the cached block, so they never break its cache.
+      system: [
+        { type: 'text', text: systemPrompt + aiLanguageLine(answerLang), cache_control: { type: 'ephemeral' } },
+        ...(protocolBlock ? [{ type: 'text', text: protocolBlock }] : []),
+      ] as any,
       messages: [...priorTurns, { role: 'user', content: message }] as any,
     }, { tenantId, callSite: 'advisor' })
 
@@ -294,16 +311,34 @@ ${identity ? `\nזהות ומיתוג העסק (מה שהיא בנתה במער�
     const answer = new ReadableStream<Uint8Array>({
       async start(controller) {
         let full = ''
+        // The action-cards block at the end of the answer is never streamed: she reads the answer, then sees the cards.
+        const filter = new CardStreamFilter()
         try {
           for await (const text of s.deltas) {
             full += text
-            controller.enqueue(line({ t: 'd', x: text }))
+            const show = filter.push(text)
+            if (show) controller.enqueue(line({ t: 'd', x: show }))
           }
-          const reply = full.trim()
+          const tail = filter.flush()
+          if (tail) controller.enqueue(line({ t: 'd', x: tail }))
+          const split = splitAnswer(full, { gapQueueAvailable: GAP_QUEUE_AVAILABLE })
+          const reply = split.text
           if (!reply) throw new Error('לא התקבלה תשובה')
-          // Persist the assistant's reply, once it is complete.
-          await supabase.from('advisor_messages').insert({ tenant_id: tenantId, role: 'assistant', content: reply })
-          controller.enqueue(line({ t: 'done', ...(s.capNotice ? { capNotice: s.capNotice } : {}) }))
+          // The number on a winback / rebook card comes from the same rules as the list it opens; an empty list drops the card.
+          let cards: ActionCard[] = []
+          try {
+            const admin = split.cards.some((c) => c.kind === 'winback' || c.kind === 'rebook') ? createAdminClient() : null
+            cards = await withCounts(split.cards, admin ? {
+              winback: () => lapsedCount(admin, tenantId),
+              rebook: () => rebookReadyCount(admin, tenantId),
+            } : {})
+          } catch (e: any) {
+            console.error('[advisor] cards skipped:', e?.message || String(e))
+            cards = []
+          }
+          // Persist the assistant's reply (and its cards), once it is complete.
+          await insertAssistantMessage(supabase, tenantId, reply, cards)
+          controller.enqueue(line({ t: 'done', ...(cards.length ? { cards } : {}), ...(s.capNotice ? { capNotice: s.capNotice } : {}) }))
         } catch (err: any) {
           console.error('Error streaming /api/advisor:', err)
           controller.enqueue(line({ t: 'error', error: userMessageForAiError(err) }))

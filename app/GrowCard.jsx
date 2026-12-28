@@ -24,6 +24,8 @@ import GrowCostNote from './GrowCostNote';
 import { METHOD_LABEL_HE } from '@/lib/grow/methods';
 import { originLabelHe } from '@/lib/grow/paymentOrigin';
 import { tr, trv } from "@/lib/i18n/tr";
+import { useDeployFlags } from './useDeployFlags';
+import { CardSkeleton, CardLoadError } from './CardLoadState';
 
 // Grow's customer service, for connecting an account she already has (Grow, 2026-11).
 const GROW_SUPPORT = { email: 'support@grow.business', whatsapp: '052-7773144', whatsappUrl: 'https://wa.me/972527773144' };
@@ -43,13 +45,16 @@ export default function GrowCard({ pc, pcTint, toast, isDemo, onOpenPolicy }) {
   const [form, setForm] = useState({ name: '', phone: '', businessName: '', businessId: '' });
   const [confirmOff, setConfirmOff] = useState(false);
   const [refunding, setRefunding] = useState(null); // the payment she is about to refund (asked once more before any money moves)
+  // Grow known to be on for her business (/api/feature-visibility, per tenant): only then a skeleton while loading, and a retry
+  // when the read failed. Off or unknown stays hidden, never promised.
+  const growOn = useDeployFlags().grow;
 
   const load = useCallback(async () => {
     try {
       const r = await fetch('/api/grow/status');
       const j = await r.json().catch(() => null);
-      setS(r.ok && j && j.success ? j : { hidden: true });
-    } catch { setS({ hidden: true }); }
+      setS(r.ok && j && j.success ? j : j?.hidden ? { hidden: true } : { failed: true });
+    } catch { setS({ failed: true }); }
   }, []);
   useEffect(() => { load(); }, [load]);
 
@@ -85,6 +90,8 @@ export default function GrowCard({ pc, pcTint, toast, isDemo, onOpenPolicy }) {
 
   // Nothing until we know the Grow screens are on for this deployment (a 404 or a failed read both mean "hidden").
   // Not active yet (the migration has not run) is hidden too, never explained (2026-11-09 owner rule).
+  if (!s) return growOn ? <CardSkeleton testid="grow-card-loading" /> : null;
+  if (s.failed) return growOn ? <CardLoadError title={tr("סליקת אשראי (Grow)")} onRetry={() => { setS(null); load(); }} testid="grow-card-error" /> : null;
   if (!s || s.hidden || s.tableReady === false) return null;
 
   const box = { background: 'var(--surface)', border: '1px solid var(--line)', borderRadius: 'var(--r-md)', padding: '14px 16px', marginBottom: 12 };
