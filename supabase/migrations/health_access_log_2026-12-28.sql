@@ -1,4 +1,4 @@
--- STATUS: WRITTEN, NOT RUN
+-- STATUS: APPLIED 2026-12-28. Verified: demo owner logs one row per 10 min (rolled back), anon cannot execute, no insert grant.
 --
 -- health_access_log_2026-12-28.sql  (Privacy Protection Law, Amendment 13 - access log for health data)
 --

@@ -60,7 +60,7 @@ ok();
 
 // 4. The migration: RLS, owner-only select, insert only through the definer RPC, no anon, the index, written-not-run.
 const sql = rd('supabase/migrations/health_access_log_2026-12-28.sql');
-assert.match(sql.split('\n')[0], /^-- STATUS: WRITTEN, NOT RUN/); ok();
+assert.match(sql.split('\n')[0], /^-- STATUS: (WRITTEN, NOT RUN|APPLIED )/); ok();
 assert.match(sql, /alter table public\.health_access_log enable row level security;/); ok();
 assert.match(sql, /revoke all on public\.health_access_log from public, anon, authenticated;\s*grant select on public\.health_access_log to authenticated;/); ok();
 assert.doesNotMatch(sql, /grant (insert|update|delete|all)[^;]*health_access_log/i); ok();
