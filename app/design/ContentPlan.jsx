@@ -156,13 +156,12 @@ export default function ContentPlan({ settings, readOnly, toast, onCreate }) {
 
       {state.available && (
         <>
-          {state.publish?.enabled
-            ? <PublishPanel publish={state.publish} readOnly={readOnly} toast={toast} onPages={(pages) => setState((s) => ({ ...s, publish: { ...s.publish, pages } }))} />
-            : (
-              <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-3)', lineHeight: 1.6, margin: '6px 0 12px', padding: '8px 10px', background: 'var(--surface-2)', borderRadius: 'var(--r-sm)' }}>
-                פרסום אוטומטי לאינסטגרם ולפייסבוק ייפתח כאן אחרי האישור של Meta. עד אז, בכל פוסט יש העתקת טקסט ושמירה ושיתוף של התמונה בלחיצה.
-              </p>
-            )}
+          {/* Automatic publishing shows only when it really works (content_publish_meta on AND its migration ran). Off or not
+              ready: nothing at all, no "after Meta's approval" teaser (owner rule: nothing that is not live). Each post already
+              has copy-text and save/share-image. */}
+          {state.publish?.enabled && state.publish?.available !== false && (
+            <PublishPanel publish={state.publish} readOnly={readOnly} toast={toast} onPages={(pages) => setState((s) => ({ ...s, publish: { ...s.publish, pages } }))} />
+          )}
 
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center', margin: '4px 0 12px' }}>
             <button type="button" style={{ ...primary, minHeight: 40 }} disabled={readOnly} onClick={() => openNew(null)}>+ פוסט חדש</button>
