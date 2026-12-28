@@ -1,4 +1,4 @@
--- STATUS: WRITTEN, NOT RUN. Documentation of live state; running it changes nothing that is not already live.
+-- STATUS: DOCUMENTATION ONLY (not run 2026-12-28): mirrors the live policies; the grants revoked today make the tenants insert/delete policies inert.
 --
 -- live_policies_snapshot_2026-12-27.sql  (audit 2026-12-27, LO-11)
 --

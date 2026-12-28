@@ -199,7 +199,7 @@ await ok('MD-03: a shared counter that fails (migration not run) leaves the in-m
 
 await ok('MD-03: the migration: a table, an atomic SECURITY DEFINER increment, service_role only', () => {
   const sql = rd('supabase/migrations/rate_limit_counters_2026-12-27.sql');
-  assert.match(sql.split('\n')[0], /^-- STATUS: WRITTEN, NOT RUN/);
+  assert.match(sql.split('\n')[0], /^-- STATUS: (WRITTEN, NOT RUN|APPLIED |DOCUMENTATION ONLY)/);
   assert.match(sql, /on conflict \(key, window_start\) do update set hits = c\.hits \+ excluded\.hits/);
   assert.match(sql, /security definer/); assert.match(sql, /set search_path = ''/);
   assert.match(sql, /revoke all on function public\.rate_limit_hit\(text, integer, integer\) from public, anon, authenticated;/);
@@ -230,7 +230,7 @@ await ok('MD-13: a result photo value maps to its bucket and path, only inside h
 
 await ok('HI-07 / HI-08: client-images: authenticated only, her own folder, read and delete too, size and type limits', () => {
   const sql = rd('supabase/migrations/client_images_tenant_folder_2026-12-27.sql');
-  assert.match(sql.split('\n')[0], /^-- STATUS: WRITTEN, NOT RUN/);
+  assert.match(sql.split('\n')[0], /^-- STATUS: (WRITTEN, NOT RUN|APPLIED |DOCUMENTATION ONLY)/);
   assert.match(sql, /drop policy if exists "allow upload to client-images" on storage\.objects;/);
   for (const cmd of ['insert', 'select', 'delete']) assert.match(sql, new RegExp(`for ${cmd} to authenticated`));
   assert.equal((sql.match(/\(storage\.foldername\(name\)\)\[1\] = \(select public\.get_user_tenant_id\(\)\)::text/g) || []).length, 3);
@@ -249,16 +249,16 @@ await ok('HI-07 / HI-08: client-images: authenticated only, her own folder, read
 
 await ok('HI-06 / LO-09 / LO-11: the other migrations are written, not run, and say what they do', () => {
   const t = rd('supabase/migrations/tenant_rows_locked_2026-12-27.sql');
-  assert.match(t.split('\n')[0], /^-- STATUS: WRITTEN, NOT RUN/);
+  assert.match(t.split('\n')[0], /^-- STATUS: (WRITTEN, NOT RUN|APPLIED |DOCUMENTATION ONLY)/);
   assert.match(t, /revoke insert on table public\.tenants from authenticated, anon;/);
   assert.match(t, /revoke insert, update, delete, truncate on table public\.tenant_members from authenticated, anon;/);
   assert.match(t, /as restrictive for update to authenticated/);
   const l9 = rd('supabase/migrations/revoke_anon_billing_service_prices_2026-12-27.sql');
-  assert.match(l9.split('\n')[0], /^-- STATUS: WRITTEN, NOT RUN/);
+  assert.match(l9.split('\n')[0], /^-- STATUS: (WRITTEN, NOT RUN|APPLIED |DOCUMENTATION ONLY)/);
   assert.match(l9, /revoke all on table public\.billing_recurring_addons from anon;/);
   assert.match(l9, /revoke all on table public\.service_prices from anon;/);
   const l11 = rd('supabase/migrations/live_policies_snapshot_2026-12-27.sql');
-  assert.match(l11.split('\n')[0], /^-- STATUS: WRITTEN, NOT RUN/);
+  assert.match(l11.split('\n')[0], /^-- STATUS: (WRITTEN, NOT RUN|APPLIED |DOCUMENTATION ONLY)/);
   for (const p of ['tenants_select_own', 'tenants_insert_authenticated', 'tenants_update_owner', 'tenants_delete_owner', 'tenant_members_select_same_tenant', 'tenant_members_insert_owner', 'tenant_members_update_owner', 'tenant_members_delete_owner', 'community-images tenant insert']) {
     assert.ok(l11.includes(`create policy ${p} `) || l11.includes(`create policy "${p}" `), p);
   }

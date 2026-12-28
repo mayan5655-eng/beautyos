@@ -1,4 +1,4 @@
--- STATUS: WRITTEN, NOT RUN. Verify queries at the bottom.
+-- STATUS: APPLIED 2026-12-28 (owner pre-approved). Verified live: grants, storage policies, bucket limits, rate_limit_hit.
 --
 -- tenant_rows_locked_2026-12-27.sql  (audit 2026-12-27, HI-06)
 --

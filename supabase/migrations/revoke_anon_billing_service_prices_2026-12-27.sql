@@ -1,4 +1,4 @@
--- STATUS: WRITTEN, NOT RUN. Verify queries at the bottom.
+-- STATUS: APPLIED 2026-12-28 (owner pre-approved). Verified live: grants, storage policies, bucket limits, rate_limit_hit.
 --
 -- revoke_anon_billing_service_prices_2026-12-27.sql  (audit 2026-12-27, LO-09)
 --
