@@ -58,7 +58,9 @@ export async function GET(_req: Request, ctx: Ctx) {
       startMinute: sm,
       duration: Number(a.duration) || 60,
       title: a.confirmation_status === 'pending' && !personal ? `${title} (ממתין לאישור)` : title,
-      details: !personal && a.notes ? String(a.notes).slice(0, 300) : undefined,
+      // No notes (2026-12-27 audit): the feed is copied into Google or Apple, and a note can hold a health remark. The name, the
+      // treatment and the time are what a calendar needs; the note stays in Kalmea.
+      details: undefined,
     });
   }
 

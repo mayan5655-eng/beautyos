@@ -84,6 +84,8 @@ const BY_PHONE: Array<[string, string, string]> = [
   ['whatsapp_messages', 'recipient_phone', 'whatsapp_messages'],
   ['waitlist', 'phone', 'waitlist'],
   ['leads', 'phone', 'leads_by_phone'],
+  // what she wrote to the business on WhatsApp (the central number and the bot): her words, sometimes about her health (2026-12-27 audit)
+  ['whatsapp_inbound', 'phone', 'whatsapp_inbound'],
 ]
 
 /** Another card in the same business with the same phone: then the phone is not ONLY hers, and phone-based deletes must not run. */
