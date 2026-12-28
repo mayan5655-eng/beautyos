@@ -1,4 +1,4 @@
--- STATUS: WRITTEN, NOT RUN
+-- STATUS: APPLIED 2026-12-28 (owner pre-approved). Verified live (a,b,d,e).
 -- wa_inbound_central_2026-12-27.sql
 --
 -- Only ADDS or LOOSENS - drops nothing, deletes nothing, rewrites no row. Safe to run more than once.

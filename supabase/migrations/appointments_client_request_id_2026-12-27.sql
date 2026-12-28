@@ -1,4 +1,4 @@
--- STATUS: WRITTEN, NOT RUN
+-- STATUS: APPLIED 2026-12-28 (owner pre-approved). Verified live (a,b,d,e).
 --
 -- appointments.client_request_id (2026-12-27 audit MD-02): idempotency for the public booking.
 --
