@@ -1,4 +1,4 @@
--- STATUS: WRITTEN, NOT RUN
+-- STATUS: APPLIED 2026-12-28 after the code deploy (owner pre-approved). Verified: secrets not readable, dashboard columns readable.
 --
 -- revoke_secret_columns_from_browser_2026-12-28.sql  (audit LO-10)
 --

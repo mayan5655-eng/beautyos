@@ -84,7 +84,7 @@ await ok('every settings column a migration adds is read by the dashboard, named
 await ok('the migration revokes the table grant and grants back every non-secret column, from information_schema, in one transaction', () => {
   const f = 'supabase/migrations/revoke_secret_columns_from_browser_2026-12-28.sql';
   const sql = raw(f);
-  assert.match(sql.split('\n')[0], /STATUS: WRITTEN, NOT RUN/);
+  assert.match(sql.split('\n')[0], /STATUS: (WRITTEN, NOT RUN|APPLIED )/);
   const body = statements(sql).join(';\n');
   assert.match(body, /revoke select on public\.settings from authenticated/i);
   assert.match(body, /revoke all on public\.facebook_pages from authenticated/i);
