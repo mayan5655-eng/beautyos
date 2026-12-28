@@ -24,6 +24,14 @@ import { ownerLangOf, aiLanguageLine } from '@/lib/i18n/ownerServerTr'
 import { isServiceActive } from '@/lib/serviceActive'
 import { normalizeLeadStatus } from '@/lib/leads/statuses'
 import type { BusinessProfile } from '@/lib/ai/marketingAI'
+import { liveReceipts } from '@/lib/till'
+import { isBookedVisit } from '@/lib/apptCounts'
+import { bookAccessForSession } from '../protocol-book/access'
+import { docsFor, readProtocol } from '@/lib/protocolDocs'
+import { searchDocs, type Ed } from '@/lib/protocolSearch'
+import { protocolOpen, editionFor } from '@/lib/protocolBook'
+import PROTOCOL_INDEX from '@/lib/protocolBook/index.json'
+import { protocolContextHe, glanceOf, PROTOCOL_RULES_HE, MAX_BOOK_HITS, MAX_OWN, type ProtocolHit } from '@/lib/advisorProtocols'
 
 const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY })
 
@@ -85,7 +93,7 @@ async function buildBusinessSnapshot(
       supabase.from('settings').select('business_name, therapist_name, working_hours_start, working_hours_end, working_days, business_hours').eq('tenant_id', tenantId).limit(1),
       supabase.from('service_prices').select('name, price, duration, active').eq('tenant_id', tenantId),
       readAllRows(supabase, 'clients', { columns: 'id', filter: mine }),
-      readAllRows(supabase, 'appointments', { columns: 'id, client_id, service, date', filter: mine }),
+      readAllRows(supabase, 'appointments', { columns: 'id, client_id, service, date, confirmation_status, kind', filter: mine }),
       readAllRows(supabase, 'receipts', { columns: 'id, amount, service, created_at, client_id', filter: mine }),
       readAllRows(supabase, 'leads', { columns: 'id, status', filter: mine }),
       // Connect the AI Skin Scanner's saved history (read-only, aggregate) so the
@@ -100,7 +108,10 @@ async function buildBusinessSnapshot(
   const services = (servicesRes.data || []).filter(isServiceActive)
   const clients = clientsRes.data || []
   const appts = apptsRes.data || []
-  const receipts = receiptsRes.data || []
+  // The same money as her screens (stage 1): voided receipts do not count (lib/till.ts liveReceipts). A void table that
+  // cannot be read counts nothing as voided, exactly like the app before the voids load.
+  const voidsRes = await supabase.from('receipt_voids').select('receipt_id, credit_status').eq('tenant_id', tenantId).limit(5000)
+  const receipts = liveReceipts(receiptsRes.data || [], voidsRes.error ? [] : (voidsRes.data || []))
   const leads = leadsRes.data || []
   const scans = scansRes.data || []
 
@@ -119,22 +130,26 @@ async function buildBusinessSnapshot(
   clients.forEach((c: any) => { const lv = lastVisit[c.id]; if (!lv || lv < cutoff60) dormant++ })
 
   // Revenue this month vs last month
-  const thisM = now.getMonth(), thisY = now.getFullYear()
+  // Months in Israel time: the server runs in UTC, and a receipt at 01:00 on the 1st belongs to the new month for her.
+  const ilYm = (d: Date) => { const [y, m] = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Jerusalem', year: 'numeric', month: '2-digit' }).format(d).split('-').map(Number); return { y, m: m - 1 } }
+  const nowIl = ilYm(now)
+  const thisM = nowIl.m, thisY = nowIl.y
   const lastM = thisM === 0 ? 11 : thisM - 1, lastY = thisM === 0 ? thisY - 1 : thisY
   let revThis = 0, revLast = 0, revTotal = 0
   receipts.forEach((rr: any) => {
     const amt = Number(rr.amount) || 0
     revTotal += amt
     if (!rr.created_at) return
-    const d = new Date(rr.created_at)
-    if (d.getMonth() === thisM && d.getFullYear() === thisY) revThis += amt
-    else if (d.getMonth() === lastM && d.getFullYear() === lastY) revLast += amt
+    const ts = String(rr.created_at)
+    const at = ilYm(new Date(/[zZ]|[+-]\d{2}:?\d{2}$/.test(ts) ? ts : ts + 'Z'))
+    if (at.m === thisM && at.y === thisY) revThis += amt
+    else if (at.m === lastM && at.y === lastY) revLast += amt
   })
   const avgTransaction = receipts.length > 0 ? Math.round(revTotal / receipts.length) : 0
 
   // Top services by appointment count + revenue
   const byService: Record<string, { count: number; revenue: number }> = {}
-  appts.forEach((a: any) => { if (!a.service) return; (byService[a.service] ||= { count: 0, revenue: 0 }).count++ })
+  appts.forEach((a: any) => { if (!a.service || !isBookedVisit(a)) return; (byService[a.service] ||= { count: 0, revenue: 0 }).count++ })
   receipts.forEach((rr: any) => { if (!rr.service) return; (byService[rr.service] ||= { count: 0, revenue: 0 }).revenue += Number(rr.amount) || 0 })
   const topServices = Object.entries(byService)
     .sort((a, b) => b[1].count - a[1].count)
@@ -150,7 +165,7 @@ async function buildBusinessSnapshot(
   // Appointments this week (next 7 days)
   const weekEnd = daysAgoStr(-7)
   const todayStr = ymd(now)
-  const weekAppts = appts.filter((a: any) => a.date && a.date >= todayStr && a.date <= weekEnd).length
+  const weekAppts = appts.filter((a: any) => a.date && a.date >= todayStr && a.date <= weekEnd && isBookedVisit(a)).length
 
   const servicesText = services.length > 0
     ? services.map((s: any) => `- ${s.name}${s.price ? ` (₪${s.price})` : ''}${s.duration ? `, ${s.duration} ד'` : ''}`).join('\n')
@@ -200,6 +215,35 @@ function renderBrandIdentity(profile: BusinessProfile): string {
   return lines.join('\n')
 }
 
+// The protocol book (and her own saved protocols) as context for THIS question (stage 5, lib/advisorProtocols.ts). The book's
+// own search finds the protocols; its own lock decides what the model may read. Any failure here costs only the context:
+// the answer goes ahead without it.
+async function protocolContextFor(supabase: any, tenantId: string, question: string, lang: string): Promise<string> {
+  try {
+    const ed = editionFor(lang) as Ed
+    const [access, docs, ownRes] = await Promise.all([
+      bookAccessForSession(),
+      docsFor(ed),
+      supabase.from('treatment_protocols').select('brand, name').eq('tenant_id', tenantId).limit(MAX_OWN),
+    ])
+    const titles = new Map<string, { n: string; t: string }>()
+    for (const p of (PROTOCOL_INDEX as any).protocols as Array<Record<string, string>>) titles.set(p.id, { n: p.n, t: p[ed] || p.he })
+    const hits: ProtocolHit[] = []
+    for (const h of searchDocs(docs, question, MAX_BOOK_HITS)) {
+      const meta = titles.get(h.id)
+      if (!meta) continue
+      const open = protocolOpen(h.id, access || 'sample')
+      if (!open) { hits.push({ id: h.id, number: meta.n, title: meta.t, open: false }); continue }
+      const doc = await readProtocol(h.id, ed)
+      hits.push({ id: h.id, number: meta.n, title: meta.t, open: true, subtitle: String(doc?.subtitle || ''), glance: glanceOf(doc), snippet: h.snippet })
+    }
+    return protocolContextHe(hits, ownRes?.error ? [] : (ownRes?.data || []))
+  } catch (e) {
+    console.warn('[advisor] protocol context skipped:', (e as Error)?.message)
+    return ''
+  }
+}
+
 // POST: answer one question, grounded in the tenant's data; persist both turns.
 // A thinking model can take 20+ seconds; the platform default (10-15 s) would kill the request mid-thought.
 export const maxDuration = 120
@@ -230,6 +274,7 @@ export async function POST(request: NextRequest) {
     // Her app's language (settings.branding.language): the prompt below says "עברית בלבד" for a Hebrew business, and
     // aiLanguageLine() at its end turns that into Arabic or English for hers (i18n audit 2026-12-15).
     const answerLang = await ownerLangOf(supabase, tenantId)
+    const protocolContextP = protocolContextFor(supabase, tenantId, message, answerLang)
     const [snapshot, profile] = await Promise.all([
       cached && Date.now() - cached.at < SNAPSHOT_TTL_MS
         ? Promise.resolve(cached.text)
@@ -265,7 +310,8 @@ ${identity ? `\nזהות ומיתוג העסק (מה שהיא בנתה במער�
 - כשמתאים, התאימי את הסגנון, השפה והמסרים לזהות המותג של המשתמשת (תיאור העסק, משפט המפתח וטון הפנייה שהיא כתבה) — כך העצות והטקסטים יישמעו כמו המותג שלה.
 - אל תמציאי נתונים שאינם למעלה. אם חסר מידע — אמרי זאת והצעי מה לבדוק.
 - שמרי על תשובות ממוקדות; פסקאות קצרות או רשימות, לא קיר טקסט.
-- טקסט רגיל בלבד: בלי כוכביות (**), בלי סולמיות (#) ובלי קווי הפרדה. הצג כאן אינו מעבד עיצוב, וסימנים כאלה מופיעים כמו שהם. לרשימה - מקף בתחילת שורה; להדגשה - מילים, לא סימנים.`
+- טקסט רגיל בלבד: בלי כוכביות (**), בלי סולמיות (#) ובלי קווי הפרדה. הצג כאן אינו מעבד עיצוב, וסימנים כאלה מופיעים כמו שהם. לרשימה - מקף בתחילת שורה; להדגשה - מילים, לא סימנים.
+${PROTOCOL_RULES_HE}`
 
     // STREAMED: she is waiting on this, and the model thinks before it writes, so
     // a whole answer takes 13-18 s. The text is sent as it is written (newline-
@@ -273,6 +319,7 @@ ${identity ? `\nזהות ומיתוג העסק (מה שהיא בנתה במער�
     // thinking. The spend ceiling and metering are trackedStream's, exactly as for
     // any other call: a refusal throws HERE, before a response has started, and is
     // answered below as ordinary JSON.
+    const protocolContext = await protocolContextP
     const s = await trackedStream(anthropic, {
       model: MODELS.writer,
       // Room to think AND answer: she is asking about her own business, and the
@@ -282,7 +329,8 @@ ${identity ? `\nזהות ומיתוג העסק (מה שהיא בנתה במער�
       // One cached block: within a conversation the snapshot, the identity and the rules are identical for every
       // question, so after the first one the prompt is read from the cache at a tenth of the input price.
       system: [{ type: 'text', text: systemPrompt + aiLanguageLine(answerLang), cache_control: { type: 'ephemeral' } }] as any,
-      messages: [...priorTurns, { role: 'user', content: message }] as any,
+      // The protocol context rides with this question only (not persisted, not in the cached system block).
+      messages: [...priorTurns, { role: 'user', content: protocolContext ? [{ type: 'text', text: protocolContext }, { type: 'text', text: message }] : message }] as any,
     }, { tenantId, callSite: 'advisor' })
 
     // Persist the question only now: a cap or demo refusal throws above, and used to leave her question in the
