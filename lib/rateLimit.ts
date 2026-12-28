@@ -617,6 +617,16 @@ export const RATE_POLICIES = {
     tenantMessage: (m: string) =>
       `העסק הגיע למכסת התמונות לעשר הדקות האלה. אפשר לנסות שוב ${m}.`,
   },
+  // Reel conversion to MP4 (app/api/reels/mp4): one ffmpeg run per reel, tens of seconds of server time each. She makes a
+  // reel or two at a time; this stops a stuck retry loop from tying up the functions.
+  'reel-mp4': {
+    perIp: { limit: 6, windowMs: 10 * MINUTE },
+    perTenant: { limit: 10, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) =>
+      `הומרו יותר מדי סרטונים ברצף. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) =>
+      `העסק הגיע למכסת ההמרות לעשר הדקות האלה. אפשר לנסות שוב ${m}.`,
+  },
   // Legal receipts (app/api/legal-receipts/*): connect, issue, credit. Each issue is a call to the
   // provider's API in HER account; a till never issues more than a few a minute.
   'legal-receipts': {

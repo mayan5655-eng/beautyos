@@ -24,6 +24,7 @@ import { businessFieldsOf } from '@/lib/businessFields';
 import { instagramHandle } from '@/lib/design/mapBranding';
 import { mediaKind, ownMediaProblem, roomFor, planOwnReel, defaultCaptions, defaultHeadline, canBeforeAfter, ownReelUse, ownReelCaption, CAPTION_MAX, HEADLINE_MAX, MAX_ITEMS } from '@/lib/design/ownReel';
 import { probeVideo, loadLook, renderOwnReel } from './ownReelDraw';
+import { ensureMp4 } from './reelToMp4';
 
 const btn = { padding: '12px 16px', fontSize: 'var(--t-sm)', width: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, minHeight: 46 };
 const solid = { ...btn, background: 'var(--pc-grad)', color: 'var(--pc-contrast)' };
@@ -122,7 +123,9 @@ export default function OwnReel({ open, onClose, settings, toast, readOnly = fal
         canvas: canvasRef.current, plan, items, captions: items.map(wordsFor), headline: head, look, musicUrl: music?.url || null,
         onProgress: (p) => setProgress(Math.round(p * 100)), onStatus: setStatus, shouldStop: () => left,
       });
-      setOut({ blob, ext, url: URL.createObjectURL(blob) });
+      // WebM (a browser without WebCodecs) -> MP4 on the server, so Instagram and WhatsApp take it (stage 6).
+      const fin = await ensureMp4(blob, ext, setStatus);
+      setOut({ blob: fin.blob, ext: fin.ext, url: URL.createObjectURL(fin.blob) });
       toast?.('הרילס מוכן');
     } catch (e) {
       const msg = String(e?.message || e || '');

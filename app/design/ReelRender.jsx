@@ -18,6 +18,7 @@
 //
 // Music is optional and hers (an audio file), mixed into the recording.
 
+import { ensureMp4 } from './reelToMp4';
 import { useRef, useState } from 'react';
 import Icon from '../Icon';
 import Spinner from '../Spinner';
@@ -237,8 +238,10 @@ export default function ReelRender({ reel, fills, name, onVideo, toast }) {
       if (leftTheTab) throw new Error('ההקלטה הופסקה כי עזבת את הטאב באמצע. השאירי את המסך הזה פתוח עד שהסרטון מוכן, ונסי שוב.');
       // What the recorder REPORTS it recorded decides the name: an MP4 box around VP9/Opus is not a postable .mp4.
       const actualMime = recorder.mimeType || mime;
-      const ext = fileExtFor(actualMime);
-      const blob = new Blob(chunks, { type: actualMime });
+      // WebM -> MP4 on the server, so Instagram and WhatsApp take it (stage 6, app/design/reelToMp4.js).
+      const fin = await ensureMp4(new Blob(chunks, { type: actualMime }), fileExtFor(actualMime), setStatus);
+      const ext = fin.ext;
+      const blob = fin.blob;
       const url = URL.createObjectURL(blob);
       setVideo({ url, ext, blob });
       setStatus('');

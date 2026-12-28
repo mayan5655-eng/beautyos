@@ -30,6 +30,7 @@ import {
   planTemplateReel, resolveTexts, filmSeconds, distanceLabel, rateAt,
 } from '@/lib/design/reelTemplates';
 import { probeVideo, loadLook } from './ownReelDraw';
+import { ensureMp4 } from './reelToMp4';
 import { preparePhoto, createPainter, drawPlaceholder, playRealtime, renderTemplateReel, musicFor, endLinesWithLink } from './reelTemplateDraw';
 
 const btn = { padding: '12px 16px', fontSize: 'var(--t-sm)', width: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, minHeight: 46, fontFamily: 'inherit', cursor: 'pointer', borderRadius: 'var(--r-sm)' };
@@ -261,7 +262,9 @@ export default function ReelTemplates({ open, onClose, settings, toast, readOnly
         lookId: variant.look, textStyle: variant.textStyle, musicUrl,
         onProgress: (p) => setProgress(Math.round(p * 100)), onStatus: setStatus, shouldStop: () => left,
       });
-      setOut({ blob, ext, url: URL.createObjectURL(blob) });
+      // WebM (a browser without WebCodecs) -> MP4 on the server, so Instagram and WhatsApp take it (stage 6).
+      const fin = await ensureMp4(blob, ext, setStatus);
+      setOut({ blob: fin.blob, ext: fin.ext, url: URL.createObjectURL(fin.blob) });
       toast?.('הרילס מוכן');
     } catch (e) {
       const msg = String(e?.message || e || '');
