@@ -4568,5 +4568,18 @@
  "אפשר לשלוח עד 200 מתעניינות בפעם אחת. כדאי לסנן ולשלוח בכמה פעמים.": "You can send to up to 200 leads at once. Filter and send in a few rounds.",
  "תור שהתבטל ונתפס מחדש": "cancelled slot booked again",
  "תורים שהתבטלו ונתפסו מחדש": "cancelled slots booked again",
- "מתעכבת? לעדכן אותה:": "Running late? Tell her:"
+ "מתעכבת? לעדכן אותה:": "Running late? Tell her:",
+ "{0} אישרו הגעה": "{0} confirmed",
+ "{0} לא נשלחו": "{0} not sent",
+ "{0} מחכות לך": "{0} waiting for you",
+ "ביקורים בלי תשלום רשום": "Visits with no payment recorded",
+ "הודעות ללקוחות נשלחו היום": "Messages to clients sent today",
+ "כל הביקורים של היום רשומים בקופה": "Every visit today is recorded in the till",
+ "לשליחה": "To send",
+ "מה נכנס היום, מה עוד פתוח, ומה מחכה מחר.": "What came in today, what is still open, and what is waiting tomorrow.",
+ "נכנסו היום בקופה": "Taken in the till today",
+ "סגירת יום": "Close the day",
+ "עוד לא אישרו: {0}": "Not confirmed yet: {0}",
+ "תורים מחר": "Appointments tomorrow",
+ "תזכורות ואישורי תור שמחכים לשליחה ממך": "Reminders and booking confirmations waiting for you to send"
 }

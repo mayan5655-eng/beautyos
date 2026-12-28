@@ -221,6 +221,7 @@ const ServiceTemplatePicker = dynamic(() => import("./ServiceTemplatePicker"), {
 const ClientReferral = dynamic(() => import("./ClientReferral"), { ssr: false });
 const BookingSourceReport = dynamic(() => import("./BookingSourceReport"), { ssr: false });
 const MonthValueCard = dynamic(() => import("./MonthValueCard"), { ssr: false });
+const CloseDaySheet = dynamic(() => import("./CloseDaySheet"), { ssr: false }); // "סגירת יום" (stage 9)
 const MonthlyReportCard = dynamic(() => import("./MonthlyReportCard"), { ssr: false });
 const TeamSettings = dynamic(() => import("./TeamSettings"), { ssr: false });
 const TeamReport = dynamic(() => import("./TeamReport"), { ssr: false });
@@ -956,6 +957,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // Non-core reads, same as receiptVoids above: the migration is handed over
   // by hand, so a missing table must never block the app from loading.
   const [whatsappPending, setWhatsappPending] = useState([]);
+  const [showCloseDay, setShowCloseDay] = useState(false); // "סגירת יום" sheet (app/CloseDaySheet.jsx)
   const [ownerNotifs, setOwnerNotifs] = useState([]);
   const [showWaQueue, setShowWaQueue] = useState(false);
   const [showFaqLibrary, setShowFaqLibrary] = useState(false); // the 53 ready Q&As for the bot (app/FaqLibrary.jsx)
@@ -2631,7 +2633,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   }, []);
 
   // When a modal opens, focus its first input field (every modal is a <Sheet>).
-  const anyModalOpen = showModal||showClientModal||showImportModal||showLeadModal||
+  const anyModalOpen = showModal||showClientModal||showImportModal||showLeadModal||showCloseDay||
     showCashier||!!showReceipt||showPackageModal||showWaitlistModal||showProtocolModal||
     showPostModal||showSettings||!!confirmDialog;
   useEffect(() => {
@@ -10019,7 +10021,10 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   const {items,allClear}=buildClosingList({appointments:clientAppts,receipts:liveRcpts,now,endMinute});
                   return(
  <div className="glass-card card-boxed" style={{order:HOME_ORDER.day,maxWidth:1180,margin:"0 auto 12px",padding:"16px 20px"}}>
- <p className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,color:"var(--ink)",margin:"0 0 8px"}}>{tr("לפני שהולכים הביתה")}</p>
+ <div style={{display:"flex",alignItems:"center",gap:10,flexWrap:"wrap",margin:"0 0 8px"}}>
+ <p className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,color:"var(--ink)",margin:0,flex:1}}>{tr("לפני שהולכים הביתה")}</p>
+ <button data-testid="open-close-day" onClick={()=>setShowCloseDay(true)} className="primary-btn" style={{padding:"7px 14px",fontSize:"var(--t-sm)"}}>{tr("סגירת יום")}</button>
+ </div>
                       {allClear?(
  <p style={{fontSize:"var(--t-md)",color:"var(--ink-2)",margin:0}}>{ALL_CLEAR_HE}</p>
                       ):(
@@ -12362,6 +12367,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           instantly and rendering underneath it, so it only became visible once
           Settings was dismissed. Kept low enough that the confirm dialog (4000)
           and the drawers still come out on top. */}
+      {/* "סגירת יום" (stage 9): opened from "לפני שהולכים הביתה" on Today. */}
+      {showCloseDay&&<CloseDaySheet open onClose={()=>setShowCloseDay(false)} appointments={clientAppts} allAppointments={appointments} liveReceipts={liveRcpts} pending={whatsappPending} clients={clients} now={now} endMinute={endMinute}
+   onRecordPayment={(a)=>{setShowCloseDay(false);handleOpenCashier(a);}} onOpenQueue={()=>{setShowCloseDay(false);setShowWaQueue(true);}}/>}
       {showImportHub&&(
  <Sheet open onClose={()=>setShowImportHub(false)} width={440} zIndex={1050} className="pop-in" title={tr("ייבוא נתונים")}>
  <ImportFromSystem pc={pc} pcTint={pcTint} pcGrad={pcGrad} zIndex={1070} onImported={()=>{ loadAll(); }}/>

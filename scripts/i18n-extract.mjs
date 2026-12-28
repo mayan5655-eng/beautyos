@@ -92,6 +92,7 @@ const OWNER_FILES = [
       'app/TrialBanner.jsx',
       'app/OnboardingTour.jsx',
       'app/MonthValueCard.jsx',
+      'app/CloseDaySheet.jsx',
       'app/HoldBadge.jsx',
       'app/GrowCostNote.jsx',
       'app/ApptDepositToggle.jsx',
