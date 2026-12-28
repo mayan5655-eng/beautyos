@@ -55,7 +55,7 @@ import DeferredGate from "./DeferredGate";
 import Icon from "./Icon";
 import { startMinute, endMinute, fmtTime, fmtApptTime, startFields, toMinutes, clashesWith, slotsBetween } from "@/lib/apptTime";
 import { eveningSummaryOn, withEveningSummary } from "@/lib/eveningSummarySetting";
-import { exemptCeilingWarning } from "@/lib/vatExemptCeiling";
+import { exemptCeilingWarning, vatExemptCeilingFor } from "@/lib/vatExemptCeiling";
 import { bufferLookup, businessBufferDefault, cleanBufferMinutes, bufferedRange, clashesWithBuffer, BUFFER_OPTIONS, SERVICE_BUFFER_PENDING_HE } from "@/lib/serviceBuffer";
 import { suggestedRebookDays, cleanRebookDays, typedRebookDays, rebookVisible } from "@/lib/reminders/rebookPlan.js";
 import { waitlistOffersOn, waitlistOffersVisible, waitlistOfferToast } from "@/lib/waitlistFlag.js";
@@ -11611,7 +11611,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
             const yearGross = incomeTotals(inYear.map(r=>r.amount), status, vatRate).gross;
             // תקרת עוסק פטור (lib/vatExemptCeiling.ts): this year so far, an exempt dealer only, from about 80%. An
             // estimate from the payments recorded here; the ceiling is one constant there, checked every year.
-            const ceilingWarning = taxYear===new Date().getFullYear() ? exemptCeilingWarning({ status, yearToDate: yearGross }) : null;
+            const ceilingWarning = taxYear===new Date().getFullYear() ? exemptCeilingWarning({ status, yearToDate: yearGross, ceiling: vatExemptCeilingFor(taxYear) }) : null;
             // Expenses filtered to the SAME period (by expense_date) — used for the
             // list below and for input VAT (step C). expense_date is "YYYY-MM-DD".
             const exYear=(e)=>Number((e.expense_date||"").slice(0,4));

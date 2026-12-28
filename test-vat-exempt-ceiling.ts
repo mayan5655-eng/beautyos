@@ -5,17 +5,20 @@
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { exemptCeilingWarning, VAT_EXEMPT_CEILING_NIS, VAT_EXEMPT_WARN_RATIO, VAT_EXEMPT_CEILING_CHECKED_FOR_YEAR } from './lib/vatExemptCeiling.ts';
+import { exemptCeilingWarning, vatExemptCeilingFor, VAT_EXEMPT_CEILING_NIS, VAT_EXEMPT_WARN_RATIO, VAT_EXEMPT_CEILING_CHECKED_FOR_YEAR } from './lib/vatExemptCeiling.ts';
 
 let passed = 0;
 const ok = (c: unknown, m: string) => { assert.ok(c, m); passed++; };
 const eq = (a: unknown, b: unknown, m: string) => { assert.deepEqual(a, b, m); passed++; };
 
-eq(VAT_EXEMPT_CEILING_NIS, 120_000, 'the value in use (marked לבדוק in the source)');
+eq(VAT_EXEMPT_CEILING_NIS, 122_833, 'the latest value in use: 2026 (marked לבדוק in the source)');
+eq(vatExemptCeilingFor(2025), 120_000, '2025 keeps its own ceiling');
+eq(vatExemptCeilingFor(2026), 122_833, '2026');
+eq(vatExemptCeilingFor(2031), 122_833, 'a year not added yet: the latest known');
 eq(VAT_EXEMPT_WARN_RATIO, 0.8, 'about 80%');
-ok(VAT_EXEMPT_CEILING_CHECKED_FOR_YEAR >= 2025, 'the year it was taken for is recorded');
+ok(VAT_EXEMPT_CEILING_CHECKED_FOR_YEAR >= 2026, 'the year it was taken for is recorded');
 const src = readFileSync('lib/vatExemptCeiling.ts', 'utf8');
-ok(/VAT_EXEMPT_CEILING_NIS = 120_000; \/\/ לבדוק/.test(src), 'the constant carries the "לבדוק" mark');
+ok(/VAT_EXEMPT_CEILING_NIS = .*; \/\/ לבדוק/.test(src), 'the constant carries the "לבדוק" mark');
 ok(/CHANGES/.test(src) && /every January/.test(src), 'and the comment says it changes yearly and must be verified');
 
 // Only an exempt dealer.
@@ -26,14 +29,14 @@ eq(exemptCeilingWarning({ status: null, yearToDate: 500_000 }), null, 'no regist
 // Thresholds.
 eq(exemptCeilingWarning({ status: 'exempt', yearToDate: 0 }), null, 'a new business: nothing');
 eq(exemptCeilingWarning({ status: 'exempt', yearToDate: 'abc' }), null, 'garbage: nothing');
-eq(exemptCeilingWarning({ status: 'exempt', yearToDate: 95_999 }), null, 'just under 80%: nothing');
-const near = exemptCeilingWarning({ status: 'exempt', yearToDate: 96_000 })!;
+eq(exemptCeilingWarning({ status: 'exempt', yearToDate: 95_999, ceiling: 120_000 }), null, 'just under 80%: nothing');
+const near = exemptCeilingWarning({ status: 'exempt', yearToDate: 96_000, ceiling: 120_000 })!;
 ok(near && near.level === 'near' && near.pct === 80, 'exactly 80%: the soft notice');
-const near99 = exemptCeilingWarning({ status: 'exempt', yearToDate: 119_999 })!;
+const near99 = exemptCeilingWarning({ status: 'exempt', yearToDate: 119_999, ceiling: 120_000 })!;
 ok(near99.level === 'near' && near99.pct === 99, '99.99% is still "near", and never rounds up to 100');
-const over = exemptCeilingWarning({ status: 'exempt', yearToDate: 120_000 })!;
+const over = exemptCeilingWarning({ status: 'exempt', yearToDate: 120_000, ceiling: 120_000 })!;
 ok(over.level === 'over' && over.pct === 100, 'exactly at the ceiling: the second notice');
-ok(exemptCeilingWarning({ status: 'exempt', yearToDate: 150_000 })!.level === 'over', 'past it: still the second notice');
+ok(exemptCeilingWarning({ status: 'exempt', yearToDate: 150_000, ceiling: 120_000 })!.level === 'over', 'past it: still the second notice');
 ok(exemptCeilingWarning({ status: 'exempt', yearToDate: 80, ceiling: 100 })!.level === 'near', 'the ceiling can be passed in (one place for the default)');
 
 // Copy: an estimate, the accountant, feminine, no dashes.
@@ -52,7 +55,7 @@ ok(over.text.includes('₪120,000, מעל התקרה') || over.text.includes('מ
 
 // The screen: exempt only, this year only, from the yearly total it already shows.
 const app = readFileSync('app/beautyos.jsx', 'utf8');
-ok(app.includes('const ceilingWarning = taxYear===new Date().getFullYear() ? exemptCeilingWarning({ status, yearToDate: yearGross }) : null;'), 'the income tab computes it from the year-to-date total');
+ok(app.includes('const ceilingWarning = taxYear===new Date().getFullYear() ? exemptCeilingWarning({ status, yearToDate: yearGross, ceiling: vatExemptCeilingFor(taxYear) }) : null;'), 'the income tab computes it from the year-to-date total, with that year\'s ceiling');
 ok(app.includes('data-testid="exempt-ceiling"'), 'and renders it');
 
 // ONE constant: no other file hard-codes the ceiling.

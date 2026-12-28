@@ -4,13 +4,19 @@
 // ceiling, and again when it passes it. Israel-only, and the one thing an עוסקת פטורה most fears finding out late.
 //
 // ── THE CEILING: ONE CONSTANT, CHECK IT EVERY YEAR ─────────────────────────
-// The ceiling is set by law and CHANGES (it is updated by the Tax Authority, usually from January). Nothing else in the
-// repo or its docs held a value when this was written, so this is 120,000 ₪, the figure in use for 2025.
-// לבדוק: confirm the current year's figure with an accountant or the Tax Authority (רשות המסים) every January, and change
-// it HERE only. The screen prints the value it used, so a stale number is visible rather than silent.
-export const VAT_EXEMPT_CEILING_NIS = 120_000; // לבדוק: verify every year
-/** The year VAT_EXEMPT_CEILING_NIS was taken for. Bump it together with the value. */
-export const VAT_EXEMPT_CEILING_CHECKED_FOR_YEAR = 2025;
+// The ceiling is set by law and CHANGES (it is updated by the Tax Authority, usually from January). One row per year:
+// 2024 and 2025: 120,000 ₪. 2026: 122,833 ₪ (map 2026-12-28; the figure published for 2026, cross-checked across several
+// accountants' guides that cite the Tax Authority).
+// לבדוק: confirm each new year's figure with an accountant or the Tax Authority (רשות המסים) every January, and add the row
+// HERE only. The screen prints the value it used, so a stale number is visible rather than silent.
+export const VAT_EXEMPT_CEILING_BY_YEAR: Readonly<Record<number, number>> = { 2024: 120_000, 2025: 120_000, 2026: 122_833 };
+/** The latest year with a row above. Bump it together with a new row. */
+export const VAT_EXEMPT_CEILING_CHECKED_FOR_YEAR = 2026;
+export const VAT_EXEMPT_CEILING_NIS = VAT_EXEMPT_CEILING_BY_YEAR[VAT_EXEMPT_CEILING_CHECKED_FOR_YEAR]; // לבדוק: verify every year
+/** The ceiling for a tax year: its own row, or the latest known one for a year not added yet. */
+export function vatExemptCeilingFor(year: number): number {
+  return VAT_EXEMPT_CEILING_BY_YEAR[year] ?? VAT_EXEMPT_CEILING_NIS;
+}
 
 /** "About 80%": the first, softer notice. */
 export const VAT_EXEMPT_WARN_RATIO = 0.8;
