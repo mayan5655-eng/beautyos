@@ -126,7 +126,8 @@ for (const [label, flags] of [['her switch off', { on: false }], ['the platform 
 await t('the card renders nothing unless the queue says on', () => {
   const src = readFileSync('app/GapAutopilotCard.jsx', 'utf8');
   assert.match(src, /if \(!data \|\| data\.on !== true \|\| !Array\.isArray\(data\.gaps\) \|\| data\.gaps\.length === 0\) return null;/);
-  assert.doesNotMatch(readFileSync('app/beautyos.jsx', 'utf8'), /GapAutopilotCard/, 'not wired into the dashboard by this change');
+  // Wired 2026-12-28: only behind her own switch, so a business that never turned it on makes no request.
+  assert.match(readFileSync('app/beautyos.jsx', 'utf8'), /settings\?\.automations\?\.gap_autopilot===true&&<GapAutopilotCard\/>/);
 });
 
 // ── no send without approval ──
