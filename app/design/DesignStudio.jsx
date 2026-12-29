@@ -498,7 +498,7 @@ export default function DesignStudio({ settings, readOnly, toast, appointments =
               <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-3)', lineHeight: 1.5, marginBottom: 9 }}>{t.visualSeed}</p>
               <div style={{ display: 'flex', gap: 5, flexWrap: 'wrap' }}>
                 {Object.entries(SHAPE_META).map(([key, meta]) => (
-                  <button key={key} title={meta.goal} disabled={readOnly} onClick={() => sendIdeaToGenerate(t, key)}
+                  <button key={key} className="k-chip" title={meta.goal} disabled={readOnly} onClick={() => sendIdeaToGenerate(t, key)}
                     style={{ fontSize: 'var(--t-xs)', padding: '4px 9px', borderRadius: 'var(--r-full)', border: '1px solid var(--line-2)', background: 'var(--surface)', color: 'var(--pc-deep)', cursor: readOnly ? 'default' : 'pointer', fontFamily: 'inherit', opacity: readOnly ? 0.5 : 1 }}>
                     {meta.label}
                   </button>

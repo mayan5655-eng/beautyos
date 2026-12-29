@@ -390,7 +390,7 @@ export default function ProtocolBook512({ full: planFull, onClose, onContact, pc
               <div data-testid="book-suggest" style={{ display: "flex", flexWrap: "wrap", gap: 6, margin: "4px 0 8px", alignItems: "center" }}>
                 <span style={{ fontSize: "var(--t-xs)", color: "var(--ink-3)" }}>{tr("למשל:")}</span>
                 {[tr("פילינג בהריון"), tr("שעווה וסוכרת"), tr("רואקוטן"), tr("עור כהה ורטינול"), tr("רוזציאה")].map((x) => (
-                  <button key={x} type="button" onClick={() => setQ(x)} data-testid="book-suggest-item"
+                  <button key={x} type="button" className="k-chip" onClick={() => setQ(x)} data-testid="book-suggest-item"
                     style={{ minHeight: 34, padding: "4px 12px", borderRadius: "var(--r-full)", border: `1px solid ${pc}66`, background: pcTint, color: pcDeep, fontSize: "var(--t-xs)", fontWeight: 600, cursor: "pointer", fontFamily: "inherit" }}>{x}</button>
                 ))}
               </div>

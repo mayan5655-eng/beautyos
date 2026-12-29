@@ -8616,7 +8616,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     return (
  <div style={{display:"inline-flex",gap:3,marginBottom:14,background:"var(--surface)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",padding:4,boxShadow:"var(--shadow-xs)"}}>
         {segs.map(([id,label])=>(
- <button key={id} onClick={()=>setActiveTab(id)} className="primary-btn" style={{padding:"8px 16px",minHeight:44,fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:activeTab===id?actionBg:"transparent",color:activeTab===id?actionFg:"var(--ink-2)",fontWeight:600,display:"flex",gap:6,alignItems:"center"}}>
+ <button key={id} onClick={()=>setActiveTab(id)} aria-pressed={activeTab===id} className="primary-btn" style={{padding:"8px 16px",minHeight:44,fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:activeTab===id?actionBg:"transparent",color:activeTab===id?actionFg:"var(--ink-2)",fontWeight:600,display:"flex",gap:6,alignItems:"center"}}>
             {trv(label)}{id==="leads"&&newLeadsCount>0&&<span style={{background:activeTab===id?"rgba(255,255,255,0.35)":pcGrad,color:activeTab===id?"inherit":"var(--pc-contrast)",fontSize:"var(--t-xs)",fontWeight:700,padding:"1px 7px",borderRadius:"var(--r-full)"}}>{newLeadsCount}</span>}
  </button>
         ))}
@@ -9107,6 +9107,13 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         .k-classic .stat-card:hover,.k-classic .client-row:hover,.k-classic .appt-card:hover,.k-classic .quick-action:hover{transform:none;box-shadow:none;border-color:var(--line-2)!important}
         .k-classic .empty-cta:hover{transform:none;box-shadow:none;filter:none}
         .k-classic .slot:hover{background:var(--action-tint)!important}
+        /* Buttons at the classic corner (owner 2026-12-29, "תחליקי גם את הכפתורים העגולים"): every action button or link in the
+           dashboard whose own inline style gives it a pill or a soft rounded corner becomes 10px, like the reference. The inline
+           values are not edited, so switching DASH_CLASSIC off brings the pills back. What stays round, on purpose: selection
+           chips and segments (aria-pressed, role radio/tab/switch/checkbox, or .k-chip), round icon buttons (.icon-btn, the two
+           floating helpers, .k-round), and everything outside the dashboard root, which this selector cannot reach. */
+        .k-classic :is(button,a):is([style*="--r-full"],[style*="999px"],[style*="--r-sm"],[style*="--r-md"],[style*="--r-lg"],[style*="--r-xl"],[style*="--r-2xl"]):not(.k-chip):not(.k-round):not(.icon-btn):not(.fab-help):not(.fab-voice):not([aria-pressed]):not([role="radio"]):not([role="tab"]):not([role="switch"]):not([role="checkbox"]){border-radius:10px!important}
+        .k-classic :is(.wa-btn,.call-btn,.secondary-btn,.empty-cta):not(.k-chip):not([aria-pressed]){border-radius:10px!important}
         @media print{body *{visibility:hidden}.receipt-print,.receipt-print *{visibility:visible}.receipt-print{position:fixed;top:0;left:0;width:100%;padding:40px}
           /* Tax report: print only the report card, clean A4, centered. */
           #tax-report,#tax-report *{visibility:visible}
@@ -10599,8 +10606,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{display:"flex",gap:10,alignItems:"center",flexWrap:"wrap"}}>
  {/* Mobile-only day/week toggle. Hidden on desktop, so desktop always shows the week grid. */}
  <div className="mobile-only" style={{gap:2,background:"var(--surface)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",padding:3,boxShadow:"var(--shadow-xs)"}}>
- <button onClick={()=>setCalView("day")} style={{background:calView==="day"?pcGrad:"none",color:calView==="day"?"var(--pc-contrast)":"var(--ink-2)",border:"none",borderRadius:"var(--r-sm)",padding:"9px 16px",minHeight:44,cursor:"pointer",fontSize:"var(--t-md)",fontWeight:600,fontFamily:"inherit"}}>{tr("יום")}</button>
- <button onClick={()=>setCalView("week")} style={{background:calView==="week"?pcGrad:"none",color:calView==="week"?"var(--pc-contrast)":"var(--ink-2)",border:"none",borderRadius:"var(--r-sm)",padding:"9px 16px",minHeight:44,cursor:"pointer",fontSize:"var(--t-md)",fontWeight:600,fontFamily:"inherit"}}>{tr("שבוע")}</button>
+ <button onClick={()=>setCalView("day")} aria-pressed={calView==="day"} style={{background:calView==="day"?actionBg:"none",color:calView==="day"?actionFg:"var(--ink-2)",border:"none",borderRadius:"var(--r-sm)",padding:"9px 16px",minHeight:44,cursor:"pointer",fontSize:"var(--t-md)",fontWeight:600,fontFamily:"inherit"}}>{tr("יום")}</button>
+ <button onClick={()=>setCalView("week")} aria-pressed={calView==="week"} style={{background:calView==="week"?actionBg:"none",color:calView==="week"?actionFg:"var(--ink-2)",border:"none",borderRadius:"var(--r-sm)",padding:"9px 16px",minHeight:44,cursor:"pointer",fontSize:"var(--t-md)",fontWeight:600,fontFamily:"inherit"}}>{tr("שבוע")}</button>
  </div>
  <div className="desktop-only" style={{display:"flex",gap:10,fontSize:"var(--t-sm)",color:"var(--ink-2)",alignItems:"center"}}>
  <span className="pill" style={{gap:5}}><span style={{width:8,height:8,borderRadius:"50%",background:"var(--success)"}}/>{tr("אישרה")}</span>
@@ -11557,13 +11564,13 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",fontWeight:600,marginBottom:6}}>{tr("אורך")}</p>
  <div style={{display:"flex",gap:6,marginBottom:12}}>
  {[["15","15 שניות"],["30","30 שניות"],["60","60 שניות"]].map(([v,label])=>(
- <button key={v} type="button" onClick={()=>setReelDuration(v)} style={{flex:1,padding:"8px 0",borderRadius:"var(--r-full)",fontSize:"var(--t-sm)",fontWeight:600,fontFamily:"inherit",cursor:"pointer",border:reelDuration===v?"none":"1px solid var(--line-2)",background:reelDuration===v?pcGrad:"var(--surface-2)",color:reelDuration===v?"var(--pc-contrast)":"var(--ink-2)"}}>{trv(label)}</button>
+ <button key={v} type="button" aria-pressed={reelDuration===v} onClick={()=>setReelDuration(v)} style={{flex:1,padding:"8px 0",borderRadius:"var(--r-full)",fontSize:"var(--t-sm)",fontWeight:600,fontFamily:"inherit",cursor:"pointer",border:reelDuration===v?"none":"1px solid var(--line-2)",background:reelDuration===v?pcGrad:"var(--surface-2)",color:reelDuration===v?"var(--pc-contrast)":"var(--ink-2)"}}>{trv(label)}</button>
  ))}
  </div>
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",fontWeight:600,marginBottom:6}}>{tr("ווייב")} <span style={{fontWeight:400}}>{tr("(לא חובה)")}</span></p>
  <div style={{display:"flex",flexWrap:"wrap",gap:6,marginBottom:14}}>
  {["רגוע ומפנק","אנרגטי וקצבי","חם ואישי","מקצועי ומסביר","כיפי וצעיר"].map(v=>(
- <button key={v} type="button" onClick={()=>setReelVibe(reelVibe===v?"":v)} style={{padding:"7px 13px",borderRadius:"var(--r-full)",fontSize:"var(--t-sm)",fontWeight:600,fontFamily:"inherit",cursor:"pointer",border:reelVibe===v?"none":"1px solid var(--line-2)",background:reelVibe===v?pcGrad:"var(--surface-2)",color:reelVibe===v?"var(--pc-contrast)":"var(--ink-2)"}}>{v}</button>
+ <button key={v} type="button" aria-pressed={reelVibe===v} onClick={()=>setReelVibe(reelVibe===v?"":v)} style={{padding:"7px 13px",borderRadius:"var(--r-full)",fontSize:"var(--t-sm)",fontWeight:600,fontFamily:"inherit",cursor:"pointer",border:reelVibe===v?"none":"1px solid var(--line-2)",background:reelVibe===v?pcGrad:"var(--surface-2)",color:reelVibe===v?"var(--pc-contrast)":"var(--ink-2)"}}>{v}</button>
  ))}
  </div>
  <button onClick={generateReel} disabled={reelLoading} className="primary-btn" style={{width:"100%",padding:"13px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)"}}>
@@ -12875,7 +12882,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {!splitOn&&(
  <div style={{display:"flex",gap:4,marginBottom:10,flexWrap:"wrap"}}>
               {SELECTABLE_PAYMENT_METHODS.map(pm=>(
- <button key={pm.key} onClick={()=>setPaymentMethod(pm.key)} style={{flex:"1 0 28%",minHeight:44,padding:"9px 4px",border:"1px solid",borderColor:paymentMethod===pm.key?pm.color:"var(--line)",borderRadius:"var(--r-sm)",background:paymentMethod===pm.key?pm.color:pcTint,color:paymentMethod===pm.key?"var(--surface)":"var(--ink-2)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{tr(pm.key)}</button>
+ <button key={pm.key} onClick={()=>setPaymentMethod(pm.key)} aria-pressed={paymentMethod===pm.key} style={{flex:"1 0 28%",minHeight:44,padding:"9px 4px",border:"1px solid",borderColor:paymentMethod===pm.key?(DASH_CLASSIC?actionBg:pm.color):"var(--line)",borderRadius:"var(--r-sm)",background:paymentMethod===pm.key?(DASH_CLASSIC?actionBg:pm.color):pcTint,color:paymentMethod===pm.key?(DASH_CLASSIC?actionFg:"var(--surface)"):"var(--ink-2)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{tr(pm.key)}</button>
               ))}
  </div>
  )}

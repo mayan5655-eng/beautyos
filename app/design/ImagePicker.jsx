@@ -73,7 +73,7 @@ export default function ImagePicker({ open, onClose, slot, current, branding, te
     <Sheet open={open} onClose={onClose} width={520} zIndex={1300} title={`תמונה: ${slot.label}`}>
       <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 12 }}>
         {sources.map((s) => (
-          <button key={s} onClick={() => setTab(s)} style={{ padding: '7px 12px', borderRadius: 'var(--r-full)', border: '1px solid var(--line-2)', background: tab === s ? 'var(--pc)' : 'var(--surface)', color: tab === s ? 'var(--pc-contrast)' : 'var(--ink-2)', fontSize: 'var(--t-sm)', fontWeight: 600, cursor: 'pointer', fontFamily: 'inherit' }}>{SOURCE_LABELS[s] || s}</button>
+          <button key={s} aria-pressed={tab === s} onClick={() => setTab(s)} style={{ padding: '7px 12px', borderRadius: 'var(--r-full)', border: '1px solid var(--line-2)', background: tab === s ? 'var(--pc)' : 'var(--surface)', color: tab === s ? 'var(--pc-contrast)' : 'var(--ink-2)', fontSize: 'var(--t-sm)', fontWeight: 600, cursor: 'pointer', fontFamily: 'inherit' }}>{SOURCE_LABELS[s] || s}</button>
         ))}
       </div>
 

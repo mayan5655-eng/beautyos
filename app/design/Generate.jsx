@@ -175,7 +175,7 @@ export default function Generate({ settings, readOnly, toast, onCreated, onOpen,
                   <div key={t.id} style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap', padding: '6px 2px', borderTop: '1px solid var(--line)' }}>
                     <span style={{ fontSize: 'var(--t-xs)', fontWeight: 600, color: 'var(--ink)', flex: '1 1 140px', minWidth: 0 }}>{t.name}</span>
                     {Object.entries(SHAPE_META).map(([key, meta]) => (
-                      <button key={key} title={meta.goal} onClick={() => pickTopic(t, key)} disabled={busy || readOnly}
+                      <button key={key} className="k-chip" title={meta.goal} onClick={() => pickTopic(t, key)} disabled={busy || readOnly}
                         style={{ fontSize: 'var(--t-xs)', padding: '4px 9px', borderRadius: 'var(--r-full)', border: '1px solid var(--line-2)', background: 'var(--surface)', color: 'var(--pc-deep)', cursor: busy || readOnly ? 'default' : 'pointer', fontFamily: 'inherit', opacity: busy || readOnly ? 0.5 : 1 }}>
                         {meta.label}
                       </button>

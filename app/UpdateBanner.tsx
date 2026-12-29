@@ -47,7 +47,7 @@ export default function UpdateBanner() {
         style={{ flexShrink: 0, padding: '7px 14px', borderRadius: 999, border: 'none', background: '#FBF8F1', color: '#1F3A30', fontWeight: 700, fontFamily: 'inherit', fontSize: 14, cursor: 'pointer' }}>
         עדכון
       </button>
-      <button type="button" onClick={() => setNewer(false)} aria-label="סגירה"
+      <button type="button" className="k-round" onClick={() => setNewer(false)} aria-label="סגירה"
         style={{ flexShrink: 0, width: 28, height: 28, borderRadius: 999, border: 'none', background: 'transparent', color: '#FBF8F1', fontSize: 18, cursor: 'pointer' }}>×</button>
     </div>
   );

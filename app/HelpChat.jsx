@@ -134,7 +134,7 @@ export default function HelpChat({ messages, setMessages, activeTab, onAskHuman,
       {messages.length === 0 && !busy && (
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginBottom: 10 }} aria-label={tr("שאלות לדוגמה")}>
           {HELP_SUGGESTIONS.map((q) => (
-            <button key={q} type="button" className="hc-chip" onClick={() => ask(q)} data-testid="help-chat-suggestion"
+            <button key={q} type="button" className="hc-chip k-chip" onClick={() => ask(q)} data-testid="help-chat-suggestion"
               style={{ ...tap, padding: '0 14px', borderRadius: 'var(--r-full)', border: '1px solid var(--line-2)', background: 'var(--surface)', color: 'var(--ink-2)', fontSize: 'var(--t-sm)', fontWeight: 600 }}>
               {q}
             </button>

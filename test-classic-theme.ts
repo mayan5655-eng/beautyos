@@ -140,4 +140,27 @@ ok('--pc-* (her public accent) is unchanged', () => {
   assert.ok(!/['"]--pc/.test(rd('lib/dashboardAccent.ts')), 'the dashboard colour never writes --pc-*');
 });
 
+ok('buttons: pills and soft corners become 10px under .k-classic; chips, segments and round icons stay', () => {
+  const rule = app.match(/\.k-classic :is\(button,a\):is\(([^)]*)\)((?::not\([^)]*\))+)\{border-radius:10px!important\}/);
+  assert.ok(rule, 'the classic button-corner rule exists');
+  for (const r of ['--r-full', '999px', '--r-sm', '--r-md', '--r-lg', '--r-xl', '--r-2xl']) assert.ok(rule![1].includes(`[style*="${r}"]`), `catches ${r}`);
+  for (const keep of ['.k-chip', '.k-round', '.icon-btn', '.fab-help', '.fab-voice', '[aria-pressed]', '[role="radio"]', '[role="tab"]', '[role="switch"]', '[role="checkbox"]']) {
+    assert.ok(rule![2].includes(`:not(${keep})`), `keeps ${keep} as it is`);
+  }
+  assert.match(app, /\.k-classic :is\(\.wa-btn,\.call-btn,\.secondary-btn,\.empty-cta\)[^{]*\{border-radius:10px!important\}/);
+  assert.ok(app.indexOf('.k-classic :is(button,a)') > app.indexOf('.wa-btn{'), 'comes after the base button rules');
+  // the old inline pill values are still there (behind the flag, nothing deleted)
+  assert.match(rd('app/MyDayCard.jsx'), /data-testid="my-day-close-day"[^>]*borderRadius: "var\(--r-full\)"/);
+  // selection chips and segments say they are selected, so the rule leaves them round
+  for (const re of [/onClick=\{\(\)=>setCalView\("day"\)\} aria-pressed=\{calView==="day"\}/, /aria-pressed=\{reelDuration===v\}/, /aria-pressed=\{reelVibe===v\}/, /aria-pressed=\{activeTab===id\} className="primary-btn"/, /aria-pressed=\{paymentMethod===pm\.key\}/]) assert.match(app, re);
+  assert.match(rd('app/design/ImagePicker.jsx'), /aria-pressed=\{tab === s\}/);
+  assert.match(rd('app/HelpChat.jsx'), /className="hc-chip k-chip"/);
+  for (const f of ['app/ProtocolBook512.jsx', 'app/design/DesignStudio.jsx', 'app/design/Generate.jsx']) assert.match(rd(f), /className="k-chip"/);
+  // the selected payment method is the action colour, not white on gold (2.4:1)
+  assert.match(app, /background:paymentMethod===pm\.key\?\(DASH_CLASSIC\?actionBg:pm\.color\)/);
+  // public pages are outside the dashboard root and keep their pills
+  assert.match(css, /\.pub-pill \{[\s\S]*?border-radius: var\(--r-full\)/);
+  assert.match(css, /\.brand-pill-btn \{[\s\S]*?border-radius: var\(--r-full\)/);
+});
+
 console.log(`classic theme: ${n} passed`);
