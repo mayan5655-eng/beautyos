@@ -14,8 +14,10 @@
 // The stored process id is `pl<paymentLinkProcessId>`: the prefix keeps it apart from a wallet process id and tells approveCredsFor which
 // page code to approve with. Grow asked not to use Get Transaction Info / Get Payment Process Info: nothing here does.
 //
-// UNVERIFIED against Grow's sandbox (its API host is not reachable from the build container). Open questions for Grow are in
-// docs/GROW_SETUP.md ("Payment request"): paymentLinkType for a one-payment link, the production base, whether apiKey is sent.
+// UNVERIFIED against Grow's sandbox (its API host is not reachable from the build container). Grow's answers (mail, 2026-12-29):
+// paymentLinkType 2 is the one-payment link; the live base is https://api.grow.link/api/light/server/1.1; a platform must send its
+// apiKey in this call too; the callback goes ONLY to the notifyUrl sent in the call (it overrides the fixed address); the allocation
+// number (מספר הקצאה) is printed on the invoice itself and is not a separate field of the invoice callback.
 
 import { growFullName, growPhone, growText, tenantRefOf } from './payload.ts';
 import { walletLinkState, isBookingDeposit, DEPOSIT_HOLD_OVER_HE, walletLink } from './wallet.ts';
@@ -25,6 +27,7 @@ type Env = Record<string, string | undefined>;
 
 export const LINK_PREFIX = 'pl';
 const SANDBOX_LINK_BASE = 'https://sandboxapi.grow.link/api/light/server/1.1';
+const PRODUCTION_LINK_BASE = 'https://api.grow.link/api/light/server/1.1'; // Grow, 2026-12-29
 const SANDBOX_APPROVE_BASE = 'https://sandbox.meshulam.co.il/api/light/server/1.0';
 const PRODUCTION_APPROVE_BASE = 'https://secure.meshulam.co.il/api/light/server/1.0';
 
@@ -46,8 +49,9 @@ export const paymentLinkEnabled = (env: Env = process.env) => String(env.GROW_PA
 
 /**
  * The payment-request credentials of this deployment, or null (then the wallet stays in charge).
- *   sandbox     GROW_PAYMENT_LINK_PAGE_CODE_TEST + GROW_TOKEN_USER_ID_TEST (+ GROW_TOKEN_API_KEY_TEST when Grow gave one)
- *   production  GROW_PAYMENT_LINK_PAGE_CODE + GROW_API_KEY + GROW_PAYMENT_LINK_API_BASE (required: Grow has not published it)
+ *   sandbox     GROW_PAYMENT_LINK_PAGE_CODE_TEST + GROW_TOKEN_USER_ID_TEST + GROW_TOKEN_API_KEY_TEST
+ *   production  GROW_PAYMENT_LINK_PAGE_CODE + GROW_API_KEY (base: Grow's live address, GROW_PAYMENT_LINK_API_BASE overrides it)
+ * The apiKey is required in both: Grow, 2026-12-29, "a platform must send its apiKey in this call too".
  */
 export function paymentLinkCredentials(env: Env = process.env): PaymentLinkCreds | null {
   if (!paymentLinkEnabled(env)) return null;
@@ -58,12 +62,12 @@ export function paymentLinkCredentials(env: Env = process.env): PaymentLinkCreds
   if ((linkOverride && !https(linkOverride)) || (approveOverride && !https(approveOverride))) return null;
   if (production) {
     const apiKey = t('GROW_API_KEY'); const pageCode = t('GROW_PAYMENT_LINK_PAGE_CODE');
-    if (!apiKey || !pageCode || !linkOverride) return null;
-    return { apiKey, pageCode, linkBase: linkOverride, apiBase: approveOverride || PRODUCTION_APPROVE_BASE, env: 'production' };
+    if (!apiKey || !pageCode) return null;
+    return { apiKey, pageCode, linkBase: linkOverride || PRODUCTION_LINK_BASE, apiBase: approveOverride || PRODUCTION_APPROVE_BASE, env: 'production' };
   }
-  const pageCode = t('GROW_PAYMENT_LINK_PAGE_CODE_TEST'); const userId = t('GROW_TOKEN_USER_ID_TEST');
-  if (!pageCode || !userId) return null;
-  return { apiKey: t('GROW_TOKEN_API_KEY_TEST'), pageCode, linkBase: linkOverride || SANDBOX_LINK_BASE, apiBase: approveOverride || SANDBOX_APPROVE_BASE, userIdOverride: userId, env: 'sandbox' };
+  const pageCode = t('GROW_PAYMENT_LINK_PAGE_CODE_TEST'); const userId = t('GROW_TOKEN_USER_ID_TEST'); const apiKey = t('GROW_TOKEN_API_KEY_TEST');
+  if (!pageCode || !userId || !apiKey) return null;
+  return { apiKey, pageCode, linkBase: linkOverride || SANDBOX_LINK_BASE, apiBase: approveOverride || SANDBOX_APPROVE_BASE, userIdOverride: userId, env: 'sandbox' };
 }
 
 /** Whether a payment was opened as a payment request (its stored process id carries the prefix). */
@@ -100,8 +104,8 @@ export function buildPaymentLinkFields(i: LinkInput): [string, string][] {
   const f: [string, string][] = [
     ['userId', i.userId],
     ['pageCode', i.pageCode],
-    // "The link is closed for one payment". TODO(grow): confirm 1 is the one-payment value (the docs' example shows 2).
-    ['paymentLinkType', '1'],
+    // 2 = a link limited to ONE payment (Grow, 2026-12-29).
+    ['paymentLinkType', '2'],
     ['isActive', '1'],
     ['chargeType', '1'],
     ['title', title],

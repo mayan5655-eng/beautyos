@@ -200,14 +200,17 @@ page code on the 1.0 base. PayBox (`transactionTypeId` 5) is labelled PayBox.
 | Variable | Meaning |
 |---|---|
 | `GROW_PAYMENT_LINK` | `1` turns it on. |
-| `GROW_PAYMENT_LINK_PAGE_CODE_TEST` | Sandbox "דרישת תשלום" page code, used with `GROW_TOKEN_USER_ID_TEST` (+ `GROW_TOKEN_API_KEY_TEST` if given). |
-| `GROW_PAYMENT_LINK_PAGE_CODE`, `GROW_PAYMENT_LINK_API_BASE` | Production page code and API base (required; not published by Grow), with `GROW_API_KEY`. |
+| `GROW_PAYMENT_LINK_PAGE_CODE_TEST` | Sandbox "דרישת תשלום" page code, used with `GROW_TOKEN_USER_ID_TEST` and `GROW_TOKEN_API_KEY_TEST` (the apiKey is required). |
+| `GROW_PAYMENT_LINK_PAGE_CODE` | Production page code, with `GROW_API_KEY`. The base defaults to Grow's live `https://api.grow.link/api/light/server/1.1`; `GROW_PAYMENT_LINK_API_BASE` only overrides it. |
 
-Open questions for Grow before turning it on:
-1. `paymentLinkType`: which value makes a link that closes after ONE payment (the docs' description says one payment, their example shows 2; the code sends 1).
-2. The production base for `CreatePaymentLink`.
-3. Whether a platform sends `apiKey` in this call (the parameter list omits it; it is sent when set).
-4. Whether the callback also reaches the fixed webhook URL set at Grow (the platform webhook matches only stored process ids, so a payment request is recorded through `notifyUrl` only).
+Grow's answers (mail, 2026-12-29), now in the code:
+1. `paymentLinkType` = 2: a link limited to one payment.
+2. Live base: `https://api.grow.link/api/light/server/1.1/CreatePaymentLink`.
+3. A platform must send its `apiKey` in this call too (required in both environments).
+4. The callback goes ONLY to the `notifyUrl` sent in the call, which overrides the fixed address. That is how the code records it.
+5. The allocation number (מספר הקצאה) is issued by Grow per the account settings and the Tax Authority rules, and is printed on the
+   invoice itself. It is not a separate field of the invoice callback, so Kalmea keeps the invoice link (`invoiceUrl`) and the number
+   is read from the document.
 
 Checked against the Grow mail thread on 2026-12-28:
 - The test apiKey is not a gap: `GROW_TOKEN_API_KEY_TEST` has been on Vercel since the token proof run. A preview test of the payment
@@ -215,5 +218,4 @@ Checked against the Grow mail thread on 2026-12-28:
 - Apple Pay: Grow's `production_domain_verification.txt` (2026-11-23 mail) is byte-identical to
   `public/.well-known/apple-developer-merchantid-domain-association`, and kalmea.app serves that same file (200).
 - Kalmea's own billing: Grow sent the private account's live userId on 2026-12-13. It belongs in Vercel as `GROW_BILLING_USER_ID` only.
-- Allocation numbers (מספר הקצאה): never asked or answered in the thread. The documented invoice webhook carries no such field.
-- The four questions above are still unanswered in the thread.
+- Allocation numbers and the four payment-request questions: answered on 2026-12-29 (above).

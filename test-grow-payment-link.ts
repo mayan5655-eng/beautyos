@@ -13,7 +13,7 @@ let n = 0;
 const ok = async (name: string, fn: () => void | Promise<void>) => { await fn(); n++; console.log('ok -', name); };
 const src = (p: string) => readFileSync(new URL(`./${p}`, import.meta.url), 'utf8');
 
-const TEST = { GROW_PAYMENT_LINK: '1', GROW_TOKEN_USER_ID_TEST: 'u1', GROW_PAYMENT_LINK_PAGE_CODE_TEST: 'plc1' };
+const TEST = { GROW_PAYMENT_LINK: '1', GROW_TOKEN_USER_ID_TEST: 'u1', GROW_PAYMENT_LINK_PAGE_CODE_TEST: 'plc1', GROW_TOKEN_API_KEY_TEST: 'tk' };
 const T1 = '11111111-1111-1111-1111-111111111111';
 const TOKEN = 'b'.repeat(48);
 
@@ -47,7 +47,7 @@ const growAnswer = (body: unknown, calls: { url: string; form: FormData }[] = []
 
 const LINK_OK = { status: 1, err: '', data: { paymentLinkProcessId: 6652, paymentLinkProcessToken: 'secret', url: 'https://sandbox.meshulam.co.il/payment_link?l=abc' } };
 
-await ok('off by default; sandbox needs the page code and the test userId; production needs its own base', () => {
+await ok('off by default; sandbox needs the page code, the test userId and the test apiKey; production uses Grow\'s live base', () => {
   assert.equal(paymentLinkEnabled({}), false);
   assert.equal(paymentLinkCredentials({ ...TEST, GROW_PAYMENT_LINK: '' }), null, 'flag off: nothing');
   const s = paymentLinkCredentials(TEST)!;
@@ -55,7 +55,11 @@ await ok('off by default; sandbox needs the page code and the test userId; produ
   assert.equal(s.linkBase, 'https://sandboxapi.grow.link/api/light/server/1.1');
   assert.equal(s.apiBase, 'https://sandbox.meshulam.co.il/api/light/server/1.0', 'approve stays on the 1.0 base');
   assert.equal(paymentLinkCredentials({ ...TEST, GROW_PAYMENT_LINK_PAGE_CODE_TEST: '' }), null);
-  assert.equal(paymentLinkCredentials({ GROW_PAYMENT_LINK: '1', GROW_ENV: 'production', GROW_API_KEY: 'k', GROW_PAYMENT_LINK_PAGE_CODE: 'p' }), null, 'no guessed production base');
+  assert.equal(paymentLinkCredentials({ ...TEST, GROW_TOKEN_API_KEY_TEST: '' }), null, 'a platform must send its apiKey (Grow, 2026-12-29)');
+  assert.equal(s.apiKey, 'tk');
+  const live = paymentLinkCredentials({ GROW_PAYMENT_LINK: '1', GROW_ENV: 'production', GROW_API_KEY: 'k', GROW_PAYMENT_LINK_PAGE_CODE: 'p' })!;
+  assert.equal(live.linkBase, 'https://api.grow.link/api/light/server/1.1', 'Grow\'s live base by default');
+  assert.equal(paymentLinkCredentials({ GROW_PAYMENT_LINK: '1', GROW_ENV: 'production', GROW_PAYMENT_LINK_PAGE_CODE: 'p' }), null, 'no apiKey: off');
   const p = paymentLinkCredentials({ GROW_PAYMENT_LINK: '1', GROW_ENV: 'production', GROW_API_KEY: 'k', GROW_PAYMENT_LINK_PAGE_CODE: 'p', GROW_PAYMENT_LINK_API_BASE: 'https://api.grow.link/api/light/server/1.1/' })!;
   assert.equal(p.env, 'production'); assert.equal(p.userIdOverride, undefined); assert.equal(p.linkBase, 'https://api.grow.link/api/light/server/1.1');
   assert.equal(paymentLinkCredentials({ ...TEST, GROW_PAYMENT_LINK_API_BASE: 'http://sandboxapi.grow.link' }), null, 'never an insecure base');
@@ -74,7 +78,7 @@ await ok('the fields: one product at the amount, one payment, her VAT type, secr
   const f = new Map(buildPaymentLinkFields({ userId: 'u', pageCode: 'pc', apiKey: 'ak', sum: 150, title: 'טיפול פנים!', fullName: 'דנה', phone: '0501234567', vatType: 3,
     successUrl: 'https://kalmea.app/pay/t?paid=1', notifyUrl: 'https://kalmea.app/api/grow/notify?t=t', invoiceNotifyUrl: 'https://kalmea.app/api/grow/invoice?t=t', paymentRef: 'a-b', tenantRef: T1 }));
   assert.equal(f.get('apiKey'), 'ak'); assert.equal(f.get('userId'), 'u'); assert.equal(f.get('pageCode'), 'pc');
-  assert.equal(f.get('isActive'), '1'); assert.equal(f.get('chargeType'), '1'); assert.equal(f.get('paymentTypes[0][payments][paymentsPaymentNum]'), '1');
+  assert.equal(f.get('paymentLinkType'), '2', 'one payment (Grow, 2026-12-29)'); assert.equal(f.get('isActive'), '1'); assert.equal(f.get('chargeType'), '1'); assert.equal(f.get('paymentTypes[0][payments][paymentsPaymentNum]'), '1');
   assert.equal(f.get('products[data][0][price]'), '150.00'); assert.equal(f.get('products[data][0][vatType]'), '3'); assert.equal(f.get('products[data][0][quantity]'), '1');
   assert.equal(f.get('title'), 'טיפול פנים'); assert.equal(f.get('pageFieldSettings[phone][value]'), '0501234567');
   assert.ok(String(f.get('pageFieldSettings[fullName][value]')).trim().split(/\s+/).length >= 2, 'a full name has two names');
