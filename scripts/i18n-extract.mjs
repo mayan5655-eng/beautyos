@@ -110,6 +110,8 @@ const OWNER_FILES = [
       'app/TeamReport.jsx',
       // The Smart Gap Autopilot card (not wired into the dashboard yet; behind automations.feature_flags.gap_autopilot).
       'app/GapAutopilotCard.jsx',
+      // "רשימת מעקב" (behind automations.feature_flags.followups): the card and the "תזכירי לי לחזור אליה" control.
+      'app/FollowUpsCard.jsx',
       'lib/myDay.js',
       'lib/closingList.js',
       'lib/clientOverview.js',
@@ -129,6 +131,8 @@ const OWNER_TR_FILES = [
   'lib/weeklyDigest.ts', 'lib/monthlyFull.ts',
   // 2026-12-27 (audit BL-01): her notification when a client answers a message from the central WhatsApp number.
   'lib/clientReplyNotice.ts',
+  // 2026-12-29: her notification when a "רשימת מעקב" row is due (an unanswered client message, a callback she asked for).
+  'lib/followUpsNotice.ts',
 ];
 
 // Every Hebrew literal here is a text she sees, whatever its length (constants shown through trv()).
@@ -142,7 +146,7 @@ const OWNER_LONG_LOOKUPS = ['lib/upgradesStore.ts', 'lib/grow/voidRestore.ts', '
 const OWNER_API_DIRS = ['app/api/vouchers', 'app/api/billing', 'app/api/advisor', 'app/api/memberships', 'app/api/clients', 'app/api/settings',
   'app/api/team', 'app/api/reviews', 'app/api/leads', 'app/api/products', 'app/api/forms', 'app/api/import-file', 'app/api/slots',
   'app/api/grow', 'app/api/business', 'app/api/phone', 'app/api/help-chat', 'app/api/monthly-report', 'app/api/weekly-digest',
-  'app/api/greetings', 'app/api/rebook', 'app/api/messages', 'app/api/waitlist', 'app/api/automations', 'app/api/referrals'];
+  'app/api/greetings', 'app/api/rebook', 'app/api/messages', 'app/api/waitlist', 'app/api/automations', 'app/api/referrals', 'app/api/followups'];
 const OWNER_ERROR_LIBS = ['lib/memberships.ts', 'lib/planCopy.ts', 'lib/grow/tillAdjustments.ts'];
 function filesUnder(dir) {
   if (!fs.existsSync(dir)) return [];

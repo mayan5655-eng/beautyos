@@ -27,6 +27,8 @@ import { closedTenantIds } from '@/lib/tenantActive';
 import { isUtilityAutoSendEnabled } from '@/lib/platformSettings.js';
 import { APP_URL } from '@/lib/appUrl';
 import { ensureCentralStatusWebhook } from '@/lib/greenApi/centralWebhook';
+import { ensureFollowUpsWebhooks } from '@/lib/greenApi/followUpsWebhook';
+import { readCredentials } from '@/lib/greenApi/credentials';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
@@ -68,7 +70,20 @@ async function cronGet(request: Request) {
     } catch (e) {
       console.error('[watchdog] central status webhook check threw:', (e as Error)?.message || String(e));
     }
-    return Response.json({ success: true, healthy: problems.length === 0, problems: problems.length, alerted, checks, statusWebhook });
+    // "רשימת מעקב" (lib/followUps.ts): a business with it on needs her own instance to send unanswered calls (incomingCallWebhook)
+    // and delivery statuses (outgoingWebhook). Once a day per business, only the missing keys, only when the webhook URL is ours
+    // (lib/greenApi/followUpsWebhook.ts). Never touches webhookUrl or its token. Never fails the run. No business with it on = one read.
+    let followUpsWebhook: unknown = null;
+    try {
+      const { data: rows } = await db.from('settings').select('tenant_id, automations, green_api_instance').not('green_api_instance', 'is', null).limit(500);
+      followUpsWebhook = await ensureFollowUpsWebhooks({
+        db, tenants: rows || [], credentials: (t) => readCredentials(t), appUrl: APP_URL, now, fetch: (u, o) => fetch(u, o),
+        alert: (a) => raiseOpsAlert({ db, ...a }),
+      });
+    } catch (e) {
+      console.error('[watchdog] follow-ups webhook check threw:', (e as Error)?.message || String(e));
+    }
+    return Response.json({ success: true, healthy: problems.length === 0, problems: problems.length, alerted, checks, statusWebhook, followUpsWebhook });
   } catch (e) {
     console.error('[watchdog] threw:', (e as Error)?.message || String(e));
     return Response.json({ success: false, error: 'internal' }, { status: 500 });

@@ -570,6 +570,15 @@ export const RATE_POLICIES = {
   },
 
   // Her read-only lists that walk her whole client and appointment tables (app/api/rebook/today, app/api/waitlist/activity).
+  // "רשימת מעקב" (app/api/followups/*): her taps on the card and the client/lead control (שלחי, קבעה, לוותר, תזכירי לי). Each send is
+  // one prepared message to one client, into her manual queue. A busy morning is a few dozen taps; 60 in ten minutes is a loop.
+  'followups': {
+    perIp: { limit: 60, windowMs: 10 * MINUTE },
+    perTenant: { limit: 60, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `נשלחו יותר מדי בקשות. אפשר לנסות שוב ${m}.`,
+  },
+
   'owner-lists': {
     perIp: { limit: 60, windowMs: 10 * MINUTE },
     perTenant: { limit: 60, windowMs: 10 * MINUTE },

@@ -205,7 +205,7 @@ await ok('groups, broadcasts and channels are never a private chat', () => {
   assert.ok(post.indexOf('chatKind(') < post.indexOf('generateReply('), 'and before any AI call');
   assert.match(post, /const senderChatId = body\.senderData\?\.chatId \|\| body\.senderData\?\.sender;/, 'the chat, never a group participant');
   assert.ok(post.indexOf('ownerIsTalking(') < post.indexOf('generateReply('), 'no draft while she answers herself');
-  assert.match(post, /outgoingMessageReceived[\s\S]*tenantOfInstance\(body\.instanceData\?\.idInstance\)[\s\S]*ownerAnswered\(owner/);
+  assert.match(post, /outgoingMessageReceived[\s\S]*instanceSettings\(body\.instanceData\?\.idInstance\)[\s\S]*ownerAnswered\(owner/);
 });
 
 await ok('the waiting-list free check: buffers count, and a staff slot only against her own calendar', async () => {

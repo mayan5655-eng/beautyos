@@ -73,8 +73,10 @@ ok('the prompt carries the verdict rule only when automatic sending is possible'
 ok('wiring: her own number only, and her queue when it is not connected', () => {
   const w = readFileSync('lib/whatsapp.js', 'utf8');
   assert.match(w, /const botAutoReply = String\(options\.type \|\| ""\) === "ai_agent_reply" && options\.botAuto === true;/);
-  assert.match(w, /const cred = botAutoReply \? await ownInstanceCredentials\(options\.tenantId\) : await resolveCredentials\(options\.tenantId\);/);
-  assert.match(w, /if \(!cred\.connected && botAutoReply\) return fallbackToQueue\("not_connected"/);
+  // 2026-12-29: the missed-call reply (lib/followUps.ts) shares this path: ownAuto = botAutoReply || the own-number types.
+  assert.match(w, /const ownAuto = botAutoReply \|\| isOwnNumberAutoType\(options\.type\);/);
+  assert.match(w, /const cred = ownAuto \? await ownInstanceCredentials\(options\.tenantId\) : await resolveCredentials\(options\.tenantId\);/);
+  assert.match(w, /if \(!cred\.connected && ownAuto\) return fallbackToQueue\("not_connected"/);
   assert.ok(w.indexOf('isDemoTenantId(options.tenantId)') < w.indexOf('const botAutoReply'), 'a demo business is refused before anything');
   const h = readFileSync('app/api/whatsapp-webhook/route.js', 'utf8');
   assert.match(h, /botAuto: auto === true/);

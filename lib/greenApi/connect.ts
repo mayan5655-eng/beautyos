@@ -109,6 +109,11 @@ export function instanceWebhookToken(secret: string, idInstance: string | number
  * draft for that chat leaves her queue, and the bot stops drafting in a conversation she is having herself
  * (app/api/whatsapp-webhook). Only the chat id is used; the text she sent is never read or stored. Messages sent through
  * the API (outgoingAPIMessageWebhook) stay off.
+ * outgoingWebhook 'yes' (2026-12-29): the delivery and read statuses of what leaves her number (the bot's automatic answers, the
+ * missed-call reply) reach app/api/whatsapp-webhook, which records them; it was the one gap next to the central number's fix
+ * (lib/greenApi/centralWebhook.ts). incomingCallWebhook 'yes' (2026-12-29): an unanswered WhatsApp CALL to her number reaches the
+ * webhook, which acts on it only for a business with "רשימת מעקב" on (lib/followUps.ts) and ignores it otherwise. A business
+ * connected before this date gets the two keys from the daily check (lib/greenApi/followUpsWebhook.ts) once she turns it on.
  */
 export function webhookSettings(appUrl: string, secret: string, idInstance: string | number) {
   return {
@@ -117,6 +122,8 @@ export function webhookSettings(appUrl: string, secret: string, idInstance: stri
     incomingWebhook: 'yes',
     outgoingMessageWebhook: 'yes',
     outgoingAPIMessageWebhook: 'no',
+    outgoingWebhook: 'yes',
+    incomingCallWebhook: 'yes',
   };
 }
 

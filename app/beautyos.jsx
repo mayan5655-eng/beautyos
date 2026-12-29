@@ -40,6 +40,10 @@ const BusinessReferralCard = dynamic(() => import("./BusinessReferralCard"), { s
 const OnboardingTour = dynamic(() => import("./OnboardingTour"), { ssr: false });
 const AdvisorActionCards = dynamic(() => import("./AdvisorActionCards"), { ssr: false });
 const GapAutopilotCard = dynamic(() => import("./GapAutopilotCard"), { ssr: false });
+// "רשימת מעקב" (lib/followUps.ts): the card and the "תזכירי לי לחזור אליה" control, only with both switches on (lib/followUpsFlag.js).
+const FollowUpsCard = dynamic(() => import("./FollowUpsCard"), { ssr: false });
+const FollowUpCallbackControl = dynamic(() => import("./FollowUpsCard").then((m) => m.FollowUpCallbackControl), { ssr: false });
+import { followUpsOn } from "@/lib/followUpsFlag";
 import { isDemoTenantId } from "@/lib/demoTenants";
 import { installDemoOutboundGuard } from "@/lib/demoOutbound";
 import { CESDK_POC } from "./cesdk-poc/flag"; // cesdk-poc: dev-only proof of concept, see app/cesdk-poc/README.md
@@ -9970,6 +9974,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </section>
  {/* Smart Gap (app/GapAutopilotCard.jsx): only when her switch is on; the server also checks the platform flag and answers on:false otherwise. */}
  {settings?.automations?.gap_autopilot===true&&<GapAutopilotCard/>}
+ {/* "רשימת מעקב" (app/FollowUpsCard.jsx): only with both switches on; the list route checks them again. */}
+ {followUpsOn(settings)&&!isDemoTenantId(settings?.tenant_id)&&<FollowUpsCard/>}
  {/* What the WhatsApp bot did this month (app/BotResultsCard.jsx): only with her number connected and the bot on; the card itself
      stays hidden with no reply yet this month. Real counts only, no guessed bookings. */}
  {fbView!=="active"&&!!(settings.green_api_instance&&String(settings.green_api_instance).trim())&&(settings.bot_active===true||settings.bot_active==="true")&&<BotResultsCard style={{order:HOME_ORDER.shortcuts}} onOpenQueue={()=>setShowWaQueue(true)}/>}
@@ -14697,6 +14703,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {/* Where she came from, who she brought, and her "bring a friend" link (lib/bookingSource.ts). */}
  <ClientReferral client={c} clients={clients} businessName={settings?.business_name} pc={pc} pcTint={pcTint} toast={toast}
    publicUrl={settings?.tenant_id?`${(typeof window!=="undefined"&&window.location.origin)||APP_URL}${mySlug?`/${encodeURIComponent(mySlug)}`:`/book?t=${settings.tenant_id}`}`:""}/>
+ {followUpsOn(settings)&&!isDemoTenantId(settings?.tenant_id)&&c.phone&&<FollowUpCallbackControl clientId={c.id} toast={toast}/>}
  {/* Book an appointment for THIS client — opens the existing new-appointment
      modal pre-filled with her (all the per-day-hours / no-double-booking /
      end-time logic is reused as-is). Closes the drawer so the modal is visible. */}
@@ -15113,6 +15120,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginBottom:4,fontWeight:600}}>{tr("תזכורת מעקב")}</p>
  <input type="date" value={l.reminder_date||""} onChange={e=>handleSetReminder(l,e.target.value)} disabled={isBusy("leadReminder")} style={{width:"100%",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",padding:"9px 12px",fontSize:"var(--t-sm)",fontFamily:"inherit",outline:"none",background:"var(--surface-2)",opacity:isBusy("leadReminder")?0.6:1}}/>
  </div>
+                  {followUpsOn(settings)&&!isDemoTenantId(settings?.tenant_id)&&l.phone&&<FollowUpCallbackControl leadId={l.id} toast={toast} onSaved={(dueIso)=>{const d=new Date(dueIso).toLocaleDateString("en-CA",{timeZone:"Asia/Jerusalem"});setLeads(prev=>prev.map(x=>x.id===l.id?{...x,reminder_date:d}:x));setSelectedLead(prev=>prev&&prev.id===l.id?{...prev,reminder_date:d}:prev);}}/>}
                   {l.notes&&<div style={{marginTop:12,padding:"10px 12px",background:"var(--pc-tint)",borderRadius:"var(--r-sm)"}}><p style={{color:"var(--ink-3)",fontWeight:700,fontSize:"var(--t-sm)",marginBottom:2}}>{tr("הערות")}</p><p style={{fontSize:"var(--t-xs)",color:"var(--ink)"}}>{l.notes}</p></div>}
                   {l.status!=="closed"&&l.status!=="lost"&&l.status!=="irrelevant"&&(
  <button onClick={()=>handleConvertLead(l)} className="primary-btn" style={{width:"100%",marginTop:16,background:"var(--success)",color:"var(--surface)",borderRadius:"var(--r-xl)",padding:"12px 0",fontSize:"var(--t-sm)",fontWeight:700,boxShadow:"var(--shadow-md)"}}>{tr("✓ המירי ללקוחה רשומה")}</button>
