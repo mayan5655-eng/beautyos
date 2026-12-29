@@ -594,7 +594,7 @@ await t('the cron: every 15 minutes, registered, authorized, finished', () => {
 // ── the RPCs and the table's access ──────────────────────────────────────────────────────────────────────────────────────────
 await t('the migration: owner-only reads, no writes for anyone signed in, anon gets nothing, the RPCs check who is asking', () => {
   const sql = readFileSync('supabase/migrations/add_follow_ups_2026-12-29.sql', 'utf8');
-  assert.match(sql.split('\n')[0], /^-- STATUS: WRITTEN, NOT RUN$/);
+  assert.match(sql.split('\n')[0], /^-- STATUS: (WRITTEN, NOT RUN|APPLIED 2026-12-29.*)$/);
   assert.match(sql, /revoke all on public\.follow_ups from anon, authenticated;/);
   assert.match(sql, /grant select on public\.follow_ups to authenticated;/);
   assert.ok(!/grant (insert|update|delete|all)[^;]*follow_ups/i.test(sql));

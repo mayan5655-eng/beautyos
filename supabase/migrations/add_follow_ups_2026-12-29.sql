@@ -1,4 +1,4 @@
--- STATUS: WRITTEN, NOT RUN
+-- STATUS: APPLIED 2026-12-29 (verified: table, RLS, 2 policies, grants, SECURITY DEFINER RPCs)
 -- add_follow_ups_2026-12-29.sql
 --
 -- The header is not proof of anything: check the live database with the verify queries at the bottom.
