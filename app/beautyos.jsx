@@ -9285,7 +9285,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           (unlike composeDone above, which never writes anything) - there is
           no delivery receipt for a tap WhatsApp doesn't report back on, so
           trusting her tap is the whole mechanism, same as every prepare flow. */}
-      {showCloseDay&&<CloseDaySheet onClose={()=>setShowCloseDay(false)} appointments={clientAppts} liveReceipts={liveRcpts} pending={whatsappPending} endMinute={endMinute} onOpenQueue={()=>{setShowCloseDay(false);setShowWaQueue(true);}} onOpenCashier={(a)=>{setShowCloseDay(false);handleOpenCashier(a);}}/>}
+      {showCloseDay&&<CloseDaySheet onClose={()=>setShowCloseDay(false)} appointments={clientAppts} allAppointments={appointments} clients={clients} liveReceipts={liveRcpts} pending={whatsappPending} endMinute={endMinute} onOpenQueue={()=>{setShowCloseDay(false);setShowWaQueue(true);}} onOpenCashier={(a)=>{setShowCloseDay(false);handleOpenCashier(a);}}/>}
       {showWaQueue&&(
  <Sheet open onClose={()=>setShowWaQueue(false)} width={440} zIndex={4000} title={tr("הודעות מוכנות לשליחה")}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.6,marginBottom:14}}>{tr("ההודעות כאן עוד לא נשלחו. לחיצה על \"שליחה\" פותחת את הוואטסאפ שלך עם הטקסט מוכן, ונשאר רק ללחוץ שליחה.")}</p>
