@@ -10606,8 +10606,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{display:"flex",gap:10,alignItems:"center",flexWrap:"wrap"}}>
  {/* Mobile-only day/week toggle. Hidden on desktop, so desktop always shows the week grid. */}
  <div className="mobile-only" style={{gap:2,background:"var(--surface)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",padding:3,boxShadow:"var(--shadow-xs)"}}>
- <button onClick={()=>setCalView("day")} aria-pressed={calView==="day"} style={{background:calView==="day"?actionBg:"none",color:calView==="day"?actionFg:"var(--ink-2)",border:"none",borderRadius:"var(--r-sm)",padding:"9px 16px",minHeight:44,cursor:"pointer",fontSize:"var(--t-md)",fontWeight:600,fontFamily:"inherit"}}>{tr("יום")}</button>
- <button onClick={()=>setCalView("week")} aria-pressed={calView==="week"} style={{background:calView==="week"?actionBg:"none",color:calView==="week"?actionFg:"var(--ink-2)",border:"none",borderRadius:"var(--r-sm)",padding:"9px 16px",minHeight:44,cursor:"pointer",fontSize:"var(--t-md)",fontWeight:600,fontFamily:"inherit"}}>{tr("שבוע")}</button>
+ <button aria-pressed={calView==="day"} onClick={()=>setCalView("day")} style={{background:calView==="day"?actionBg:"none",color:calView==="day"?actionFg:"var(--ink-2)",border:"none",borderRadius:"var(--r-sm)",padding:"9px 16px",minHeight:44,cursor:"pointer",fontSize:"var(--t-md)",fontWeight:600,fontFamily:"inherit"}}>{tr("יום")}</button>
+ <button aria-pressed={calView==="week"} onClick={()=>setCalView("week")} style={{background:calView==="week"?actionBg:"none",color:calView==="week"?actionFg:"var(--ink-2)",border:"none",borderRadius:"var(--r-sm)",padding:"9px 16px",minHeight:44,cursor:"pointer",fontSize:"var(--t-md)",fontWeight:600,fontFamily:"inherit"}}>{tr("שבוע")}</button>
  </div>
  <div className="desktop-only" style={{display:"flex",gap:10,fontSize:"var(--t-sm)",color:"var(--ink-2)",alignItems:"center"}}>
  <span className="pill" style={{gap:5}}><span style={{width:8,height:8,borderRadius:"50%",background:"var(--success)"}}/>{tr("אישרה")}</span>

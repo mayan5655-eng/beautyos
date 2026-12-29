@@ -152,7 +152,7 @@ ok('buttons: pills and soft corners become 10px under .k-classic; chips, segment
   // the old inline pill values are still there (behind the flag, nothing deleted)
   assert.match(rd('app/MyDayCard.jsx'), /data-testid="my-day-close-day"[^>]*borderRadius: "var\(--r-full\)"/);
   // selection chips and segments say they are selected, so the rule leaves them round
-  for (const re of [/onClick=\{\(\)=>setCalView\("day"\)\} aria-pressed=\{calView==="day"\}/, /aria-pressed=\{reelDuration===v\}/, /aria-pressed=\{reelVibe===v\}/, /aria-pressed=\{activeTab===id\} className="primary-btn"/, /aria-pressed=\{paymentMethod===pm\.key\}/]) assert.match(app, re);
+  for (const re of [/aria-pressed=\{calView==="day"\} onClick=\{\(\)=>setCalView\("day"\)\}/, /aria-pressed=\{reelDuration===v\}/, /aria-pressed=\{reelVibe===v\}/, /aria-pressed=\{activeTab===id\} className="primary-btn"/, /aria-pressed=\{paymentMethod===pm\.key\}/]) assert.match(app, re);
   assert.match(rd('app/design/ImagePicker.jsx'), /aria-pressed=\{tab === s\}/);
   assert.match(rd('app/HelpChat.jsx'), /className="hc-chip k-chip"/);
   for (const f of ['app/ProtocolBook512.jsx', 'app/design/DesignStudio.jsx', 'app/design/Generate.jsx']) assert.match(rd(f), /className="k-chip"/);
