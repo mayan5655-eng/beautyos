@@ -39,6 +39,9 @@ import { notifyOwner } from "../../../lib/ownerNotify.js";
 import { raiseOpsAlert } from "../../../lib/opsAlert.js";
 import { readBotAddonRow } from "@/lib/botAccess";
 import { botAddonExpired, israelDate } from "@/lib/botAddon";
+import { followUpsOn } from "../../../lib/followUpsFlag.js";
+import { handleIncomingCall, noteInboundMessage, noteOwnerReply } from "@/lib/followUps";
+import { supabaseFollowUpRepo } from "@/lib/followUpsRepo";
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -266,13 +269,19 @@ async function ownerIsTalking(tenantId, phone) {
 }
 
 // The business whose OWN connected instance this is (settings.green_api_instance), exactly one, or null. Never the central number.
-async function tenantOfInstance(idInstance) {
+// The same one read also brings what "רשימת מעקב" (lib/followUps.ts) needs to know whether it is on, so a business with it off
+// costs no extra request.
+const INSTANCE_COLUMNS = "tenant_id, automations, business_name, business_phone";
+async function instanceSettings(idInstance) {
   if (!idInstance) return null;
   try {
-    const { data, error } = await supabase.from("settings").select("tenant_id").eq("green_api_instance", String(idInstance)).limit(2);
-    if (!error && data && data.length === 1 && data[0].tenant_id) return data[0].tenant_id;
+    const { data, error } = await supabase.from("settings").select(INSTANCE_COLUMNS).eq("green_api_instance", String(idInstance)).limit(2);
+    if (!error && data && data.length === 1 && data[0].tenant_id) return data[0];
   } catch { /* nobody */ }
   return null;
+}
+async function tenantOfInstance(idInstance) {
+  return (await instanceSettings(idInstance))?.tenant_id || null;
 }
 
 export async function POST(request) {
@@ -294,6 +303,19 @@ export async function POST(request) {
       return Response.json({ ok: true });
     }
 
+    // A WhatsApp CALL to a business's own number (incomingCall, sent when the instance's incomingCallWebhook is 'yes'). Only for
+    // "רשימת מעקב" (both switches on, lib/followUpsFlag.js): an unanswered call becomes a row on her list and a short automatic reply
+    // from her number (lib/followUps.ts handleIncomingCall: once per idMessage, once per number per 12 hours, never to her own or the
+    // platform's numbers, never to someone who asked to stop, not while her automations are paused). Never the central number.
+    if (body.typeWebhook === "incomingCall") {
+      const centralCallId = String(process.env.GREENAPI_ID_INSTANCE || "").trim();
+      if (centralCallId && String(body.instanceData?.idInstance || "") === centralCallId) return Response.json({ ok: true, ignored: "central" });
+      const s = await instanceSettings(body.instanceData?.idInstance);
+      if (!s || !followUpsOn(s)) return Response.json({ ok: true, ignored: "followups off" });
+      const r = await handleIncomingCall({ repo: supabaseFollowUpRepo(supabase), send: sendWhatsApp, body, settings: s, appUrl: APP_URL });
+      return Response.json({ ok: true, call: r.outcome, ...(r.outcome === "recorded" ? { reply: r.reply } : {}) });
+    }
+
     // Groups, broadcast lists, status updates and channels are never answered, opted out or sent to the AI (audit 2026-12-15:
     // with her own number connected, every message in her family group became a Claude call and a private draft to that member).
     // Checked before anything else reads the message.
@@ -311,9 +333,12 @@ export async function POST(request) {
 
     if (body.typeWebhook === "outgoingMessageReceived") {
       // Only for a business's own connected number; the central number has no person typing on it.
-      const owner = await tenantOfInstance(body.instanceData?.idInstance);
+      const ownerRow = await instanceSettings(body.instanceData?.idInstance);
+      const owner = ownerRow?.tenant_id || null;
       if (!owner) return Response.json({ ok: true, ignored: "not a connected business" });
       const cleared = await ownerAnswered(owner, body.senderData?.chatId);
+      // "רשימת מעקב": she answered this client, so the client's message is no longer waiting for her.
+      if (followUpsOn(ownerRow)) await noteOwnerReply({ repo: supabaseFollowUpRepo(supabase), settings: ownerRow, phone: senderToPhone(body.senderData?.chatId) });
       return Response.json({ ok: true, ownerAnswered: true, cleared });
     }
 
@@ -343,15 +368,17 @@ export async function POST(request) {
     // third guard, for a duplicate that predates both: two matches means
     // nobody gets the message, and the log says so.
     let tenantId = null;
+    let ownSettings = null; // the business's settings row when the message came to HER own number (for "רשימת מעקב")
     if (idInstance) {
       try {
         const { data, error } = await supabase
           .from("settings")
-          .select("tenant_id")
+          .select(INSTANCE_COLUMNS)
           .eq("green_api_instance", String(idInstance))
           .limit(2);
         if (!error && data && data.length === 1 && data[0].tenant_id) {
           tenantId = data[0].tenant_id;
+          ownSettings = data[0];
         } else if (!error && data && data.length > 1) {
           console.error(`[whatsapp-webhook] instance ${String(idInstance)} matches ${data.length} tenants; refusing to route`);
         }
@@ -402,6 +429,12 @@ export async function POST(request) {
       if (!optBurst.ok) return Response.json({ ok: true, optOut: "rate-limited" });
       await recordOptOut(tenantId, senderChatId, senderName, true, text);
       return Response.json({ ok: true, optOut: true });
+    }
+
+    // "רשימת מעקב" (both switches on): a client wrote on HER own number. If she has not answered in 3 hours, she is told (the cron,
+    // app/api/followups/run). Nothing is sent to the client here. Never for the central number.
+    if (!isCentral && ownSettings && followUpsOn(ownSettings)) {
+      await noteInboundMessage({ repo: supabaseFollowUpRepo(supabase), settings: ownSettings, phone: senderToPhone(senderChatId), name: senderName, idMessage: body.idMessage });
     }
 
     // No automatic AI replies on the CENTRAL number (owner's decision, 2026-10-23): it speaks for every business at once, its

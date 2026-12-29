@@ -31,6 +31,7 @@ const COLUMNS: Record<string, string[]> = {
   grow_card_tokens: ['id', 'tenant_id', 'client_id', 'revoked_at', 'token_ref'],
   membership_redemptions: ['id', 'tenant_id', 'client_id', 'membership_id'],
   treatment_results: ['id', 'tenant_id', 'client_id', 'before_url', 'after_url'],
+  follow_ups: ['id', 'tenant_id', 'client_id', 'lead_id', 'phone', 'name', 'kind'],
 };
 function fakeDb(tables: Record<string, Row[]>, opts: { missingTables?: string[]; failDelete?: string[]; files?: Record<string, Array<{ name: string; id: string | null }>>; wrongColumn?: Record<string, string> } = {}) {
   const removed: string[] = [];
@@ -120,6 +121,7 @@ const seed = () => ({
     { id: 'ld3', tenant_id: T, client_id: null, name: 'אחרת', phone: '0529999999' },
   ],
   slot_offers: [{ id: 'so1', tenant_id: T, client_id: 'c1', phone: '0501234567' }],
+  follow_ups: [{ id: 'fu1', tenant_id: T, client_id: null, lead_id: null, phone: '0501234567', name: 'דנה', kind: 'missed_call' }],
   client_pages: [{ id: 'cp1', tenant_id: T, client_id: 'c1', token_id: 'x'.repeat(22) }],
   owner_notifications: [
     { id: 'n1', tenant_id: T, appointment_id: 'a1', body: 'דנה · 0501234567' },

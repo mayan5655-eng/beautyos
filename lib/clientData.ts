@@ -345,12 +345,14 @@ export async function eraseClientData(db: Db, tenantId: string, clientId: string
   }
 
   // 2. deleted outright
-  for (const table of ['forms', 'skin_scans', 'client_photos', 'reviews', 'auto_reminders_log', 'leads', 'slot_offers', 'client_pages']) {
+  for (const table of ['forms', 'skin_scans', 'client_photos', 'reviews', 'auto_reminders_log', 'leads', 'slot_offers', 'client_pages', 'follow_ups']) {
     run(table, 'deleted', () => db.from(table).delete().eq('tenant_id', tenantId).eq('client_id', clientId).select('id'))
   }
   if (phones.length) {
     for (const [table, col] of BY_PHONE) run(`${table} (by phone)`, 'deleted', () => db.from(table).delete().eq('tenant_id', tenantId).in(col, phones).select('id'))
     run('slot_offers (by phone)', 'deleted', () => db.from('slot_offers').delete().eq('tenant_id', tenantId).in('phone', phones).select('id'))
+    // "רשימת מעקב" (lib/followUps.ts): her name and phone on the owner's follow-up list (add_follow_ups_2026-12-29.sql; skipped until it runs)
+    run('follow_ups (by phone)', 'deleted', () => db.from('follow_ups').delete().eq('tenant_id', tenantId).in('phone', phones).select('id'))
     // the owner's copies: the log of messages sent to HER about this client quotes the name and phone
     run('messages to the owner', 'deleted', () => db.from('whatsapp_messages').delete().eq('tenant_id', tenantId).or(phones.map((p) => `message_body.ilike.%${p}%`).join(',')).select('id'))
   }

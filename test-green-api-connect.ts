@@ -59,7 +59,7 @@ assert.equal(instanceWebhookToken('sec', '1'), TOK1);
 assert.notEqual(instanceWebhookToken('sec', '2'), TOK1, 'another instance, another token');
 assert.equal(instanceWebhookToken('', '1'), '', 'no secret, no token');
 assert.equal(instanceWebhookToken('sec', 'x1'), '', 'only a numeric instance id');
-assert.deepEqual(ws, { webhookUrl: 'https://kalmea.app/api/whatsapp-webhook', webhookUrlToken: TOK1, incomingWebhook: 'yes', outgoingMessageWebhook: 'yes', outgoingAPIMessageWebhook: 'no' });
+assert.deepEqual(ws, { webhookUrl: 'https://kalmea.app/api/whatsapp-webhook', webhookUrlToken: TOK1, incomingWebhook: 'yes', outgoingMessageWebhook: 'yes', outgoingAPIMessageWebhook: 'no', outgoingWebhook: 'yes', incomingCallWebhook: 'yes' });
 assert.ok(!Object.values(ws).includes('sec'), 'the raw secret is never written into an instance');
 assert.equal(creationSettings().webhookUrl, '', 'a partner instance is created with no webhook until its id is known');
 assert.equal(await pointWebhook('https://api.green-api.com', '1', 't', ws, fake(200, { saveSettings: true })), true);
