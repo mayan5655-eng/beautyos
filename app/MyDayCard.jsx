@@ -11,7 +11,7 @@ import { tr, trv } from "@/lib/i18n/tr";
 const GREEN = "var(--ink)";
 const MUTED = "var(--brand-muted)";
 
-export default function MyDayCard({ model, loading = false, brandNew = false, noHistory = false, pc, pcTint, onRemind, onPay, onNewAppt, onOpen, style }) {
+export default function MyDayCard({ model, loading = false, brandNew = false, noHistory = false, pc, pcTint, onRemind, onPay, onNewAppt, onOpen, onCloseDay, style }) {
   const [showDone, setShowDone] = useState(false);
   const [busy, setBusy] = useState("");
   // A tenant with nothing at all gets the welcome card the dashboard already shows; two big cards would only crowd it.
@@ -34,6 +34,11 @@ export default function MyDayCard({ model, loading = false, brandNew = false, no
       <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 8, flexWrap: "wrap", marginBottom: 2 }}>
         <h2 className="serif" style={{ fontFamily: "var(--font-frank),'Frank Ruhl Libre',serif", fontSize: 21, fontWeight: 700, color: GREEN, margin: 0 }}>{tr("היום שלי")}</h2>
         {/* A day with bookings still gets a walk-in: the empty day has its own link below, this is the busy day's way in. */}
+        {/* "סגירת יום" in the evening (the caller passes onCloseDay only then): with My day on, the evening card
+            "לפני שהולכים הביתה" that also opens it is not shown, and this was the sheet's only door. */}
+        {onCloseDay && (
+          <button type="button" onClick={onCloseDay} data-testid="my-day-close-day" style={{ display: "inline-flex", alignItems: "center", minHeight: 44, padding: "0 16px", borderRadius: "var(--r-full)", border: `1px solid ${pc || "var(--line-2)"}`, background: "transparent", color: GREEN, fontFamily: "inherit", fontWeight: 700, fontSize: "var(--t-sm)", cursor: "pointer", whiteSpace: "nowrap" }}>{tr("סגירת יום")}</button>
+        )}
         {onNewAppt && model.rows.length > 0 && (
           <button type="button" onClick={onNewAppt} data-testid="my-day-new-pill" style={{ display: "inline-flex", alignItems: "center", minHeight: 44, padding: "0 16px", borderRadius: "var(--r-full)", border: `1px solid ${pc || "var(--line-2)"}`, background: pcTint || "var(--pc-tint)", color: GREEN, fontFamily: "inherit", fontWeight: 700, fontSize: "var(--t-sm)", cursor: "pointer", whiteSpace: "nowrap" }}>{tr("+ תור חדש")}</button>
         )}

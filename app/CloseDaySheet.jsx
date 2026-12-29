@@ -5,10 +5,15 @@
 //
 // The referral line (invite another cosmetician) shows only while NEXT_PUBLIC_REFERRALS is on and /api/referrals/me gives a
 // real share link: never in the demo, never as a promise of something that is off.
+//
+// "מה קלמיה עשתה בשבילך החודש" (stage 9 ROI, 2026-12-29): the month's value under the day, from the SAME lib/monthValue.ts lines
+// as the home money card (cancelled slots taken again through an offer link, self-booked visits and what they paid, WhatsApp
+// confirmations, new clients). Not a second set of numbers, nothing estimated; no lines = no section.
 
 import { useEffect, useMemo, useState } from "react";
 import Sheet from "./Sheet";
-import { tr } from "@/lib/i18n/tr";
+import { tr, trv } from "@/lib/i18n/tr";
+import { monthValue, monthOf, monthValueLines } from "@/lib/monthValue";
 import { buildCloseDay } from "@/lib/closeDay";
 import { referralsEnabled } from "@/lib/referral";
 
@@ -27,13 +32,15 @@ function Row({ testid, ok, title, detail, action }) {
   );
 }
 
-export default function CloseDaySheet({ onClose, appointments, liveReceipts, pending, endMinute, onOpenQueue, onOpenCashier, onOpenTomorrow }) {
+export default function CloseDaySheet({ onClose, appointments, allAppointments, clients, liveReceipts, pending, endMinute, onOpenQueue, onOpenCashier, onOpenTomorrow }) {
   const [log, setLog] = useState(null);
   const [ref, setRef] = useState(null);
+  const [filled, setFilled] = useState(0);
 
   useEffect(() => {
     let live = true;
     fetch("/api/messages", { cache: "no-store" }).then((r) => r.json()).then((j) => { if (live) setLog(j?.success ? j.messages || [] : []); }).catch(() => { if (live) setLog([]); });
+    fetch(`/api/month-value?month=${monthOf(new Date())}`, { cache: "no-store" }).then((r) => r.json()).then((j) => { if (live && j?.success) setFilled(Number(j.filled) || 0); }).catch(() => {});
     if (referralsEnabled()) {
       fetch("/api/referrals/me", { cache: "no-store" }).then((r) => r.json()).then((j) => { if (live && j?.success && j.ready && !j.demo && !j.blocked && j.share) setRef(j); }).catch(() => {});
     }
@@ -42,6 +49,8 @@ export default function CloseDaySheet({ onClose, appointments, liveReceipts, pen
 
   const now = useMemo(() => new Date(), []);
   const d = useMemo(() => buildCloseDay({ appointments, liveReceipts, pending, log: log || [], now, endMinute }), [appointments, liveReceipts, pending, log, now, endMinute]);
+  const roi = useMemo(() => (clients ? monthValueLines({ ...monthValue({ appointments: allAppointments || appointments, receipts: liveReceipts, clients, month: monthOf(now) }), filled }) : []),
+    [allAppointments, appointments, liveReceipts, clients, now, filled]);
   const btn = { padding: "7px 13px", fontSize: "var(--t-sm)", flexShrink: 0 };
 
   return (
@@ -74,6 +83,15 @@ export default function CloseDaySheet({ onClose, appointments, liveReceipts, pen
 
         {d.allClear && log !== null && (
           <p data-testid="close-day-clear" style={{ fontSize: "var(--t-md)", color: "var(--ink-2)", textAlign: "center", margin: "14px 0 0" }}>{tr("הכול סגור להיום. אפשר ללכת הביתה 🌸")}</p>
+        )}
+
+        {roi.length > 0 && (
+          <div data-testid="close-day-roi" style={{ marginTop: 16, padding: "12px 14px", borderRadius: "var(--r-md)", background: "var(--surface-2)" }}>
+            <p style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: "var(--ink)", margin: "0 0 6px" }}>{tr("מה קלמיה עשתה בשבילך החודש")}</p>
+            {roi.map((l) => (
+              <p key={l.key} style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", margin: "3px 0", lineHeight: 1.5 }}><b style={{ color: "var(--ink)" }}><bdi>{l.big}</bdi></b> {trv(l.text)}</p>
+            ))}
+          </div>
         )}
 
         {ref && (
