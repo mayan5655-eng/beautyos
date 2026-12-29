@@ -13,7 +13,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Sheet from "./Sheet";
 import { tr, trv } from "@/lib/i18n/tr";
-import { monthValue, monthOf, monthValueLines } from "@/lib/monthValue";
+import { monthValue, monthOf, monthValueLines, prevMonth } from "@/lib/monthValue";
 import { buildCloseDay } from "@/lib/closeDay";
 import { referralsEnabled } from "@/lib/referral";
 
@@ -22,7 +22,7 @@ const money = (n) => `₪${Math.round(Number(n) || 0).toLocaleString("en-US")}`;
 function Row({ testid, ok, title, detail, action }) {
   return (
     <div data-testid={testid} style={{ display: "flex", alignItems: "center", gap: 10, padding: "11px 0", borderTop: "1px solid var(--line)" }}>
-      <span aria-hidden="true" style={{ flexShrink: 0, width: 22, height: 22, borderRadius: "50%", display: "grid", placeItems: "center", fontSize: 12, fontWeight: 700, background: ok ? "var(--success-bg, #E4EFE6)" : "var(--warning-bg, #FBEDE9)", color: ok ? "var(--success)" : "var(--warning)" }}>{ok ? "✓" : "!"}</span>
+      <span aria-hidden="true" style={{ flexShrink: 0, width: 22, height: 22, borderRadius: "50%", display: "grid", placeItems: "center", fontSize: "var(--t-xs)", fontWeight: 700, background: ok ? "var(--success-bg, #E4EFE6)" : "var(--warning-bg, #FBEDE9)", color: ok ? "var(--success)" : "var(--warning)" }}>{ok ? "✓" : "!"}</span>
       <div style={{ flex: 1, minWidth: 0 }}>
         <p style={{ fontSize: "var(--t-md)", color: "var(--ink)", margin: 0, fontWeight: 600 }}>{title}</p>
         {detail && <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", margin: "2px 0 0", lineHeight: 1.5 }}>{detail}</p>}
@@ -49,7 +49,13 @@ export default function CloseDaySheet({ onClose, appointments, allAppointments, 
 
   const now = useMemo(() => new Date(), []);
   const d = useMemo(() => buildCloseDay({ appointments, liveReceipts, pending, log: log || [], now, endMinute }), [appointments, liveReceipts, pending, log, now, endMinute]);
-  const roi = useMemo(() => (clients ? monthValueLines({ ...monthValue({ appointments: allAppointments || appointments, receipts: liveReceipts, clients, month: monthOf(now) }), filled }) : []),
+  // Against the same days of last month (1..today), so a month in progress is never compared with a whole one.
+  const roi = useMemo(() => {
+    if (!clients) return [];
+    const src = { appointments: allAppointments || appointments, receipts: liveReceipts, clients };
+    const month = monthOf(now);
+    return monthValueLines({ ...monthValue({ ...src, month }), filled }, monthValue({ ...src, month: prevMonth(month), throughDay: now.getDate() }));
+  },
     [allAppointments, appointments, liveReceipts, clients, now, filled]);
   const btn = { padding: "7px 13px", fontSize: "var(--t-sm)", flexShrink: 0 };
 
@@ -64,8 +70,19 @@ export default function CloseDaySheet({ onClose, appointments, allAppointments, 
 
         <Row testid="close-day-unpaid" ok={!d.unpaid.length}
           title={d.unpaid.length ? tr("{0} ביקורים בלי תשלום רשום", [d.unpaid.length]) : tr("כל הביקורים של היום רשומים בקופה")}
-          detail={d.unpaid.length ? d.unpaidNames : null}
+          detail={d.unpaid.length && !(onOpenCashier && d.unpaid.length <= 3) ? d.unpaidNames : null}
           action={d.unpaid.length === 1 && onOpenCashier ? <button className="primary-btn" style={btn} onClick={() => onOpenCashier(d.unpaid[0])}>{tr("לרשום תשלום")}</button> : null} />
+        {/* Two or three unpaid visits: one line each with its own button, so she records them without hunting through the calendar. */}
+        {onOpenCashier && d.unpaid.length > 1 && d.unpaid.length <= 3 && (
+          <div data-testid="close-day-unpaid-list" style={{ padding: "0 32px 8px 0" }}>
+            {d.unpaid.map((a) => (
+              <div key={a.id} style={{ display: "flex", alignItems: "center", gap: 10, padding: "5px 0" }}>
+                <p style={{ flex: 1, margin: 0, fontSize: "var(--t-sm)", color: "var(--ink-2)" }}>{a.name}{a.service ? ` · ${a.service}` : ""}</p>
+                <button className="ghost-btn" style={btn} onClick={() => onOpenCashier(a)}>{tr("לרשום תשלום")}</button>
+              </div>
+            ))}
+          </div>
+        )}
 
         <Row testid="close-day-tomorrow" ok={!d.tomorrow.unconfirmed}
           title={d.tomorrow.count === 0 ? tr("מחר אין תורים") : tr("מחר: {0} תורים, {1} אישרו הגעה", [d.tomorrow.count, d.tomorrow.confirmed])}
@@ -89,7 +106,7 @@ export default function CloseDaySheet({ onClose, appointments, allAppointments, 
           <div data-testid="close-day-roi" style={{ marginTop: 16, padding: "12px 14px", borderRadius: "var(--r-md)", background: "var(--surface-2)" }}>
             <p style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: "var(--ink)", margin: "0 0 6px" }}>{tr("מה קלמיה עשתה בשבילך החודש")}</p>
             {roi.map((l) => (
-              <p key={l.key} style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", margin: "3px 0", lineHeight: 1.5 }}><b style={{ color: "var(--ink)" }}><bdi>{l.big}</bdi></b> {trv(l.text)}</p>
+              <p key={l.key} style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", margin: "3px 0", lineHeight: 1.5 }}><b style={{ color: "var(--ink)" }}><bdi>{l.big}</bdi></b> {trv(l.text)}{l.was && <span style={{ color: "var(--ink-3)" }}> {tr("(באותם ימים בחודש שעבר: {0})", [l.was])}</span>}</p>
             ))}
           </div>
         )}

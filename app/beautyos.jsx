@@ -977,6 +977,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [ownerNotifs, setOwnerNotifs] = useState([]);
   const [showWaQueue, setShowWaQueue] = useState(false);
   const [showCloseDay, setShowCloseDay] = useState(false);
+  // Opened the send queue from "סגירת יום": closing the queue brings her back to the sheet, not to the home screen.
+  const backToCloseDay = useRef(false);
+  useEffect(() => { if (!showWaQueue && backToCloseDay.current) { backToCloseDay.current = false; setShowCloseDay(true); } }, [showWaQueue]);
   const [showFaqLibrary, setShowFaqLibrary] = useState(false); // the 53 ready Q&As for the bot (app/FaqLibrary.jsx)
   const [waQueueDone, setWaQueueDone] = useState({}); // {[row.id]: true} - optimistic, mirrors composeDone
   const liveRcpts = useMemo(() => liveReceipts(receipts, receiptVoids), [receipts, receiptVoids]);
@@ -9286,7 +9289,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           (unlike composeDone above, which never writes anything) - there is
           no delivery receipt for a tap WhatsApp doesn't report back on, so
           trusting her tap is the whole mechanism, same as every prepare flow. */}
-      {showCloseDay&&<CloseDaySheet onClose={()=>setShowCloseDay(false)} appointments={clientAppts} allAppointments={appointments} clients={clients} liveReceipts={liveRcpts} pending={whatsappPending} endMinute={endMinute} onOpenQueue={()=>{setShowCloseDay(false);setShowWaQueue(true);}} onOpenCashier={(a)=>{setShowCloseDay(false);handleOpenCashier(a);}}/>}
+      {showCloseDay&&<CloseDaySheet onClose={()=>setShowCloseDay(false)} appointments={clientAppts} allAppointments={appointments} clients={clients} liveReceipts={liveRcpts} pending={whatsappPending} endMinute={endMinute} onOpenQueue={()=>{setShowCloseDay(false);backToCloseDay.current=true;setShowWaQueue(true);}} onOpenCashier={(a)=>{setShowCloseDay(false);handleOpenCashier(a);}}
+        onOpenTomorrow={()=>{setShowCloseDay(false);const t=new Date();t.setDate(t.getDate()+1);setActiveTab("calendar");setCalView("day");setCalDay(t);setWeekStart(t);}}/>}
       {showWaQueue&&(
  <Sheet open onClose={()=>setShowWaQueue(false)} width={440} zIndex={4000} title={tr("הודעות מוכנות לשליחה")}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.6,marginBottom:14}}>{tr("ההודעות כאן עוד לא נשלחו. לחיצה על \"שליחה\" פותחת את הוואטסאפ שלך עם הטקסט מוכן, ונשאר רק ללחוץ שליחה.")}</p>

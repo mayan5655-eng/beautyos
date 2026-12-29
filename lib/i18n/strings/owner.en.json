@@ -4686,5 +4686,6 @@
  "לא הגיעה {0} פעמים": "Didn't show up {0} times",
  "לא הגיעה פעם אחת": "Didn't show up once",
  "מאשרת עדכונים ומבצעים": "Agreed to updates and offers",
- "שולם עד היום": "Paid so far"
+ "שולם עד היום": "Paid so far",
+ "(באותם ימים בחודש שעבר: {0})": "(same days last month: {0})"
 }

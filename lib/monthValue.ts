@@ -34,13 +34,15 @@ export function filledSlots(rows: MonthValueOffer[], month: string): number {
 
 const monthKey = (iso: string | null | undefined) => String(iso || '').slice(0, 7);
 
-export function monthValue(o: { appointments: MonthValueAppt[]; receipts: MonthValueReceipt[]; clients: MonthValueClient[]; month: string }): MonthValue {
+// throughDay: count only days 1..throughDay of the month (a fair "same days last month" against a month still in progress).
+export function monthValue(o: { appointments: MonthValueAppt[]; receipts: MonthValueReceipt[]; clients: MonthValueClient[]; month: string; throughDay?: number }): MonthValue {
   const m = o.month; // 'YYYY-MM'
+  const inDays = (s: string | null | undefined) => !o.throughDay || Number(String(s || '').slice(8, 10)) <= o.throughDay;
   const online = new Set<string>();
   let bookedOnline = 0;
   let confirmed = 0;
   for (const a of o.appointments || []) {
-    if (monthKey(a.date) !== m || a.confirmation_status === 'cancelled') continue;
+    if (monthKey(a.date) !== m || !inDays(a.date) || a.confirmation_status === 'cancelled') continue;
     if (a.self_booked === true) { bookedOnline++; online.add(String(a.id ?? '')); }
     if (a.confirmation_sent === true && a.confirmation_status === 'confirmed') confirmed++;
   }
@@ -51,7 +53,7 @@ export function monthValue(o: { appointments: MonthValueAppt[]; receipts: MonthV
     if (id && online.has(id)) onlineRevenue += Number(r.amount) || 0;
   }
   let newClients = 0;
-  for (const c of o.clients || []) if (monthKey(c.created_at) === m) newClients++;
+  for (const c of o.clients || []) if (monthKey(c.created_at) === m && inDays(c.created_at)) newClients++;
   return { bookedOnline, onlineRevenue: Math.round(onlineRevenue), confirmed, newClients };
 }
 
@@ -60,9 +62,16 @@ export function monthOf(d: Date): string {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
 }
 
-/** The card's lines, only the ones with something to say. Empty means the card is not shown at all. */
-export function monthValueLines(v: MonthValue): Array<{ key: string; big: string; text: string }> {
-  const out: Array<{ key: string; big: string; text: string }> = [];
+/** 'YYYY-MM' of the month before. */
+export function prevMonth(month: string): string {
+  const [y, m] = month.split('-').map(Number);
+  return m === 1 ? `${y - 1}-12` : `${y}-${String(m - 1).padStart(2, '0')}`;
+}
+
+/** The card's lines, only the ones with something to say. Empty means the card is not shown at all.
+ *  prev (optional): the same days of last month; each line then carries `was`, last month's figure, when it differs. */
+export function monthValueLines(v: MonthValue, prev?: MonthValue): Array<{ key: string; big: string; text: string; was?: string }> {
+  const out: Array<{ key: string; big: string; text: string; was?: string }> = [];
   // First: a cancellation that became a booking again is the money she would otherwise have lost.
   if ((v.filled || 0) > 0) out.push({ key: 'filled', big: String(v.filled), text: v.filled === 1 ? 'תור שהתבטל ונתפס מחדש' : 'תורים שהתבטלו ונתפסו מחדש' });
   if (v.bookedOnline > 0) {
@@ -75,5 +84,14 @@ export function monthValueLines(v: MonthValue): Array<{ key: string; big: string
   }
   if (v.confirmed > 0) out.push({ key: 'confirmed', big: String(v.confirmed), text: v.confirmed === 1 ? 'לקוחה אישרה הגעה בוואטסאפ' : 'לקוחות אישרו הגעה בוואטסאפ' });
   if (v.newClients > 0) out.push({ key: 'new', big: String(v.newClients), text: v.newClients === 1 ? 'לקוחה חדשה נוספה' : 'לקוחות חדשות נוספו' });
+  if (prev) {
+    const before: Record<string, number> = { online: prev.bookedOnline, revenue: prev.onlineRevenue, confirmed: prev.confirmed, new: prev.newClients };
+    const now: Record<string, number> = { online: v.bookedOnline, revenue: v.onlineRevenue, confirmed: v.confirmed, new: v.newClients };
+    for (const l of out) {
+      const b = before[l.key];
+      if (b === undefined || b === now[l.key]) continue;
+      l.was = l.key === 'revenue' ? `₪${b.toLocaleString('he-IL')}` : String(b);
+    }
+  }
   return out;
 }
