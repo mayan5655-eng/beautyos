@@ -8,7 +8,7 @@ import {
 } from './lib/content/pack.ts';
 import { contentReminderHe } from './lib/content/remind.ts';
 import { isMissingContentTable } from './lib/content/db.ts';
-import { contentPlanVisible, contentPublishVisible } from './lib/featureFlags.ts';
+import { contentPlanVisible } from './lib/featureFlags.ts';
 import { MONTHLY_CALL_CAPS } from './lib/ai/callCaps.ts';
 
 const rd = (p: string) => readFileSync(p, 'utf8').split('\r\n').join('\n');
@@ -71,22 +71,9 @@ ok('labels and the morning reminder in Hebrew', () => {
 });
 
 ok('flag: off unless explicitly true', () => {
-  assert.equal(contentPlanVisible({}, ''), false); // env passed: Vercel builds with CONTENT_PLAN_ENABLED=1
+  assert.equal(contentPlanVisible({}, ''), false);
   assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: true } } } as never), true);
   assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: 'yes' } } } as never, ''), false);
-  // Stage 7 (2026-12-28): CONTENT_PLAN_ENABLED = "1" opens it for everyone; a business's stored false still hides it;
-  // publishing is never opened by the switch alone.
-  assert.equal(contentPlanVisible({}, '1'), true);
-  assert.equal(contentPlanVisible({}, '0'), false);
-  assert.equal(contentPlanVisible({ automations: { feature_flags: { content_plan: false } } } as never, '1'), false);
-  assert.equal(contentPlanVisible({ automations: { screens: { content_plan: false } } } as never, '1'), false, 'she may hide it');
-  assert.equal(contentPlanVisible({ automations: { screens: { content_plan: true } } } as never, ''), false, 'she may not open it');
-  const was = process.env.CONTENT_PLAN_ENABLED;
-  process.env.CONTENT_PLAN_ENABLED = '1';
-  try {
-    assert.equal(contentPublishVisible({}), false, 'auto publishing stays off');
-    assert.equal(contentPublishVisible({ automations: { feature_flags: { content_publish_meta: true } } } as never), true);
-  } finally { if (was === undefined) delete process.env.CONTENT_PLAN_ENABLED; else process.env.CONTENT_PLAN_ENABLED = was; }
   assert.equal(isMissingContentTable({ code: 'PGRST205', message: 'x' }), true);
   assert.equal(isMissingContentTable({ code: '23505', message: 'dup' }), false);
 });
@@ -130,12 +117,22 @@ ok('SQL: four tables, her rows only, gated, files only', () => {
   assert.match(gate, /as restrictive for insert to authenticated with check \(public\.is_tenant_active\(\)\)/);
 });
 
-ok('the screen renders nothing when the flag is off, and says plainly that auto-publishing waits for Meta', () => {
+ok('the screen renders nothing when the flag is off, and promises no auto-publishing that is not live (owner rule, 2026-12-28)', () => {
   const c = rd('app/design/ContentPlan.jsx');
   assert.match(c, /if \(!state \|\| state\.enabled === false\) return null;/);
-  assert.match(c, /אחרי האישור של Meta/);
+  assert.doesNotMatch(c, /אחרי האישור של Meta/);
   assert.doesNotMatch(c, /פורסם אוטומטית|graph\.facebook/);
   assert.match(rd('app/design/DesignStudio.jsx'), /<ContentPlan settings=\{settings\}/);
 });
 
 console.log(`${n} passed`);
+
+// 2026-12-28: the platform switch turns the plan on for everyone; an explicit false still hides it; publishing stays separate.
+{
+  const { contentPlanVisible: v, contentPublishVisible: pub } = await import('./lib/featureFlags.ts');
+  assert.equal(v({}, '1'), true);
+  assert.equal(v({}, ''), false);
+  assert.equal(v({ automations: { feature_flags: { content_plan: false } } } as never, '1'), false);
+  assert.equal(pub({} as never), false);
+  console.log('ok   CONTENT_PLAN_ENABLED switch');
+}

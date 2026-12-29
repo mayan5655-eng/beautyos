@@ -1,5 +1,5 @@
 // Stage 1 (2026-12-28): one source of truth for counts, money and server-side gates.
-//   * lib/apptCounts.ts: the one rule for "how many appointments" (Today, Insights, goals, the six-month chart).
+//   * lib/apptStats.js: the one rule for "how many appointments" (per-service stats, the six-month chart, tomorrow, the advisor).
 //   * Every AI call goes through the metered, capped wrappers (lib/ai/usage.ts trackedCreate/trackedStream, or
 //     checkAiAllowance for images): a route cannot spend outside the monthly ceiling by calling the SDK directly.
 //   * Feature switches are enforced by the routes, not only by the screen (content plan items, the skin scanner).
@@ -7,7 +7,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { isBookedVisit, countBooked, bookedInMonth, ymOf } from './lib/apptCounts.ts';
+import { countsAsAppointment, apptsInMonth } from './lib/apptStats.js';
 import { accountantSheets } from './lib/accountantPack.js';
 import { incomeTotals } from './lib/incomePeriod.js';
 import { monthSummary } from './lib/till.ts';
@@ -20,38 +20,32 @@ const ok = (name: string, fn: () => void) => { fn(); n++; console.log('ok -', na
 const read = (p: string) => readFileSync(p, { encoding: 'utf8', raw: true } as never) as unknown as string;
 
 // ── counts ─────────────────────────────────────────────────────────────────
-ok('a booked visit is a client appointment that was not cancelled', () => {
-  assert.equal(isBookedVisit({ confirmation_status: 'confirmed' }), true);
-  assert.equal(isBookedVisit({ confirmation_status: null }), true, 'pending counts');
-  assert.equal(isBookedVisit({ confirmation_status: 'no_show' }), true, 'a no-show held the slot');
-  assert.equal(isBookedVisit({ confirmation_status: 'cancelled' }), false);
-  assert.equal(isBookedVisit({ kind: 'personal', confirmation_status: 'confirmed' }), false, 'her accountant is not a client');
-  assert.equal(isBookedVisit(null), false);
-});
-
-ok('countBooked over a mixed day', () => {
-  const day = [{}, { confirmation_status: 'cancelled' }, { kind: 'personal' }, { confirmation_status: 'confirmed' }, null];
-  assert.equal(countBooked(day), 2);
-  assert.equal(countBooked([]), 0);
-  assert.equal(countBooked(null), 0);
+// The one rule is main's lib/apptStats.js (merged 2026-12-29); this branch's own lib/apptCounts.ts was its duplicate.
+ok('an appointment counts when it is a client visit that was not cancelled', () => {
+  assert.equal(countsAsAppointment({ confirmation_status: 'confirmed' }), true);
+  assert.equal(countsAsAppointment({ confirmation_status: 'no_show' }), true, 'a no-show held the slot');
+  assert.equal(countsAsAppointment({ confirmation_status: 'cancelled' }), false);
+  assert.equal(countsAsAppointment({ kind: 'personal', confirmation_status: 'confirmed' }), false, 'her accountant is not a client');
+  assert.equal(countsAsAppointment(null), false);
 });
 
 ok('the month is read from the date digits, never through a UTC Date', () => {
-  assert.deepEqual(ymOf('2026-12-01'), { year: 2026, month: 11 });
-  assert.equal(ymOf(''), null);
-  assert.equal(ymOf('01/12/2026'), null);
   const list = [{ date: '2026-12-01' }, { date: '2026-11-30' }, { date: '2026-12-31', confirmation_status: 'cancelled' }, { date: '2026-12-15', kind: 'personal' }];
-  assert.deepEqual(bookedInMonth(list, 11, 2026).map((a) => a.date), ['2026-12-01']);
+  assert.deepEqual(apptsInMonth(list, 11, 2026).map((a: { date: string }) => a.date), ['2026-12-01']);
 });
 
-ok('the dashboard counts through the one rule (no raw .length on the counted lists)', () => {
+ok('the dashboard\'s per-service stats, six-month chart and tomorrow header leave cancelled visits out', () => {
   const src = read('app/beautyos.jsx');
-  assert.match(src, /const thisMonthAppts = useMemo\(\(\) => bookedInMonth\(clientAppts/);
-  assert.match(src, /label:tr\("תורים השבוע"\),value:weekBooked/);
-  assert.match(src, /\{tr\("היום \("\)\}\{todayBooked\}\)/);
-  assert.match(src, /\{tr\("מחר \("\)\}\{tomorrowBooked\}\)/);
-  assert.match(src, /const appts=bookedInMonth\(appointments,m,y\);/);
-  assert.doesNotMatch(src, /thisMonthAppts\.filter\(a=>a\.confirmation_status!=="cancelled"\)/);
+  assert.match(src, /count: appointments\.filter\(a => a\.service === s\.name && countsAsAppointment\(a\)\)\.length/);
+  assert.match(src, /const appts=apptsInMonth\(appointments,m,y\);/);
+  assert.match(src, /\{tr\("מחר \("\)\}\{tomorrowAppts\.filter\(isActiveAppt\)\.length\}\)/);
+});
+
+ok('the advisor counts and sums like the screens: voided receipts out, Israel months, cancelled visits out', () => {
+  const src = read('app/api/advisor/route.ts');
+  assert.match(src, /const receipts = liveReceipts\(receiptsRes\.data \|\| \[\]/);
+  assert.match(src, /timeZone: 'Asia\/Jerusalem'/);
+  assert.match(src, /a\.date <= weekEnd && countsAsAppointment\(a\)/);
 });
 
 // ── money ──────────────────────────────────────────────────────────────────
@@ -117,8 +111,8 @@ ok('content plan items refuse when content_plan is off', () => {
 });
 
 ok('the skin scanner and its link refuse when the scanner is off', () => {
-  assert.match(read('app/api/skin-scan/route.js'), /if \(ok && !skinScanVisible\(settings\)\)/);
-  assert.match(read('app/api/skin-scan/link/route.js'), /if \(flags\.ok && !skinScanVisible\(flags\.settings\)\)/);
+  assert.match(read('app/api/skin-scan/route.js'), /if \(!stErr && st && !skinScanVisible\(st\)\)/);
+  assert.match(read('app/api/skin-scan/link/route.js'), /if \(!stErr && st && !skinScanVisible\(st\)\)/);
   assert.equal(skinScanVisible({ automations: { feature_flags: { skin_scan: false } }, business_fields: ['cosmetics'] }), false);
   assert.equal(skinScanVisible({ business_fields: ['nails'] }), false);
   assert.equal(skinScanVisible({ business_fields: ['cosmetics'] }), true);

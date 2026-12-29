@@ -9,12 +9,13 @@
 import { NextResponse } from 'next/server';
 import { protocolOpen } from '@/lib/protocolBook';
 import { searchDocs, type Ed } from '@/lib/protocolSearch';
-import { docsFor } from '@/lib/protocolDocs';
+import { protocolDocsFor } from '@/lib/protocolBookDocs';
 import { bookAccessForSession } from '../access';
 
 export const dynamic = 'force-dynamic';
 
 const NO_STORE = { 'Cache-Control': 'private, no-store' };
+// The documents are built once per edition per server instance (lib/protocolBookDocs.ts), then every search is a few tens of milliseconds.
 
 export async function GET(req: Request) {
   const url = new URL(req.url);
@@ -26,7 +27,7 @@ export async function GET(req: Request) {
   if (access === null) return NextResponse.json({ error: 'not signed in' }, { status: 401, headers: NO_STORE });
   if (q.length < 2) return NextResponse.json({ hits: [] }, { headers: NO_STORE });
 
-  const hits = searchDocs(await docsFor(ed), q, 25).map((h) => ({
+  const hits = searchDocs(await protocolDocsFor(ed), q, 25).map((h) => ({
     id: h.id,
     sec: h.sec,
     snippet: protocolOpen(h.id, access) ? h.snippet : '',

@@ -1667,7 +1667,8 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                 <label style={{ display: "flex", alignItems: "flex-start", gap: 10, padding: "12px 12px", borderRadius:"var(--r-md)", border: `1px solid ${agreed ? pc : hair}`, background: "var(--brand-surface, #FDFBF9)", marginBottom: 12, cursor: "pointer" }}>
                   <input type="checkbox" checked={agreed} onChange={(e) => { setAgreed(e.target.checked); if (e.target.checked) setErrorMsg(""); }} aria-label={tr("אישור שמירת הפרטים")} style={{ width: 20, height: 20, marginTop: 2, flexShrink: 0, accentColor: pc }} />
                   <span style={{ fontSize:"var(--t-md)", color: ink, lineHeight: 1.6 }}>
-                    {tr("אני מאשרת שהשם והטלפון שלי יישמרו אצל")} {brand?.businessName || settings?.business_name || tr("העסק")} {tr("לצורך ניהול התור, ושאקבל עליו הודעות בוואטסאפ.")}{" "}
+                    {/* One sentence, one translation (map 2026-12-28 round 5): the name sits in its own bidi run. */}
+                    {tr("אני מאשרת שהשם והטלפון שלי יישמרו אצל {0} לצורך ניהול התור, ושאקבל עליו הודעות בוואטסאפ.", [brand?.businessName || settings?.business_name || tr("העסק")])}{" "}
                     <a href="/privacy" target="_blank" rel="noreferrer" style={{ color: pcText, fontWeight: 700, textDecoration: "underline" }}>{tr("מדיניות הפרטיות")}</a>
                   </span>
                 </label>
@@ -1675,8 +1676,8 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                   <label data-testid="booking-terms" style={{ display: "flex", alignItems: "flex-start", gap: 10, padding: "12px 12px", borderRadius: "var(--r-md)", border: `1px solid ${termsOk ? pc : hair}`, background: "var(--brand-surface, #FDFBF9)", marginBottom: 12, cursor: "pointer" }}>
                     <input type="checkbox" checked={termsOk} onChange={(e) => { setTermsOk(e.target.checked); if (e.target.checked) setErrorMsg(""); }} aria-label={tr("אישור תנאי ההזמנה")} style={{ width: 20, height: 20, marginTop: 2, flexShrink: 0, accentColor: pc }} />
                     <span style={{ fontSize: "var(--t-md)", color: ink, lineHeight: 1.6 }}>
-                      {bookingRules.depositAmount > 0 && !growDeposit && <>{tr("מקדמה של ₪")}{bookingRules.depositAmount} {tr("לתיאום התור")}{bookingRules.depositNote ? ` (${bookingRules.depositNote})` : ""}. </>}
-                      {bookingRules.cancelWindowHours > 0 && <>{tr("אפשר לבטל עד")} {bookingRules.cancelWindowHours} {tr("שעות לפני התור.")} </>}
+                      {bookingRules.depositAmount > 0 && !growDeposit && <>{tr("מקדמה של ₪{0} לתיאום התור", [bookingRules.depositAmount])}{bookingRules.depositNote ? ` (${bookingRules.depositNote})` : ""}. </>}
+                      {bookingRules.cancelWindowHours > 0 && <>{tr("אפשר לבטל עד {0} שעות לפני התור.", [bookingRules.cancelWindowHours])} </>}
                       {tr("קראתי ואני מאשרת.")}
                     </span>
                   </label>
@@ -1701,7 +1702,11 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                 )}
                 <label data-testid="marketing-consent-checkbox" style={{ display: "flex", alignItems: "flex-start", gap: 10, padding: "10px 12px", borderRadius:"var(--r-md)", border: `1px solid ${marketingOk ? pc : hair}`, background: "var(--brand-surface, #FDFBF9)", marginBottom: 12, cursor: "pointer" }}>
                   <input type="checkbox" checked={marketingOk} onChange={(e) => setMarketingOk(e.target.checked)} aria-label={tr("אשמח לקבל עדכונים ומבצעים")} style={{ width: 20, height: 20, marginTop: 2, flexShrink: 0, accentColor: pc }} />
-                  <span style={{ fontSize:"var(--t-md)", color: ink, lineHeight: 1.6 }}>{tr("אשמח לקבל עדכונים ומבצעים")}</span>
+                  <span style={{ fontSize:"var(--t-md)", color: ink, lineHeight: 1.6 }}>
+                    {/* Says it is optional and how to stop (map 2026-12-28 round 5): a reply "הסר" stops marketing, never the reminders. */}
+                    <b>{tr("לא חובה:")}</b> {tr("אשמח לקבל עדכונים ומבצעים")}
+                    <span style={{ display: "block", fontSize: "var(--t-sm)", color: "var(--ink-2, #44594F)" }}>{tr("אפשר להפסיק בכל רגע בתשובה \"הסר\". תזכורות לתורים ימשיכו להגיע.")}</span>
+                  </span>
                 </label>
 
                 {errorMsg && <p role="alert" style={{ color: "var(--danger, #E05B6F)", fontSize:"var(--t-md)", fontWeight: 600, marginBottom: 12, textAlign: "center" }}>{errorMsg}</p>}
@@ -1740,6 +1745,14 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                   <div data-testid="intake-step" style={{ background: cream, borderRadius: "var(--r-card)", padding: "16px 18px", border: `1px solid ${pc}`, textAlign: "start", marginBottom: 18, lineHeight: 1.7 }}>
                     {intakeInfo.formFromBusiness && <p data-testid="intake-from-business" style={{ fontSize: "var(--t-md)", color: ink }}>{intakeFromBusinessIn(tr, bizName)}</p>}
                     {intakeInfo.patchTest && <p data-testid="intake-patch-test" style={{ fontSize: "var(--t-md)", color: ink, marginTop: intakeInfo.formFromBusiness ? 12 : 0 }}>{patchTestConfirmIn(tr, bizName)}</p>}
+                  </div>
+                )}
+                {/* "לפני הטיפול": her own prep words for this treatment (service_prices.prep_note, add_service_prep_note_2026-12-28.sql).
+                    Nothing when she wrote none: Kalmea never invents care instructions. */}
+                {String(selectedService?.prep_note || "").trim() !== "" && (
+                  <div data-testid="prep-note" style={{ background: cream, borderRadius: "var(--r-card)", padding: "14px 18px", border: `1px solid ${hair}`, textAlign: "start", marginBottom: 18, lineHeight: 1.7 }}>
+                    <p style={{ fontSize: "var(--t-md)", fontWeight: 700, color: ink, marginBottom: 4 }}>{tr("לפני הטיפול")}</p>
+                    <p style={{ fontSize: "var(--t-md)", color: ink, whiteSpace: "pre-line", margin: 0 }}>{String(selectedService.prep_note).trim()}</p>
                   </div>
                 )}
                 {/* The manual deposit and how to pay it. It sat in step 1's social links, which are gone by step 4, so the client never saw it. */}

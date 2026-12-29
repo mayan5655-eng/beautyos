@@ -21,6 +21,7 @@ import { insertPickedServices, type PickedService } from './seedServices.ts';
 import { serviceColorAt } from './serviceColors.ts';
 import { getTemplate } from './design/templates/index.ts';
 import { buildDemoWeek, clientDetails, fullName, type WeekService } from './demoWeek.ts';
+import { seedDemoProducts, withProductSales, seedDemoProductLedger, seedDemoExtras } from './demoSeedExtras.ts';
 
 type Db = {
   from: (table: string) => any;
@@ -49,6 +50,14 @@ const LEAD_SOURCES = ['פייסבוק', 'אינסטגרם', 'גוגל', 'טיק�
 // Only the five statuses the app writes since owner decision 8 (lib/leads/statuses.ts); same spread as before.
 const LEAD_STATUSES = ['new', 'new', 'in_progress', 'in_progress', 'in_progress', 'closed', 'closed', 'irrelevant'];
 
+// Reviews in the words of each field's clients (map 2026-12-28 round 3: the nails demo showed "עור זוהר").
+const NAIL_REVIEW_BODIES = [
+  'הלק מחזיק כבר שלושה שבועות בלי סדק אחד. עבודה מדויקת ונקייה!',
+  'תמיד יוצאת עם ציפורניים מושלמות, היא מקשיבה בדיוק למה שאני רוצה.',
+  'עיצוב מהמם לחתונה, כולם שאלו איפה עשיתי. ממליצה בחום!',
+  'אווירה נעימה, סטרילי ומקצועי. חוזרת כל שלושה שבועות.',
+];
+const reviewBodies = (field: DemoField): string[] => (field === 'nails' ? NAIL_REVIEW_BODIES : REVIEW_BODIES);
 const REVIEW_BODIES = [
   'טיפול מדהים, יצאתי עם עור זוהר ותחושה מפנקת. ממליצה בחום!',
   'תמיד יוצאת מרוצה, שירות אדיב ומקצועי. חוזרת שוב ושוב.',
@@ -67,10 +76,15 @@ const BUSINESS_NAME: Record<DemoField, string> = {
 };
 
 /** Real menu items from lib/tenantTemplate.ts - never invented service names,
- *  durations or prices. Takes the first `count` across that field's groups. */
+ *  durations or prices. Takes `count` of them, one from each of that field's groups in turn. */
 function pickSeedServices(field: DemoField, count: number): PickedService[] {
   const groups = serviceTemplateGroupsFor([field])[0]?.groups || [];
-  const items = groups.flatMap((g) => g.items).slice(0, count);
+  // Round-robin across the groups (map 2026-12-28 round 3): taking the first `count` in order filled the nails demo with
+  // manicure only (its first group has 8 items), so a prospect never saw gel, extensions or pedicure in the diary.
+  const items: typeof groups[number]['items'] = [];
+  for (let k = 0; items.length < count && groups.some((g) => g.items.length > k); k++) {
+    for (const g of groups) if (g.items[k] && items.length < count) items.push(g.items[k]);
+  }
   return items.map((item) => ({
     name: item.name,
     price: suggestedPrice(item),
@@ -262,7 +276,7 @@ export function demoCanonicalSettings(field: DemoField): Record<string, unknown>
     // The tour is done in the demo: a prospect lands on the working app, not on step 1.
     automations: { ...DEFAULT_AUTOMATIONS, onboarding_tour_seen: true, onboarding_tour_step: 5 },
     branding: {
-      reviews: REVIEW_BODIES.slice(0, 3).map((text, i) => ({
+      reviews: reviewBodies(field).slice(0, 3).map((text, i) => ({
         name: fakeClientName(i),
         rating: 5,
         text,
@@ -300,10 +314,12 @@ async function restoreDemoSettings(db: Db, field: DemoField): Promise<void> {
  * demo auth user read/write another tenant's rows, and this writes rows with
  * no session behind them at all when called from the nightly cron).
  */
-export async function resetDemoTenant(db: Db, field: DemoField, now: Date = new Date()): Promise<{ ok: boolean; error?: string }> {
+export async function resetDemoTenant(db: Db, field: DemoField, now: Date = new Date()): Promise<{ ok: boolean; error?: string; notWiped?: string[] }> {
   const tenantId = DEMO_TENANT_IDS[field];
   try {
-    await deleteDemoRows(db, tenantId);
+    // The tables a wipe could not empty (map 2026-12-28 round 3): the reset still goes on, but they are returned so the
+    // cron can raise them instead of reporting a clean reset over a visitor's leftovers.
+    const notWiped = await deleteDemoRows(db, tenantId);
 
     // ── The rows the demo stands on (audit 2026-12-27, HI-06): its tenants row and its owner's membership. A visitor holds
     // the owner session, so before tenant_rows_locked_2026-12-27.sql one request could delete or demote the owner row and
@@ -326,12 +342,13 @@ export async function resetDemoTenant(db: Db, field: DemoField, now: Date = new 
       tenant_id: tenantId,
       name: fullName(i),
       phone: fakePhone(i),
-      skinType: SKIN_TYPES[i % SKIN_TYPES.length],
+      // Skin type is a cosmetics detail: a nails client card has none (map 2026-12-28 round 3).
+      skinType: field === 'nails' ? null : SKIN_TYPES[i % SKIN_TYPES.length],
       status: 'active',
     }));
     // With the details a cosmetician writes on a card (note, allergy, medical line, birthday). If the live table lacks one of those columns the
     // insert is retried plain: a missing column must never take the demo down.
-    let { data: clients, error: clientErr } = await db.from('clients').insert(clientRows.map((r, i) => ({ ...r, ...clientDetails(i) }))).select('id');
+    let { data: clients, error: clientErr } = await db.from('clients').insert(clientRows.map((r, i) => ({ ...r, ...clientDetails(i, field) }))).select('id');
     if (clientErr) {
       console.error('[demo-seed] clients with details failed, retrying plain:', clientErr.message);
       ({ data: clients, error: clientErr } = await db.from('clients').insert(clientRows).select('id'));
@@ -356,7 +373,7 @@ export async function resetDemoTenant(db: Db, field: DemoField, now: Date = new 
       tenant_id: tenantId,
       kind: 'appointment',
     }));
-    const { data: insertedAppts, error: apptErr } = await db.from('appointments').insert(apptRows).select('id, date, start_minute, client_id, name, confirmation_status');
+    const { data: insertedAppts, error: apptErr } = await db.from('appointments').insert(apptRows).select('id, date, start_minute, duration, service, client_id, name, confirmation_status');
     if (apptErr) return { ok: false, error: `appointments: ${apptErr.message}` };
     const apptIdByKey = new Map<string, string>((insertedAppts || []).map((a: { id: string; date: string; start_minute: number }) => [`${a.date}#${a.start_minute}`, a.id]));
     const pastAppts = (insertedAppts || []).filter((a: { confirmation_status: string; date: string }) => a.confirmation_status === 'confirmed' && a.date < week.today).slice(0, 8);
@@ -374,9 +391,14 @@ export async function resetDemoTenant(db: Db, field: DemoField, now: Date = new 
       items: JSON.stringify([{ id: '1', name: r.service, price: r.amount, qty: 1 }]),
       created_at: r.createdAtUtc,
     });
+    // ── Products (lib/demoSeedExtras.ts): the catalog first, so a few of this month's treatment receipts can carry a product line
+    // the way the till writes it, then the stock ledger behind the numbers. Best-effort: no products, plain receipts. ──
+    const products = await seedDemoProducts(db, tenantId, field, now);
     if (week.receipts.length) {
-      const { error: recErr } = await db.from('receipts').insert(week.receipts.map(receiptRow));
+      const rows = withProductSales(week.receipts.map(receiptRow), products, field, now);
+      const { data: insertedReceipts, error: recErr } = await db.from('receipts').insert(rows).select('id, items, created_at');
       if (recErr) return { ok: false, error: `receipts: ${recErr.message}` };
+      await seedDemoProductLedger(db, tenantId, products, insertedReceipts || [], now);
     }
     // Last month, so "this month vs last month" and the month screen have something to show. NOT fatal: it is decoration, and a
     // failure here must never leave the demo half-seeded.
@@ -400,7 +422,7 @@ export async function resetDemoTenant(db: Db, field: DemoField, now: Date = new 
         client_id: a.client_id,
         client_name: a.name,
         rating: 5,
-        body: REVIEW_BODIES[i % REVIEW_BODIES.length],
+        body: reviewBodies(field)[i % reviewBodies(field).length],
         status: 'published',
       }));
       const { error: revErr } = await db.from('reviews').insert(reviewRows);
@@ -449,7 +471,17 @@ export async function resetDemoTenant(db: Db, field: DemoField, now: Date = new 
       if (designErr) return { ok: false, error: `designs: ${designErr.message}` };
     }
 
-    return { ok: true };
+    // ── The rest of the clinic (lib/demoSeedExtras.ts): gift vouchers, packages, signed forms, expenses, the WhatsApp log and
+    // queue, visit feedback. Each part is best-effort and never fails the reset. ──
+    await seedDemoExtras({
+      db, tenantId, field, now,
+      services: services.map((s: any) => ({ name: String(s.name || ''), price: Number(s.price) || 0, duration: Number(s.duration) || 60 })),
+      clientIds, nameOf: fullName, phoneOf: fakePhone,
+      appts: (insertedAppts || []) as any[],
+      feedbackAppts: pastAppts.slice(reviewAppts.length) as any[],
+    });
+
+    return notWiped.length ? { ok: true, notWiped } : { ok: true };
   } catch (err) {
     return { ok: false, error: err instanceof Error ? err.message : String(err) };
   }

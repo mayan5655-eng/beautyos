@@ -5,12 +5,12 @@
 //
 // ── THE CEILING: ONE CONSTANT, CHECK IT EVERY YEAR ─────────────────────────
 // The ceiling is set by law and CHANGES (it is updated by the Tax Authority, usually from January). Nothing else in the
-// repo or its docs held a value when this was written, so this is 120,000 ₪, the figure in use for 2025.
+// repo or its docs held a value when this was written, so this is 120,000 ₪ for 2025; updated 2026-12 to 122,833 ₪ for 2026 (kolzchut.org.il "עוסק פטור", confirmed by several guides).
 // לבדוק: confirm the current year's figure with an accountant or the Tax Authority (רשות המסים) every January, and change
 // it HERE only. The screen prints the value it used, so a stale number is visible rather than silent.
-export const VAT_EXEMPT_CEILING_NIS = 120_000; // לבדוק: verify every year
+export const VAT_EXEMPT_CEILING_NIS = 122_833; // לבדוק: verify every year
 /** The year VAT_EXEMPT_CEILING_NIS was taken for. Bump it together with the value. */
-export const VAT_EXEMPT_CEILING_CHECKED_FOR_YEAR = 2025;
+export const VAT_EXEMPT_CEILING_CHECKED_FOR_YEAR = 2026;
 
 /** "About 80%": the first, softer notice. */
 export const VAT_EXEMPT_WARN_RATIO = 0.8;

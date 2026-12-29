@@ -14,6 +14,8 @@
 // failed (the booking still held, no confirmation), or whose booking was cancelled in the app while the browser's fee detection never
 // arrived (no refund, no keep decision), is finished here. Every run looks at the deposits paid in the last two hours (a client waiting for
 // her confirmation), the :00 run of each hour at the last 60 days (a cancel can come long after the payment).
+//
+// The claim holds (lib/claimHold.ts, the Smart Gap Autopilot's 10-minute "אני רוצה" hold) are released here too, every run, Grow on or off.
 import { NextResponse } from 'next/server';
 import { isAuthorizedCron, cronUnauthorized } from '../../../../lib/cronAuth';
 import { markCronRun, withCronFinish } from '../../../../lib/cronHeartbeat.js';
@@ -25,6 +27,7 @@ import { moneyAlert } from '@/lib/moneyAlert.js';
 import { offerFreedHold } from '@/lib/waitlistRuntime';
 import { alertStuckRefunds, supabaseStuckRefunds } from '@/lib/grow/refundFollowups';
 import { admin } from '../_shared';
+import { releaseExpiredClaimHolds, supabaseHoldRepo } from '@/lib/claimHold';
 
 export const maxDuration = 60;
 
@@ -32,7 +35,8 @@ async function cronPost(request: Request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('grow-release-holds');
   const stuckRefunds = await checkStuckRefunds();
-  if (!growUiEnabled()) return NextResponse.json({ success: true, skipped: 'grow-off', stuckRefunds });
+  const claimHolds = await releaseClaimHolds();
+  if (!growUiEnabled()) return NextResponse.json({ success: true, skipped: 'grow-off', stuckRefunds, claimHolds });
   const deps = cancelDeps();
   if (!deps) return NextResponse.json({ success: true, skipped: 'not-configured' });
   try {
@@ -41,7 +45,7 @@ async function cronPost(request: Request) {
     if (r.released || r.confirmed || r.errors) console.log(`[grow] holds: ${JSON.stringify(r)}`);
     if (r.errors) await moneyAlert('grow:release-holds', 'some deposit holds could not be released', r, { key: 'errors' });
     const sweep = await runDepositSweep(deps, new Date());
-    return NextResponse.json({ success: true, ...r, stuckRefunds, sweep });
+    return NextResponse.json({ success: true, ...r, stuckRefunds, sweep, claimHolds });
   } catch (e) {
     // The consent table does not exist yet (add_grow_cancellation.sql not run): nothing to release.
     if (/does not exist|schema cache/i.test((e as Error)?.message || '')) return NextResponse.json({ success: true, skipped: 'tables-missing' });
@@ -49,6 +53,18 @@ async function cronPost(request: Request) {
     await moneyAlert('grow:release-holds', 'hold release run failed', null, { key: 'run' });
     return NextResponse.json({ success: false, error: 'internal' }, { status: 500 });
   }
+}
+
+/**
+ * The Smart Gap Autopilot's 10-minute claim holds (lib/claimHold.ts): a hold whose time ran out is cancelled by 'system_hold' and its
+ * offer can be claimed again. Runs whether or not the Grow screens are on (it has nothing to do with Grow). Never throws; before
+ * add_gap_autopilot_2026-12-28.sql runs it answers needs_migration and does nothing.
+ */
+async function releaseClaimHolds() {
+  if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.SUPABASE_SERVICE_ROLE_KEY) return { released: 0, skipped: 'not-configured' };
+  const r = await releaseExpiredClaimHolds({ repo: supabaseHoldRepo(admin()) });
+  if (r.released) console.log(`[claim-holds] released ${r.released}`);
+  return r;
 }
 
 /** Never throws: a failed sweep is itself alerted, and the run still answers. */

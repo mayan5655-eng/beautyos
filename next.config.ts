@@ -27,10 +27,13 @@ const supabaseHost = (() => {
 })();
 
 const nextConfig: NextConfig = {
+  // ffmpeg-static: kept external so its index.js resolves the binary next to itself in node_modules (bundled, __dirname would
+  // point into .next and the path would not exist). The binary is not a require(), so tracing would leave it out: it is
+  // listed for the one route that runs it below (~80 MB, inside the 250 MB unzipped function limit; no other route carries it).
   serverExternalPackages: ['@supabase/ssr', '@supabase/supabase-js', 'ffmpeg-static'],
 
   // "512 פרוטוקולים": the protocol files are read from disk by this one route (it checks the plan first), so they ship with it.
-  outputFileTracingIncludes: { '/api/reels/mp4': ['./node_modules/ffmpeg-static/ffmpeg'], '/api/advisor': ['./data/protocol-book/he/*.json', './data/protocol-book/en/*.json', './data/protocol-book/ar/*.json', './data/protocol-book/forms.json'], '/api/protocol-book/[id]': ['./data/protocol-book/**/*'], '/api/protocol-book/search': ['./data/protocol-book/**/*'], '/protocols/q/[slug]': ['./data/protocol-book/he/*.json', './data/protocol-book/forms.json'], '/protocols/ar/q/[slug]': ['./data/protocol-book/ar/*.json', './data/protocol-book/forms.json'], '/api/protocol-book/pdf': ['./data/protocol-book-pdf/*.pdf', './public/design-fonts/Assistant-600.ttf'] },
+  outputFileTracingIncludes: { '/api/protocol-book/[id]': ['./data/protocol-book/**/*'], '/api/protocol-book/search': ['./data/protocol-book/**/*'], '/api/advisor': ['./data/protocol-book/he/*.json', './data/protocol-book/ar/*.json', './data/protocol-book/en/*.json', './data/protocol-book/forms.json'], '/protocols/q/[slug]': ['./data/protocol-book/he/*.json', './data/protocol-book/forms.json'], '/protocols/ar/q/[slug]': ['./data/protocol-book/ar/*.json', './data/protocol-book/forms.json'], '/api/protocol-book/pdf': ['./data/protocol-book-pdf/*.pdf', './public/design-fonts/Assistant-600.ttf'], '/api/marketing/reel/convert': ['./node_modules/ffmpeg-static/ffmpeg', './node_modules/ffmpeg-static/index.js', './node_modules/ffmpeg-static/package.json'] },
 
   // The stylesheet is small (a few KB gzipped) and every page needs all of it
   // before first paint, so as a separate file it is nothing but a round trip

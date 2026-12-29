@@ -42,3 +42,15 @@ ok('the skin scanner never stores or logs the photo or the full report', () => {
 });
 
 console.log(`\n${n} passed`);
+
+// Stage 3, the part main did not have (2026-12-29 merge): share and canonical links fall back to kalmea.app, never the
+// *.vercel.app alias, and the WhatsApp routes use the one resolver instead of their own copy of the old literal.
+{
+  const raw = (p: string) => readFileSync(p, { encoding: 'utf8', raw: true } as never) as unknown as string;
+  assert.match(raw('lib/appUrl.ts'), /const FALLBACK = 'https:\/\/kalmea\.app';/);
+  for (const f of ['app/api/whatsapp-webhook/route.js', 'app/api/send-reminder-manual/route.js', 'app/api/skin-scan/link/route.js']) {
+    assert.doesNotMatch(raw(f), /beautyos-theta\.vercel\.app/, f);
+    assert.match(raw(f), /import \{ APP_URL \} from "[^"]*lib\/appUrl"/, f);
+  }
+  console.log('ok - links fall back to kalmea.app through lib/appUrl');
+}

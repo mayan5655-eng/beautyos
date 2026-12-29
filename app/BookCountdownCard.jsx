@@ -1,10 +1,11 @@
 "use client";
 // app/BookCountdownCard.jsx
-// The free month's last days: "עוד 3 ימים נפתחים לך 512 פרוטוקולים", with the continue button and a look at the book
+// The free month's last days: "עוד 3 ימים מסתיים חודש הניסיון" (map 2026-12-28 item 4: it used to say the book "opens" in 3 days,
+// as if by itself; it opens only with a paid plan or a bought book, lib/protocolBook.ts + app/api/protocol-book/access.ts), with the continue button and a look at the book
 // (lib/protocolBook.ts bookCountdownDays). In the app only, no WhatsApp and no email (owner decision 2026-10-18).
 // She can close it; closing is remembered on this phone, per business. Same look as app/TrialNudge.jsx.
 import { useEffect, useState } from "react";
-import { bookCountdownDays, bookCountdownStorageKey } from "@/lib/protocolBook";
+import { bookCountdownDays, bookCountdownStorageKey, SAMPLE_IDS, BOOK_COUNT } from "@/lib/protocolBook";
 import { continueUrl } from "./bookContinue";
 import { tr } from "@/lib/i18n/tr";
 
@@ -32,10 +33,10 @@ export default function BookCountdownCard({ plan, tenantId, suppress, onOpenBook
       style={{ maxWidth: 1180, margin: "0 auto 14px", display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", background: pcTint, border: `1px solid ${pc}55`, borderRadius: "var(--r-lg)", padding: "13px 16px" }}>
       <div style={{ flex: 1, minWidth: 200 }}>
         <p className="serif" style={{ fontSize: "var(--t-md)", fontWeight: 600, color: pcDeep, marginBottom: 3 }}>
-          {days === 3 ? tr("עוד 3 ימים נפתחים לך 512 פרוטוקולים") : tr("עוד יומיים נפתחים לך 512 פרוטוקולים")}
+          {days === 3 ? tr("עוד 3 ימים מסתיים חודש הניסיון") : tr("עוד יומיים מסתיים חודש הניסיון")}
         </p>
         <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.6 }}>
-          {tr("ממשיכים עם Kalmea, וכל הספר פתוח לך: פנים, פילינג, מכשירים, שעווה, ריסים, ציפורניים וגוף.")}
+          {tr("בחודש הניסיון פתוחים לך {0} פרוטוקולים לדוגמה. כשממשיכים עם Kalmea במנוי, נפתחים כל {1}: פנים, פילינג, מכשירים, שעווה, ריסים, ציפורניים וגוף.", [SAMPLE_IDS.length, BOOK_COUNT])}
         </p>
       </div>
       {url ? (

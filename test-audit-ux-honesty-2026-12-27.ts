@@ -65,7 +65,9 @@ await ok('MD-19: the small controls get a 44px hit area without a new look', () 
 await ok('LO-12: the help bubble does not cover the last card; phone numbers are isolated left to right', () => {
   const app = src('./app/beautyos.jsx');
   assert.match(app, /className="app-main" style=\{\{[^}]*padding:"28px 30px 80px"/);
-  assert.match(app, /ref=\{weekScrollRef\} style=\{\{[^}]*paddingBottom:64/);
+  // The week grid moved to app/WeekGrid.jsx (2026-12-28 performance pass) with its bottom padding.
+  assert.match(app, /<WeekGrid [^>]*scrollRef=\{weekScrollRef\}/);
+  assert.match(src('./app/WeekGrid.jsx'), /ref=\{scrollRef\} style=\{\{[^}]*paddingBottom: 64/);
   assert.match(app, /\{client\.phone&&<><bdi dir="ltr">\{fmtPhone\(client\.phone\)\}<\/bdi>/);
   assert.match(app, /\{lead\.phone&&<><bdi dir="ltr">\{fmtPhone\(lead\.phone\)\}<\/bdi>/);
   assert.ok(!/`\$\{fmtPhone\(/.test(app), 'no phone glued into a template string');

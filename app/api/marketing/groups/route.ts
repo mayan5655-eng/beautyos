@@ -40,6 +40,8 @@ export async function POST(request: NextRequest) {
 
     // Step 3: Load the REAL business profile (settings + branding + service_prices)
     const { data: tenantId } = await supabase.rpc('get_user_tenant_id')
+    // No business, no call (map 2026-12-28 round 2): with a null tenant the AI call ran with no monthly cap at all.
+    if (!tenantId) return NextResponse.json({ success: false, error: 'לא זוהה עסק' }, { status: 403 })
     const profile = await loadBusinessProfile(supabase, tenantId)
 
     // Step 4: Call AI to suggest groups (default 10)

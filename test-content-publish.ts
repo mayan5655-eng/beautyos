@@ -99,6 +99,8 @@ const base = () => ({
   ],
   publish_jobs: [] as Row[],
   publish_events: [] as Row[],
+  // Her publishing switch is on (the runner reads it again per job since map 2026-12-28 round 2).
+  settings: [{ tenant_id: T, automations: { feature_flags: { content_plan: true, content_publish_meta: true } } }] as Row[],
 });
 const deps = (db: any, meta: ReturnType<typeof fakeMeta>, extra: Partial<Parameters<typeof runDue>[0]> = {}) => {
   const notes: Array<{ title: string; body: string }> = [];

@@ -73,7 +73,9 @@ export const STUB_TABS = ['protocols', 'community'] as const;
  * one-tap door to a dead-end screen for every new tenant (2026-11-05 review, "broken or inconsistent" 2).
  * HIDDEN, NOT DELETED: a tenant who already turned it on keeps the tab AND the toggle, so she can turn it off again.
  */
-export const SETTINGS_TOGGLE_ONLY_WHEN_ON = ['protocols'] as const;
+// `community` joined it 2026-12-28 (map round 2): a stub with one write path, offered to every tenant as a toggle that opened a
+// half-built tab. Same rule as protocols: a tenant who already turned it on keeps the toggle, to turn it off.
+export const SETTINGS_TOGGLE_ONLY_WHEN_ON = ['protocols', 'community'] as const;
 /**
  * Tabs she can switch off herself (Settings -> אוטומציות -> מסכים נוספים).
  * On by default; only an explicit false hides one. Stored under
@@ -187,22 +189,21 @@ export function skinScanVisible(
  * automations.screens.legacy_campaign_texts (or feature_flags) shows it. Absent, false or malformed: hidden.
  */
 /**
- * The weekly content plan in the Content tab (docs/specs/content-publishing.md, stage 1).
- * Platform switch (stage 7, 2026-12-28): CONTENT_PLAN_ENABLED = "1" (server env, set on Vercel production + preview) turns it
- * on for every business; without it, it stays off unless a business has an explicit stored `true`. A stored `false` under
- * automations.feature_flags.content_plan (or the settings.feature_flags column) hides it for that business either way.
- * Read only on the server (the plan and items routes, the reminder cron); the screen renders nothing when they say off.
- * Automatic publishing (contentPublishVisible) is NOT opened by the env switch: it still needs its own explicit flag.
+ * The weekly content plan in the Content tab (docs/specs/content-publishing.md, stage 1). Off by default: an explicit
+ * stored `true` under automations.feature_flags.content_plan (or screens, or the settings.feature_flags column) shows it.
  */
 export function contentPlanVisible(settings: SettingsLike, env: string | undefined = process.env.CONTENT_PLAN_ENABLED): boolean {
-  const v = tenantFlags(settings).content_plan;
-  if (typeof v === 'boolean') return v;
-  return String(env ?? '').trim() === '1';
+  // Platform switch (owner decision 2026-12-28): CONTENT_PLAN_ENABLED = "1" turns the weekly plan on for every business, with no
+  // write to any business's settings. A business's own explicit false still hides it.
+  const own = tenantFlags(settings).content_plan;
+  if (own === false) return false;
+  return own === true || String(env ?? '').trim() === '1';
 }
 
 /** Automatic publishing of approved posts to Instagram and Facebook (stage 2). Off unless explicitly true; also needs content_plan. */
 export function contentPublishVisible(settings: SettingsLike): boolean {
-  return contentPlanVisible(settings) && tenantFlags(settings).content_publish_meta === true;
+  const f = tenantFlags(settings);
+  return f.content_plan === true && f.content_publish_meta === true;
 }
 
 /**

@@ -25,6 +25,8 @@ import Icon from "./Icon";
 import { PoweredBy } from "./PublicChrome";
 import PublicFooterLinks from "./PublicFooterLinks";
 import GiftVoucherLink from "./GiftVoucherLink";
+import { NextSlot, TreatmentQuiz } from "./PublicWow";
+import { quizAvailable } from "@/lib/treatmentQuiz";
 import { accentStyle } from "@/lib/theme";
 import { resolveBranding } from "@/lib/branding";
 import { logoSrc } from "@/lib/logoSrc";
@@ -34,9 +36,9 @@ import { useTr } from "@/lib/i18n/useTr";
 import { useLang } from "@/lib/i18n/react";
 import { dirOf, localeOf } from "@/lib/i18n/core";
 import {
-  DAYS_HE, displayPhone, fmtHour, googleInfo, hasRealHours, instagramHandle, israelClock,
-  mapsHref, openStatus, openStatusLabel, planMessage, telHref, todayHours, waHref, wazeHref,
-  facebookHref, publicPrice, type OpenStatus,
+  DAYS_HE, fmtHour, israelClock, openStatus, openStatusLabel, planMessage, todayHours, waHref,
+  publicContact, serviceMetaText, moneyText, gridLayout, firstShown, cleanMedia, cleanResultMedia,
+  type OpenStatus,
 } from "@/lib/publicLanding";
 
 type Service = { id?: string | number; name?: string; price?: number | string | null; duration?: number | string | null; description?: string | null; field?: string | null; active?: boolean | null };
@@ -80,14 +82,16 @@ function Stars({ value, size = 14 }: { value: number; size?: number }) {
   );
 }
 
-function Photo({ src, eager = false, sizes, style }: { src: string; eager?: boolean; sizes: string; style?: CSSProperties }) {
+// onFail: the picture did not load. A gallery or result tile then removes itself (the page drops that address), so a
+// visitor never sees an empty frame where her work should be. Without onFail (hero, portrait) a soft wash of her colour stays.
+function Photo({ src, eager = false, sizes, style, onFail }: { src: string; eager?: boolean; sizes: string; style?: CSSProperties; onFail?: (src: string) => void }) {
   const [bad, setBad] = useState(false);
   if (bad) return <div aria-hidden="true" style={{ ...style, background: "var(--pc-tint)" }} />;
   return (
     <div style={{ position: "relative", overflow: "hidden", ...style }}>
       <Image src={src} alt="" fill sizes={sizes} quality={75}
         preload={eager} fetchPriority={eager ? "high" : undefined} loading={eager ? undefined : "lazy"}
-        unoptimized={/\.svg(\?|$)/i.test(src)} onError={() => setBad(true)}
+        unoptimized={/\.svg(\?|$)/i.test(src)} onError={() => { setBad(true); onFail?.(src); }}
         style={{ objectFit: "cover", objectPosition: "center" }} />
     </div>
   );
@@ -204,7 +208,6 @@ export default function PublicLandingPage({
   const brand = useMemo(() => resolveBranding(settings), [settings]);
   // The visit's source (?src= / ?ref=), remembered so the booking page it leads to can record it (lib/bookingSource.ts).
   useEffect(() => { if (typeof window !== "undefined") rememberSource(tenantId, window.location.search); }, [tenantId]);
-  const rawBranding = (settings?.branding && typeof settings.branding === "object" ? settings.branding : {}) as Record<string, unknown>;
   const services = useMemo(
     () => (servicesIn || []).filter((s) => s && s.active !== false && String(s.name || "").trim()),
     [servicesIn]
@@ -255,17 +258,11 @@ export default function PublicLandingPage({
   const description = aboutShown
     ? (brand.welcomeMessage && brand.welcomeMessage !== brand.businessDescription ? brand.welcomeMessage : "")
     : brand.businessDescription || brand.welcomeMessage || "";
-  const arrivalNote = String(rawBranding.arrival_note || "").trim();
-  const fbHref = facebookHref(brand.facebook);
-  const waPhone = brand.whatsappNumber || settings?.business_phone || "";
-  const callPhone = settings?.business_phone || brand.whatsappNumber || "";
-  const phoneShown = displayPhone(callPhone);
-  const tel = telHref(callPhone);
+  // Every contact and location value comes from her own settings row, through one reader (lib/publicLanding.ts publicContact):
+  // no demo values, no defaults, nothing from another business. An empty field hides its line or button.
+  const contact = useMemo(() => publicContact(settings), [settings]);
+  const { arrivalNote, fbHref, waPhone, phoneShown, tel, address, google, igHandle, hoursKnown, navHref } = contact;
   const waBase = waHref(waPhone, planMessage(bizName, [], null, tr));
-  const address = brand.address || "";
-  const google = googleInfo(rawBranding);
-  const igHandle = instagramHandle(brand.instagram);
-  const hoursKnown = hasRealHours(settings);
   const week = hoursKnown ? normalizeBusinessHours(settings) : null;
   const status: OpenStatus | null = now ? openStatus(settings, now) : null;
   const today = now ? todayHours(settings, now) : null;
@@ -283,17 +280,27 @@ export default function PublicLandingPage({
         .filter((g) => g.items.length)
     : [{ key: "all", title: "", items: services }];
 
-  // Gallery: her uploads only (gallery + atmosphere photos), de-duplicated.
-  const gallery = Array.from(new Set([...(brand.gallery || []), ...(brand.clinicPhotos || [])])).filter(Boolean);
+  // Pictures that failed to load in this visit: their tiles leave the grid, and a section left with none hides itself.
+  const [broken, setBroken] = useState<string[]>([]);
+  const markBroken = useCallback((src: string) => setBroken((b) => (b.includes(src) ? b : [...b, src])), []);
+
+  // Gallery: her uploads only (gallery + atmosphere photos), loadable addresses, each once, never her logo again.
+  const gallery = cleanMedia([...(brand.gallery || []), ...(brand.clinicPhotos || [])], [brand.logoUrl])
+    .filter((src) => !broken.includes(src));
   const [galleryOpen, setGalleryOpen] = useState(false);
   const GALLERY_FIRST = 6;
-  const galleryShown = galleryOpen ? gallery : gallery.slice(0, GALLERY_FIRST);
+  const galleryFirst = firstShown(gallery.length, GALLERY_FIRST);
+  const galleryShown = galleryOpen ? gallery : gallery.slice(0, galleryFirst);
+  const galleryGrid = gridLayout(galleryShown.length, 3);
 
-  // Treatment results: published with a consent record (the database serves nothing else).
-  const results = (resultsIn || []).filter((r) => r && r.after);
+  // Treatment results: published with a consent record (the database serves nothing else), with a loadable photo.
+  const results = cleanResultMedia(resultsIn).filter((r) => !broken.includes(r.after));
   const RESULTS_FIRST = 4;
   const [resultsOpen, setResultsOpen] = useState(false);
-  const resultsShown = resultsOpen ? results : results.slice(0, RESULTS_FIRST);
+  // "One more result" behind a button is a tap for one photo: with one left over, all of them show.
+  const resultsFirst = firstShown(results.length, RESULTS_FIRST);
+  const resultsShown = resultsOpen ? results : results.slice(0, resultsFirst);
+  const resultsGrid = gridLayout(resultsShown.length, 2);
 
   // One viewer for both lists: which list and which item is open.
   const [viewer, setViewer] = useState<{ kind: "gallery" | "results"; index: number } | null>(null);
@@ -319,14 +326,13 @@ export default function PublicLandingPage({
   const reviewsAvg = reviews.length ? reviews.reduce((a, r) => a + Number(r.rating || 0), 0) / reviews.length : 0;
 
   const bookBase = `/book?t=${encodeURIComponent(tenantId)}`;
+  // The treatment the "next free slot" is for: the first line of her menu, or what the quiz just recommended (app/PublicWow.tsx).
+  const [slotService, setSlotService] = useState<Service | null>(null);
+  const onQuizPick = useCallback((x: unknown) => setSlotService(x as Service), []);
   const canBook = services.length > 0;
-  // A single picked treatment is carried into the booking flow (BookingPage
-  // preselects it from ?service= and opens straight on the date step).
-  const bookHref = picked.length === 1 ? `${bookBase}&service=${encodeURIComponent(picked[0])}` : bookBase;
   // Her main "book" buttons skip the second landing: one treatment opens straight on its dates, several land on
   // the list of treatments (2026-10-23 pass: three taps from her link to a calendar).
   const bookStart = services.length === 1 ? `${bookBase}&service=${encodeURIComponent(String(services[0].name))}` : `${bookBase}&go=services`;
-  const navHref = address ? wazeHref(address) : google?.url || "";
 
   const pickedServices = services.filter((s) => picked.includes(String(s.name)));
   const totalMin = pickedServices.reduce((a, s) => a + minutesOf(s), 0);
@@ -358,20 +364,26 @@ export default function PublicLandingPage({
       <style>{`
         .serif { font-family: var(--font-frank), 'Frank Ruhl Libre', serif; }
         .lp-wrap { width: 100%; max-width: 560px; margin: 0 auto; padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
-        .lp-sec { margin: 0 16px 28px; padding: 0; } /* globals.css .lp-sec is Kalmea's own landing (52-76px padding): reset, or every section here gets a wide empty band */
-        .lp-h2 { margin: 0 0 12px; font-size: var(--t-xl, 22px); font-weight: 700; line-height: 1.3; color: ${ink}; }
+        /* Kalmea's own homepage uses the same .lp-sec / .lp-h2 names in app/globals.css (52px, 76px on wide screens, of padding),
+           and they leaked onto her page: 36px side insets and a tall empty band between sections. Set here in full, so only these apply. */
+        .lp-sec { margin: 0 16px 36px; padding: 0; }
+        .lp-h2 { margin: 0 0 12px; font-size: var(--t-xl, 22px); font-weight: 700; line-height: 1.3; color: ${ink}; text-align: center; }
         .lp-card { background: ${surface}; border: 1px solid ${hair}; border-radius: var(--r-card, 18px); padding: 16px; box-shadow: var(--shadow-sm); }
         .lp-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: var(--r-full, 999px); font-family: inherit; font-size: var(--t-md, 16px); font-weight: 700; text-decoration: none; cursor: pointer; border: none; transition: transform .15s, filter .15s; -webkit-tap-highlight-color: transparent; }
         .lp-btn:active { transform: scale(.98); }
         .lp-primary { background: var(--pc); color: var(--pc-contrast, #fff); box-shadow: 0 10px 24px -14px var(--pc-shadow); }
         .lp-ghost { background: ${surface}; color: var(--pc-text); border: 1.5px solid var(--pc); }
-        .lp-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 6px 14px; border-radius: var(--r-full, 999px); border: 1.5px solid ${hair}; background: ${surface}; color: ${ink}; font-family: inherit; font-size: var(--t-sm, 15px); font-weight: 600; cursor: pointer; text-align: start; }
+        .lp-chips { display: grid; gap: 8px; }
+        .lp-chip { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; min-width: 0; min-height: 44px; padding: 6px 12px; border-radius: var(--r-full, 999px); border: 1.5px solid ${hair}; background: ${surface}; color: ${ink}; font-family: inherit; font-size: var(--t-sm, 15px); font-weight: 600; line-height: 1.25; cursor: pointer; text-align: center; overflow-wrap: anywhere; }
+        .lp-chip > svg { flex-shrink: 0; }
         .lp-chip[aria-pressed="true"] { background: var(--pc-tint); border-color: var(--pc); color: var(--pc-text); }
         .lp-link { color: var(--pc-text); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
         .lp-bar { position: fixed; inset-inline: 0; bottom: 0; z-index: 50; background: ${surface}; border-top: 1px solid ${hair}; box-shadow: 0 -8px 24px -18px rgba(0,0,0,.35); padding: 8px 10px calc(8px + env(safe-area-inset-bottom, 0px)); transform: translateY(110%); transition: transform .22s ease-out; }
         .lp-bar[data-shown="true"] { transform: none; }
         .lp-bar a { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 52px; border-radius: var(--r-md, 12px); text-decoration: none; font-size: var(--t-xs, 13px); font-weight: 700; color: var(--pc-text); background: var(--pc-tint); }
         .lp-bar a[data-primary="true"] { background: var(--pc); color: var(--pc-contrast, #fff); }
+        .lp-foot { text-align: center; padding: 20px 16px 0; margin-top: 8px; border-top: 1px solid ${hair}; }
+        .lp-foot .pub-powered { justify-content: center; margin: 0; min-height: 44px; }
         @media (prefers-reduced-motion: reduce) { .lp-bar, .lp-btn { transition: none; } }
       `}</style>
 
@@ -434,6 +446,7 @@ export default function PublicLandingPage({
                 {waBase && <a href={waBase} target="_blank" rel="noreferrer" className="lp-btn lp-ghost" style={{ flex: "1 1 140px", maxWidth: 220 }}><Icon name="whatsapp" size={18} /> {tr("וואטסאפ")}</a>}
               </div>
             )}
+            {canBook && <NextSlot tenantId={tenantId} settings={settings as Record<string, unknown>} service={slotService || services[0] || null} bookBase={bookBase} />}
           </div>
         </header>
 
@@ -453,29 +466,45 @@ export default function PublicLandingPage({
           </section>
         )}
 
-        {/* 3. PLAN YOUR TREATMENT - chips from her real menu build a WhatsApp message. */}
-        {services.length > 0 && (
+        {/* 2b. FIND YOUR TREATMENT - three taps, a result from her own menu (app/PublicWow.tsx). Hidden on a short menu. */}
+        {canBook && quizAvailable(services) && (
+          <Section id="quiz" title={tr("איזה טיפול מתאים לך?")}>
+            <TreatmentQuiz services={services} onPick={onQuizPick} bookBase={bookBase} />
+          </Section>
+        )}
+
+        {/* 3. PLAN YOUR TREATMENT - chips from her real menu build a WhatsApp message. Booking and a plain WhatsApp chat are the
+            hero's two buttons just above (and the sticky bar after them), so this card has ONE action of its own: send the
+            selection, shown once something is picked. Without a WhatsApp number the card has nothing to send and is not shown;
+            every treatment in the menu below still books on its own. */}
+        {services.length > 0 && waBase && (
           <Section id="plan" title={tr("מתכננות טיפול?")}>
             <div className="lp-card">
               <p style={{ margin: "0 0 12px", fontSize: "var(--t-sm, 15px)", color: ink2, lineHeight: 1.6 }}>
-                {tr("בחרי את הטיפולים שמעניינים אותך")}{waBase ? tr(", ונכין לך הודעה מוכנה לשלוח לנו בוואטסאפ") : ""}.
+                {tr("בחרי את הטיפולים שמעניינים אותך")}{tr(", ונכין לך הודעה מוכנה לשלוח לנו בוואטסאפ")}.
               </p>
-              {groups.map((g) => (
+              {groups.map((g) => {
+                const grid = gridLayout(g.items.length, 2);
+                return (
                 <div key={g.key} style={{ marginBottom: 10 }}>
                   {g.title && <p style={{ margin: "0 0 6px", fontSize: "var(--t-xs, 13px)", fontWeight: 700, color: ink2 }}>{g.title}</p>}
-                  <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
-                    {g.items.map((s) => {
+                  {/* Equal columns, and an odd last chip spans the row (lib/publicLanding.ts gridLayout): never one chip stranded. */}
+                  <div className="lp-chips" data-columns={grid.columns} style={{ gridTemplateColumns: `repeat(${grid.columns}, minmax(0, 1fr))` }}>
+                    {g.items.map((s, i) => {
                       const name = String(s.name);
                       const on = picked.includes(name);
+                      const wide = grid.spanLast && i === g.items.length - 1;
                       return (
-                        <button key={String(s.id ?? name)} type="button" className="lp-chip" aria-pressed={on} onClick={() => toggle(name)}>
-                          {on && <Icon name="check" size={14} />}{name}
+                        <button key={String(s.id ?? name)} type="button" className="lp-chip" aria-pressed={on} onClick={() => toggle(name)}
+                          style={wide ? { gridColumn: "1 / -1" } : undefined}>
+                          {on && <Icon name="check" size={14} />}<span>{name}</span>
                         </button>
                       );
                     })}
                   </div>
                 </div>
-              ))}
+                );
+              })}
 
               {isNails && (
                 <div style={{ marginTop: 6 }}>
@@ -497,20 +526,14 @@ export default function PublicLandingPage({
 
               {pickedServices.length > 0 && (totalMin > 0 || allPriced) && (
                 <p style={{ margin: "12px 0 0", fontSize: "var(--t-sm, 15px)", color: ink, fontWeight: 600 }}>
-                  {[totalMin > 0 ? tr("כ-{0} דק׳", [totalMin]) : "", allPriced ? publicPrice(totalPrice, localeOf(lang)) : ""].filter(Boolean).join(" · ")}
+                  {[totalMin > 0 ? tr("כ-{0} דק׳", [totalMin]) : "", allPriced ? moneyText(totalPrice, lang) : ""].filter(Boolean).join(" · ")}
                 </p>
               )}
 
-              {/* Only once she picked something: before that the same two buttons are already in the hero and in the bar. */}
-              {picked.length > 0 && (
-              <div style={{ display: "flex", flexDirection: "column", gap: 8, marginTop: 14 }}>
-                <a href={bookHref} className="lp-btn lp-primary" style={{ width: "100%" }}><Icon name="calendar" size={18} /> {tr("קביעת תור אונליין")}</a>
-                {planWa && (
-                  <a href={planWa} target="_blank" rel="noreferrer" className="lp-btn lp-ghost" style={{ width: "100%" }}>
-                    <Icon name="whatsapp" size={18} /> {tr("שליחת הבחירה בוואטסאפ")}
-                  </a>
-                )}
-              </div>
+              {picked.length > 0 && planWa && (
+                <a href={planWa} target="_blank" rel="noreferrer" className="lp-btn lp-primary" style={{ width: "100%", marginTop: 14 }}>
+                  <Icon name="whatsapp" size={18} /> {tr("שליחת הבחירה בוואטסאפ")}
+                </a>
               )}
             </div>
           </Section>
@@ -549,18 +572,21 @@ export default function PublicLandingPage({
         {/* 5. GALLERY - her own uploads. */}
         {gallery.length > 0 && (
           <Section title={tr("מהעבודות שלי")}>
-            {/* As many columns as there are photos, up to three, so one or two never leave empty cells. */}
-            <div style={{ display: "grid", gridTemplateColumns: `repeat(${Math.min(gallery.length, 3)}, minmax(0, 1fr))`, gap: 6, maxWidth: gallery.length === 1 ? 260 : undefined, margin: "0 auto" }}>
-              {galleryShown.map((src, i) => (
+            {/* Columns that divide the photos evenly where they can (lib/publicLanding.ts gridLayout); a lone last photo spans the row. */}
+            <div style={{ display: "grid", gridTemplateColumns: `repeat(${galleryGrid.columns}, minmax(0, 1fr))`, gap: 6, maxWidth: gallery.length === 1 ? 260 : undefined, margin: "0 auto" }}>
+              {galleryShown.map((src, i) => {
+                const wide = galleryGrid.spanLast && i === galleryShown.length - 1;
+                return (
                 <button key={src} type="button" onClick={() => setViewer({ kind: "gallery", index: i })} aria-label={tr("הגדלת תמונה {0} מתוך {1}", [i + 1, gallery.length])}
-                  style={{ display: "block", width: "100%", padding: 0, border: "none", cursor: "zoom-in", aspectRatio: "1 / 1", borderRadius: "var(--r-sm, 10px)", overflow: "hidden", background: "none" }}>
-                  <Photo src={src} sizes={gallery.length === 1 ? "260px" : "(max-width: 560px) 50vw, 280px"} style={{ width: "100%", height: "100%" }} />
+                  style={{ display: "block", width: "100%", padding: 0, border: "none", cursor: "zoom-in", aspectRatio: wide ? "2 / 1" : "1 / 1", gridColumn: wide ? "1 / -1" : undefined, borderRadius: "var(--r-sm, 10px)", overflow: "hidden", background: "none" }}>
+                  <Photo src={src} onFail={markBroken} sizes={gallery.length === 1 ? "260px" : wide ? "(max-width: 560px) 100vw, 528px" : "(max-width: 560px) 50vw, 280px"} style={{ width: "100%", height: "100%" }} />
                 </button>
-              ))}
+                );
+              })}
             </div>
-            {gallery.length > GALLERY_FIRST && (
-              <button type="button" onClick={() => setGalleryOpen((o) => !o)} className="lp-btn lp-ghost" style={{ display: "flex", margin: "12px auto 0", minHeight: 40 }}>
-                {galleryOpen ? tr("הצגת פחות") : (gallery.length - GALLERY_FIRST === 1 ? tr("עוד תמונה אחת") : tr("עוד {0} תמונות", [gallery.length - GALLERY_FIRST]))}
+            {gallery.length > galleryFirst && (
+              <button type="button" onClick={() => setGalleryOpen((o) => !o)} className="lp-btn lp-ghost" style={{ display: "flex", margin: "12px auto 0", minHeight: 44 }}>
+                {galleryOpen ? tr("הצגת פחות") : tr("עוד {0} תמונות", [gallery.length - galleryFirst])}
               </button>
             )}
           </Section>
@@ -569,21 +595,42 @@ export default function PublicLandingPage({
         {/* RESULTS - real client photos she published with consent. Tap to compare before and after. */}
         {results.length > 0 && (
           <Section title={tr("תוצאות אמיתיות")}>
-            <div style={{ display: "grid", gridTemplateColumns: `repeat(${Math.min(results.length, 2)}, minmax(0, 1fr))`, gap: 8, maxWidth: results.length === 1 ? 280 : undefined, margin: "0 auto" }}>
-              {resultsShown.map((r, i) => (
-                <button key={r.id || i} type="button" onClick={() => setViewer({ kind: "results", index: i })}
+            {/* The first result that has a before photo, as a live slider right on the page: drag to compare. Every result here was
+                published with a consent record (get_public_results serves nothing else), which the line under it says. */}
+            {(() => {
+              const lead = results.find((r) => r.before);
+              if (!lead || !lead.before) return null;
+              return (
+                <figure data-testid="inline-before-after" style={{ margin: "0 auto 12px", maxWidth: 420 }}>
+                  <div style={{ borderRadius: "var(--r-card, 18px)", overflow: "hidden", aspectRatio: "1 / 1", position: "relative" }}>
+                    <BeforeAfter before={lead.before} after={lead.after} />
+                  </div>
+                  <figcaption style={{ marginTop: 6, textAlign: "center", fontSize: "var(--t-xs, 13px)", color: ink2 }}>
+                    {[lead.serviceName, tr("גררי לראות לפני ואחרי"), tr("פורסם בהסכמת הלקוחה")].filter(Boolean).join(" · ")}
+                  </figcaption>
+                </figure>
+              );
+            })()}
+            <div style={{ display: "grid", gridTemplateColumns: `repeat(${resultsGrid.columns}, minmax(0, 1fr))`, gap: 8, maxWidth: results.length === 1 ? 280 : undefined, margin: "0 auto" }}>
+              {resultsShown.map((r, i) => {
+                const wide = resultsGrid.spanLast && i === resultsShown.length - 1;
+                return (
+                <button key={r.id || r.after} type="button" onClick={() => setViewer({ kind: "results", index: i })}
                   aria-label={tr("תוצאה {0} מתוך {1}{2}", [i + 1, results.length, r.serviceName ? ": " + r.serviceName : ""])}
-                  style={{ position: "relative", display: "block", width: "100%", padding: 0, border: "none", cursor: "zoom-in", aspectRatio: "1 / 1", borderRadius: "var(--r-sm, 10px)", overflow: "hidden", background: "none" }}>
-                  <Photo src={r.after} sizes="(max-width: 560px) 50vw, 280px" style={{ position: "absolute", inset: 0 }} />
+                  style={{ position: "relative", display: "block", width: "100%", padding: 0, border: "none", cursor: "zoom-in", aspectRatio: wide ? "2 / 1" : "1 / 1", gridColumn: wide ? "1 / -1" : undefined, borderRadius: "var(--r-sm, 10px)", overflow: "hidden", background: "none" }}>
+                  <Photo src={r.after} onFail={markBroken} sizes={wide ? "(max-width: 560px) 100vw, 528px" : "(max-width: 560px) 50vw, 280px"} style={{ position: "absolute", inset: 0 }} />
                   <span aria-hidden="true" style={{ position: "absolute", insetInline: 0, bottom: 0, padding: "18px 8px 6px", background: "linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.55))", color: "#fff", fontSize: 13, fontWeight: 700, textAlign: "start" }}>
-                    {[r.serviceName, r.before ? tr("לפני") + " · " + tr("אחרי") : ""].filter(Boolean).join(" · ")}
+                    {/* One translatable phrase (map 2026-12-28 round 4), each part in its own bidi run so a service name in Latin never reorders the line. */}
+                    {r.serviceName && <bdi>{r.serviceName}</bdi>}{r.serviceName && r.before ? " · " : ""}{r.before && <bdi>{tr("לפני ואחרי")}</bdi>}
                   </span>
                 </button>
-              ))}
+                );
+              })}
             </div>
-            {results.length > RESULTS_FIRST && (
-              <button type="button" onClick={() => setResultsOpen((o) => !o)} className="lp-btn lp-ghost" style={{ display: "flex", margin: "12px auto 0", minHeight: 40 }}>
-                {resultsOpen ? tr("הצגת פחות") : (results.length - RESULTS_FIRST === 1 ? tr("עוד תוצאה אחת") : tr("עוד {0} תוצאות", [results.length - RESULTS_FIRST]))}
+            {/* firstShown() never leaves exactly one behind the button, so it always says two or more. */}
+            {results.length > resultsFirst && (
+              <button type="button" onClick={() => setResultsOpen((o) => !o)} className="lp-btn lp-ghost" style={{ display: "flex", margin: "12px auto 0", minHeight: 44 }}>
+                {resultsOpen ? tr("הצגת פחות") : tr("עוד {0} תוצאות", [results.length - resultsFirst])}
               </button>
             )}
           </Section>
@@ -641,7 +688,7 @@ export default function PublicLandingPage({
                     {g.title && <p style={{ margin: "0 0 8px", fontSize: "var(--t-xs, 13px)", fontWeight: 700, color: ink2 }}>{g.title}</p>}
                     <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 10 }}>
                       {withPhoto.map((s, i) => {
-                        const meta = [minutesOf(s) ? tr("{0} דק׳", [minutesOf(s)]) : "", publicPrice(priceOf(s), localeOf(lang))].filter(Boolean).join(" · ");
+                        const meta = serviceMetaText(s, lang, tr);
                         // An odd last card spans both columns, so the grid never ends on an empty cell.
                         const wide = withPhoto.length % 2 === 1 && i === withPhoto.length - 1;
                         return (
@@ -664,7 +711,7 @@ export default function PublicLandingPage({
               <div className="lp-card" style={{ padding: "4px 16px" }}>
                 {g.title && !withPhoto.length && <p style={{ margin: "12px 0 0", fontSize: "var(--t-xs, 13px)", fontWeight: 700, color: ink2 }}>{g.title}</p>}
                 {plain.map((s, i) => {
-                  const meta = [minutesOf(s) ? tr("{0} דק׳", [minutesOf(s)]) : "", publicPrice(priceOf(s), localeOf(lang))].filter(Boolean).join(" · ");
+                  const meta = serviceMetaText(s, lang, tr);
                   return (
                     <a key={String(s.id ?? s.name)} href={`${bookBase}&service=${encodeURIComponent(String(s.name))}`}
                       style={{ display: "flex", alignItems: "center", gap: 10, padding: "12px 0", borderTop: i === 0 && (!g.title || withPhoto.length > 0) ? "none" : "1px solid " + hair, textDecoration: "none", color: ink }}>
@@ -714,8 +761,8 @@ export default function PublicLandingPage({
                     </p>
                   )}
                   <div style={{ display: "flex", gap: 8, marginTop: 10 }}>
-                    <a href={mapsHref(address)} target="_blank" rel="noreferrer" className="lp-btn lp-ghost" style={{ flex: 1, minHeight: 42 }}>Google Maps</a>
-                    <a href={wazeHref(address)} target="_blank" rel="noreferrer" className="lp-btn lp-ghost" style={{ flex: 1, minHeight: 42 }}>Waze</a>
+                    {contact.mapsUrl && <a href={contact.mapsUrl} target="_blank" rel="noreferrer" className="lp-btn lp-ghost" style={{ flex: 1, minHeight: 44 }}>Google Maps</a>}
+                    {contact.wazeUrl && <a href={contact.wazeUrl} target="_blank" rel="noreferrer" className="lp-btn lp-ghost" style={{ flex: 1, minHeight: 44 }}>Waze</a>}
                   </div>
                 </div>
               )}
@@ -730,8 +777,8 @@ export default function PublicLandingPage({
           </Section>
         )}
 
-        <footer style={{ textAlign: "center", padding: "8px 16px 0" }}>
-          <PoweredBy />
+        <footer className="lp-foot">
+          <PoweredBy lang={lang} />
           <PublicFooterLinks lang={lang} />
         </footer>
       </div>

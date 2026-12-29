@@ -6,6 +6,12 @@
 //
 // GET  /api/claim?token=...  -> details + this recipient's current outcome
 // POST /api/claim { token }  -> race-safe claim ("first valid click wins")
+//
+// Smart Gap Autopilot offers (token prefix 'ga', lib/claimHold.ts) take two steps instead of one:
+// POST { token }                    -> "אני רוצה": the slot is HELD for her for 10 minutes (a pending appointment, the deposit hold's
+//                                      own representation, so the database refuses any clashing booking: 23P01 = SLOT_GONE_HE)
+// POST { token, action: "confirm" } -> "אישור": the hold becomes her appointment in one guarded update (pending and not expired)
+// Every other claim link (the waiting list, the "offer it?" card) keeps the one-tap claim below, unchanged.
 
 import { minutesUntilIsrael } from "@/lib/ownerQuestions";
 import { NextRequest, NextResponse, after } from "next/server";
@@ -23,6 +29,7 @@ import { publicBookingPolicy } from "../grow/_claimPolicy";
 import { resolveScope, claimSlotOk, SLOT_GONE_HE } from "@/lib/teamGuard";
 import { isMissingColumnError } from "@/lib/pgError";
 import type { Staff } from "@/lib/team";
+import { isHoldToken, placeHold, confirmHold, releaseExpiredClaimHolds, supabaseHoldRepo, CLAIM_HOLD_MINUTES } from "@/lib/claimHold";
 
 // PR #39 security review: the claim books CONFIRMED in one tap, so a service the public booking page would book only with her
 // cancellation policy or a deposit (lib/claimGuard.ts, the booking route's own predicate) is refused here (claimGate), whoever
@@ -55,6 +62,36 @@ function stateOf(offer: { status: string; expires_at: string }): string {
   return "taken";
 }
 
+// The price and the buffer for a claimed slot, from HER menu at claim time: slot_offers carries no price, and the client controls
+// nothing here. Best-effort: an unfindable service books at 0 rather than failing the claim.
+// Her buffer after this treatment (lib/serviceBuffer.ts) is stored on the row so appointments_no_overlap keeps it free
+// (lib/apptBuffer.ts). select("*") so the read works before and after add_service_buffer_2026-11-05.sql; a failed
+// read means the business default, and a failed settings read means 0, which is today's behaviour.
+async function serviceTerms(supabase: ReturnType<typeof admin>, tenantId: string, service: string | null): Promise<{ price: number; buffer: number }> {
+  let claimPrice = 0;
+  let claimBufferDefault = 0;
+  try {
+    const { data: st } = await supabase.from("settings").select("branding").eq("tenant_id", tenantId).maybeSingle();
+    claimBufferDefault = businessBufferDefault(st?.branding);
+  } catch { /* 0: the booking is not refused over a buffer it could not read */ }
+  let claimBuffer = claimBufferDefault;
+  if (service) {
+    // Every row of that name, not maybeSingle(): an archived namesake next to the active service made maybeSingle() error and
+    // return null, so the claim stored the business default instead of the active service's buffer (Vercel review 2026-11-08).
+    // The active row wins for the price, and bufferLookup already prefers active rows for the buffer.
+    const { data: svcRows } = await supabase
+      .from("service_prices")
+      .select("*")
+      .eq("tenant_id", tenantId)
+      .eq("name", service);
+    const rows = Array.isArray(svcRows) ? svcRows : [];
+    const svc = rows.find((r) => r && r.active !== false) || rows[0] || null;
+    if (svc && Number.isFinite(Number(svc.price))) claimPrice = Number(svc.price);
+    claimBuffer = bufferLookup(rows, claimBufferDefault)({ service });
+  }
+  return { price: claimPrice, buffer: claimBuffer };
+}
+
 // Look up the offer + the tenant's business name for display.
 async function loadOffer(supabase: ReturnType<typeof admin>, token: string) {
   const { data: offer } = await supabase
@@ -85,9 +122,13 @@ export async function GET(request: NextRequest) {
   if (!loaded) return NextResponse.json({ state: "invalid" });
 
   const { offer, businessName, primaryColor, contact, language } = loaded;
+  // A gap offer she is holding right now (lib/claimHold.ts): the page shows "אישור" and the time left, not "אני רוצה" again.
+  const held = isHoldToken(token) && stateOf(offer) === "available" ? await liveHoldOf(supabase, token) : null;
   return NextResponse.json({
     language,
-    state: stateOf(offer),
+    state: held ? "held" : stateOf(offer),
+    holdExpiresAt: held,
+    holdMinutes: isHoldToken(token) ? CLAIM_HOLD_MINUTES : undefined,
     service: offer.service,
     slotDate: offer.slot_date,
     slotHour: offer.slot_hour,   // kept for older clients
@@ -148,11 +189,21 @@ export async function POST(request: NextRequest) {
       if (scope.kind === "staff") {
         const sm = startMinute({ start_minute: pre.offer.slot_start_minute, hour: pre.offer.slot_hour });
         const dur = Number((so.data as { duration?: unknown }).duration) > 0 ? Number((so.data as { duration?: unknown }).duration) : 60;
-        if (sm === null || !(await claimSlotOk(supabase, String(pre.offer.tenant_id), scope.staff, { date: String(pre.offer.slot_date), start: sm, duration: dur, service: pre.offer.service || null }))) return gone();
+        // A gap offer she already holds (lib/claimHold.ts): her own hold fills that slot, so the free-slot check is skipped for a second
+        // tap or the confirm. The hold was checked by the database when it was made.
+        const ownHold = isHoldToken(token) ? await liveHoldOf(supabase, token) : null;
+        // An expired hold (anyone's) is freed first, so it never reads as busy here.
+        if (!ownHold && isHoldToken(token)) await releaseExpiredClaimHolds({ repo: supabaseHoldRepo(supabase), tenantId: String(pre.offer.tenant_id) });
+        if (!ownHold) {
+          if (sm === null || !(await claimSlotOk(supabase, String(pre.offer.tenant_id), scope.staff, { date: String(pre.offer.slot_date), start: sm, duration: dur, service: pre.offer.service || null }))) return gone();
+        }
         claimStaff = scope.staff;
       }
     }
   }
+
+  // A Smart Gap Autopilot offer: hold for 10 minutes, then confirm (lib/claimHold.ts). Only these tokens; nothing below runs for them.
+  if (isHoldToken(token)) return holdOrConfirm(supabase, token, body?.action === "confirm" ? "confirm" : "hold", claimStaff);
 
   // Race-safe claim: only a still-'sent', not-yet-expired row flips to 'claimed'.
   // If two recipients of the SAME slot click together, both pass this WHERE (they
@@ -201,33 +252,7 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ state: "error" }, { status: 500 });
   }
 
-  // The price comes from HER menu at claim time - slot_offers does not carry
-  // one, and the client controls nothing here. Best-effort: an unfindable
-  // service books at 0 rather than failing the claim.
-  let claimPrice = 0;
-  // Her buffer after this treatment (lib/serviceBuffer.ts), stored on the row so appointments_no_overlap keeps it free
-  // (lib/apptBuffer.ts). select("*") so the read works before and after add_service_buffer_2026-11-05.sql; a failed
-  // read means the business default, and a failed settings read means 0, which is today's behaviour.
-  let claimBufferDefault = 0;
-  try {
-    const { data: st } = await supabase.from("settings").select("branding").eq("tenant_id", claimed.tenant_id).maybeSingle();
-    claimBufferDefault = businessBufferDefault(st?.branding);
-  } catch { /* 0: the booking is not refused over a buffer it could not read */ }
-  let claimBuffer = claimBufferDefault;
-  if (claimed.service) {
-    // Every row of that name, not maybeSingle(): an archived namesake next to the active service made maybeSingle() error and
-    // return null, so the claim stored the business default instead of the active service's buffer (Vercel review 2026-11-08).
-    // The active row wins for the price, and bufferLookup already prefers active rows for the buffer.
-    const { data: svcRows } = await supabase
-      .from("service_prices")
-      .select("*")
-      .eq("tenant_id", claimed.tenant_id)
-      .eq("name", claimed.service);
-    const rows = Array.isArray(svcRows) ? svcRows : [];
-    const svc = rows.find((r) => r && r.active !== false) || rows[0] || null;
-    if (svc && Number.isFinite(Number(svc.price))) claimPrice = Number(svc.price);
-    claimBuffer = bufferLookup(rows, claimBufferDefault)({ service: claimed.service });
-  }
+  const { price: claimPrice, buffer: claimBuffer } = await serviceTerms(supabase, claimed.tenant_id, claimed.service);
 
   const booked = await bookAppointmentSlot(supabase, {
     tenant_id: claimed.tenant_id,
@@ -331,4 +356,73 @@ export async function POST(request: NextRequest) {
     slotTime: fmtTime(claimedStart),  // "14:30"
     clientName: claimed.client_name,
   });
+}
+
+
+// ── the gap offer's hold (lib/claimHold.ts) ─────────────────────────────────────────────────────────────────────────────────────
+
+/** The expiry of the live hold this gap offer has, or null. Never throws: an unreadable hold reads as none. */
+async function liveHoldOf(supabase: ReturnType<typeof admin>, token: string): Promise<string | null> {
+  try {
+    const repo = supabaseHoldRepo(supabase);
+    const o = await repo.offer(token);
+    if (!o?.hold_appointment_id) return null;
+    const h = await repo.hold(o.tenant_id, o.hold_appointment_id);
+    return h && h.confirmation_status === "pending" && h.hold_expires_at && new Date(h.hold_expires_at).getTime() > Date.now() ? h.hold_expires_at : null;
+  } catch { return null; }
+}
+
+async function holdOrConfirm(supabase: ReturnType<typeof admin>, token: string, action: "hold" | "confirm", claimStaff: Staff | null) {
+  const repo = supabaseHoldRepo(supabase);
+  try {
+    if (action === "hold") {
+      const offer = await repo.offer(token);
+      if (!offer) return NextResponse.json({ state: "invalid" });
+      // An expired hold of this business frees its slot first, so it never blocks a claim (the 5-minute cron does the rest).
+      await releaseExpiredClaimHolds({ repo, tenantId: offer.tenant_id });
+      const terms = await serviceTerms(supabase, offer.tenant_id, offer.service);
+      const r = await placeHold({ repo, token, booking: { price: terms.price, buffer: terms.buffer, staffId: claimStaff && !claimStaff.is_owner ? claimStaff.id : null } });
+      if (r.state === "held") return NextResponse.json({ state: "held", holdExpiresAt: r.holdExpiresAt, holdMinutes: CLAIM_HOLD_MINUTES });
+      if (r.state === "taken") return NextResponse.json({ state: "taken", message: r.message });
+      if (r.state === "error") return NextResponse.json({ state: "error", message: TRY_AGAIN_HE }, { status: 503 });
+      const loaded = await loadOffer(supabase, token);
+      return NextResponse.json({ state: loaded ? stateOf(loaded.offer) : "invalid" });
+    }
+
+    const r = await confirmHold({ repo, token });
+    if (r.state === "hold_expired") {
+      // The 10 minutes ran out (or she never held it): the offer may still be open, so the page offers "אני רוצה" again.
+      const loaded = await loadOffer(supabase, token);
+      return NextResponse.json({ state: loaded ? stateOf(loaded.offer) : "invalid", holdExpired: true });
+    }
+    if (r.state !== "won") {
+      const loaded = await loadOffer(supabase, token);
+      return NextResponse.json({ state: loaded ? stateOf(loaded.offer) : "invalid" });
+    }
+    const o = r.offer;
+    const start = startMinute({ start_minute: o.slot_start_minute, hour: o.slot_hour });
+    if (!r.already && start !== null) {
+      // The same confirmation and owner alert as the one-tap claim (lib/bookingNotify), after the response.
+      try {
+        const { data: settingsRow } = await supabase.from("settings").select("business_name, business_phone, therapist_name, branding, automations").eq("tenant_id", o.tenant_id).maybeSingle();
+        if (o.phone) {
+          const phone = o.phone;
+          after(() => sendBookingNotifications({
+            settingsRow, tenantId: o.tenant_id, appointmentId: r.appointmentId, name: o.client_name || "לקוחה", phone,
+            service: o.service || "תור", date: o.slot_date, startMinute: start, duration: Number(o.duration) > 0 ? Number(o.duration) : 60, source: "gap_fill_claim",
+          }).catch((e) => console.error("[claim] gap notifications failed:", e instanceof Error ? e.message : String(e))));
+        }
+      } catch (e) {
+        console.error("[claim] gap notifications failed:", e instanceof Error ? e.message : String(e));
+      }
+      // Her other candidates' links for this slot are retired (best effort).
+      await supabase.from("slot_offers").update({ status: "superseded" })
+        .eq("tenant_id", o.tenant_id).eq("slot_date", o.slot_date).eq("slot_start_minute", start).eq("status", "sent");
+    }
+    return NextResponse.json({ state: "won", service: o.service, slotDate: o.slot_date, slotHour: o.slot_hour, slotTime: fmtTime(start), clientName: o.client_name });
+  } catch (e) {
+    const msg = e instanceof Error ? e.message : String(e);
+    console.error("[claim] gap hold failed:", msg);
+    return NextResponse.json({ state: "error", message: TRY_AGAIN_HE }, { status: 503 });
+  }
 }

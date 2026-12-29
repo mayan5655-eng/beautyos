@@ -18,13 +18,14 @@ import Icon from '../Icon';
 import Sheet from '../Sheet';
 import Spinner from '../Spinner';
 import SaveShare from './SaveShare';
+import ReelMp4Convert from './ReelMp4Convert';
+import { isDemoTenantId } from '@/lib/demoTenants';
 import { resizeImage, IMAGE_PRESETS, COULD_NOT_SHRINK_HE } from '@/lib/imageResize';
 import { accentStyle, DEFAULT_ACCENT } from '@/lib/theme';
 import { businessFieldsOf } from '@/lib/businessFields';
 import { instagramHandle } from '@/lib/design/mapBranding';
 import { mediaKind, ownMediaProblem, roomFor, planOwnReel, defaultCaptions, defaultHeadline, canBeforeAfter, ownReelUse, ownReelCaption, CAPTION_MAX, HEADLINE_MAX, MAX_ITEMS } from '@/lib/design/ownReel';
 import { probeVideo, loadLook, renderOwnReel } from './ownReelDraw';
-import { ensureMp4 } from './reelToMp4';
 
 const btn = { padding: '12px 16px', fontSize: 'var(--t-sm)', width: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8, minHeight: 46 };
 const solid = { ...btn, background: 'var(--pc-grad)', color: 'var(--pc-contrast)' };
@@ -123,9 +124,7 @@ export default function OwnReel({ open, onClose, settings, toast, readOnly = fal
         canvas: canvasRef.current, plan, items, captions: items.map(wordsFor), headline: head, look, musicUrl: music?.url || null,
         onProgress: (p) => setProgress(Math.round(p * 100)), onStatus: setStatus, shouldStop: () => left,
       });
-      // WebM (a browser without WebCodecs) -> MP4 on the server, so Instagram and WhatsApp take it (stage 6).
-      const fin = await ensureMp4(blob, ext, setStatus);
-      setOut({ blob: fin.blob, ext: fin.ext, url: URL.createObjectURL(fin.blob) });
+      setOut({ blob, ext, url: URL.createObjectURL(blob) });
       toast?.('הרילס מוכן');
     } catch (e) {
       const msg = String(e?.message || e || '');
@@ -224,7 +223,9 @@ export default function OwnReel({ open, onClose, settings, toast, readOnly = fal
             <>
               <video src={out.url} controls playsInline data-testid="own-reel-video" style={{ width: '100%', maxWidth: 240, margin: '0 auto', borderRadius: 'var(--r-sm)', display: 'block', background: '#000', aspectRatio: '9 / 16' }} />
               <button type="button" onClick={() => setSharing(true)} data-testid="own-reel-share" className="primary-btn" style={solid}><Icon name="share" size={14} /> שמירה ושיתוף הרילס</button>
-              {out.ext !== 'mp4' && <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-2)', lineHeight: 1.6, margin: 0 }}>הדפדפן הזה שומר את הסרטון בפורמט שאינסטגרם לא מקבלת. כדי לקבל קובץ שאפשר להעלות, הכיני את הרילס בכרום מעודכן או בספארי.</p>}
+              {/* A webm is converted to an Instagram mp4 on the server (ReelMp4Convert); the mp4 then replaces it here. */}
+              <ReelMp4Convert video={out} tenantId={settings?.tenant_id || null} demo={isDemoTenantId(settings?.tenant_id)} readOnly={!!readOnly} seconds={seconds} toast={toast}
+                onConverted={(mp4) => setOut((o) => { if (o) URL.revokeObjectURL(o.url); return { blob: mp4, ext: 'mp4', url: URL.createObjectURL(mp4) }; })} />
               <label style={{ display: 'grid', gap: 4, fontSize: 'var(--t-xs)', color: 'var(--ink-2)' }}>
                 הטקסט לפוסט (אפשר לערוך)
                 <textarea value={text} onChange={(e) => setCaption(e.target.value)} rows={4} data-testid="own-reel-post-text" style={{ ...field, lineHeight: 1.6, resize: 'vertical' }} />

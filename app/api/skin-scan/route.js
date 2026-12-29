@@ -9,13 +9,12 @@
 
 import { createClient } from "@supabase/supabase-js";
 import { tenantIsBlocked } from "@/lib/tenantActive";
-import { skinScanVisible } from "@/lib/featureFlags";
-import { loadFlagSettings } from "@/lib/flagSettings";
 import Anthropic from "@anthropic-ai/sdk";
 import { trackedCreate } from "@/lib/ai/usage";
 import { checkIpLimit, checkTenantLimit } from "@/lib/rateLimit";
 import { verifyScanLink, signScanReport, bindingFromCookieHeader, newScanBinding, scanBindingSetCookie } from "@/lib/scanToken";
-import { checkScanPayload, hasForeignScript, admitScan } from "@/lib/skinScanGuard";
+import { checkScanPayload, hasForeignScript, admitScan, checkScanConsent, SCAN_OFF_HE } from "@/lib/skinScanGuard";
+import { skinScanVisible } from "@/lib/featureFlags";
 import { createClient as createSessionClient } from "@/lib/supabase/server";
 import { getQuotaStatus } from "@/lib/skinScanQuota";
 import { ACTIVE_OR_NULL } from "@/lib/serviceActive";
@@ -81,11 +80,14 @@ export async function POST(request) {
     const ipLimited = checkIpLimit(request, "skin-scan");
     if (ipLimited) return ipLimited;
 
-    const { image, mediaType, tenantId, s: signature } = await request.json();
+    const { image, mediaType, tenantId, s: signature, consent, adult } = await request.json();
 
     // 2. Shape and size, then WHO. No I/O until a signature has failed.
     const shape = checkScanPayload({ image, mediaType, tenantId });
     if (!shape.ok) return Response.json({ success: false, error: shape.error }, { status: shape.status });
+    // 2a. Consent, on the server (map 2026-12-28 round 2): 18+ and agreement to a cosmetic analysis, before anything is spent.
+    const agreed = checkScanConsent({ consent, adult });
+    if (!agreed.ok) return Response.json({ success: false, code: agreed.reason, error: agreed.error }, { status: agreed.status });
 
     const signed = verifyScanLink(tenantId, signature);
     let sessionTenantId = null;
@@ -106,6 +108,16 @@ export async function POST(request) {
       return Response.json({ success: false, error: admitted.error }, { status: admitted.status });
     }
 
+    // 2b. Her scanner is switched on (lib/featureFlags.ts skinScanVisible: her own toggle, else her fields include cosmetics).
+    //     Before this, a nails-only business's signed link still ran a paid scan. Unreadable settings fall through: the
+    //     monthly quota below is the spend guard and fails closed on its own.
+    {
+      const { data: st, error: stErr } = await supabase.from("settings").select("automations, business_fields").eq("tenant_id", tenantId).maybeSingle();
+      if (!stErr && st && !skinScanVisible(st)) {
+        return Response.json({ success: false, code: "scan_off", error: SCAN_OFF_HE }, { status: 403 });
+      }
+    }
+
     // 3. Per-tenant burst limit. Still no I/O.
     const tenantLimited = checkTenantLimit(tenantId, "skin-scan");
     if (tenantLimited) return tenantLimited;
@@ -114,16 +126,6 @@ export async function POST(request) {
     //     spend. Fails open like every billing check (lib/tenantActive).
     if (await tenantIsBlocked(supabase, tenantId)) {
       return Response.json({ success: false, code: "business_paused", error: "הסורק לא זמין כרגע. אפשר לפנות לעסק ישירות בוואטסאפ או בטלפון." }, { status: 403 });
-    }
-
-    // 3c. She switched the scanner off (Settings, or a nails-only business that never had it): a link she shared before
-    //     keeps working on paper only, so it is refused here, before any spend. The screen reads the same rule
-    //     (lib/featureFlags.ts skinScanVisible). An unreadable settings row fails open, like 3b: the quota below still caps spend.
-    {
-      const { ok, settings } = await loadFlagSettings(supabase, tenantId);
-      if (ok && !skinScanVisible(settings)) {
-        return Response.json({ success: false, code: "scanner_off", error: "הסורק לא זמין כרגע. אפשר לפנות לעסק ישירות בוואטסאפ או בטלפון." }, { status: 403 });
-      }
     }
 
     // 4. The monthly ceiling — the only hard cap on spend. One indexed count.
@@ -233,7 +235,9 @@ score = ציון עור כללי 0-100 (גבוה = מצב טוב). היי הוג
     // either signed (verified above, attribution 'verified') or unsigned from a
     // link shared before signing existed (attribution 'claimed'). Only the
     // former should ever be billed to a tenant without reconciliation.
-    const callModel = () => trackedCreate(anthropic, {
+    // The one retry below is tagged "skin-scan/retry" (map 2026-12-28 round 2): it used to log a second "skin-scan" row, so a
+    // single scan she asked for used up two of her monthly scans (lib/skinScanQuota.ts counts "skin-scan" rows only).
+    const callModel = (callSite = "skin-scan") => trackedCreate(anthropic, {
       // Sonnet 5.5 (2026-10-08, was Haiku) for better Hebrew. Thinking is on and counts against max_tokens, so the budget leaves room
       // for it; the report itself is still only ~300-500 tokens.
       model: MODELS.ideas,
@@ -262,7 +266,7 @@ score = ציון עור כללי 0-100 (גבוה = מצב טוב). היי הוג
       ],
     }, {
       tenantId,
-      callSite: "skin-scan",
+      callSite,
       // The whole point of the signature in phase 1: this column is the
       // evidence that says when unsigned traffic has stopped and enforcement
       // can be switched on.
@@ -273,7 +277,7 @@ score = ציון עור כללי 0-100 (גבוה = מצב טוב). היי הוג
     // friendly "try again" line rather than a garbled word in a clinic report.
     let aiResponse, raw, truncated, report;
     for (let attempt = 0; attempt < 2; attempt++) {
-    aiResponse = await callModel();
+    aiResponse = await callModel(attempt === 0 ? "skin-scan" : "skin-scan/retry");
     raw = aiResponse.content
       .map((b) => (b.type === "text" ? b.text : ""))
       .filter(Boolean)

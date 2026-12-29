@@ -21,6 +21,7 @@ import { promo } from "../../../../lib/promoText";
 import { toMinutes, fmtTime, startMinute as apptStart, overlaps } from "../../../../lib/apptTime";
 import { readAllRows } from "../../../../lib/pagedRead.js";
 import { phoneKey } from "../../../../lib/waitlistMatch.js";
+import { suppressedPhoneKeys } from "../../../../lib/suppressedPhones";
 // The team calendar: a staff member's freed slot is offered as hers (slot_offers.staff_id), never as the owner's (lib/teamGuard.ts).
 import { resolveScope, SLOT_GONE_HE } from "../../../../lib/teamGuard";
 import { isMissingColumnError } from "../../../../lib/pgError";
@@ -236,6 +237,10 @@ export async function POST(request) {
       .eq("slot_start_minute", slotStartMinute).in("status", ["sent", "claimed"]);
     const heldKeys = new Set((heldOffers || []).map((o) => phoneKey(o.phone)).filter(Boolean));
     const optedOutKeys = new Set((clients || []).filter((c) => c.marketing_opted_out_at).map((c) => phoneKey(c.phone)).filter(Boolean));
+    // The hashed "הסר" that outlives an erased client card counts too (map 2026-12-28 round 2). Unreadable: offer nobody.
+    const supKeys = await suppressedPhoneKeys(admin, tenantId, [...(clients || []).map((c) => c.phone), ...(waitlistRows || []).map((w) => w.phone)]);
+    if (!supKeys) return Response.json({ success: false, error: "משהו נתקע אצלנו, אפשר לנסות שוב בעוד רגע" }, { status: 503 });
+    for (const k of supKeys) optedOutKeys.add(k);
     const add = (clientId, name, phone) => {
       if (candidates.length >= MAX_CANDIDATES) return;
       const cid = clientId ? String(clientId) : null;
