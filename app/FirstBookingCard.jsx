@@ -54,8 +54,8 @@ export default function FirstBookingCard({
       actions: (main) => <button type="button" onClick={onAddServices} style={main} data-testid="fb-services">{tr("הוספת טיפולים")}</button>,
     },
     clients: {
-      title: tr("הכניסי את הלקוחות שלך"),
-      hint: tr("הדביקי רשימה מאקסל, בחרי קובץ אנשי קשר מהטלפון, או הוסיפי לקוחה אחת ביד."),
+      title: tr("העבירי את הלקוחות הקבועות"),
+      hint: tr("מי שקובעת דרך הקישור נכנסת לרשימה לבד. את הקבועות אפשר להעביר עכשיו: הדביקי רשימה, בחרי קובץ אנשי קשר מהטלפון, או הוסיפי ביד."),
       doneHint: (s) => (s.count === 1 ? tr("לקוחה אחת ברשימה") : tr("{0} לקוחות ברשימה", [s.count])),
       actions: (main) => (
         <>
@@ -90,7 +90,7 @@ export default function FirstBookingCard({
         <div style={{ height: "100%", width: `${pct}%`, background: "var(--k-green)", borderRadius: 999, transition: "width 0.5s ease" }} />
       </div>
       <ol style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: 0 }}>
-        {["services", "clients", "link"].map((key, i) => {
+        {["services", "link", "clients"].map((key, i) => {
           const s = byKey[key]; const c = STEP_COPY[key];
           const isNext = key === nextKey;
           return (

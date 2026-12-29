@@ -36,6 +36,8 @@ import { aiLanguageLine } from '../i18n/ownerServerTr.ts';
 import { langOfSettings } from '../i18n/core.ts';
 import { isMissingColumnError, missingColumnName } from '../pgError.ts';
 import { checkIpLimit, checkTenantLimit } from '../rateLimit.ts';
+import { isDemoTenantId } from '../demoTenants.ts';
+import { demoHelpVideos, demoHelpAnswer } from './demoHelp.ts';
 
 export const HELP_CHAT_CALL_SITE = 'help_chat';
 
@@ -235,6 +237,11 @@ export async function handleHelpChat(request: Request, deps: HelpChatDeps): Prom
     const { row, flagsRead } = await loadHelpSettings(session, tenantId);
     const fields = businessFieldsOf(row);
     const flags = helpChatGates(row, tenantId, process.env, flagsRead);
+    // The public demo: a fixed answer with the matching tutorial videos, no AI call (owner decision 2026-12-28, lib/ai/demoHelp.ts).
+    if (isDemoTenantId(tenantId)) {
+      const videos = demoHelpVideos(message, tutorialIdsFor(fields, flags));
+      return json({ answer: demoHelpAnswer(videos), videos, demo: true });
+    }
     const system: any[] = [{ type: 'text', text: buildHelpPrompt(fields, flags) + aiLanguageLine(langOfSettings(row)), cache_control: { type: 'ephemeral' } }];
     if (tab) system.push({ type: 'text', text: `היא שואלת מתוך המסך: ${tab}` });
 

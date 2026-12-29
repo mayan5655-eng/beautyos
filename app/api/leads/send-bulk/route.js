@@ -16,7 +16,8 @@ import { sendWhatsApp } from "../../../../lib/whatsapp";
 import { LEAD_STATUS_KEYS, OLD_LEAD_STATUS_MAP, normalizeLeadStatus, storedStatusesFor } from "../../../../lib/leads/statuses";
 import { renderLeadTemplate } from "../../../../lib/leads/templates";
 import { withMarketingFooter } from "../../../../lib/marketingConsent";
-import { phoneVariants } from "../../../../lib/clientData";
+import { phoneVariants, suppressionHash } from "../../../../lib/clientData";
+import { normalizeIsraeliMobile } from "../../../../lib/phone";
 import { IMPORT_SOURCE } from "../../../../lib/leads/buildRows";
 import { readAllRows } from "../../../../lib/pagedRead";
 
@@ -124,7 +125,22 @@ export async function POST(request) {
     }
     for (const c of ocErr ? [] : oc || []) for (const v of phoneVariants(c.phone)) optedOutPhones.add(v);
     for (const l of olErr ? [] : ol || []) optedOutLeadIds.add(l.id);
-    const leadList = (leads || []).filter((l) => !optedOutLeadIds.has(l.id) && !phoneVariants(l.phone).some((v) => optedOutPhones.has(v)));
+    // A "הסר" outlives an erased client card as a hashed number (marketing_suppressions, lib/clientData.ts suppressionHash). It
+    // was checked at booking only; a bulk message to leads now honours it too (map 2026-12-28 round 2). Same rule as above: a
+    // table that does not exist yet is an empty list, any other failed or partial read stops the batch.
+    const supRead = await readAllRows(admin, "marketing_suppressions", { columns: "phone_hash", filter: (q) => q.eq("tenant_id", tenantId) });
+    const supErr = supRead.error || incomplete(supRead);
+    if (supErr && !/marketing_suppressions|schema cache|does not exist/i.test(supErr.message || "")) {
+      console.error("[leads/send-bulk] suppression read failed:", supErr.message);
+      return Response.json({ success: false, error: "משהו נתקע אצלנו, אפשר לנסות שוב בעוד רגע" }, { status: 503 });
+    }
+    const suppressed = new Set((supErr ? [] : supRead.data || []).map((r) => r.phone_hash));
+    const isSuppressed = (phone) => {
+      if (!suppressed.size) return false;
+      const e = normalizeIsraeliMobile(phone);
+      return !!(e && e.ok && suppressed.has(suppressionHash(tenantId, e.e164)));
+    };
+    const leadList = (leads || []).filter((l) => !optedOutLeadIds.has(l.id) && !phoneVariants(l.phone).some((v) => optedOutPhones.has(v)) && !isSuppressed(l.phone));
     const optedOutCount = (leads || []).length - leadList.length;
 
     // A double tap, or a second device, must not fill her queue twice (2026-12-27 audit): a lead whose bulk message is already

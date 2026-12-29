@@ -27,7 +27,7 @@ export default function MyDayCard({ model, loading = false, brandNew = false, no
     try { await fn(it.appt); } finally { setBusy(""); }
   };
 
-  const btn = { display: "inline-flex", alignItems: "center", justifyContent: "center", minHeight: 44, minWidth: 108, padding: "0 16px", borderRadius: "var(--r-full)", border: "none", background: GREEN, color: "var(--surface)", fontFamily: "inherit", fontWeight: 700, fontSize: "var(--t-sm)", cursor: "pointer", textDecoration: "none", flex: "none", whiteSpace: "nowrap" };
+  const btn = { display: "inline-flex", alignItems: "center", justifyContent: "center", minHeight: 44, minWidth: 108, padding: "0 16px", borderRadius: "var(--r-full)", border: "none", background: "var(--action)", color: "var(--action-contrast)", fontFamily: "inherit", fontWeight: 700, fontSize: "var(--t-sm)", cursor: "pointer", textDecoration: "none", flex: "none", whiteSpace: "nowrap" };
 
   return (
     <section data-testid="my-day-card" aria-label={tr("היום שלי")} className="glass-card card-boxed" style={{ padding: "16px 17px", marginBottom: 12, maxWidth: 1180, marginInline: "auto", ...style }}>
@@ -73,7 +73,7 @@ export default function MyDayCard({ model, loading = false, brandNew = false, no
 
       {done.length > 0 && (
         <button type="button" onClick={() => setShowDone((v) => !v)} aria-expanded={showDone} style={{ background: "none", border: "none", padding: "6px 2px", minHeight: 36, color: MUTED, fontFamily: "inherit", fontSize: 12.5, cursor: "pointer" }}>
-          {showDone ? tr("להסתיר את מה שהסתיים") : `${done.length === 1 ? "תור אחד כבר הסתיים" : `${done.length} תורים כבר הסתיימו`}`}
+          {showDone ? tr("להסתיר את מה שהסתיים") : done.length === 1 ? tr("תור אחד כבר הסתיים") : tr("{0} תורים כבר הסתיימו", [done.length])}
         </button>
       )}
 
@@ -81,8 +81,11 @@ export default function MyDayCard({ model, loading = false, brandNew = false, no
         <p style={{ fontSize: 14, color: "var(--ink-2)", lineHeight: 1.6, margin: "0 0 4px" }}>
           {/* A business with no appointment ever has no client she missed yet: the line said so to a brand-new account. */}
           {noHistory ? tr("זה הזמן לקבוע את התור הראשון.") : tr("זה הזמן לנשום, או להציע תור ללקוחה שהתגעגעת אליה.")}
-          {onNewAppt && <> <button type="button" onClick={onNewAppt} data-testid="my-day-new" style={{ background: "none", border: "none", padding: 0, minHeight: 44, color: GREEN, fontWeight: 700, textDecoration: "underline", fontFamily: "inherit", fontSize: 14, cursor: "pointer" }}>{tr("קביעת תור")}</button></>}
         </p>
+      )}
+      {/* The empty day's way in is a real button, in the action colour (map 2026-12-28 round 5), not an underlined word. */}
+      {model.rows.length === 0 && onNewAppt && (
+        <button type="button" onClick={onNewAppt} data-testid="my-day-new" style={{ ...btn, marginTop: 6 }}>{tr("קביעת תור")}</button>
       )}
 
       {model.needs.length > 0 && (
@@ -98,13 +101,13 @@ export default function MyDayCard({ model, loading = false, brandNew = false, no
                 <a href={it.href} data-testid="my-day-action" style={btn}>{trv(it.action)}</a>
               ) : (
                 <button type="button" data-testid="my-day-action" disabled={!!busy} onClick={() => act(it, it.kind === "pay" ? onPay : onRemind)} style={{ ...btn, opacity: busy && busy !== it.key ? 0.6 : 1 }}>
-                  {busy === it.key ? tr("רגע…") : it.action}
+                  {busy === it.key ? tr("רגע…") : trv(it.action)}
                 </button>
               )}
             </div>
           ))}
           {model.more > 0 && (
-            <p data-testid="my-day-more" style={{ fontSize: 12.5, color: MUTED, margin: "8px 0 0" }}>{tr("ועוד")} {model.more} {tr("ב״דורש תשומת לב״ למטה.")}</p>
+            <p data-testid="my-day-more" style={{ fontSize: 12.5, color: MUTED, margin: "8px 0 0" }}>{model.more === 1 ? tr("ועוד אחד ב״דורש תשומת לב״ למטה.") : tr("ועוד {0} ב״דורש תשומת לב״ למטה.", [model.more])}</p>
           )}
         </div>
       )}

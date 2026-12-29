@@ -27,6 +27,8 @@ import { langOfSettings, type Lang } from '@/lib/i18n/core';
 
 export const maxDuration = 30;
 
+const PAYMENTS_OFF_HE = 'התשלום אונליין לא פתוח כרגע אצל העסק. אפשר לפנות לעסק ישירות כדי לשלם.';
+
 const hidden = () => NextResponse.json({ success: false, hidden: true, state: 'unknown' }, { status: 404 });
 
 /** Her business name and her own accent colour (settings.primary_color is HER brand, which this page wears). */
@@ -70,9 +72,20 @@ export async function GET(request: Request) {
   const found = await walletLinkState(token, { repo });
   const payment = found.payment;
   if (!payment) return hidden();
-  if (!growUiEnabled(process.env, payment.tenant_id)) return hidden();
   let state = found.state;
   let note = '';
+  // A real link whose business has online payment off (or its Grow account switched off) is not "an invalid link": the client
+  // is told payment is not open online right now and to contact the business (map 2026-12-28 round 3). The pay button never
+  // shows for it, so nothing is started that the POST would refuse.
+  let paymentsOff = !growUiEnabled(process.env, payment.tenant_id);
+  if (!paymentsOff && state === 'open') {
+    const { data: acct, error: acctErr } = await admin().from('grow_accounts').select('enabled').eq('tenant_id', payment.tenant_id).maybeSingle();
+    if (!acctErr && !(acct && (acct as { enabled?: unknown }).enabled === true)) paymentsOff = true;
+  }
+  if (paymentsOff) {
+    const brand = await brandOf(payment.tenant_id);
+    return NextResponse.json({ success: true, state: 'closed', note: PAYMENTS_OFF_HE, amount: Number(payment.amount), description: payment.description || '', ...brand, inAppWallet: false, context: null });
+  }
   if (state === 'open' && isBookingDeposit(payment) && !(await holdOpenFor(payment))) { state = 'expired'; note = DEPOSIT_HOLD_OVER_HE; }
   const [brand, context] = await Promise.all([brandOf(payment.tenant_id), contextOf(payment).catch(() => null)]);
   return NextResponse.json({ success: true, state, note, amount: Number(payment.amount), description: payment.description || '', ...brand, inAppWallet: inAppWalletEnabled(process.env), context });

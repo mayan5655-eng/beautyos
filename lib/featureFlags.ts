@@ -73,7 +73,9 @@ export const STUB_TABS = ['protocols', 'community'] as const;
  * one-tap door to a dead-end screen for every new tenant (2026-11-05 review, "broken or inconsistent" 2).
  * HIDDEN, NOT DELETED: a tenant who already turned it on keeps the tab AND the toggle, so she can turn it off again.
  */
-export const SETTINGS_TOGGLE_ONLY_WHEN_ON = ['protocols'] as const;
+// `community` joined it 2026-12-28 (map round 2): a stub with one write path, offered to every tenant as a toggle that opened a
+// half-built tab. Same rule as protocols: a tenant who already turned it on keeps the toggle, to turn it off.
+export const SETTINGS_TOGGLE_ONLY_WHEN_ON = ['protocols', 'community'] as const;
 /**
  * Tabs she can switch off herself (Settings -> אוטומציות -> מסכים נוספים).
  * On by default; only an explicit false hides one. Stored under
@@ -190,8 +192,12 @@ export function skinScanVisible(
  * The weekly content plan in the Content tab (docs/specs/content-publishing.md, stage 1). Off by default: an explicit
  * stored `true` under automations.feature_flags.content_plan (or screens, or the settings.feature_flags column) shows it.
  */
-export function contentPlanVisible(settings: SettingsLike): boolean {
-  return tenantFlags(settings).content_plan === true;
+export function contentPlanVisible(settings: SettingsLike, env: string | undefined = process.env.CONTENT_PLAN_ENABLED): boolean {
+  // Platform switch (owner decision 2026-12-28): CONTENT_PLAN_ENABLED = "1" turns the weekly plan on for every business, with no
+  // write to any business's settings. A business's own explicit false still hides it.
+  const own = tenantFlags(settings).content_plan;
+  if (own === false) return false;
+  return own === true || String(env ?? '').trim() === '1';
 }
 
 /** Automatic publishing of approved posts to Instagram and Facebook (stage 2). Off unless explicitly true; also needs content_plan. */

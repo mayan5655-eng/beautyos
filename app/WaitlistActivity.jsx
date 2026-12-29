@@ -2,9 +2,10 @@
 // The waiting-list card: one line on what happens when a slot frees (the smart waitlist, lib/waitlistOffers.js), and what it did
 // in the last two weeks ("הצענו את התור ל..."), from /api/waitlist/activity. Read only. A failed read shows nothing rather than
 // a wrong history; the card above it still works.
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { useDeployFlags } from "./useDeployFlags";
 import { tr, trv } from "@/lib/i18n/tr";
+import { CardSkeleton, CardLoadError } from "./CardLoadState";
 
 // What it says depends on whether the central number sends by itself: today it does not, so the offer is "prepared for you to send",
 // never "offered automatically" (2026-11-09 owner rule). Exported for test-hide-inactive.ts.
@@ -18,17 +19,22 @@ export const WAITLIST_ACTIVITY_OFF = {
 };
 
 export default function WaitlistActivity({ onOpenSettings }) {
-  const [data, setData] = useState(null);
+  const [data, setData] = useState(null); // null while loading, { failed } when the read failed
   const mode = useDeployFlags().autoSend ? "auto" : "manual";
-  useEffect(() => {
-    let alive = true;
+  const load = useCallback((alive = { current: true }) => {
     fetch("/api/waitlist/activity", { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : null))
-      .then((j) => { if (alive && j?.success) setData(j); })
-      .catch(() => {});
-    return () => { alive = false; };
+      .then((j) => { if (alive.current) setData(j?.success ? j : { failed: true }); })
+      .catch(() => { if (alive.current) setData({ failed: true }); });
   }, []);
-  if (!data) return null;
+  useEffect(() => {
+    const alive = { current: true };
+    load(alive);
+    return () => { alive.current = false; };
+  }, [load]);
+  // Never a wrong history: while loading a skeleton, on a failed read one line and a retry.
+  if (!data) return <CardSkeleton bare lines={2} testid="waitlist-activity-loading" />;
+  if (data.failed) return <CardLoadError bare onRetry={() => { setData(null); load(); }} testid="waitlist-activity-error" />;
   return (
     <div data-testid="waitlist-activity" style={{ marginTop: 10, fontSize: "var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.6 }}>
       <p style={{ margin: "0 0 6px" }}>

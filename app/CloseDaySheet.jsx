@@ -1,99 +1,85 @@
-'use client';
-// app/CloseDaySheet.jsx
+"use client";
+// "סגירת יום" (2026-12-28): the whole end of her day on one sheet, opened from the evening card "לפני שהולכים הביתה".
+// Everything is computed by lib/closeDay.js from lists the dashboard already holds, plus today's message log (GET /api/messages,
+// her own tenant only). It reads; it sends nothing. Each line that needs her has ONE button that opens the place she acts in.
 //
-// "סגירת יום" (stage 9, 2026-12-28): one sheet at the end of her day, opened from "לפני שהולכים הביתה" on Today.
-// Everything is counted by lib/closeDay.js from what the dashboard already holds (appointments, live receipts, the manual
-// queue) plus the message log (GET /api/messages). The month's value (ROI) is lib/monthValue.ts: the SAME numbers and lines as
-// "מה קלמיה עשתה בשבילך החודש", with the freed-slot count from GET /api/month-value. Nothing is estimated, nothing is sent
-// from here: every action opens the screen where she does it herself.
-import { useEffect, useMemo, useState } from 'react';
-import Sheet from './Sheet';
-import { buildCloseDay } from '@/lib/closeDay';
-import { monthValue, monthOf, monthValueLines } from '@/lib/monthValue';
-import { tr, trv } from '@/lib/i18n/tr';
+// The referral line (invite another cosmetician) shows only while NEXT_PUBLIC_REFERRALS is on and /api/referrals/me gives a
+// real share link: never in the demo, never as a promise of something that is off.
 
-const row = { display: 'flex', alignItems: 'center', gap: 10, padding: '12px 0', borderBottom: '1px solid var(--line)' };
-const big = { fontSize: 'var(--t-xl)', fontWeight: 700, color: 'var(--ink)', minWidth: 64, textAlign: 'center' };
-const txt = { fontSize: 'var(--t-md)', color: 'var(--ink)', margin: 0, flex: 1, lineHeight: 1.45 };
-const sub = { fontSize: 'var(--t-sm)', color: 'var(--ink-2)', margin: '2px 0 0' };
-const btn = { padding: '7px 14px', fontSize: 'var(--t-sm)', minHeight: 40 };
+import { useEffect, useMemo, useState } from "react";
+import Sheet from "./Sheet";
+import { tr } from "@/lib/i18n/tr";
+import { buildCloseDay } from "@/lib/closeDay";
+import { referralsEnabled } from "@/lib/referral";
 
-export default function CloseDaySheet({ open, onClose, appointments, allAppointments, liveReceipts, pending, clients, now, endMinute, onRecordPayment, onOpenQueue, zIndex = 1100 }) {
-  const [log, setLog] = useState(null);        // null = still loading; [] also when unreadable (the line then hides)
-  const [logOk, setLogOk] = useState(false);
-  const [filled, setFilled] = useState(null);
+const money = (n) => `₪${Math.round(Number(n) || 0).toLocaleString("en-US")}`;
+
+function Row({ testid, ok, title, detail, action }) {
+  return (
+    <div data-testid={testid} style={{ display: "flex", alignItems: "center", gap: 10, padding: "11px 0", borderTop: "1px solid var(--line)" }}>
+      <span aria-hidden="true" style={{ flexShrink: 0, width: 22, height: 22, borderRadius: "50%", display: "grid", placeItems: "center", fontSize: 12, fontWeight: 700, background: ok ? "var(--success-bg, #E4EFE6)" : "var(--warning-bg, #FBEDE9)", color: ok ? "var(--success)" : "var(--warning)" }}>{ok ? "✓" : "!"}</span>
+      <div style={{ flex: 1, minWidth: 0 }}>
+        <p style={{ fontSize: "var(--t-md)", color: "var(--ink)", margin: 0, fontWeight: 600 }}>{title}</p>
+        {detail && <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", margin: "2px 0 0", lineHeight: 1.5 }}>{detail}</p>}
+      </div>
+      {action}
+    </div>
+  );
+}
+
+export default function CloseDaySheet({ onClose, appointments, liveReceipts, pending, endMinute, onOpenQueue, onOpenCashier, onOpenTomorrow }) {
+  const [log, setLog] = useState(null);
+  const [ref, setRef] = useState(null);
 
   useEffect(() => {
-    if (!open) return;
     let live = true;
-    fetch('/api/messages', { cache: 'no-store' }).then((r) => r.json()).then((j) => { if (!live) return; setLogOk(!!j?.success); setLog(j?.success ? j.messages || [] : []); })
-      .catch(() => { if (live) { setLogOk(false); setLog([]); } });
-    fetch(`/api/month-value?month=${monthOf(new Date())}`, { cache: 'no-store' }).then((r) => r.json()).then((j) => { if (live && j?.success) setFilled(Number(j.filled) || 0); }).catch(() => {});
+    fetch("/api/messages", { cache: "no-store" }).then((r) => r.json()).then((j) => { if (live) setLog(j?.success ? j.messages || [] : []); }).catch(() => { if (live) setLog([]); });
+    if (referralsEnabled()) {
+      fetch("/api/referrals/me", { cache: "no-store" }).then((r) => r.json()).then((j) => { if (live && j?.success && j.ready && !j.demo && !j.blocked && j.share) setRef(j); }).catch(() => {});
+    }
     return () => { live = false; };
-  }, [open]);
+  }, []);
 
-  const day = useMemo(() => buildCloseDay({ appointments, liveReceipts, pending, log: log || [], now, endMinute }), [appointments, liveReceipts, pending, log, now, endMinute]);
-  const roi = useMemo(() => {
-    const v = monthValue({ appointments: allAppointments || appointments, receipts: liveReceipts, clients, month: monthOf(now) });
-    return monthValueLines({ ...v, filled: filled || 0 });
-  }, [allAppointments, appointments, liveReceipts, clients, now, filled]);
-
-  if (!open) return null;
-  const money = (n) => `₪${Math.round(Number(n) || 0).toLocaleString('he-IL')}`;
+  const now = useMemo(() => new Date(), []);
+  const d = useMemo(() => buildCloseDay({ appointments, liveReceipts, pending, log: log || [], now, endMinute }), [appointments, liveReceipts, pending, log, now, endMinute]);
+  const btn = { padding: "7px 13px", fontSize: "var(--t-sm)", flexShrink: 0 };
 
   return (
-    <Sheet open={open} onClose={onClose} zIndex={zIndex} width={440} ariaLabel="close-day" title={tr('סגירת יום')} subtitle={tr('מה נכנס היום, מה עוד פתוח, ומה מחכה מחר.')}>
-      <div data-testid="close-day" style={{ display: 'flex', flexDirection: 'column' }}>
-        <div style={row}>
-          <span style={big}>{money(day.takings.total)}</span>
-          <p style={txt}>{tr('נכנסו היום בקופה')}{day.takings.count > 0 && <span style={sub}>{' · '}{(day.takings.count === 1 ? tr('תשלום אחד') : tr('{0} תשלומים', [day.takings.count]))}</span>}</p>
+    <Sheet open onClose={onClose} width={440} zIndex={4000} title={tr("סגירת יום")}>
+      <div data-testid="close-day" style={{ display: "flex", flexDirection: "column" }}>
+        <div style={{ background: "var(--surface-2)", borderRadius: "var(--r-md)", padding: "14px 16px", marginBottom: 6, textAlign: "center" }}>
+          <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", margin: 0 }}>{tr("נכנס היום לקופה")}</p>
+          <p className="serif" style={{ fontSize: "var(--t-3xl, 32px)", fontWeight: 600, color: "var(--ink)", margin: "2px 0 0" }}><bdi dir="ltr">{money(d.takings.total)}</bdi></p>
+          <p style={{ fontSize: "var(--t-xs)", color: "var(--ink-3)", margin: "2px 0 0" }}>{d.takings.count === 1 ? tr("תשלום אחד") : tr("{0} תשלומים", [d.takings.count])}</p>
         </div>
 
-        <div style={row}>
-          <span style={big}>{day.unpaid.length}</span>
-          <div style={{ flex: 1 }}>
-            <p style={txt}>{day.unpaid.length === 0 ? tr('כל הביקורים של היום רשומים בקופה') : tr('ביקורים בלי תשלום רשום')}</p>
-            {day.unpaid.length > 0 && <p style={sub}>{day.unpaidNames}</p>}
-          </div>
-          {day.unpaid.length > 0 && onRecordPayment && <button className="primary-btn" style={btn} onClick={() => onRecordPayment(day.unpaid[0])}>{tr('לרשום תשלום')}</button>}
-        </div>
+        <Row testid="close-day-unpaid" ok={!d.unpaid.length}
+          title={d.unpaid.length ? tr("{0} ביקורים בלי תשלום רשום", [d.unpaid.length]) : tr("כל הביקורים של היום רשומים בקופה")}
+          detail={d.unpaid.length ? d.unpaidNames : null}
+          action={d.unpaid.length === 1 && onOpenCashier ? <button className="primary-btn" style={btn} onClick={() => onOpenCashier(d.unpaid[0])}>{tr("לרשום תשלום")}</button> : null} />
 
-        <div style={row}>
-          <span style={big}>{day.tomorrow.count}</span>
-          <div style={{ flex: 1 }}>
-            <p style={txt}>{tr('תורים מחר')}{day.tomorrow.count > 0 && <span style={sub}>{' · '}{tr('{0} אישרו הגעה', [day.tomorrow.confirmed])}</span>}</p>
-            {day.tomorrow.unconfirmed > 0 && <p style={sub}>{tr('עוד לא אישרו: {0}', [day.tomorrow.unconfirmedNames])}</p>}
-          </div>
-        </div>
+        <Row testid="close-day-tomorrow" ok={!d.tomorrow.unconfirmed}
+          title={d.tomorrow.count === 0 ? tr("מחר אין תורים") : tr("מחר: {0} תורים, {1} אישרו הגעה", [d.tomorrow.count, d.tomorrow.confirmed])}
+          detail={d.tomorrow.unconfirmed ? tr("עוד לא אישרו: {0}", [d.tomorrow.unconfirmedNames]) : null}
+          action={d.tomorrow.unconfirmed && onOpenTomorrow ? <button className="ghost-btn" style={btn} onClick={onOpenTomorrow}>{tr("ליומן של מחר")}</button> : null} />
 
-        {day.remindersWaiting > 0 && (
-          <div style={row}>
-            <span style={big}>{day.remindersWaiting}</span>
-            <p style={txt}>{tr('תזכורות ואישורי תור שמחכים לשליחה ממך')}</p>
-            {onOpenQueue && <button className="primary-btn" style={btn} onClick={onOpenQueue}>{tr('לשליחה')}</button>}
-          </div>
+        <Row testid="close-day-reminders" ok={!d.remindersWaiting}
+          title={d.remindersWaiting ? tr("{0} תזכורות ואישורים מחכים לשליחה שלך", [d.remindersWaiting]) : tr("אין תזכורות שמחכות לך")}
+          detail={d.remindersWaiting ? tr("הן לא נשלחות לבד. תזכורות נשלחות גם ללקוחות שביקשו לא לקבל דיוור.") : null}
+          action={d.remindersWaiting && onOpenQueue ? <button className="primary-btn" style={btn} onClick={onOpenQueue}>{tr("לשליחה")}</button> : null} />
+
+        <Row testid="close-day-messages" ok={!d.messages.failed}
+          title={log === null ? tr("בודקת את ההודעות של היום…") : tr("הודעות היום ללקוחות: {0} נשלחו", [d.messages.sent])}
+          detail={log === null ? null : [d.messages.waiting ? tr("{0} מחכות", [d.messages.waiting]) : "", d.messages.failed ? tr("{0} לא יצאו", [d.messages.failed]) : ""].filter(Boolean).join(" · ") || null} />
+
+        {d.allClear && log !== null && (
+          <p data-testid="close-day-clear" style={{ fontSize: "var(--t-md)", color: "var(--ink-2)", textAlign: "center", margin: "14px 0 0" }}>{tr("הכול סגור להיום. אפשר ללכת הביתה 🌸")}</p>
         )}
 
-        {log !== null && logOk && (
-          <div style={row}>
-            <span style={big}>{day.messages.sent}</span>
-            <div style={{ flex: 1 }}>
-              <p style={txt}>{tr('הודעות ללקוחות נשלחו היום')}</p>
-              {(day.messages.failed > 0 || day.messages.waiting > 0) && (
-                <p style={sub}>{[day.messages.failed > 0 ? tr('{0} לא נשלחו', [day.messages.failed]) : '', day.messages.waiting > 0 ? tr('{0} מחכות לך', [day.messages.waiting]) : ''].filter(Boolean).join(' · ')}</p>
-              )}
-            </div>
-          </div>
-        )}
-
-        {day.allClear && <p style={{ ...txt, padding: '14px 0 4px', color: 'var(--ink-2)' }}>{tr('אין כלום שמחכה לך. אפשר ללכת הביתה.')}</p>}
-
-        {roi.length > 0 && (
-          <div data-testid="close-day-roi" style={{ marginTop: 16, padding: '14px 16px', borderRadius: 'var(--r-md)', background: 'var(--pc-tint, var(--surface-2))' }}>
-            <p style={{ fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--pc-deep, var(--ink))', margin: '0 0 8px' }}>{tr('מה קלמיה עשתה בשבילך החודש')}</p>
-            {roi.map((l) => (
-              <p key={l.key} style={{ fontSize: 'var(--t-sm)', color: 'var(--ink)', margin: '4px 0' }}><b>{l.big}</b> {trv(l.text)}</p>
-            ))}
+        {ref && (
+          <div data-testid="close-day-referral" style={{ marginTop: 16, padding: "12px 14px", borderRadius: "var(--r-md)", border: "1px solid var(--line)", display: "flex", alignItems: "center", gap: 10 }}>
+            <p style={{ flex: 1, margin: 0, fontSize: "var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.5 }}>{tr("מכירה קוסמטיקאית או מניקוריסטית שתשמח לסדר כזה? אפשר לשלוח לה הזמנה.")}</p>
+            <a href={ref.share} target="_blank" rel="noreferrer" className="wa-btn" style={{ ...btn, minHeight: 40, display: "inline-flex", alignItems: "center" }}>{tr("להזמין חברה")}</a>
           </div>
         )}
       </div>

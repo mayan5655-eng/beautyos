@@ -110,7 +110,7 @@ ok('the video link points at a real tutorial', () => {
 
 ok('copy: the three step titles, feminine, no em or en dashes', () => {
   const c = rd('app/FirstBookingCard.jsx');
-  for (const t of ['3 צעדים לתור הראשון', 'הוסיפי את הטיפולים שלך', 'הכניסי את הלקוחות שלך', 'שלחי את הקישור שלך ללקוחה אחת']) assert.ok(c.includes(t), t);
+  for (const t of ['3 צעדים לתור הראשון', 'הוסיפי את הטיפולים שלך', 'העבירי את הלקוחות הקבועות', 'שלחי את הקישור שלך ללקוחה אחת']) assert.ok(c.includes(t), t);
   const hebrew = c.split('\n').filter((l) => /[֐-׿]/.test(l) && !l.trim().startsWith('//')).join('\n');
   assert.doesNotMatch(hebrew, /[–—]/);
   assert.doesNotMatch(firstLinkMessage('https://x', 'סטודיו'), /[–—]/);
@@ -132,11 +132,19 @@ ok('rendered: brand new shows 0 מתוך 3, every step undone, the next one (ser
   for (const id of ['fb-services', 'fb-import', 'fb-new-client', 'fb-video', 'fb-whatsapp', 'fb-copy']) assert.ok(html.includes(`data-testid="${id}"`), id);
 });
 
-ok('rendered: after services and clients, 2 מתוך 3, only the link step has actions', () => {
-  const html = render('active', firstBookingSteps({ services: [{}, {}], clients: [{}] }));
-  assert.ok(html.includes('2 מתוך 3') && html.includes('2 טיפולים ברשימה') && html.includes('לקוחה אחת ברשימה'));
-  assert.ok(!html.includes('data-testid="fb-services"') && !html.includes('data-testid="fb-import"'));
-  assert.ok(html.includes('data-testid="fb-whatsapp"'));
+ok('rendered: after services and the link, 2 מתוך 3, only the clients step has actions', () => {
+  const html = render('active', firstBookingSteps({ services: [{}, {}], linkShared: true }));
+  assert.ok(html.includes('2 מתוך 3') && html.includes('2 טיפולים ברשימה') && html.includes('הקישור אצלך'));
+  assert.ok(!html.includes('data-testid="fb-services"') && !html.includes('data-testid="fb-whatsapp"'));
+  assert.ok(html.includes('data-testid="fb-import"') && html.includes('נכנסת לרשימה לבד'));
+});
+
+ok('order: treatments, then the link, then the clients (a booking through the link adds the client by itself)', () => {
+  assert.deepEqual(firstBookingSteps({}).map((s) => s.key), ['services', 'link', 'clients']);
+  const html = render('active', firstBookingSteps({}));
+  assert.ok(html.indexOf('fb-step-services') < html.indexOf('fb-step-link') && html.indexOf('fb-step-link') < html.indexOf('fb-step-clients'));
+  const next = firstBookingSteps({ services: [{}] }).find((s) => !s.done);
+  assert.equal(next?.key, 'link', 'after treatments, the next step is the link');
 });
 
 ok('rendered: celebrate is one short line with a close button; hidden, off and pending render nothing', () => {

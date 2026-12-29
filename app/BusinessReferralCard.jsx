@@ -14,11 +14,13 @@
 import { useEffect, useState } from 'react';
 import { referralsEnabled } from '@/lib/referral';
 import { tr, trv } from "@/lib/i18n/tr";
+import { CardSkeleton } from './CardLoadState';
 
 export default function BusinessReferralCard({ pc, pcTint, toast, isDemo }) {
   const on = referralsEnabled();
   const [s, setS] = useState(null);
 
+  const [tries, setTries] = useState(0); // "לנסות שוב" asks again
   useEffect(() => {
     if (!on) return;
     let alive = true;
@@ -27,8 +29,10 @@ export default function BusinessReferralCard({ pc, pcTint, toast, isDemo }) {
       .then(({ r, j }) => { if (alive) setS(r.ok && j?.success ? j : j?.hidden ? { hidden: true } : { failed: true }); })
       .catch(() => { if (alive) setS({ failed: true }); });
     return () => { alive = false; };
-  }, [on]);
+  }, [on, tries]);
 
+  // The switch is on (read above, before any request): a skeleton while the link loads.
+  if (on && !s) return <CardSkeleton testid="referral-card-loading" />;
   // Not active yet (the migration has not run) is hidden too, never explained (2026-11-09 owner rule).
   if (!on || !s || s.hidden || s.ready === false) return null;
 
@@ -37,7 +41,7 @@ export default function BusinessReferralCard({ pc, pcTint, toast, isDemo }) {
   const ghost = { background: 'var(--surface)', border: '1px solid var(--line-2)', borderRadius: 'var(--r-sm)', padding: '10px 14px', color: 'var(--ink)', fontWeight: 700, cursor: 'pointer', fontFamily: 'inherit', minHeight: 44, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 6 };
   const title = <p style={{ fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)', marginBottom: 6 }}>{tr("חברה מביאה חברה")}</p>;
 
-  if (s.failed) return <div id="business-referral" data-testid="referral-card" style={{ ...box, scrollMarginTop: 80 }}>{trv(title)}<p style={text}>{tr("לא הצלחנו לטעון את קישור ההזמנה. נסי שוב מאוחר יותר.")}</p></div>;
+  if (s.failed) return <div id="business-referral" data-testid="referral-card" style={{ ...box, scrollMarginTop: 80 }}>{trv(title)}<p style={text}>{tr("לא הצלחנו לטעון את קישור ההזמנה")}</p><button type="button" onClick={() => { setS(null); setTries((t) => t + 1); }} style={ghost}>{tr("לנסות שוב")}</button></div>;
   if (s.ready === false) return <div id="business-referral" data-testid="referral-card" style={{ ...box, scrollMarginTop: 80 }}>{trv(title)}<p style={text}>{tr("ההזמנות לעסקים חברים עוד לא פעילות בחשבון. נעדכן כשהן זמינות.")}</p></div>;
 
   const st = s.stats || { joined: 0, paid: 0, earned: 0, used: 0, waiting: 0, available: 0 };

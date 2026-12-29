@@ -9,6 +9,9 @@
 // Round-2 audit (2026-11-16): the page speaks her page's language (/api/claim returns branding.language; every string goes through
 // tr(), like the booking page), the date is read as a calendar day (lib/i18n/dates.ts, never the browser's time zone), a failed
 // load offers "נסי שוב", and "invalid" and "won" no longer end in a dead end when her booking link or WhatsApp is known.
+//
+// A Smart Gap Autopilot offer (lib/claimHold.ts) takes two taps: "אני רוצה את התור" holds the slot for her for 10 minutes ("held"),
+// and "אישור התור" makes it hers. Every other offer keeps the one tap.
 "use client";
 
 import { useEffect, useState } from "react";
@@ -35,6 +38,8 @@ type Details = {
   bookUrl?: string | null;
   whatsapp?: string | null;
   language?: string | null;
+  holdExpiresAt?: string | null;
+  holdMinutes?: number | null;
 };
 
 // Prefer slotTime from the API, which is formatted from slot_start_minute.
@@ -54,6 +59,8 @@ export default function ClaimPage() {
   const [claiming, setClaiming] = useState(false);
   const [loadFailed, setLoadFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
+  const [holdLapsed, setHoldLapsed] = useState(false);
+  const [nowMs, setNowMs] = useState(() => Date.now());
 
   const lang = normalizeLang(details.language);
   const tr = trFor(lang);
@@ -75,17 +82,30 @@ export default function ClaimPage() {
     return () => { active = false; };
   }, [token, attempt]);
 
-  async function claim() {
+  // A gap offer's 10-minute hold (lib/claimHold.ts): the minutes left, and a fresh read when they run out.
+  useEffect(() => {
+    if (state !== "held") return;
+    const t = setInterval(() => setNowMs(Date.now()), 15_000);
+    return () => clearInterval(t);
+  }, [state]);
+  const holdLeftMs = details.holdExpiresAt ? new Date(details.holdExpiresAt).getTime() - nowMs : 0;
+  useEffect(() => {
+    if (state === "held" && details.holdExpiresAt && holdLeftMs <= 0) { setHoldLapsed(true); setState("loading"); setAttempt((n) => n + 1); }
+  }, [state, details.holdExpiresAt, holdLeftMs]);
+
+  async function claim(action?: "confirm") {
     if (claiming) return;
     setClaiming(true);
     try {
       const res = await fetch("/api/claim", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ token }),
+        body: JSON.stringify(action ? { token, action } : { token }),
       });
       const data = await res.json();
       setState(data.state || "error");
+      setHoldLapsed(data.holdExpired === true);
+      if (data.state === "held") { setNowMs(Date.now()); setDetails((d) => ({ ...d, holdExpiresAt: data.holdExpiresAt, holdMinutes: data.holdMinutes })); }
       if (data.service) setDetails((d) => ({ ...d, ...data, language: d.language }));
     } catch {
       setState("error");
@@ -117,8 +137,30 @@ export default function ClaimPage() {
               <SlotRow label={tr("תאריך")} value={when} />
               <SlotRow label={tr("שעה")} value={hour} ltr last />
             </div>
-            <button onClick={claim} disabled={claiming} className="pub-pill">
+            {holdLapsed && (
+              <p data-testid="claim-hold-lapsed" style={{ fontSize: "var(--t-sm)", color: MUTED, margin: "0 0 14px" }}>{tr("הזמן לאישור עבר, אבל התור עדיין פנוי. אפשר לנסות שוב.")}</p>
+            )}
+            <button onClick={() => claim()} disabled={claiming} className="pub-pill">
               {claiming ? <Spinner inline label={tr("רק רגע")} /> : tr("אני רוצה את התור")}
+            </button>
+          </>
+        )}
+
+        {/* A gap offer: the slot is held for her (10 minutes) until she confirms. Nobody else can take it meanwhile. */}
+        {state === "held" && (
+          <>
+            <h1 className="pub-h1">{tr("שמרנו לך את התור")}</h1>
+            <p style={{ fontSize: "var(--t-md)", color: MUTED, margin: "0 0 20px" }}>{tr("התור שמור רק בשבילך לכמה דקות. כדי שיהיה שלך, נשאר רק לאשר.")}</p>
+            <div style={{ background: "var(--pc-tint, #FDF6F6)", borderRadius: "var(--r-md)", padding: "16px 16px", margin: "0 0 14px", textAlign: "start" }}>
+              <SlotRow label={tr("טיפול")} value={details.service || tr("טיפול")} />
+              <SlotRow label={tr("תאריך")} value={when} />
+              <SlotRow label={tr("שעה")} value={hour} ltr last />
+            </div>
+            <p data-testid="claim-hold-left" role="status" style={{ fontSize: "var(--t-sm)", color: MUTED, margin: "0 0 18px" }}>
+              {Math.ceil(holdLeftMs / 60_000) <= 1 ? tr("נשארה פחות מדקה לאישור") : tr("נשארו {0} דקות לאישור", [String(Math.ceil(holdLeftMs / 60_000))])}
+            </p>
+            <button data-testid="claim-confirm" onClick={() => claim("confirm")} disabled={claiming} className="pub-pill">
+              {claiming ? <Spinner inline label={tr("רק רגע")} /> : tr("אישור התור")}
             </button>
           </>
         )}
@@ -161,7 +203,7 @@ export default function ClaimPage() {
         )}
 
         {/* Another time on her booking page, or a word with her (lib/publicContact.ts), wherever the client could otherwise be stuck. */}
-        {state !== "loading" && state !== "available" && (
+        {state !== "loading" && state !== "available" && state !== "held" && (
           <NextSteps tr={tr} bookUrl={state === "won" ? null : details.bookUrl} whatsapp={details.whatsapp} businessName={details.businessName} />
         )}
       </div>

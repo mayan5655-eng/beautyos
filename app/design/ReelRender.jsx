@@ -28,6 +28,8 @@ import { renderLayersCanvas, drawImageLayer, drawGraphicLayer, boxPx, loadImage 
 import { pickRecorderMime, fileExtFor } from '@/lib/design/recorderMime';
 import { sceneStarts, sceneIndexAt } from '@/lib/design/reelEncode';
 import { encodePresets, canEncodeMusic, encodeReelMp4 } from './reelEncoder';
+import ReelMp4Convert from './ReelMp4Convert';
+import { isDemoTenantId } from '@/lib/demoTenants';
 
 const W = CANVAS.story.w, H = CANVAS.story.h, FPS = 30; // FPS: the MediaRecorder fallback only
 const TRANSITION_MS = 500;
@@ -70,9 +72,10 @@ function orderedRuns(layers) {
  * @param reel   the ReelTemplate
  * @param fills  one Fill per scene (lib/design/reel.ts fillReel)
  * @param name   file name stem
- * @param onVideo (blob, ext) after a successful render, for saving
+ * @param onVideo (blob, ext) after a successful render, for saving (again with the mp4 when a webm was converted)
+ * @param tenantId / readOnly  for the webm -> mp4 conversion (ReelMp4Convert); none = no conversion, the old note
  */
-export default function ReelRender({ reel, fills, name, onVideo, toast }) {
+export default function ReelRender({ reel, fills, name, onVideo, toast, tenantId = null, readOnly = false }) {
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState('');
   const [progress, setProgress] = useState(0);
@@ -287,9 +290,13 @@ export default function ReelRender({ reel, fills, name, onVideo, toast }) {
             <Icon name="share" size={14} /> שמירה ושיתוף הסרטון ({video.ext})
           </button>
           <SaveShare open={sharing} onClose={() => setSharing(false)} blob={video.blob} kind="video" source="reel" ext={video.ext} downloadName={`${(name || reel.name).replace(/[^\p{L}\p{N}]+/gu, '-')}-reel.${video.ext}`} toast={toast} />
-          {video.ext !== 'mp4' && (
-            <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-2)', lineHeight: 1.6, marginTop: 8 }}>הדפדפן הזה שומר את הסרטון בפורמט שאינסטגרם לא מקבלת. כדי לקבל קובץ שאפשר להעלות, יצרי את הרילס ב-Chrome מעודכן או בספארי.</p>
-          )}
+          {/* A webm is converted to an Instagram mp4 on the server; the mp4 then replaces it here and in her account. */}
+          <ReelMp4Convert video={video} tenantId={tenantId} demo={isDemoTenantId(tenantId)} readOnly={readOnly} seconds={total} toast={toast}
+            onConverted={async (mp4) => {
+              try { URL.revokeObjectURL(video.url); } catch { /* ignore */ }
+              setVideo({ url: URL.createObjectURL(mp4), ext: 'mp4', blob: mp4 });
+              try { await onVideo?.(mp4, 'mp4'); } catch (e) { setError('הסרטון מוכן להורדה, אבל לא נשמר בחשבון: ' + String(e?.message || e)); }
+            }} />
         </div>
       )}
 

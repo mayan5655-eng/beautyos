@@ -38,15 +38,16 @@ for (const f of readdirSync('scripts/smoke').filter((f) => f.endsWith('.mjs'))) 
 }
 
 // ── The protocols toggle ───────────────────────────────────────────────────
-eq([...SETTINGS_TOGGLE_ONLY_WHEN_ON], ['protocols'], 'only protocols is held back');
+eq([...SETTINGS_TOGGLE_ONLY_WHEN_ON], ['protocols', 'community'], 'protocols and community (a stub too, map 2026-12-28 round 2) are held back');
 ok(!settingsToggleTabs({}).includes('protocols'), 'a new tenant is not offered the protocols toggle');
 ok(!settingsToggleTabs(null).includes('protocols'), 'no settings row: not offered');
 ok(!settingsToggleTabs({ automations: { screens: { protocols: false } } }).includes('protocols'), 'explicitly off: not offered');
 ok(settingsToggleTabs({ automations: { screens: { protocols: true } } }).includes('protocols'), 'a tenant who turned it on keeps the toggle, to turn it off');
 ok(settingsToggleTabs({ automations: { feature_flags: { protocols: true } } }).includes('protocols'), 'also when it was turned on by SQL');
 ok(isTabVisible({ automations: { screens: { protocols: true } } }, 'protocols'), 'and keeps the tab itself (hidden, not deleted)');
-eq(settingsToggleTabs({}), SWITCHABLE_TABS.filter((t) => t !== 'protocols'), 'every other toggle is unchanged, in order');
-ok(settingsToggleTabs({}).includes('community'), 'community keeps its toggle (not part of this change)');
+eq(settingsToggleTabs({}), SWITCHABLE_TABS.filter((t) => t !== 'protocols' && t !== 'community'), 'every other toggle is unchanged, in order');
+ok(!settingsToggleTabs({}).includes('community'), 'a new tenant is not offered the community toggle either');
+ok(settingsToggleTabs({ automations: { screens: { community: true } } }).includes('community'), 'a tenant who turned community on keeps its toggle');
 ok(app.includes('{settingsToggleTabs(settings).map((id)=>{'), 'Settings lists toggles from the SAVED row, so one switched off does not vanish mid-edit');
 ok(!/\{SWITCHABLE_TABS\.map\(/.test(app), 'the screen no longer lists every switchable tab');
 ok(app.includes('{id:"protocols",label:"פרוטוקולים"}'), 'the protocols tab, its render and its data are untouched');

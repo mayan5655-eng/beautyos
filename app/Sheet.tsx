@@ -24,8 +24,13 @@
 //
 // `busy` blocks backdrop-close and Escape while a request is in flight - the
 // bulk-send modal used this rule already; now every modal gets it for free.
+//
+// Back closes it too (map 2026-12-28 round 5). On a phone, Back is how people close a window; before this it left the whole
+// screen under the open sheet. Opening pushes one history entry with the SAME address (so the screen links of
+// lib/screenLink.ts see nothing change); Back pops it and the sheet closes. Closing any other way steps back over that entry
+// when it is still on top, so no dead Back press is left behind. While `busy`, Back is refused: the entry is put back.
 
-import { useEffect, type ReactNode } from 'react';
+import { useEffect, useRef, type ReactNode } from 'react';
 import { trv, uiDir } from "@/lib/i18n/tr";
 
 export type SheetProps = {
@@ -48,6 +53,10 @@ export type SheetProps = {
   ariaLabel?: string;
 };
 
+let sheetSeq = 0;
+/** A step back a closing sheet asked for that has not landed yet (see the history effect below). */
+let backPending: Promise<void> | null = null;
+
 export default function Sheet({
   open, onClose, title, subtitle, children, width = 380, zIndex = 1000, busy = false, className = '', flush = false, ariaLabel,
 }: SheetProps) {
@@ -57,6 +66,49 @@ export default function Sheet({
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [open, busy, onClose]);
+
+  // Refs, so the history entry is pushed once per opening, not on every render (onClose is usually a new arrow each time).
+  const closeRef = useRef(onClose);
+  closeRef.current = onClose;
+  const busyRef = useRef(busy);
+  busyRef.current = busy;
+  useEffect(() => {
+    if (!open || typeof window === 'undefined') return;
+    const id = `sheet-${++sheetSeq}`;
+    let mark: Record<string, unknown> = {};
+    let poppedByBack = false;
+    let started = false;
+    let cancelled = false;
+    const onPop = () => {
+      if ((window.history.state as { kalmeaSheet?: string } | null)?.kalmeaSheet === id) return; // a sheet above this one closed
+      if (busyRef.current) { window.history.pushState(mark, '', window.location.href); return; }
+      poppedByBack = true;
+      closeRef.current();
+    };
+    const start = () => {
+      if (cancelled) return;
+      started = true;
+      mark = { ...(window.history.state || {}), kalmeaSheet: id };
+      window.history.pushState(mark, '', window.location.href);
+      window.addEventListener('popstate', onPop);
+    };
+    // One sheet closing as another opens (close A, open B in one tap): A's step back must land before B pushes its entry,
+    // or that step back would close B.
+    if (backPending) backPending.then(start); else start();
+    return () => {
+      cancelled = true;
+      if (!started) return;
+      window.removeEventListener('popstate', onPop);
+      // Closed by its button, Escape or the backdrop: take our entry off the top, if nothing has been pushed over it since.
+      if (!poppedByBack && (window.history.state as { kalmeaSheet?: string } | null)?.kalmeaSheet === id) {
+        backPending = new Promise<void>((done) => {
+          const landed = () => { window.removeEventListener('popstate', landed); backPending = null; done(); };
+          window.addEventListener('popstate', landed);
+          window.history.back();
+        });
+      }
+    };
+  }, [open]);
 
   if (!open) return null;
 

@@ -22,6 +22,7 @@ const OWNER_FILES = [
       'app/onboarding/page.tsx',
       'app/LeadImportModal.jsx',
       'app/ImportFromSystem.jsx',
+      'app/CloseDaySheet.jsx',
       'app/GiftVouchersPanel.jsx',
       'app/GrowCard.jsx',
       'app/BillingCard.jsx',
@@ -41,6 +42,8 @@ const OWNER_FILES = [
       'app/GrowRegistration.jsx',
       'app/CancelPolicyCard.jsx',
       'app/ClientPrivacyPanel.jsx',
+      'app/HealthAccessLogPanel.jsx',
+      'app/WeekGrid.jsx',
       'app/MarketingToday.jsx',
 
       'app/HomeShortcuts.jsx',
@@ -71,6 +74,7 @@ const OWNER_FILES = [
       'app/ServiceIntakeToggle.jsx',
       'app/GoalsCard.jsx',
       'app/WaitlistActivity.jsx',
+      'app/CardLoadState.jsx',
       'app/ProductSettings.jsx',
       'app/DepositLinkSheet.jsx',
       'app/WaitlistOfferSetting.jsx',
@@ -92,11 +96,11 @@ const OWNER_FILES = [
       'app/TrialBanner.jsx',
       'app/OnboardingTour.jsx',
       'app/MonthValueCard.jsx',
-      'app/CloseDaySheet.jsx',
       'app/HoldBadge.jsx',
       'app/GrowCostNote.jsx',
       'app/ApptDepositToggle.jsx',
       'app/TrialNudge.jsx',
+      'app/AdvisorActionCards.jsx',
       'app/ProtocolBook512.jsx', 'app/BookCountdownCard.jsx', 'app/bookContinue.js',
       'app/Sheet.tsx',
       // lib modules that only build words for her screens (wrapped with --mode=lib)
@@ -104,13 +108,18 @@ const OWNER_FILES = [
       'app/AcademyNavEntry.jsx',
       'app/TeamSettings.jsx',
       'app/TeamReport.jsx',
+      // The Smart Gap Autopilot card (not wired into the dashboard yet; behind automations.feature_flags.gap_autopilot).
+      'app/GapAutopilotCard.jsx',
       'lib/myDay.js',
       'lib/closingList.js',
+      'lib/clientOverview.js',
       // 2026-12-15 (owner i18n fix): screens that had no tr() at all, and the standalone routes.
       'app/onboarding/page.tsx',
       'app/MembershipsPanel.jsx', 'app/MembershipClientCard.jsx', 'app/MembershipTill.jsx',
       'app/PhoneGate.tsx', 'app/PhoneVerifyForm.tsx',
       'app/dashboard/academy/AcademyViews.tsx', 'app/dashboard/academy/FinishButton.tsx', 'app/dashboard/academy/PrintButton.tsx',
+      // 2026-12-28: the webm -> mp4 line under a finished reel.
+      'app/design/ReelMp4Convert.jsx',
     ];
 
 // lib modules that build her words with tr() (in her language on her screens, Hebrew on the server unless a route passes one):

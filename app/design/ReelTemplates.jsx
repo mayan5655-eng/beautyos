@@ -20,6 +20,8 @@ import Icon from '../Icon';
 import Sheet from '../Sheet';
 import Spinner from '../Spinner';
 import SaveShare from './SaveShare';
+import ReelMp4Convert from './ReelMp4Convert';
+import { isDemoTenantId } from '@/lib/demoTenants';
 import { accentStyle, DEFAULT_ACCENT } from '@/lib/theme';
 import { businessFieldsOf } from '@/lib/businessFields';
 import { instagramHandle } from '@/lib/design/mapBranding';
@@ -476,7 +478,9 @@ export default function ReelTemplates({ open, onClose, settings, toast, readOnly
             <>
               <video src={out.url} controls playsInline data-testid="reel-tpl-video" style={{ width: '100%', maxWidth: 240, margin: '0 auto', borderRadius: 'var(--r-sm)', display: 'block', background: '#000', aspectRatio: '9 / 16' }} />
               <button type="button" onClick={() => setSharing(true)} data-testid="reel-tpl-share" className="primary-btn" style={solid}><Icon name="share" size={14} /> שמירה ושיתוף הרילס</button>
-              {out.ext !== 'mp4' && <p style={small}>הדפדפן הזה שומר את הסרטון בפורמט שאינסטגרם לא מקבלת. כדי לקבל קובץ שאפשר להעלות, הכיני את הרילס בכרום מעודכן או בספארי.</p>}
+              {/* A webm is converted to an Instagram mp4 on the server (ReelMp4Convert); the mp4 then replaces it here. */}
+              <ReelMp4Convert video={out} tenantId={settings?.tenant_id || null} demo={isDemoTenantId(settings?.tenant_id)} readOnly={!!readOnly} seconds={seconds} toast={toast}
+                onConverted={(mp4) => setOut((o) => { if (o) URL.revokeObjectURL(o.url); return { blob: mp4, ext: 'mp4', url: URL.createObjectURL(mp4) }; })} />
               <label style={{ display: 'grid', gap: 4, fontSize: 'var(--t-xs)', color: 'var(--ink-2)' }}>
                 הטקסט לפוסט (אפשר לערוך)
                 <textarea value={text} onChange={(e) => setCaption(e.target.value)} rows={4} data-testid="reel-tpl-post-text" style={{ ...field, lineHeight: 1.6, resize: 'vertical' }} />

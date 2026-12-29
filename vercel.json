@@ -118,6 +118,10 @@
     {
       "path": "/api/wa-inbound/purge",
       "schedule": "23 2 * * *"
+    },
+    {
+      "path": "/api/gap-autopilot/scan",
+      "schedule": "0 7,8 * * *"
     }
   ]
 }

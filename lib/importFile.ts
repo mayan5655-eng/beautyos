@@ -26,12 +26,15 @@ import { DEFAULT_SERVICE_COLOR, SERVICE_COLOR_CYCLE } from './serviceColors.ts';
 
 // ── The flag ─────────────────────────────────────────────────────────────────
 
-/** On only for "1" or "true". Empty (the default) = nothing renders and the route answers 404. */
+/**
+ * ON by default since 2026-12-28 (owner's decision: "כן" to turning the import from another system on). The env var is now
+ * the kill switch: NEXT_PUBLIC_IMPORT_TOOL = "0" / "false" / "off" hides the button and the route answers 404 again.
+ */
 export function importToolEnabled(
   env: Record<string, string | undefined> = { NEXT_PUBLIC_IMPORT_TOOL: process.env.NEXT_PUBLIC_IMPORT_TOOL },
 ): boolean {
-  const v = String(env.NEXT_PUBLIC_IMPORT_TOOL || '').trim().toLowerCase();
-  return v === '1' || v === 'true';
+  const v = String(env.NEXT_PUBLIC_IMPORT_TOOL ?? '').trim().toLowerCase();
+  return !(v === '0' || v === 'false' || v === 'off');
 }
 
 // ── Limits ───────────────────────────────────────────────────────────────────

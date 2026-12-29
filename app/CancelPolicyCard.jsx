@@ -14,6 +14,7 @@ import { defaultPolicyText, describeFee } from '@/lib/cancellationPolicy';
 import { growPolicyChanged } from './useGrowPolicy';
 import { setPendingSave } from './pendingSaves';
 import { tr, trv } from "@/lib/i18n/tr";
+import { CardSkeleton, CardLoadError } from './CardLoadState';
 
 const MODES = [
   { k: 'off', l: 'כבויה' },
@@ -46,10 +47,12 @@ export default function CancelPolicyCard({ pc, pcTint, toast, isDemo }) {
     try {
       const r = await fetch('/api/grow/policy');
       const j = await r.json().catch(() => null);
-      if (!r.ok || !j?.success) { setState({ hidden: true }); return; }
+      // Hidden only when the route says so (Grow off for her); any other failure gets a retry. Both parents mount this card only
+      // once Grow is connected, so a skeleton while it loads is never a promise of something that is not on.
+      if (!r.ok || !j?.success) { setState(j?.hidden ? { hidden: true } : { failed: true }); return; }
       setState(j);
       setP({ ...j.policy, lateFee: { ...j.policy.lateFee, value: String(j.policy.lateFee.value) }, noShowFee: { ...j.policy.noShowFee, value: String(j.policy.noShowFee.value) }, deposit: { ...j.policy.deposit, value: String(j.policy.deposit.value) } });
-    } catch { setState({ hidden: true }); }
+    } catch { setState({ failed: true }); }
   }, []);
   useEffect(() => { load(); }, [load]);
 
@@ -61,7 +64,9 @@ export default function CancelPolicyCard({ pc, pcTint, toast, isDemo }) {
   useEffect(() => () => setPendingSave('cancel-policy', null), []);
 
   // Not active yet (the migration has not run): hidden, never explained (2026-11-09 owner rule).
-  if (!state || state.hidden || !state.connected || !p || state.tableReady === false) return null;
+  if (!state) return <CardSkeleton style={{ marginTop: 12, marginBottom: 0 }} testid="cancel-policy-loading" />;
+  if (state.failed) return <CardLoadError title={tr("מדיניות ביטולים")} onRetry={() => { setState(null); load(); }} style={{ marginTop: 12, marginBottom: 0 }} testid="cancel-policy-error" />;
+  if (state.hidden || !state.connected || !p || state.tableReady === false) return null;
 
   const numeric = (spec) => ({ ...spec, value: Number(spec.value) || 0 });
   const asPolicy = (q) => ({ ...q, lateFee: numeric(q.lateFee), noShowFee: numeric(q.noShowFee), deposit: numeric(q.deposit), windowHours: Number(q.windowHours) || 0 });

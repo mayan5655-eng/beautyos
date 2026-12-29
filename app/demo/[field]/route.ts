@@ -49,6 +49,17 @@ export async function GET(request: Request, { params }: { params: Promise<{ fiel
   }
   const email = DEMO_AUTH_EMAILS[field as DemoField];
 
+  // A business owner who is signed in to HER account and taps a demo link must not be swapped into the demo (and out of her
+  // own account) without a word (map 2026-12-28 round 3). Signed in as one of the demo users = switching demos, which is fine.
+  const session = await createSessionClient();
+  try {
+    const { data: { user: current } } = await session.auth.getUser();
+    const demoEmails = Object.values(DEMO_AUTH_EMAILS).map((e) => String(e).toLowerCase());
+    if (current && !demoEmails.includes(String(current.email || '').toLowerCase())) {
+      return NextResponse.redirect(`${APP_URL}/demo?error=signed_in`);
+    }
+  } catch { /* unreadable session = nobody signed in */ }
+
   const { data, error } = await admin.auth.admin.generateLink({ type: 'magiclink', email });
   const hashedToken = data?.properties?.hashed_token;
 
@@ -57,7 +68,6 @@ export async function GET(request: Request, { params }: { params: Promise<{ fiel
     return NextResponse.redirect(`${APP_URL}/demo?error=1`);
   }
 
-  const session = await createSessionClient();
   const { error: verifyErr } = await session.auth.verifyOtp({
     type: 'magiclink',
     token_hash: hashedToken,

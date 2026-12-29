@@ -25,6 +25,7 @@
 import { createClient as createServerClient } from "../../../../lib/supabase/server";
 import { buildScanUrl } from "../../../../lib/scanToken";
 import { getQuotaStatus } from "../../../../lib/skinScanQuota";
+import { skinScanVisible } from "../../../../lib/featureFlags";
 
 function appBase() {
   return (
@@ -46,6 +47,13 @@ export async function GET() {
     }
 
     console.log(`[skin-scan/link] TENANT FILTER: tenant_id = ${tenantId} (read only)`);
+
+    // No link for a business whose scanner is off (map 2026-12-28 round 2): the public route refuses it anyway, so a link here
+    // would be a link that can never work. Her own settings row, through her session (RLS).
+    const { data: st, error: stErr } = await supabase.from("settings").select("automations, business_fields").eq("tenant_id", tenantId).maybeSingle();
+    if (!stErr && st && !skinScanVisible(st)) {
+      return Response.json({ success: false, code: "scan_off", error: "הסורק כבוי בעסק שלך." }, { status: 404 });
+    }
 
     const quota = await getQuotaStatus(tenantId);
 

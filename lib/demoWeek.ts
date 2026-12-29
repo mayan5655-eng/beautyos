@@ -27,11 +27,17 @@ const NOTES = ['מעדיפה טיפולים בשעות הבוקר', 'עור רג
 const ALLERGIES = ['רגישות ללנולין', 'אלרגיה לניקל', 'רגישה לבשמים בקרמים'];
 const MEDICAL = ['נוטלת תרופה ללחץ דם, בלי חומצות ביום הטיפול', 'בהיריון, לפי אישור הרופא בלבד'];
 const BIRTHDAYS = ['1989-11-14', '1992-03-02', '1985-12-27', '1995-07-19'];
-export function clientDetails(i: number): { notes?: string; allergies?: string; medical?: string; birthday?: string } {
+// What a nail technician writes (map 2026-12-28 round 3: the nails demo carried "avoid acids" and skin notes).
+const NAIL_NOTES = ['מעדיפה צורת אלמונד, אורך בינוני', 'ציפורניים דקות, לחזק בבסיס גומי', 'מגיעה עם הבת שלה לפעמים', 'חוזרת כל שלושה שבועות למילוי', 'אוהבת גוונים ניוד וורודים', 'מתחתנת בעוד חודשיים, רוצה עיצוב לחתונה'];
+const NAIL_ALLERGIES = ['רגישות לאקריל', 'אלרגיה לניקל', 'רגישה לבשמים בקרמים'];
+const NAIL_MEDICAL = ['סוכרתית, זהירות בפדיקור', 'בהיריון, להימנע מריחות חזקים'];
+export function clientDetails(i: number, field: 'cosmetics' | 'nails' = 'cosmetics'): { notes?: string; allergies?: string; medical?: string; birthday?: string } {
   const d: { notes?: string; allergies?: string; medical?: string; birthday?: string } = {};
-  if (i % 2 === 0 || i % 5 === 0) d.notes = NOTES[i % NOTES.length];
-  if (i % 4 === 1) d.allergies = ALLERGIES[Math.floor(i / 4) % ALLERGIES.length];
-  if (i % 7 === 3) d.medical = MEDICAL[Math.floor(i / 7) % MEDICAL.length];
+  const nails = field === 'nails';
+  const notes = nails ? NAIL_NOTES : NOTES, allergies = nails ? NAIL_ALLERGIES : ALLERGIES, medical = nails ? NAIL_MEDICAL : MEDICAL;
+  if (i % 2 === 0 || i % 5 === 0) d.notes = notes[i % notes.length];
+  if (i % 4 === 1) d.allergies = allergies[Math.floor(i / 4) % allergies.length];
+  if (i % 7 === 3) d.medical = medical[Math.floor(i / 7) % medical.length];
   if (i % 3 === 0) d.birthday = BIRTHDAYS[Math.floor(i / 3) % BIRTHDAYS.length];
   return d;
 }

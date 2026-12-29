@@ -38,6 +38,8 @@ import PlanBlockedScreen from "./PlanBlockedScreen";
 const BillingCard = dynamic(() => import("./BillingCard"), { ssr: false });
 const BusinessReferralCard = dynamic(() => import("./BusinessReferralCard"), { ssr: false });
 const OnboardingTour = dynamic(() => import("./OnboardingTour"), { ssr: false });
+const AdvisorActionCards = dynamic(() => import("./AdvisorActionCards"), { ssr: false });
+const GapAutopilotCard = dynamic(() => import("./GapAutopilotCard"), { ssr: false });
 import { isDemoTenantId } from "@/lib/demoTenants";
 import { installDemoOutboundGuard } from "@/lib/demoOutbound";
 import { CESDK_POC } from "./cesdk-poc/flag"; // cesdk-poc: dev-only proof of concept, see app/cesdk-poc/README.md
@@ -50,6 +52,8 @@ const PhotoToPost = dynamic(() => import("./design/PhotoToPost"), { ssr: false }
 const OwnReel = dynamic(() => import("./design/OwnReel"), { ssr: false });
 import EmptyState from "./EmptyState";
 import Sheet from "./Sheet";
+import CloseDaySheet from "./CloseDaySheet";
+import { buildClientOverview } from "@/lib/clientOverview";
 import Spinner from "./Spinner";
 import DeferredGate from "./DeferredGate";
 import Icon from "./Icon";
@@ -85,6 +89,12 @@ function dayWordFor(dateStr) {
 }
 import { resizeImage, IMAGE_PRESETS, MAX_SOURCE_BYTES, TOO_LARGE_SOURCE_HE, COULD_NOT_SHRINK_HE, notUploadable } from "@/lib/imageResize";
 import { readAllRows, CEILING as READ_CEILING } from "@/lib/pagedRead";
+import { planPersonalReplace } from "@/lib/personalReplace";
+import { WK_ROW_H, groupByDate, layLanes, weekAxisRange, firstStartInWeek, sameRows } from "@/lib/weekLayout";
+// The week calendar's grid, memoized: a dashboard render that changes nothing in the week does not redraw it.
+import WeekGrid from "./WeekGrid";
+import { CLIENT_LIST_COLUMNS, CLIENT_CORE_COLUMNS, stripHealth, healthOf, hasHealthData, fetchClientHealth } from "@/lib/clientColumns";
+import { logHealthAccess } from "@/lib/healthAccessLog";
 import { historyCutoff, mergeById } from "@/lib/historyWindow";
 import { advisorWaitLine } from "@/lib/advisorWait";
 import { defaultHowIWork, defaultHeroHeadline, defaultValueProps } from "@/lib/branding";
@@ -126,6 +136,8 @@ const PaymentsSettings = dynamic(() => import("./PaymentsSettings"), { ssr: fals
 // Panels that open only inside Settings, the till or a sheet: loaded when first shown, not in the dashboard's first download (2026-11-02
 // audit; the app chunk was ~311 KB gzipped). Same pattern as GrowCard.
 const ClientPrivacyPanel = dynamic(() => import("./ClientPrivacyPanel"), { ssr: false });
+// "מי צפה במידע הרפואי שלה" (Amendment 13 access log). Renders nothing until the migration has run and a view is recorded.
+const HealthAccessLogPanel = dynamic(() => import("./HealthAccessLogPanel"), { ssr: false });
 const ImportChooser = dynamic(() => import("./ImportChooser"), { ssr: false });
 // "מעבר מתוכנה אחרת": a CSV / Excel export from any system. Renders nothing unless NEXT_PUBLIC_IMPORT_TOOL is on.
 const ImportFromSystem = dynamic(() => import("./ImportFromSystem"), { ssr: false });
@@ -185,7 +197,7 @@ import ApptDepositToggle from "./ApptDepositToggle";
 import MyDayCard from "./MyDayCard";
 import HomeShortcuts from "./HomeShortcuts";
 import { toastDurationMs, UNDO_SETTLE_MS } from "@/lib/toastDuration";
-import { apptStatus, APPT_STATUS_TONE_COLOR } from "@/lib/apptStatus";
+import { apptStatus, APPT_STATUS_TONE_COLOR, isActiveAppt } from "@/lib/apptStatus";
 import { buildMyDay, myDayEnabled } from "@/lib/myDay";
 import { feesChanged } from "./useFees";
 import { resolveGoals } from "@/lib/goals";
@@ -199,7 +211,7 @@ const countHe = (n, one, many, none) => {
   if (k === 1) return trv(one);
   return getActiveLang() === "he" ? countHeRaw(n, one, many, none) : `${k} ${trv(many)}`;
 };
-import { waStatusLabel, WA_TYPE_LABELS as WA_TYPE_LABELS_BASE } from "@/lib/waStatusLabel";
+import { waStatusLabel, isMaybeSent, WA_TYPE_LABELS as WA_TYPE_LABELS_BASE } from "@/lib/waStatusLabel";
 import { birthdayMessage, birthdayOfferOf } from "@/lib/birthdayOffer";
 import { withSource } from "@/lib/bookingSource";
 import { googleKitEnabled } from "@/lib/googleKit";
@@ -221,7 +233,6 @@ const ServiceTemplatePicker = dynamic(() => import("./ServiceTemplatePicker"), {
 const ClientReferral = dynamic(() => import("./ClientReferral"), { ssr: false });
 const BookingSourceReport = dynamic(() => import("./BookingSourceReport"), { ssr: false });
 const MonthValueCard = dynamic(() => import("./MonthValueCard"), { ssr: false });
-const CloseDaySheet = dynamic(() => import("./CloseDaySheet"), { ssr: false }); // "סגירת יום" (stage 9)
 const MonthlyReportCard = dynamic(() => import("./MonthlyReportCard"), { ssr: false });
 const TeamSettings = dynamic(() => import("./TeamSettings"), { ssr: false });
 const TeamReport = dynamic(() => import("./TeamReport"), { ssr: false });
@@ -340,9 +351,14 @@ function VoiceCommandList() {
 // No default/demo services: a new cosmetician starts with an empty list and is
 // guided (empty state + first-run checklist) to add her own real services.
 
-// Pixels per 30-minute row in the week grid. 28 gives a 60-minute
-// appointment 56px - enough for a name plus one detail line at 62px wide.
-const WK_ROW_H = 28;
+// WK_ROW_H (pixels per 30-minute row in the week grid) lives in lib/weekLayout.js with the rest of the week's geometry.
+
+// Reads one client's health fields when the card that shows them mounts (the "next client" card). A component and not a
+// call in the render, so the read is an effect and runs once per client, not on every minute's re-render.
+function HealthPrefetch({ healthPrefetchId, onNeed }) {
+  useEffect(() => { if (healthPrefetchId != null) onNeed(healthPrefetchId); }, [healthPrefetchId, onNeed]);
+  return null;
+}
 // Every hour of the day, indexed BY THE HOUR: HOURS_ALL[9] === "09:00".
 //
 // This was 07:00–20:00, which meant a cosmetician who works evenings could not
@@ -957,9 +973,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // Non-core reads, same as receiptVoids above: the migration is handed over
   // by hand, so a missing table must never block the app from loading.
   const [whatsappPending, setWhatsappPending] = useState([]);
-  const [showCloseDay, setShowCloseDay] = useState(false); // "סגירת יום" sheet (app/CloseDaySheet.jsx)
   const [ownerNotifs, setOwnerNotifs] = useState([]);
   const [showWaQueue, setShowWaQueue] = useState(false);
+  const [showCloseDay, setShowCloseDay] = useState(false);
   const [showFaqLibrary, setShowFaqLibrary] = useState(false); // the 53 ready Q&As for the bot (app/FaqLibrary.jsx)
   const [waQueueDone, setWaQueueDone] = useState({}); // {[row.id]: true} - optimistic, mirrors composeDone
   const liveRcpts = useMemo(() => liveReceipts(receipts, receiptVoids), [receipts, receiptVoids]);
@@ -998,7 +1014,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // Her language (settings.branding.language, lib/i18n): the whole app, its direction, and every page her clients open.
   // uiLang is the language whose words are on screen now; it follows the saved setting once its table has loaded, and
   // starts from the one this browser last used so a non-Hebrew business does not see Hebrew flash first.
-  const [, setUiLang] = useState("he");
+  const [uiLang, setUiLang] = useState("he");
   useEffect(() => {
     const cached = cachedOwnerLang();
     if (cached === "he") return;
@@ -1131,6 +1147,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [editingClient,     setEditingClient]      = useState(null);
   const [editingLead,       setEditingLead]        = useState(null);
   const [selectedClient,    setSelectedClient]     = useState(null);
+  // Health fields (allergies, medical) of the clients whose card was opened, read one client at a time (lib/clientColumns.js).
+  // id -> { status: "ok"|"error", allergies, medical }. The client list itself never carries them.
+  const [clientHealth,      setClientHealth]       = useState({});
   const [photoPost, setPhotoPost] = useState(null); // null = closed; { clientName } = open (clientName may be "")
   const [ownReel, setOwnReel] = useState(null); // the same, for "רילס מהצילומים שלי"
   // Which agenda card has its "עוד" actions open (the day view shows one main action per card).
@@ -1238,6 +1257,12 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [activeTab,         setActiveTab]          = useState("dashboard");
   const [clientTab,         setClientTab]          = useState("info");
   const [scanLoading,       setScanLoading]        = useState(false);
+  // The consent step before an in-app scan (map 2026-12-28 round 2): which client it is open for, her agreement (required:
+  // 18+, a cosmetic analysis, not medical), and whether to keep the photo on her card (optional, off by default: only the report
+  // is saved unless she asks). The server refuses a scan without consent and adult (app/api/skin-scan/route.js).
+  const [scanAskFor,        setScanAskFor]         = useState(null);
+  const [scanAgree,         setScanAgree]          = useState(false);
+  const [scanKeepPhoto,     setScanKeepPhoto]      = useState(false);
   const [scanStep,          setScanStep]           = useState(0);
   const [scanReport,        setScanReport]         = useState(null);
   const [clientScans,       setClientScans]        = useState([]);
@@ -1765,7 +1790,11 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   }, [askConfirm, handleDbError, router, setBusyKey, authEmail, settings?.tenant_id]);
 
   // === COMPUTED ===
-  const weekDates = getWeekDates(weekStart);
+  // One array per WEEK, not per render: a new array every render made every memo that depends on the week miss, and
+  // re-ran the scroll-to-first-appointment effect on every render (it jumped back each minute). 2026-12-28.
+  const weekStartKey = formatDate(weekStart);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const weekDates = useMemo(() => getWeekDates(weekStart), [weekStartKey]);
   const now    = new Date();
   const today  = formatDate(now);
   // One CALENDAR day, not 24 hours: on the night before Israel's spring clock change, now+24h lands on the day after tomorrow.
@@ -1805,6 +1834,10 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // Flat since the 2026-12-03 design pass: professional tools use one solid brand colour for the primary action.
   const pcGrad = pc;
   const pcShadow = `rgba(${pcRgb.r},${pcRgb.g},${pcRgb.b},0.28)`;
+  // The ACTION colour (owner decision 2026-12-28, map round 4): plum for the main call to action, the active tab and the
+  // focus ring; green stays the identity (text, headings). Tokens in app/globals.css (--action-*). Dashboard only.
+  const actionBg = "var(--action)";
+  const actionFg = "var(--action-contrast)";
 
   // ── TRIAL / SUBSCRIPTION STATE ──────────────────────────────────────────
   //    Derived from the tenants row loaded in loadAll, and rendered by
@@ -2093,7 +2126,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
             {open&&(
               <div style={{padding:"0 11px 10px 11px",display:"flex",alignItems:"center",gap:9,flexWrap:"wrap"}}>
                 <p style={{flex:1,minWidth:110,fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.5}}>{trv(s.hint)}</p>
-                <button onClick={s.onClick} style={{background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-lg)",padding:"6px 16px",minHeight:44,fontSize:"var(--t-sm)",fontWeight:600,flexShrink:0,whiteSpace:"nowrap",cursor:"pointer",fontFamily:"inherit"}}>{s.cta||tr("הגדרה ←")}</button>
+                <button onClick={s.onClick} style={{background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-lg)",padding:"6px 16px",minHeight:44,fontSize:"var(--t-sm)",fontWeight:600,flexShrink:0,whiteSpace:"nowrap",cursor:"pointer",fontFamily:"inherit"}}>{s.cta||tr("הגדרה ←")}</button>
               </div>
             )}
           </div>
@@ -2538,6 +2571,13 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // topics the advisor already covers and routes to the relevant existing module.
   // Returns {label, run} or null. First match wins (priority order); idempotent
   // navigation (no entity mutation, no duplicates, safe to click repeatedly).
+  // Advisor action cards (lib/advisor/actionCards.ts): a card only OPENS the screen where she approves; nothing is sent from here.
+  const openAdvisorCard = (kind, card) => {
+    const t = card?.target || {};
+    if (kind === "winback") { setShowLapsed(true); return; }
+    if (kind === "rebook") { setSettingsGroup("messages"); openSettings(); return; }
+    if (t.tab) setActiveTab(t.tab);
+  };
   const advisorAction = (text) => {
     const t = String(text||"");
     const has = (...ws)=>ws.some(w=>t.includes(w));
@@ -2633,7 +2673,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   }, []);
 
   // When a modal opens, focus its first input field (every modal is a <Sheet>).
-  const anyModalOpen = showModal||showClientModal||showImportModal||showLeadModal||showCloseDay||
+  const anyModalOpen = showModal||showClientModal||showImportModal||showLeadModal||
     showCashier||!!showReceipt||showPackageModal||showWaitlistModal||showProtocolModal||
     showPostModal||showSettings||!!confirmDialog;
   useEffect(() => {
@@ -2809,7 +2849,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       const EARLY_READS = [
         // Only the recent window here (lib/historyWindow.js): the rest of the history and the leads arrive in the background (loadHistory).
         ["appointments",   readAllRows(supabase, "appointments", { filter: (q) => q.gte("date", bootCut.date) })],
-        ["clients",        readAllRows(supabase, "clients")],
+        // Named columns, never "*": no client's allergies or medical notes are read at boot. They are read one client at a time,
+        // when her card is open (lib/clientColumns.js, audit 2026-12-28). A missing later column falls back to the core list, not to "*".
+        ["clients",        readAllRows(supabase, "clients", { columns: CLIENT_LIST_COLUMNS }).then(r => (r?.error && isMissingColumnError(r.error) ? readAllRows(supabase, "clients", { columns: CLIENT_CORE_COLUMNS }) : r))],
         // Named columns, never "*": the encrypted tokens stay on the server (lib/settingsReadColumns.ts, audit LO-10).
         ["settings",       readDashboardSettings(supabase)],
         ["receipts",       readAllRows(supabase, "receipts", { filter: (q) => q.gte("created_at", bootCut.iso) })],
@@ -3073,6 +3115,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const todayEntries    = useMemo(() => appointments.filter(a=>a.date===today), [appointments, today]);
   const tomorrowEntries = useMemo(() => appointments.filter(a=>a.date===tomorrow), [appointments, tomorrow]);
   const todayAppts    = useMemo(() => todayEntries.filter(isClientAppointment), [todayEntries]);
+  // What is COUNTED as today's / this week's appointments: the same rule as "היום שלי" (lib/apptStatus.js isActiveAppt), so home and
+  // "תובנות" never disagree on a day with a cancellation. The lists themselves still show the cancelled row, marked בוטל.
+  const todayActive   = useMemo(() => todayAppts.filter(isActiveAppt), [todayAppts]);
   const tomorrowAppts = useMemo(() => tomorrowEntries.filter(isClientAppointment), [tomorrowEntries]);
   // Compare on local YYYY-MM-DD strings (via formatDate), not Date objects:
   // weekStart carries a time-of-day while new Date("YYYY-MM-DD") is UTC midnight,
@@ -3081,7 +3126,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // itself, so with an arbitrary weekStart the count covered Wednesday to
   // Tuesday while the columns showed Sunday to Saturday - two different weeks,
   // one screen. Deriving both from getWeekDates removes the possibility.
-  const weekAppts     = useMemo(() => { const ws=formatDate(weekSundayOf(weekStart)); const weEnd=new Date(weekSundayOf(weekStart)); weEnd.setDate(weEnd.getDate()+6); const we=formatDate(weEnd); return clientAppts.filter(a=>a.date&&a.date>=ws&&a.date<=we); }, [clientAppts, weekStart]);
+  // "תורים השבוע" in תובנות is THIS week, whatever week the calendar is showing (2026-12-28 audit: it followed the navigated week).
+  const weekActive    = useMemo(() => { const sun=weekSundayOf(new Date(`${today}T12:00:00`)); const ws=formatDate(sun); const weEnd=new Date(sun); weEnd.setDate(weEnd.getDate()+6); const we=formatDate(weEnd); return clientAppts.filter(a=>a.date&&a.date>=ws&&a.date<=we&&isActiveAppt(a)); }, [clientAppts, today]);
   const thisMonthAppts = useMemo(() => clientAppts.filter(a=>{if(!a.date)return false;const d=new Date(a.date);return d.getMonth()===thisMonth&&d.getFullYear()===thisYear;}), [clientAppts, thisMonth, thisYear]);
 
   // ── Last-visit index ──────────────────────────────────────────────────────
@@ -3415,23 +3461,14 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // appointment in the displayed week that falls outside those hours. Clamping
   // an out-of-hours appointment to the edge would hide it, which is the same
   // class of bug: if it exists, it has to be on screen.
-  const weekAxis = useMemo(() => {
-    let lo = (settings?.working_hours_start ?? 8) * 60;
-    let hi = (settings?.working_hours_end ?? 19) * 60;
-    const inWeek = new Set(weekDates.map(formatDate));
-    for (const a of appointments) {
-      if (!inWeek.has(a.date)) continue;
-      const s = startMinute(a);
-      if (s === null) continue;
-      const e = endMinute(a) ?? s + 60;
-      if (s < lo) lo = s;
-      if (e > hi) hi = e;
-    }
-    lo = Math.floor(lo / 30) * 30;
-    hi = Math.ceil(hi / 30) * 30;
-    if (hi <= lo) hi = lo + 30;
-    return { lo, hi, rows: (hi - lo) / 30 };
-  }, [weekDates, appointments, settings]);
+  //
+  // Every reader below works from apptsByDate - ONE pass over the appointments per change of them - instead of each
+  // day header and each day column filtering every appointment on every render (lib/weekLayout.js).
+  const apptsByDate = useMemo(() => groupByDate(appointments), [appointments]);
+  const weekDayKeys = useMemo(() => weekDates.map(formatDate), [weekDates]);
+  const weekAxis = useMemo(
+    () => weekAxisRange(weekDayKeys, apptsByDate, settings?.working_hours_start, settings?.working_hours_end, startMinute, endMinute),
+    [weekDayKeys, apptsByDate, settings?.working_hours_start, settings?.working_hours_end]);
 
   /**
    * One day's appointments, each with a lane so overlaps sit side by side.
@@ -3440,21 +3477,11 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
    * previous occupant has already ended. Non-overlapping appointments all reuse
    * lane 0 and get the full column; only genuine overlaps split it.
    */
-  const dayLanes = (date) => {
-    const ds = formatDate(date);
+  // The day's rows that get a block: a start time, and (team calendar) the person the filter shows.
+  const dayRowsFor = (ds) => (apptsByDate.get(ds) || []).filter(a => startMinute(a) !== null && staffShown(a));
+  const dayLanes = (date, rows = dayRowsFor(formatDate(date))) => {
     // The team calendar's filter (staffShown): only that person's appointments. Without the team every appointment is shown.
-    const list = appointments
-      .filter(a => a.date === ds && startMinute(a) !== null && staffShown(a))
-      .sort((a, b) => startMinute(a) - startMinute(b));
-    const laid = [];
-    for (const appt of list) {
-      const s = startMinute(appt);
-      const e = Math.max(endMinute(appt) ?? s + 30, s + 30); // never zero-height
-      let lane = 0;
-      while (laid.some(x => x.lane === lane && x.e > s)) lane += 1;
-      laid.push({ appt, s, e, lane });
-    }
-    const lanes = laid.reduce((m, x) => Math.max(m, x.lane + 1), 1);
+    const { list, laid, lanes } = layLanes(rows, startMinute, endMinute);
     // Tight-turnover warning: which of today's appointments start with less
     // than TIGHT_GAP_MINUTES after the previous real occupant ends. Cancelled
     // and no-show rows free their slot the same way the clash check does -
@@ -3496,16 +3523,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     if(calView!=="week") return;
     const el=weekScrollRef.current;
     if(!el) return;
-    const inWeek=new Set(weekDates.map(formatDate));
-    let first=null;
-    for(const a of appointments){
-      if(!inWeek.has(a.date)) continue;
-      const s=startMinute(a);
-      if(s===null) continue;
-      if(first===null||s<first) first=s;
-    }
+    const first=firstStartInWeek(weekDayKeys,apptsByDate,startMinute);
     el.scrollTop = first===null ? 0 : Math.max(0,((first-weekAxis.lo)/30)*WK_ROW_H - WK_ROW_H);
-  },[calView,weekStart,weekDates,appointments,weekAxis.lo]);
+  },[calView,weekDayKeys,apptsByDate,weekAxis.lo]);
 
   // getAppts (every appointment in an hour, for side-by-side rendering in a
   // cell) is gone with the hour-cell grid it existed for. Positioned blocks
@@ -3549,6 +3569,58 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     setTimeout(() => { try { document.getElementById("waitlist-card")?.scrollIntoView({ behavior: "smooth", block: "start" }); } catch { /* old browser: the screen still opened */ } }, 250);
   };
   const entrySubtitle = (a) => isPersonal(a) ? (String(a.note||"").trim() || "אירוע אישי") : a.service;
+
+  // ── The week grid's data, computed once per change (app/WeekGrid.jsx, lib/weekLayout.js) ──────────────────────────
+  // Each day carries everything its column draws: lanes, card colours, staff, subtitle, the tight-turnover flag. A day
+  // whose rows, hours and labels did not change keeps its previous object, so its memoized column is not redrawn when
+  // another day changes. The cache is keyed by date; anything that changes how EVERY card reads (language, the team,
+  // the staff filter) is in `sig`.
+  const weekDayCache = useRef(new Map());
+  const weekDays = useMemo(() => {
+    const prev = weekDayCache.current;
+    const next = new Map();
+    const sig = `${uiLang}|${teamCal}|${calStaffFilter}`;
+    const days = weekDates.map((date) => {
+      const ds = formatDate(date);
+      const rows = dayRowsFor(ds);
+      const dh = dayHoursFrom(settings, date.getDay());
+      const dhKey = dh ? `${dh.open}-${dh.close}` : "";
+      const isToday = ds === today;
+      const hasCancel = (apptsByDate.get(ds) || []).some(a => a.confirmation_status === "cancelled");
+      const old = prev.get(ds);
+      if (old && old.sig === sig && old.staff === team.staff && old.dhKey === dhKey && old.isToday === isToday && old.hasCancel === hasCancel && sameRows(old.rows, rows)) {
+        next.set(ds, old);
+        return old;
+      }
+      const { laid, lanes, tightGapIds } = dayLanes(date, rows);
+      const day = {
+        key: ds, date, rows, sig, staff: team.staff, dh, dhKey, isToday, hasCancel, isClosed: !dh, lanes,
+        dayShort: trv(DAYS_HE[date.getDay()]), dayName: dayNameOf(date.getDay()),
+        cards: laid.map(({ appt, s, e, lane }) => ({
+          appt, s, e, lane,
+          color: getApptColor(appt), staffColor: staffColorOf(appt), staffName: staffNameOf(appt),
+          subtitle: entrySubtitle(appt), tightGap: tightGapIds.has(appt.id),
+        })),
+      };
+      next.set(ds, day);
+      return day;
+    });
+    weekDayCache.current = next;
+    return days;
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- dayRowsFor/dayLanes/getApptColor read exactly these
+  }, [weekDates, apptsByDate, settings, today, uiLang, teamCal, calStaffFilter, team.staff]);
+  // Stable callbacks for the memoized grid: the same function objects on every render, each calling the CURRENT
+  // handler (assigned below on every render), so the grid never sees a stale closure and never re-renders for a new one.
+  const weekLatest = useRef(null);
+  weekLatest.current = {
+    appt: (a) => handleApptClick(a),
+    slot: (d, m) => handleSlotAtMinute(d, m),
+    newOn: (d) => handleNewApptOnDate(d),
+  };
+  const weekOnOpenDay   = useCallback((d) => { setCalDay(d); setCalView("day"); }, []);
+  const weekOnNewOnDate = useCallback((d) => weekLatest.current.newOn(d), []);
+  const weekOnSlot      = useCallback((d, m) => weekLatest.current.slot(d, m), []);
+  const weekOnAppt      = useCallback((a) => weekLatest.current.appt(a), []);
 
   // ============================================================
   // HANDLERS
@@ -3682,10 +3754,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     const dur    = allDay ? ALL_DAY_DURATION : Math.max(15, Number(d.duration) || 60);
     const ownIds = new Set((d.ids||[]).map(String));
 
-    // Checked before anything is written, because the replace path below has to
-    // delete the old rows before inserting the new ones - the constraint would
-    // otherwise see the event overlapping itself - and a delete followed by a
-    // rejected insert would lose the event outright.
+    // Checked before anything is written, so a clash with someone else's booking is
+    // said up front instead of half-way through the writes below.
     const clash = personalClashDate(dates, start, dur, ownIds);
     if (clash) { toast(tr("{0}: כבר יש משהו ביומן בשעה הזו", [clash]), "error"); return; }
 
@@ -3709,42 +3779,36 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       });
 
       const existing = (d.ids||[]).length ? appointments.filter(a => ownIds.has(String(a.id))) : [];
-      const oldDates = existing.map(a => a.date).sort();
-      const sameSpan = existing.length > 0
-        && oldDates.length === dates.length
-        && oldDates.every((x,i) => x === dates[i]);
 
-      if (sameSpan) {
-        // The common edit - a rename, a new time, a note - moves no dates, so it
-        // updates in place and never deletes anything.
-        const byDate = new Map(existing.map(a => [a.date, a]));
-        for (const dd of dates) {
-          const prevRow = byDate.get(dd);
-          if (!prevRow) continue;
-          const { data, error } = await writeWithApptBuffer(row(dd), (r) => supabase.from("appointments").update(r).eq("id", prevRow.id).select());
-          if (error) { handleDbError(error, "update personal event"); return; }
-          if (data && data[0]) setAppointments(prev => prev.map(a => a.id===prevRow.id ? data[0] : a));
-          if (Number(prevRow.start_minute ?? -1) !== start) supersedeQueued(prevRow, "moved");
-        }
-      } else {
-        if (existing.length) {
-          const { error: delErr } = await supabase.from("appointments").delete().in("id", existing.map(a=>a.id));
-          if (delErr) { handleDbError(delErr, "replace personal event"); return; }
-          setAppointments(prev => prev.filter(a => !ownIds.has(String(a.id))));
-          supersedeQueued(existing, "deleted");
-        }
-        const { data, error } = await writeWithApptBuffer(dates.map(row), (r) => supabase.from("appointments").insert(r).select());
-        if (error) {
-          // The old rows are already gone: put them back, or the block disappears and the time opens on her booking page
-          // (2026-10-20 audit: an insert refused by a booking made meanwhile left nothing blocked).
-          if (existing.length) {
-            const { data: back, error: backErr } = await supabase.from("appointments").insert(existing).select();
-            if (!backErr && back) setAppointments(prev => [...prev, ...back]);
-            else if (backErr) console.error("[personal event] restore failed:", backErr.message);
-          }
-          handleDbError(error, "create personal event"); return;
-        }
+      // NEVER delete-then-insert (2026-12-28): moving the block to another date used to delete the old row and insert a
+      // new one, and a refused insert (a booking made meanwhile, a dropped connection) lost the block and opened the time
+      // on her booking page. Now every existing row is UPDATED in place onto a wanted date, extra dates are inserted, and
+      // only then are leftover rows deleted (lib/personalReplace.js). A failure at any step leaves the event in place.
+      const plan = planPersonalReplace(existing, dates);
+      for (const { row: prevRow, date: dd, moved } of plan.updates) {
+        const { data, error } = await writeWithApptBuffer(row(dd), (r) => supabase.from("appointments").update(r).eq("id", prevRow.id).select());
+        if (error) { handleDbError(error, "move personal event"); return; }
+        if (data && data[0]) setAppointments(prev => prev.map(a => a.id===prevRow.id ? data[0] : a));
+        if (moved || Number(prevRow.start_minute ?? -1) !== start) supersedeQueued(prevRow, "moved");
+      }
+      if (plan.inserts.length) {
+        const { data, error } = await writeWithApptBuffer(plan.inserts.map(row), (r) => supabase.from("appointments").insert(r).select());
+        if (error) { handleDbError(error, "create personal event"); return; }
         if (data) setAppointments(prev => [...prev, ...data]);
+      }
+      if (plan.deletes.length) {
+        const goneIds = plan.deletes.map(a => a.id);
+        const { error: delErr } = await supabase.from("appointments").delete().in("id", goneIds);
+        if (delErr) {
+          // The event is already on its new dates; only the days it left still show it. Said plainly, nothing hidden.
+          console.error("[personal event] leftover rows not removed:", delErr.message);
+          closePersonalEditor();
+          toast(tr("האירוע נשמר בתאריך החדש, אבל לא הצלחנו להסיר אותו מ-{0} ימים קודמים. אפשר למחוק אותם מהיומן.", [plan.deletes.length]), "error");
+          return;
+        }
+        const gone = new Set(goneIds.map(String));
+        setAppointments(prev => prev.filter(a => !gone.has(String(a.id))));
+        supersedeQueued(plan.deletes, "deleted");
       }
       closePersonalEditor();
       toast(dates.length > 1 ? tr("האירוע נשמר ({0} ימים)", [dates.length]) : tr("האירוע נשמר"));
@@ -3886,7 +3950,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       if(!clientId){
         const {data:nc,error:ce}=await supabase.from("clients").insert([{name:newAppt.name,phone:"",skinType:"",notes:"",status:"active",...tenantField}]).select();
         if(ce){handleDbError(ce, "create client"); return;}
-        if(nc?.[0]){clientId=nc[0].id;setClients(prev=>[...prev,nc[0]]);}
+        if(nc?.[0]){clientId=nc[0].id;setClients(prev=>[...prev,stripHealth(nc[0])]);}
       }
       const svcColor=activeServices.find(s=>s.name===newAppt.service)?.color||DEFAULT_SERVICE_COLOR;
       if(editingAppointmentId){
@@ -4539,6 +4603,45 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     setPackages(prev=>prev.map(k=>same(k.client_id)?{...k,client_id:null,client_name:"לקוחה שנמחקה"}:k));
     setLeads(prev=>prev.filter(l=>!same(l.client_id)));
   };
+  // ── Health fields on demand (audit 2026-12-28) ───────────────────────────
+  // The boot reads no client's allergies or medical notes. They are read here, for ONE client, when something that
+  // shows them is on screen: her card, her edit form, the "next client" card. A failed read is remembered as an error
+  // so the card can SAY it could not load them - an empty allergy line must never mean "we do not know".
+  const healthInFlight = useRef(new Map());
+  const rememberClientHealth = useCallback((id, h) => {
+    if (id == null) return;
+    setClientHealth(prev => ({ ...prev, [String(id)]: { status: "ok", ...healthOf(h) } }));
+  }, []);
+  // `kind` says what is about to be shown; when the client HAS health data, the view is recorded (lib/healthAccessLog.js,
+  // Amendment 13: who, which client, what, when). Debounced there, never awaited, never blocks what she sees.
+  const ensureClientHealth = useCallback((id, { force = false, kind = "health_fields" } = {}) => {
+    if (id == null || id === "") return Promise.resolve(null);
+    const key = String(id);
+    const recordView = (h) => { if (h && kind && (kind === "allergies" ? String(h.allergies || "").trim() : hasHealthData(h))) logHealthAccess(supabase, id, kind); return h; };
+    if (!force && clientHealthRef.current[key]?.status === "ok") return Promise.resolve(recordView(clientHealthRef.current[key]));
+    if (healthInFlight.current.has(key)) return healthInFlight.current.get(key).then(recordView);
+    const p = fetchClientHealth(supabase, id).then((r) => {
+      healthInFlight.current.delete(key);
+      if (!r.ok) {
+        console.warn("[client health] read failed:", r.error?.message || r.error);
+        setClientHealth(prev => ({ ...prev, [key]: { status: "error", allergies: "", medical: "" } }));
+        return null;
+      }
+      const h = { status: "ok", allergies: r.allergies, medical: r.medical };
+      setClientHealth(prev => ({ ...prev, [key]: h }));
+      return h;
+    });
+    healthInFlight.current.set(key, p);
+    return p.then(recordView);
+  }, []);
+  // The "next client" card shows only her allergies, and records that as its own kind of view.
+  const ensureNextClientAllergies = useCallback((id) => ensureClientHealth(id, { kind: "allergies" }), [ensureClientHealth]);
+  const clientHealthRef = useRef(clientHealth);
+  clientHealthRef.current = clientHealth;
+  // Her card is open: read that one client's health fields, fresh each time the card opens.
+  const selectedClientId = selectedClient?.id ?? null;
+  useEffect(() => { if (selectedClientId != null) ensureClientHealth(selectedClientId, { force: true }); }, [selectedClientId, ensureClientHealth]);
+
   const saveClientDupOk = useRef(false);
   // Every new-client form opens short again (name and phone), whichever button opened it.
   useEffect(() => { if (!showClientModal) setClientMoreOpen(false); }, [showClientModal]);
@@ -4564,13 +4667,16 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         const {data,error}=await supabase.from("clients").update(toSave).eq("id",editingClient.id).select();
         if(error){handleDbError(error, "update client"); return;}
         if(!data||!data[0]){toast(SAVE_FAILED_HE,"error");return;}
-        setClients(prev=>prev.map(c=>c.id===editingClient.id?data[0]:c));setSelectedClient(data[0]);
+        // The list keeps no health fields; what she just saved goes into the on-demand store for her open card.
+        rememberClientHealth(data[0].id, data[0]);
+        setClients(prev=>prev.map(c=>c.id===editingClient.id?stripHealth(data[0]):c));setSelectedClient(stripHealth(data[0]));
         toast(tr("הלקוחה עודכנה"));
       }else{
         const {data,error}=await supabase.from("clients").insert([toSave]).select();
         if(error){handleDbError(error, "create client"); return;}
         if(!data||!data[0]){toast(SAVE_FAILED_HE,"error");return;}
-        setClients(prev=>[...prev,data[0]]);
+        rememberClientHealth(data[0].id, data[0]);
+        setClients(prev=>[...prev,stripHealth(data[0])]);
         // The next step, one tap away (UX pass 2026-11-08): book her first visit with the client already filled in.
         const nc=data[0];
         toast(tr("נוספה ✓ · לקבוע לה תור?"), "success", { label:tr("קביעת תור"), onClick:()=>{ openNewAppt(); setNewAppt(prev=>({...prev,clientId:nc.id,name:nc.name})); } });
@@ -4596,9 +4702,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         return;
       }
       if(!data||!data[0]){toast(SAVE_FAILED_HE,"error");return;}
-      setClients(prev=>prev.map(c=>c.id===client.id?data[0]:c));
+      setClients(prev=>prev.map(c=>c.id===client.id?stripHealth(data[0]):c));
       // Only refresh the open card; from the cashier prompt no client card is open and none should pop up.
-      setSelectedClient(prev=>prev&&String(prev.id)===String(client.id)?data[0]:prev);
+      setSelectedClient(prev=>prev&&String(prev.id)===String(client.id)?stripHealth(data[0]):prev);
       toast(doneMsg);
     } finally {
       setBusyKey("clientMarketing", false);
@@ -4825,7 +4931,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         if (data) newClients.push(...data);
       }
       for (const c of newClients) { const k = digits(c.phone); if (k) byPhone.set(k, c.id); }
-      if (newClients.length) setClients(prev => [...prev, ...newClients]);
+      if (newClients.length) setClients(prev => [...prev, ...newClients.map(stripHealth)]);
 
       // Skip anything already on the calendar in that slot for that person.
       // Reruns after a partial failure are normal, and the week grid renders
@@ -4968,7 +5074,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
 
       // Only rows the database actually returned go into local state, so the
       // list on screen always matches what was really written.
-      if (inserted.length) setClients(prev => [...prev, ...inserted]);
+      if (inserted.length) setClients(prev => [...prev, ...inserted.map(stripHealth)]);
       setImportResult({ added: inserted.length, dupes, noName, nameIsService, badPhone, failed,
                         error: firstError ? firstError.message : null });
       setImportStage("done");
@@ -5193,7 +5299,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         if(!cd||!cd[0]){toast(couldNotHe("להמיר את זה"),"error");return;}
         const {data:ld, error:le}=await supabase.from("leads").update({status:"closed",converted_at:new Date().toISOString(),client_id:cd[0].id}).eq("id",lead.id).select();
         if(le){handleDbError(le, "convert lead -> update lead"); return;}
-        setClients(prev=>[...prev,cd[0]]);
+        setClients(prev=>[...prev,stripHealth(cd[0])]);
         if(ld&&ld[0])setLeads(prev=>prev.map(l=>l.id===lead.id?normalizeLeadRow(ld[0]):l));
         setSelectedLead(null);
         // Next step: offer to book her first appointment, pre-filled with the
@@ -5269,7 +5375,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         toast(tr("התמונה לא נשמרה בכרטיס, נסי שוב"),"error");
         return;
       }
-      setClients(prev=>prev.map(c=>c.id===client.id?data[0]:c));setSelectedClient(data[0]);
+      setClients(prev=>prev.map(c=>c.id===client.id?stripHealth(data[0]):c));setSelectedClient(stripHealth(data[0]));
       toast(tr("התמונה הועלתה"));
     } finally {
       setUploading(false);
@@ -5290,7 +5396,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         const {data,error}=await supabase.from("clients").update({images:newImages}).eq("id",client.id).select();
         if(error){handleDbError(error, "delete image"); return;}
         if(!data||!data[0]){ toast(tr("המחיקה לא נשמרה, נסי שוב"),"error"); return; }
-        setClients(prev=>prev.map(c=>c.id===client.id?data[0]:c));setSelectedClient(data[0]);
+        setClients(prev=>prev.map(c=>c.id===client.id?stripHealth(data[0]):c));setSelectedClient(stripHealth(data[0]));
         // Through toStoragePath, which normalises both shapes the column
         // holds: bare paths written since the private-bucket move, and full
         // URLs from before it. .remove() takes paths, so passing the raw value
@@ -5467,6 +5573,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // that still meets the missing column drops only that column (the nudge then uses the automatic interval).
   // intake (lib/intakeGate.ts) comes from add_reschedule_intake_2026-11-09.sql (hand-run): the setting is hidden until it has run.
   const SERVICE_FIELDS = ["name", "price", "duration", "description", "field", "color", "active", "requires_deposit", "buffer_minutes", "rebook_days", "intake"];
+  SERVICE_FIELDS.push("prep_note"); // "לפני הטיפול" on the booking confirmation (add_service_prep_note_2026-12-28.sql)
   const commitServiceDraft = async (tid) => {
     // rebook_days is typed freely (typedRebookDays) and only validated here and on blur: clamping each keystroke turned "21" into 71.
     const draft = editServices ? editServices.map(s => (s && Object.prototype.hasOwnProperty.call(s, "rebook_days") ? { ...s, rebook_days: cleanRebookDays(s.rebook_days) } : s)) : editServices;
@@ -5474,6 +5581,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     // A save that failed on a column the database does not have yet: retry without THAT column only (lib/pgError
     // missingColumnName), up to three optional columns. Returns null when the error was not a missing optional column.
     const OPTIONAL_SERVICE_COLS = ["field", "requires_deposit", "buffer_minutes", "rebook_days", "intake"];
+    OPTIONAL_SERVICE_COLS.push("prep_note");
     const retryWithoutMissing = async (row, firstError, run) => {
       if (!firstError || !isMissingColumnError(firstError)) return null;
       let cur = { ...row }, err = firstError, result = null;
@@ -6797,7 +6905,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         const {data:nc,error:ce} = await supabase.from("clients")
           .insert([{name:clientName,phone:"",skinType:"",notes:"",status:"active"}]).select();
         if (ce) { handleDbError(ce, "create client (voice receipt)"); return; }
-        if (nc?.[0]) { clientId = nc[0].id; setClients(prev=>[...prev, nc[0]]); }
+        if (nc?.[0]) { clientId = nc[0].id; setClients(prev=>[...prev, stripHealth(nc[0])]); }
       }
       const receipt = {
         client_id: clientId,
@@ -7185,7 +7293,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         const {data:nc,error:ce} = await supabase.from("clients")
           .insert([{name:b.clientName.trim(),phone:"",skinType:"",notes:"",status:"active",...tenantField}]).select();
         if (ce) { handleDbError(ce, "create client (voice)"); return; }
-        if (nc?.[0]) { clientId = nc[0].id; setClients(prev=>[...prev, nc[0]]); }
+        if (nc?.[0]) { clientId = nc[0].id; setClients(prev=>[...prev, stripHealth(nc[0])]); }
       }
       const appt = {
         date: b.date,
@@ -7653,9 +7761,14 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     });
   };
 
-  const openEditClient = (client) => {
+  // The edit form saves allergies and medical with everything else, so it opens only once they are read: opened with
+  // them empty, a save would wipe what she had written (the list carries no health fields, lib/clientColumns.js).
+  const openEditClient = async (client) => {
+    if (!client) return;
+    const h = await ensureClientHealth(client.id);
+    if (!h) { toast(tr("לא הצלחנו לטעון את פרטי הלקוחה לעריכה. אפשר לנסות שוב בעוד רגע."), "error"); return; }
     setEditingClient(client);
-    setNewClient({name:client.name||"",phone:client.phone||"",birthday:client.birthday||"",skinType:client.skinType||"",allergies:client.allergies||"",medical:client.medical||"",notes:client.notes||"",status:client.status||"active"});
+    setNewClient({name:client.name||"",phone:client.phone||"",birthday:client.birthday||"",skinType:client.skinType||"",allergies:h.allergies||"",medical:h.medical||"",notes:client.notes||"",status:client.status||"active"});
     setShowClientModal(true);
   };
 
@@ -7763,7 +7876,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
 
   // Scan a client's skin: analyze with AI, store the image, and save the full
   // report to skin_scans so it builds a history per client.
-  const scanClientSkin = async (client, file) => {
+  const scanClientSkin = async (client, file, { keepPhoto = false } = {}) => {
     if (!file || scanLoading) return;
     setScanLoading(true); setScanReport(null);
     try {
@@ -7772,17 +7885,18 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       const res = await fetch("/api/skin-scan", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ image: base64, mediaType, tenantId: settings.tenant_id }),
+        body: JSON.stringify({ image: base64, mediaType, tenantId: settings.tenant_id, consent: true, adult: true }),
       });
       const data = await res.json().catch(() => ({}));
       if (!data.success) { toast(data.error || tr("לא הצלחנו לנתח את התמונה, אפשר לנסות שוב"), "error"); setScanLoading(false); return; }
       setScanReport(data.report);
 
-      // Upload the scan image to storage (best-effort)
+      // The photo is kept on her card ONLY when the client agreed to that (the optional tick in the consent step). Otherwise only
+      // the report is saved, and the photo is never uploaded (map 2026-12-28 round 2: it used to be stored every time).
       let imageUrl = null;
       try {
         const tid = settings?.tenant_id;
-        if (tid) {
+        if (tid && keepPhoto) {
           // Tenant-scoped PATH in the private bucket; signed on display.
           const fileName = clientImagePath(tid, client.id, `scan_${Date.now()}.jpg`);
           const { error: ue } = await supabase.storage.from(PRIVATE_BUCKET).upload(fileName, blob, { contentType: "image/jpeg" });
@@ -7798,7 +7912,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         const { error: se } = await supabase.from("skin_scans").insert({
           client_id: client.id,
           image_url: imageUrl,
-          report: data.report,
+          // When and what she agreed to, on the report itself (no schema change): consent to the scan, and whether the photo is kept.
+          report: { ...data.report, consent: { at: new Date().toISOString(), scan: true, adult: true, photo_kept: !!imageUrl } },
           score: data.report.score,
           skin_type: data.report.skin_type,
         });
@@ -8164,7 +8279,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
           let ev;
           try { ev = JSON.parse(raw); } catch { continue; }
           if (ev.t === "d") { shown += ev.x; show(shown.trimStart(), true); }
-          else if (ev.t === "done") { show(shown.trim(), false); if (ev.capNotice) toast(ev.capNotice); }
+          else if (ev.t === "done") { show(shown.trim(), false); if (Array.isArray(ev.cards) && ev.cards.length) setAdvisorMessages(prev => (prev || []).map(m => m.id === aid ? { ...m, cards: ev.cards } : m)); if (ev.capNotice) toast(ev.capNotice); }
           else if (ev.t === "error") failed = ev.error || "היועץ לא הצליח לענות";
         }
       }
@@ -8481,7 +8596,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     return (
  <div style={{display:"inline-flex",gap:3,marginBottom:14,background:"var(--surface)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",padding:4,boxShadow:"var(--shadow-xs)"}}>
         {segs.map(([id,label])=>(
- <button key={id} onClick={()=>setActiveTab(id)} className="primary-btn" style={{padding:"8px 16px",minHeight:44,fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:activeTab===id?pcGrad:"transparent",color:activeTab===id?"var(--pc-contrast)":"var(--ink-2)",fontWeight:600,display:"flex",gap:6,alignItems:"center"}}>
+ <button key={id} onClick={()=>setActiveTab(id)} className="primary-btn" style={{padding:"8px 16px",minHeight:44,fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:activeTab===id?actionBg:"transparent",color:activeTab===id?actionFg:"var(--ink-2)",fontWeight:600,display:"flex",gap:6,alignItems:"center"}}>
             {trv(label)}{id==="leads"&&newLeadsCount>0&&<span style={{background:activeTab===id?"rgba(255,255,255,0.35)":pcGrad,color:activeTab===id?"inherit":"var(--pc-contrast)",fontSize:"var(--t-xs)",fontWeight:700,padding:"1px 7px",borderRadius:"var(--r-full)"}}>{newLeadsCount}</span>}
  </button>
         ))}
@@ -8576,7 +8691,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         @keyframes sheetUp{from{transform:translateY(14px);opacity:0}to{transform:translateY(0);opacity:1}}
         /* Keyboard focus indicator (only for keyboard nav, not mouse). The
            !important overrides the many inline outline:none declarations. */
-        button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[role="button"]:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--pc)!important;outline-offset:2px;border-radius:10px}
+        button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[role="button"]:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--focus-ring)!important;outline-offset:2px;border-radius:10px}
         .slot:hover{background:var(--pc-tint)!important;cursor:pointer}
         .appt-card{transition:transform 0.2s cubic-bezier(.2,.7,.3,1),box-shadow 0.2s}.appt-card:hover{transform:translateY(-2px) scale(1.01);box-shadow:var(--shadow-md)}
         .client-row{transition:box-shadow 0.2s,transform 0.2s,border-color 0.2s}
@@ -8589,9 +8704,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         .nav-item:hover{background:var(--pc-tint);color:var(--ink)}
         .nav-item:active{transform:scale(0.98)}
         .nav-item .nav-ico{width:19px;height:19px;flex-shrink:0;display:flex;align-items:center;justify-content:center;opacity:0.7;transition:opacity 0.2s,color 0.2s}
-        .nav-item.active{background:linear-gradient(100deg,var(--pc-tint),var(--pc-tint-2));color:var(--pc-deep);font-weight:700}
-        .nav-item.active .nav-ico{opacity:1;color:var(--pc)}
-        .nav-item.active::before{content:"";position:absolute;right:0;top:50%;transform:translateY(-50%);width:3.5px;height:20px;border-radius:4px;background:var(--pc);box-shadow:0 0 10px var(--pc-shadow)}
+        .nav-item.active{background:linear-gradient(100deg,var(--action-tint),var(--action-tint-2));color:var(--action-text);font-weight:700}
+        .nav-item.active .nav-ico{opacity:1;color:var(--action)}
+        .nav-item.active::before{content:"";position:absolute;right:0;top:50%;transform:translateY(-50%);width:3.5px;height:20px;border-radius:4px;background:var(--action)}
         /* 2026-10-20 design pass: WhatsApp buttons in the brand's calm language (white, WhatsApp-green text and hairline,
            AA on white) instead of a saturated green pill repeated down every list. */
         .wa-btn{background:var(--surface);color:#0F7A3E;border:1px solid rgba(18,140,74,0.45);border-radius:var(--r-full);padding:6px 12px;font-size:11px;font-weight:600;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:4px;text-decoration:none;transition:transform 0.12s,box-shadow 0.2s}
@@ -8977,7 +9092,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         onFinish={handleTourFinish}
         pc={pc}
         pcDeep={pcDeep}
-        pcGrad={pcGrad}
+        pcGrad={actionBg}
       />
       )}
 
@@ -9011,7 +9126,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
                 <p style={{fontSize:"var(--t-md)",color:"var(--ink-3)",lineHeight:1.7,marginBottom:18}}>
                   {tr("קיבלנו.")} {SUPPORT_TEAM_HE} {tr("יחזרו אלייך בוואטסאפ, בדרך כלל עד סוף היום הבא. אפשר להמשיך לעבוד בינתיים.")}
                 </p>
-                <button type="button" onClick={()=>{setShowHelp(false);setHelpText("");setHelpState("idle");}} className="primary-btn" style={{width:"100%",padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",borderRadius:"var(--r-xl)",fontSize:"var(--t-md)"}}>{tr("סגירה")}</button>
+                <button type="button" onClick={()=>{setShowHelp(false);setHelpText("");setHelpState("idle");}} className="primary-btn" style={{width:"100%",padding:"12px 0",background:actionBg,color:actionFg,borderRadius:"var(--r-xl)",fontSize:"var(--t-md)"}}>{tr("סגירה")}</button>
               </div>
             ) : (
               <>
@@ -9019,7 +9134,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
                   <BrandImage width={48} height={48} aria-hidden alt="" src={ICON_QUESTION} style={{width:48,height:48,objectFit:"contain",flexShrink:0}}/>
                   <h3 className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,margin:0,color:"var(--ink)"}}>{tr("תקועה?")}</h3>
                 </div>
-                <HelpChat messages={helpChat} setMessages={setHelpChat} activeTab={activeTab} onAskHuman={askHumanFromChat} pcGrad={pcGrad} pcDeep={pcDeep}/>
+                <HelpChat messages={helpChat} setMessages={setHelpChat} activeTab={activeTab} onAskHuman={askHumanFromChat} pcGrad={actionBg} pcDeep={pcDeep}/>
                 <div role="separator" aria-hidden style={{height:1,background:"var(--line-2)",margin:"16px 0 14px"}}/>
                 <h4 className="serif" data-testid="help-human-title" style={{fontSize:"var(--t-lg)",fontWeight:600,margin:"0 0 4px",color:"var(--ink)"}}>{tr("לא מצאת תשובה? שלחי לנו הודעה")}</h4>
                 <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",lineHeight:1.6,marginBottom:12}}>
@@ -9055,7 +9170,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
                 )}
                 <div style={{display:"flex",gap:8,marginTop:12}}>
                   <button type="button" onClick={()=>setShowHelp(false)} className="primary-btn" style={{flex:1,minHeight:44,padding:"11px 0",border:"1.5px solid var(--line-2)",borderRadius:"var(--r-xl)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
-                  <button type="button" onClick={sendHelp} disabled={!helpText.trim()||helpState==="sending"} className="primary-btn" style={{flex:2,minHeight:44,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",borderRadius:"var(--r-xl)",fontSize:"var(--t-sm)",opacity:(!helpText.trim()||helpState==="sending")?0.55:1}}>
+                  <button type="button" onClick={sendHelp} disabled={!helpText.trim()||helpState==="sending"} className="primary-btn" style={{flex:2,minHeight:44,padding:"11px 0",background:actionBg,color:actionFg,borderRadius:"var(--r-xl)",fontSize:"var(--t-sm)",opacity:(!helpText.trim()||helpState==="sending")?0.55:1}}>
                     {helpState==="sending"?<Spinner inline label={tr("שולחת")}/>:helpState==="failed"?tr("נסי לשלוח שוב"):tr("שליחה")}
                   </button>
                 </div>
@@ -9073,7 +9188,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         open={showLapsed}
         onClose={()=>setShowLapsed(false)}
         pc={pc}
-        pcGrad={pcGrad}
+        pcGrad={actionBg}
         pcShadow={pcShadow}
         initialDays={winbackDays}
       />
@@ -9085,7 +9200,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         onClose={()=>setShowLeadImport(false)}
         onImported={()=>{ loadAll(); }}
         pc={pc}
-        pcGrad={pcGrad}
+        pcGrad={actionBg}
         pcShadow={pcShadow}
       />
       )}
@@ -9156,7 +9271,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
      WhatsApp only. A personal number connected to an API got restricted;
      wa.me carries no such risk, so it is the only marketing path. */}
  <div style={{flex:1}}/>
- <button onClick={()=>setComposeSend(null)} className="primary-btn" style={{background:pcGrad,color:"var(--pc-contrast)",padding:"9px 18px",fontSize:"var(--t-sm)"}}>{tr("סיימתי")}</button>
+ <button onClick={()=>setComposeSend(null)} className="primary-btn" style={{background:actionBg,color:actionFg,padding:"9px 18px",fontSize:"var(--t-sm)"}}>{tr("סיימתי")}</button>
  </div>
  </Sheet>
         );
@@ -9170,6 +9285,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           (unlike composeDone above, which never writes anything) - there is
           no delivery receipt for a tap WhatsApp doesn't report back on, so
           trusting her tap is the whole mechanism, same as every prepare flow. */}
+      {showCloseDay&&<CloseDaySheet onClose={()=>setShowCloseDay(false)} appointments={clientAppts} liveReceipts={liveRcpts} pending={whatsappPending} endMinute={endMinute} onOpenQueue={()=>{setShowCloseDay(false);setShowWaQueue(true);}} onOpenCashier={(a)=>{setShowCloseDay(false);handleOpenCashier(a);}}/>}
       {showWaQueue&&(
  <Sheet open onClose={()=>setShowWaQueue(false)} width={440} zIndex={4000} title={tr("הודעות מוכנות לשליחה")}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.6,marginBottom:14}}>{tr("ההודעות כאן עוד לא נשלחו. לחיצה על \"שליחה\" פותחת את הוואטסאפ שלך עם הטקסט מוכן, ונשאר רק ללחוץ שליחה.")}</p>
@@ -9199,6 +9315,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink)",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{m.recipient_name||tr("(ללא שם)")}</p>
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{m.message_body}</p>
  {ageHe&&<p style={{fontSize:"var(--t-xs)",color:"var(--warning)",marginTop:2}}>{tr("ממתינה ·")} {ageHe}</p>}
+ {/* The automatic send got no clear answer: it may already be on her client's phone (2026-12-28 dashboard report). */}
+ {isMaybeSent(m)&&<p data-testid="wa-queue-maybe-sent" style={{fontSize:"var(--t-xs)",color:"var(--danger)",marginTop:2,lineHeight:1.5}}>{tr("⚠ ייתכן שכבר נשלחה. כדאי לבדוק בוואטסאפ לפני ששולחים שוב.")}</p>}
  </div>
                 {link?(
  <a href={link} target="_blank" rel="noreferrer" onClick={()=>{setWaQueueDone(prev=>({...prev,[m.id]:true}));fetch("/api/messages",{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:m.id})}).then(r=>{if(!r.ok)throw new Error(String(r.status));}).catch(()=>{setWaQueueDone(prev=>({...prev,[m.id]:false}));toast(tr("לא הצלחנו לשמור שההודעה נפתחה"),"error");});}} className="primary-btn" style={{background:done?"var(--surface-2)":"#25D366",color:done?"var(--ink-3)":"#fff",padding:"8px 14px",fontSize:"var(--t-sm)",textDecoration:"none",whiteSpace:"nowrap",borderRadius:"var(--r-sm)"}}>{done?tr("✓ נפתח"):tr("שליחה")}</a>
@@ -9213,7 +9331,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           }))}
  <div style={{display:"flex",gap:8,marginTop:14}}>
  <div style={{flex:1}}/>
- <button onClick={()=>{setShowWaQueue(false);setWhatsappPending(prev=>prev.filter(m=>!waQueueDone[m.id]));}} className="primary-btn" style={{background:pcGrad,color:"var(--pc-contrast)",padding:"9px 18px",fontSize:"var(--t-sm)"}}>{tr("סיימתי")}</button>
+ <button onClick={()=>{setShowWaQueue(false);setWhatsappPending(prev=>prev.filter(m=>!waQueueDone[m.id]));}} className="primary-btn" style={{background:actionBg,color:actionFg,padding:"9px 18px",fontSize:"var(--t-sm)"}}>{tr("סיימתי")}</button>
  </div>
  </Sheet>
       )}
@@ -9224,7 +9342,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.5,marginBottom:18}}>{trv(confirmDialog.message)}</p>
  <div style={{display:"flex",gap:7}}>
  <button onClick={()=>setConfirmDialog(null)} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1.5px solid var(--line-2)",borderRadius:"var(--r-xl)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{trv(confirmDialog.cancelText)}</button>
- <button onClick={()=>{const fn=confirmDialog.onConfirm;setConfirmDialog(null);if(fn)fn();}} className="primary-btn" style={{flex:2,padding:"11px 0",background:confirmDialog.danger?"var(--danger)":pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",boxShadow:confirmDialog.danger?"var(--shadow-md)":"var(--shadow-accent)"}}>{trv(confirmDialog.confirmText)}</button>
+ <button onClick={()=>{const fn=confirmDialog.onConfirm;setConfirmDialog(null);if(fn)fn();}} className="primary-btn" style={{flex:2,padding:"11px 0",background:confirmDialog.danger?"var(--danger)":actionBg,color:actionFg,fontSize:"var(--t-sm)",boxShadow:confirmDialog.danger?"var(--shadow-md)":"var(--shadow-accent)"}}>{trv(confirmDialog.confirmText)}</button>
  </div>
  </Sheet>
       )}
@@ -9232,7 +9350,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
       {/* BEAUTY VOICE: floating mic button. Hidden unless automations.feature_flags.voice_booking is true
           (UX pass 2026-11-08): it cannot book yet, so it only confused her. Hidden, not deleted. */}
  {voiceBookingVisible(settings)&&<button onClick={()=>{ showVoice ? closeVoice() : startVoice(); }} aria-label={tr("שליטה קולית")} title={tr("שליטה קולית")} className="fab-voice"
-        style={{position:"fixed",bottom:22,left:22,zIndex:3500,width:56,height:56,borderRadius:"50%",border:"none",cursor:"pointer",background:pcGrad,color:"var(--pc-contrast)",boxShadow:"var(--shadow-accent)",display:"flex",alignItems:"center",justifyContent:"center",fontFamily:"inherit"}}>
+        style={{position:"fixed",bottom:22,left:22,zIndex:3500,width:56,height:56,borderRadius:"50%",border:"none",cursor:"pointer",background:actionBg,color:actionFg,boxShadow:"var(--shadow-accent)",display:"flex",alignItems:"center",justifyContent:"center",fontFamily:"inherit"}}>
  <svg viewBox="0 0 24 24" width="24" height="24" style={{fill:"none",stroke:"currentColor",strokeWidth:1.7,strokeLinecap:"round",strokeLinejoin:"round"}}><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/></svg>
  </button>}
 
@@ -9285,7 +9403,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginTop:12,textAlign:"center"}}>{tr("התור עוד לא נקבע. כדי לקבוע אותו, פתחי \"תור חדש\" ביומן.")}</p>
  <div style={{display:"flex",gap:8,marginTop:14}}>
  <button onClick={startVoice} className="primary-btn" style={{flex:1,padding:"10px 0",border:"1px solid var(--line)",background:"var(--surface)",color:"var(--ink-2)",fontSize:"var(--t-sm)"}}><Icon name="mic" size={14}/> {tr("נסי שוב")}</button>
- <button onClick={closeVoice} className="primary-btn" style={{flex:1,padding:"10px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("סגירה")}</button>
+ <button onClick={closeVoice} className="primary-btn" style={{flex:1,padding:"10px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("סגירה")}</button>
  </div>
  </div>
             )}
@@ -9333,7 +9451,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
 
  <div style={{display:"flex",gap:8,marginTop:8}}>
  <button onClick={closeVoice} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",color:"var(--ink-2)",fontSize:"var(--t-sm)"}}>{tr("ביטול")}</button>
- <button onClick={handleVoiceBook} disabled={!ready||isBusy("voiceBook")} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{isBusy("voiceBook")?<Spinner inline label={tr("קובעת")}/>:tr("אישור וקביעת תור")}</button>
+ <button onClick={handleVoiceBook} disabled={!ready||isBusy("voiceBook")} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{isBusy("voiceBook")?<Spinner inline label={tr("קובעת")}/>:tr("אישור וקביעת תור")}</button>
  </div>
  </div>
               );
@@ -9365,7 +9483,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-xs)",color:pc,marginTop:8,fontWeight:500}}>{voiceInfo.count} {tr("עסקאות")}</p>
  </div>
                 )}
- <button onClick={closeVoice} className="primary-btn" style={{width:"100%",marginTop:14,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("סגירה")}</button>
+ <button onClick={closeVoice} className="primary-btn" style={{width:"100%",marginTop:14,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("סגירה")}</button>
  </div>
             )}
 
@@ -9424,7 +9542,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{display:"flex",gap:8}}>
  <button onClick={closeVoice} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",color:"var(--ink-2)",fontSize:"var(--t-sm)"}}>{tr("סגירה")}</button>
                       {voiceCall.selected.phone&&(
- <button onClick={()=>{ window.location.href = `tel:${(voiceCall.selected.phone||"").replace(/[^\d+]/g,"")}`; }} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}><Icon name="phone" size={14}/> {tr("חיוג")}</button>
+ <button onClick={()=>{ window.location.href = `tel:${(voiceCall.selected.phone||"").replace(/[^\d+]/g,"")}`; }} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}><Icon name="phone" size={14}/> {tr("חיוג")}</button>
                       )}
  </div>
  </div>
@@ -9466,7 +9584,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
 
  <div style={{display:"flex",gap:8}}>
  <button onClick={closeVoice} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",color:"var(--ink-2)",fontSize:"var(--t-sm)"}}>{tr("ביטול")}</button>
- <button onClick={handleVoiceReceipt} disabled={!ready||isBusy("voiceReceipt")} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{isBusy("voiceReceipt")?<Spinner inline label={tr("רושמת")}/>:tr("אישור ורישום תשלום")}</button>
+ <button onClick={handleVoiceReceipt} disabled={!ready||isBusy("voiceReceipt")} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{isBusy("voiceReceipt")?<Spinner inline label={tr("רושמת")}/>:tr("אישור ורישום תשלום")}</button>
  </div>
  </div>
               );
@@ -9476,7 +9594,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{padding:"14px 0"}}>
  <div style={{textAlign:"center"}}>
  <p style={{fontSize:"var(--t-md)",color:"var(--danger)",marginBottom:12,lineHeight:1.5}}>{voiceErr||tr("לא נקלט דיבור. נסי שוב.")}</p>
- <button onClick={startVoice} className="primary-btn" style={{padding:"10px 22px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}><Icon name="mic" size={14}/> {tr("נסי שוב")}</button>
+ <button onClick={startVoice} className="primary-btn" style={{padding:"10px 22px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}><Icon name="mic" size={14}/> {tr("נסי שוב")}</button>
  </div>
  <VoiceCommandList/>
  </div>
@@ -9533,7 +9651,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <BrandImage src={LOGO_COMPACT} alt="Kalmea" width={116} height={34} style={{width:"auto",height:34,display:"block"}}/>
  </div>
           {/* UX pass 2026-11-18: was a bare number nobody could read ("4" what?). Now a real button that says what it is. */}
-          {newLeadsCount>0&&viewAllowsTab(settings,"leads")&&<button type="button" className="hit44" data-testid="header-leads-badge" onClick={()=>setActiveTab("leads")} aria-label={newLeadsCount===1?tr("פנייה חדשה אחת"):tr("{0} פניות חדשות",[newLeadsCount])} style={{background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",fontWeight:700,padding:"3px 10px",border:"none",borderRadius:"var(--r-lg)",cursor:"pointer",boxShadow:"var(--shadow-accent)",fontFamily:"inherit",whiteSpace:"nowrap"}}>{newLeadsCount===1?tr("פנייה חדשה"):tr("{0} פניות",[newLeadsCount])}</button>}
+          {newLeadsCount>0&&viewAllowsTab(settings,"leads")&&<button type="button" className="hit44" data-testid="header-leads-badge" onClick={()=>setActiveTab("leads")} aria-label={newLeadsCount===1?tr("פנייה חדשה אחת"):tr("{0} פניות חדשות",[newLeadsCount])} style={{background:actionBg,color:actionFg,fontSize:"var(--t-sm)",fontWeight:700,padding:"3px 10px",border:"none",borderRadius:"var(--r-lg)",cursor:"pointer",boxShadow:"var(--shadow-accent)",fontFamily:"inherit",whiteSpace:"nowrap"}}>{newLeadsCount===1?tr("פנייה חדשה"):tr("{0} פניות",[newLeadsCount])}</button>}
           {tomorrowCancelled>0&&!tillOnly&&<span className="desktop-only" style={{background:"var(--danger)",color:"var(--surface)",fontSize:"var(--t-sm)",fontWeight:700,padding:"3px 8px",borderRadius:"var(--r-lg)"}}>{tomorrowCancelled}</span>}
  </div>
  <div className="header-search" style={{position:"relative",flex:1,maxWidth:280,minWidth:80}}>
@@ -9632,7 +9750,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <aside className="sidebar-aside desktop-only" style={{order:2,width:195,background:"linear-gradient(0deg, var(--pc-chrome), var(--pc-chrome)), rgba(252,250,254,0.6)",borderRight:"1px solid var(--line)",padding:"14px 11px",display:"flex",flexDirection:"column",gap:11,flexShrink:0,overflowY:"auto"}}>
  <div>
  <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:7}}>
- <p className="serif" style={{fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{tr("היום (")}{todayAppts.length})</p>
+ <p className="serif" style={{fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{tr("היום (")}{todayActive.length})</p>
  <button className="mobile-only" onClick={()=>setShowMobileSidebar(false)} style={{display:"none",background:"none",border:"none",fontSize:"var(--t-md)",cursor:"pointer",color:"var(--ink-3)"}}>✕</button>
  </div>
             {todayEntries.length===0?<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}>{tr("אין תורים")}</p>
@@ -9650,7 +9768,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   <HoldBadge appointmentId={a.id}/>
                   <IntakeBadge appointmentId={a.id}/>
                   {!isPersonal(a)&&(()=>{const s0=apptStatus(a);return s0.key==="pending"?null:<span style={{fontSize:"var(--t-sm)",color:s0.key==="cancelled"?"var(--danger)":APPT_STATUS_TONE_COLOR[s0.tone],fontWeight:700}}>{trv(s0.label)}</span>;})()}
- <button onClick={()=>handleOpenCashier(a)} style={{background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-md)",padding:"3px 9px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",marginTop:3,display:"block"}}>{tr("גבי")}</button>
+ <button onClick={()=>handleOpenCashier(a)} style={{background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-md)",padding:"3px 9px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",marginTop:3,display:"block"}}>{tr("גבי")}</button>
  </div>
               ))}
  </div>
@@ -9708,7 +9826,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           )}
 
  <button onClick={openNewAppt}
-            style={{background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-xl)",padding:"11px 10px",minHeight:44,fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",marginTop:"auto",boxShadow:"var(--shadow-accent)"}}>
+            style={{background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-xl)",padding:"11px 10px",minHeight:44,fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",marginTop:"auto",boxShadow:"var(--shadow-accent)"}}>
             {tr("+ קביעת תור")}
  </button>
  </aside>
@@ -9721,7 +9839,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               property of the account, not of a screen, so it stays put and does
               not replay its entrance animation on every tab change. Renders
               nothing at all for an active tenant. */}
- <BillingNotices plan={planInfo} toast={toast} hideGentle={activeTab!=="dashboard"} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} pcShadow={pcShadow} isDemo={isDemoTenantId(settings?.tenant_id)} onOpenBilling={()=>{setSettingsGroup("account");openSettings();}} onWant={reportBanner} blockCard={bannerBlocked(bannerWants,"billing")} blockLine={bannerBlocked(bannerWants,"trialLine")}/>
+ <BillingNotices plan={planInfo} toast={toast} hideGentle={activeTab!=="dashboard"} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={actionBg} pcShadow={pcShadow} isDemo={isDemoTenantId(settings?.tenant_id)} onOpenBilling={()=>{setSettingsGroup("account");openSettings();}} onWant={reportBanner} blockCard={bannerBlocked(bannerWants,"billing")} blockLine={bannerBlocked(bannerWants,"trialLine")}/>
  {((deferred.history==="loading"&&histSlow)||deferred.history==="error"||deferred.leads==="error")&&(
  <div role="status" data-testid="history-strip" style={{maxWidth:1180,margin:"0 auto 12px",display:"flex",alignItems:"center",gap:10,flexWrap:"wrap",background:"var(--surface-2)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",padding:"8px 14px",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>
  {(deferred.history==="error"||deferred.leads==="error")
@@ -9729,8 +9847,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
    :<><Spinner inline label={tr("טוענת את ההיסטוריה המלאה")}/><span>{tr("חלק מהמספרים (ביקורים וסכומים של לקוחות) יתעדכנו בעוד רגע.")}</span></>}
  </div>
  )}
- <TrialNudge plan={planInfo} tenantId={settings.tenant_id} counts={{appointments:clientAppts.filter(a=>a.confirmation_status!=="cancelled").length,clients:clients.length}} suppress={tourStep!==null&&tourStep!==undefined} quietKeys={fbShowing||tillOnly?["day1","day10"]:null} onCopyLink={()=>copyPublicLink("book")} onOpenCashier={()=>setActiveTab("cashier")} onContact={()=>setShowHelp(true)} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} onWant={reportBanner} blocked={bannerBlocked(bannerWants,"trialNudge")}/>
- <BookCountdownCard plan={planInfo} tenantId={settings.tenant_id} suppress={tillOnly||(tourStep!==null&&tourStep!==undefined)} onOpenBook={()=>setShowBook(true)} onContact={()=>setShowHelp(true)} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} onWant={reportBanner} blocked={bannerBlocked(bannerWants,"bookCountdown")}/>
+ <TrialNudge plan={planInfo} tenantId={settings.tenant_id} counts={{appointments:clientAppts.filter(a=>a.confirmation_status!=="cancelled").length,clients:clients.length}} suppress={tourStep!==null&&tourStep!==undefined} quietKeys={fbShowing||tillOnly?["day1","day10"]:null} onCopyLink={()=>copyPublicLink("book")} onOpenCashier={()=>setActiveTab("cashier")} onContact={()=>setShowHelp(true)} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={actionBg} onWant={reportBanner} blocked={bannerBlocked(bannerWants,"trialNudge")}/>
+ <BookCountdownCard plan={planInfo} tenantId={settings.tenant_id} suppress={tillOnly||(tourStep!==null&&tourStep!==undefined)} onOpenBook={()=>setShowBook(true)} onContact={()=>setShowHelp(true)} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={actionBg} onWant={reportBanner} blocked={bannerBlocked(bannerWants,"bookCountdown")}/>
  <FeedbackBanner plan={planInfo} tenantId={settings.tenant_id} isDemo={isDemoTenantId(settings?.tenant_id)} counts={{appointments:clientAppts.filter(a=>a.confirmation_status!=="cancelled").length,clients:clients.length}} suppress={(tourStep!==null&&tourStep!==undefined)||activeTab!=="dashboard"||showSettings||showModal||showMoreSheet} onWant={reportBanner} blocked={bannerBlocked(bannerWants,"feedback","feedbackActive")}/>
           {/* Persistent, not per-screen, same placement logic as TrialBanner
               above it: a demo session (lib/demoTenants.ts) is never her own
@@ -9738,7 +9856,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           {isDemoTenantId(settings?.tenant_id) && (
  <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:10,flexWrap:"wrap",padding:"10px 16px",marginBottom:14,borderRadius:"var(--r-md)",background:"var(--pc-tint)",border:`1px solid ${pc}`}}>
  <p style={{fontSize:"var(--t-sm)",fontWeight:600,color:pcDeep,margin:0}}>{tr("זו תצוגת דמו - נתונים לדוגמה, לא עסק אמיתי")}</p>
- <a href="/signup" style={{flexShrink:0,padding:"8px 16px",minHeight:44,display:"inline-flex",alignItems:"center",boxSizing:"border-box",borderRadius:"var(--r-full)",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",fontWeight:700,textDecoration:"none"}}>{tr("התחילי בחינם")}</a>
+ <a href="/signup" style={{flexShrink:0,padding:"8px 16px",minHeight:44,display:"inline-flex",alignItems:"center",boxSizing:"border-box",borderRadius:"var(--r-full)",background:actionBg,color:actionFg,fontSize:"var(--t-sm)",fontWeight:700,textDecoration:"none"}}>{tr("התחילי בחינם")}</a>
  </div>
           )}
           {truncatedReads.length>0&&(
@@ -9761,10 +9879,10 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontFamily:"var(--font-frank),'Frank Ruhl Libre',serif",fontWeight:900,fontSize:"var(--t-hero)",letterSpacing:"-0.02em",color:"var(--ink)",lineHeight:1.05,marginTop:1}}>₪{todayTotals.total.toLocaleString("en-US")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--brand-muted)",marginTop:3}}>
               {todayTotals.count===0?tr("עוד לא נרשמו תשלומים היום")
-                :<>{todayTotals.byMethod.map(m=>`${m.method} ${m.total.toLocaleString("en-US")}`).join(" · ")}{todayTotals.tips>0&&tr(" · טיפים {0}", [todayTotals.tips.toLocaleString("en-US")])}</>}
+                :<>{todayTotals.byMethod.map((m,i)=><span key={m.method||i}>{i>0?" · ":""}<bdi>{trv(m.method)} ₪{m.total.toLocaleString("en-US")}</bdi></span>)}{todayTotals.tips>0&&<> · <bdi>{tr("טיפים ₪{0}", [todayTotals.tips.toLocaleString("en-US")])}</bdi></>}</>}
  </p>
  <div style={{display:"flex",gap:8,flexWrap:"wrap",marginTop:12}}>
- <button type="button" data-testid="till-only-new-sale" className="primary-btn" onClick={()=>handleOpenCashier(null)} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 18px",minHeight:44,fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תשלום חדש")}</button>
+ <button type="button" data-testid="till-only-new-sale" className="primary-btn" onClick={()=>handleOpenCashier(null)} style={{background:actionBg,color:actionFg,padding:"10px 18px",minHeight:44,fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תשלום חדש")}</button>
  <button type="button" onClick={()=>setActiveTab("cashier")} style={{background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-xl)",padding:"9px 16px",minHeight:44,fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{tr("לקופה")}</button>
  </div>
  </div>
@@ -9844,6 +9962,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <GoalsCard embedded goals={resolveGoals(settings?.automations)} revenue={monthTotals.total} bookings={thisMonthAppts.filter(a=>a.confirmation_status!=="cancelled").length} hasActivity={monthTotals.total>0||thisMonthAppts.length>0} now={now} accent={pc} onSetGoals={()=>{setSettingsGroup("business");openSettings();}}/>
  <MonthValueCard embedded appointments={appointments} receipts={liveRcpts} clients={clients} ready={historyReady}/>
  </section>
+ {/* Smart Gap (app/GapAutopilotCard.jsx): only when her switch is on; the server also checks the platform flag and answers on:false otherwise. */}
+ {settings?.automations?.gap_autopilot===true&&<GapAutopilotCard/>}
  {/* What the WhatsApp bot did this month (app/BotResultsCard.jsx): only with her number connected and the bot on; the card itself
      stays hidden with no reply yet this month. Real counts only, no guessed bookings. */}
  {fbView!=="active"&&!!(settings.green_api_instance&&String(settings.green_api_instance).trim())&&(settings.bot_active===true||settings.bot_active==="true")&&<BotResultsCard style={{order:HOME_ORDER.shortcuts}} onOpenQueue={()=>setShowWaQueue(true)}/>}
@@ -9914,7 +10034,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 this screen (today's appointments, needs-attention) already
                 carries an empty day fine on its own. */}
             {!fbShowing&&historyReady&&deferred.leads==="ok"&&clients.length===0&&appointments.length===0&&leads.length===0&&services.length===0&&(
-              <div style={{order:HOME_ORDER.start}}><EmptyState icon="home" moment accent={pc} accentTint={pcTint}
+              <div style={{order:HOME_ORDER.start}}><EmptyState icon="home" moment accent={pc} accentTint={pcTint} primaryBg={actionBg}
                 title={<><span className="brand-rose-word">{tr("ברוכה הבאה")}</span>{displayName(settings.therapist_name)?(getActiveLang()==="ar"?"، ":", ")+displayName(settings.therapist_name):""}</>}
                 body={tr("המסך הזה יתמלא מעצמו ברגע שיהיה מה להראות. הדבר הראשון שכדאי לעשות הוא להוסיף את הטיפולים והמחירים. בלעדיהם אי אפשר לקבוע תור ועמוד ההזמנות שלך ריק.")}
                 actions={[
@@ -9924,7 +10044,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 ]}/></div>
             )}
             {!fbShowing&&historyReady&&deferred.leads==="ok"&&clients.length===0&&appointments.length===0&&leads.length===0&&services.length>0&&(
-              <div style={{order:HOME_ORDER.start}}><EmptyState icon="home" moment accent={pc} accentTint={pcTint}
+              <div style={{order:HOME_ORDER.start}}><EmptyState icon="home" moment accent={pc} accentTint={pcTint} primaryBg={actionBg}
                 title={<><span className="brand-rose-word">{tr("ברוכה הבאה")}</span>{displayName(settings.therapist_name)?(getActiveLang()==="ar"?"، ":", ")+displayName(settings.therapist_name):""}</>}
                 body={tr("ההגדרות מוכנות. הדבר הראשון שכדאי לעשות עכשיו הוא להביא את הלקוחה הראשונה שלך: הוסיפי אותה ידנית, או שלחי לה את קישור ההזמנות שלך.")}
                 actions={[
@@ -9938,12 +10058,12 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               const greeting=hour<12?"בוקר טוב":hour<17?"צהריים טובים":hour<21?"ערב טוב":"לילה טוב";
               // Warm, adaptive one-liner from today's existing data — no new sources.
               // Priority: full day → new leads → a lighter day → calm/empty.
-              const warmMsg = todayAppts.length>=5
-                ? `יום מלא היום, ${todayAppts.length} תורים. את מוכנה 💪`
+              const warmMsg = todayActive.length>=5
+                ? `יום מלא היום, ${todayActive.length} תורים. את מוכנה 💪`
                 : newLeadsCount>0
                 ? `${newLeadsCount} ${newLeadsCount===1?"פנייה חדשה מחכה":"פניות חדשות מחכות"} לך`
-                : todayAppts.length>0
-                ? `${todayAppts.length} ${todayAppts.length===1?"תור היום":"תורים היום"}, שיהיה יום נהדר`
+                : todayActive.length>0
+                ? `${todayActive.length} ${todayActive.length===1?"תור היום":"תורים היום"}, שיהיה יום נהדר`
                 : `${hour<12?"בוקר רגוע":hour<17?"צהריים רגועים":hour<21?"ערב רגוע":"לילה רגוע"} ☕ יום טוב לפנות ללקוחות ותיקות`;
               const bdToday=upcomingBirthdays.filter(c=>birthdayDays(c.birthday,now)===0);
               // Revenue stats + chart moved to the "תובנות" (insights) tab.
@@ -9987,7 +10107,10 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 {(()=>{
                   const brief=buildNextClientBrief({appointments:clientAppts,clients,now,startMinute,endMinute});
                   if(!brief) return null;
-                  const {appt,client,minutesUntil,lastVisit,allergies,note,isNew}=brief;
+                  const {appt,client,minutesUntil,lastVisit,note,isNew}=brief;
+                  // Her allergies come from the one-client read (lib/clientColumns.js), not from the list: the list has none.
+                  const nh=client?clientHealth[String(client.id)]:null;
+                  const allergies=nh?.status==="ok"?String(nh.allergies||"").trim():"";
                   return(
  <div className="glass-card card-boxed card-boxed-accent" style={{order:HOME_ORDER.nextClient,maxWidth:1180,margin:"0 auto 12px",padding:"16px 20px",borderInlineStart:"4px solid var(--pc)"}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600,margin:"0 0 2px"}}>{untilHe(minutesUntil)}</p>
@@ -9995,9 +10118,11 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{display:"flex",flexDirection:"column",gap:4}}>
                         {isNew&&<p style={{fontSize:"var(--t-md)",color:"var(--ink-2)",margin:0}}>{tr("ביקור ראשון שלה אצלך.")}</p>}
                         {lastVisit&&<p style={{fontSize:"var(--t-md)",color:"var(--ink-2)",margin:0}}>{tr("פעם שעברה")}{lastVisit.service?": "+lastVisit.service:""}, {lastVisit.ago}.</p>}
+                        {client&&<HealthPrefetch healthPrefetchId={client.id} onNeed={ensureNextClientAllergies}/>}
                         {allergies&&<p style={{fontSize:"var(--t-md)",color:"var(--ink)",margin:0,background:"rgba(240,180,41,0.16)",borderRadius:"var(--r-xs)",padding:"4px 10px",alignSelf:"flex-start"}}>{tr("אלרגיות:")} {allergies}</p>}
+                        {nh?.status==="error"&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",margin:0}}>{tr("לא הצלחנו לבדוק אם יש לה אלרגיות. אפשר לראות בכרטיס שלה.")}</p>}
                         {note&&<p style={{fontSize:"var(--t-md)",color:"var(--ink)",margin:0}}>{trv(note)}</p>}
-                        {client&&!allergies&&!note&&!isNew&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",margin:0}}>{tr("אין הערות עליה. אפשר להוסיף בכרטיס שלה.")}</p>}
+                        {client&&nh?.status==="ok"&&!allergies&&!note&&!isNew&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",margin:0}}>{tr("אין הערות עליה. אפשר להוסיף בכרטיס שלה.")}</p>}
  </div>
                       {/* Running late: tell HER before she leaves home (lib/nextClient.js lateMessageHe). From her own WhatsApp, one tap. */}
                       {(()=>{const ph=appt.phone||client?.phone;const st=startMinute(appt);if(!ph||st==null) return null;return(
@@ -10021,9 +10146,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   const {items,allClear}=buildClosingList({appointments:clientAppts,receipts:liveRcpts,now,endMinute});
                   return(
  <div className="glass-card card-boxed" style={{order:HOME_ORDER.day,maxWidth:1180,margin:"0 auto 12px",padding:"16px 20px"}}>
- <div style={{display:"flex",alignItems:"center",gap:10,flexWrap:"wrap",margin:"0 0 8px"}}>
+ <div style={{display:"flex",alignItems:"center",gap:10,margin:"0 0 8px"}}>
  <p className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,color:"var(--ink)",margin:0,flex:1}}>{tr("לפני שהולכים הביתה")}</p>
- <button data-testid="open-close-day" onClick={()=>setShowCloseDay(true)} className="primary-btn" style={{padding:"7px 14px",fontSize:"var(--t-sm)"}}>{tr("סגירת יום")}</button>
+ <button data-testid="open-close-day" className="ghost-btn" onClick={()=>setShowCloseDay(true)} style={{padding:"6px 12px",fontSize:"var(--t-sm)"}}>{tr("סגירת יום")}</button>
  </div>
                       {allClear?(
  <p style={{fontSize:"var(--t-md)",color:"var(--ink-2)",margin:0}}>{ALL_CLEAR_HE}</p>
@@ -10073,7 +10198,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{width:52,height:52,borderRadius:"var(--r-md)",margin:"0 auto 12px",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-2xl)",background:"var(--pc-tint)"}}>☕</div>
  <p style={{fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)",marginBottom:4}}>{tr("אין תורים להיום")}</p>
  <p style={{fontSize:"var(--t-md)",color:"var(--ink-3)",marginBottom:16,lineHeight:1.5}}>{tr("יום פנוי. הזדמנות טובה לקבוע תור או להתארגן")}</p>
- <button className="empty-cta" onClick={openNewAppt} style={{background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-xl)",padding:"10px 20px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-accent)"}}>{tr("+ קביעת תור")}</button>
+ <button className="empty-cta" onClick={openNewAppt} style={{background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-xl)",padding:"10px 20px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-accent)"}}>{tr("+ קביעת תור")}</button>
  </div>
                       );
                       return rows.slice().sort((a,b)=>(a.__gapFill?a.startMinute:startMinute(a)??0)-(b.__gapFill?b.startMinute:startMinute(b)??0)).map((a)=>{
@@ -10270,9 +10395,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                                 )}
  <div style={{display:"flex",gap:6,marginTop:8,flexWrap:"wrap"}}>
                                   {it.isSkin?(
- <button onClick={()=>approveSkinFollowup(it)} disabled={!it.hasPhone} className="primary-btn" style={{background:it.hasPhone?pcGrad:"var(--line-2)",color:"var(--pc-contrast)",fontSize:"var(--t-md)",padding:"7px 15px",opacity:it.hasPhone?1:0.65,cursor:it.hasPhone?"pointer":"not-allowed"}}>{tr("שליחה בוואטסאפ ✓")}</button>
+ <button onClick={()=>approveSkinFollowup(it)} disabled={!it.hasPhone} className="primary-btn" style={{background:it.hasPhone?actionBg:"var(--line-2)",color:actionFg,fontSize:"var(--t-md)",padding:"7px 15px",opacity:it.hasPhone?1:0.65,cursor:it.hasPhone?"pointer":"not-allowed"}}>{tr("שליחה בוואטסאפ ✓")}</button>
                                   ):(
- <button onClick={it.run} className="primary-btn" style={{background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",padding:"7px 15px"}}>{trv(it.primaryLabel)}</button>
+ <button onClick={it.run} className="primary-btn" style={{background:actionBg,color:actionFg,fontSize:"var(--t-md)",padding:"7px 15px"}}>{trv(it.primaryLabel)}</button>
                                   )}
  <button onClick={()=>setQueueDismissed(prev=>{const n=new Set(prev);n.add(it.key);return n;})} style={{background:"var(--surface)",border:"1px solid var(--line-2)",borderRadius:"var(--r-lg)",fontSize:"var(--t-md)",padding:"7px 12px",minHeight:44,color:"var(--ink-2)",cursor:"pointer",fontFamily:"inherit"}}>{tr("הסתרה")}</button>
  </div>
@@ -10296,9 +10421,10 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               const revTrend=lastMonthRevenue>0?Math.round(((thisMonthRevenue-lastMonthRevenue)/lastMonthRevenue)*100):null;
               const stats=[
                 {label:tr("הכנסות החודש"),value:`₪${thisMonthRevenue.toLocaleString("en-US")}`,icon:"₪",accent:pc,trend:revTrend,
-                  sub:revTrend!==null?(revTrend>=0?tr("עלייה של {0}% מהחודש שעבר", [revTrend]):tr("ירידה של {0}% מהחודש שעבר", [Math.abs(revTrend)])):tr("החודש הראשון שלך")},
-                {label:tr("תורים השבוע"),value:weekAppts.length,icon:"◴",accent:pc,trend:null,sub:tr("{0} מהם היום", [todayAppts.length])},
-                {label:tr("לקוחות פעילות"),value:activeClients.length,icon:"♥",accent:"var(--success)",trend:null,sub:thisMonthLeads.length>0?tr("{0} פניות חדשות החודש", [thisMonthLeads.length]):tr("אין פניות חדשות")},
+                  // Gross, as paid. "סיכום הכנסות" shows it before VAT for a licensed dealer / company, so the tile says which one it is.
+                  sub:(settings?.business_tax_status&&settings.business_tax_status!=="exempt"?tr("כולל מע״מ")+" · ":"")+(revTrend!==null?(revTrend>=0?tr("עלייה של {0}% מהחודש שעבר", [revTrend]):tr("ירידה של {0}% מהחודש שעבר", [Math.abs(revTrend)])):tr("החודש הראשון שלך"))},
+                {label:tr("תורים השבוע"),value:weekActive.length,icon:"◴",accent:pc,trend:null,sub:tr("{0} מהם היום", [todayActive.length])},
+                {label:tr("לקוחות פעילות"),value:activeClients.length,icon:"♥",accent:"var(--success)",trend:null,sub:thisMonthLeads.length===1?tr("פנייה אחת הגיעה החודש"):thisMonthLeads.length>1?tr("{0} פניות הגיעו החודש", [thisMonthLeads.length]):tr("לא הגיעו פניות החודש")},
                 {label:tr("להתחדשות"),value:coldClients.length,icon:"•",accent:"var(--warning)",trend:null,onClick:coldClients.length>0?()=>setShowLapsed(true):null,sub:coldClients.length>0?tr("שווה לשלוח הודעה"):tr("כל הלקוחות פעילות ")},
               ];
               const maxRev=Math.max(...monthlyData.map(m=>m.revenue),1);
@@ -10410,7 +10536,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               <p role="status" style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",textAlign:"center",marginBottom:10}}>{deferred.history==="error"?tr("לא הצלחנו לטעון את התורים הישנים. השבוע הזה עלול להיראות חלקי."):tr("התורים הישנים בדרך, והמסך הזה יתמלא בעוד רגע.")}</p>
             )}
             {historyReady&&appointments.length===0&&(
-              <EmptyState icon="calendar" accent={pc} accentTint={pcTint}
+              <EmptyState icon="calendar" accent={pc} accentTint={pcTint} primaryBg={actionBg}
                 title={tr("הלוח עדיין ריק")}
                 body={tr("אפשר לקבוע תור בלחיצה על שעה פנויה בלוח, או מהכפתור כאן. תורים שנקבעים מעמוד ההזמנות הציבורי שלך מופיעים כאן לבד.")}
                 actions={[
@@ -10446,7 +10572,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <button onClick={()=>openPersonalEditor(null,formatDate(calDay))} className={calView==="day"?"primary-btn desktop-only":"primary-btn"} style={{background:"var(--surface)",border:"1px solid var(--line-2)",color:"var(--ink-2)",padding:"10px 16px",fontSize:"var(--t-sm)"}}><Icon name="lock" size={14}/> {tr("אירוע אישי")}</button>
  <button data-testid="cal-waitlist-chip" onClick={openWaitlist} className={calView==="day"?"primary-btn desktop-only":"primary-btn"} style={{background:"var(--surface)",border:"1px solid var(--line-2)",color:"var(--ink-2)",padding:"10px 16px",fontSize:"var(--t-sm)"}}>{waitlistChipLabel}</button>
- <button className={calView==="day"?"primary-btn desktop-only":"primary-btn"} onClick={()=>{const svc=activeServices[0];setNewAppt({clientId:"",name:"",service:svc?.name||"",duration:svc?.duration||60,date:formatDate(nextOpenDay(settings)),hour:settings.working_hours_start,price:svc?.price||0});setApptNote("");setShowModal(true);}} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תור חדש")}</button>
+ <button className={calView==="day"?"primary-btn desktop-only":"primary-btn"} onClick={()=>{const svc=activeServices[0];setNewAppt({clientId:"",name:"",service:svc?.name||"",duration:svc?.duration||60,date:formatDate(nextOpenDay(settings)),hour:settings.working_hours_start,price:svc?.price||0});setApptNote("");setShowModal(true);}} style={{background:actionBg,color:actionFg,padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תור חדש")}</button>
  </div>
  </div>
  {teamCal&&(
@@ -10467,102 +10593,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                     column wider.
                     In RTL the first grid column renders on the RIGHT, which is
                     where the hour axis belongs. */}
- <div ref={weekScrollRef} style={{maxHeight:"72vh",overflowY:"auto",overflowX:"hidden",WebkitOverflowScrolling:"touch",paddingBottom:64}}>
-
-                  {/* Day headers. Sticky, so they stay readable while the hours
-                      scroll under them. */}
- <div style={{display:"grid",gridTemplateColumns:"34px repeat(7,1fr)",position:"sticky",top:0,zIndex:3,borderBottom:"1px solid var(--line)",background:"linear-gradient(100deg,var(--lavender-100),var(--surface))"}}>
- <div/>
-                    {weekDates.map((d,i)=>{
-                      const isToday=formatDate(d)===today;
-                      const dayAppts=appointments.filter(a=>a.date===formatDate(d));
-                      const hasCancel=dayAppts.some(a=>a.confirmation_status==="cancelled");
-                      const isClosed=!dayHoursFrom(settings,d.getDay());
-                      return(
- <div key={i} onClick={()=>{setCalDay(d);setCalView("day");}} title={tr("יום {0}", [dayNameOf(d.getDay())])}
-                          style={{padding:"7px 2px",textAlign:"center",cursor:"pointer",borderRight:i<6?"1px solid var(--line)":"none",background:isToday?"var(--pc-tint)":undefined,boxShadow:isToday?`inset 0 -2px 0 ${pc}`:undefined}}>
- <p style={{fontSize:"var(--t-sm)",color:isToday?pcDeep:"var(--ink-3)",fontWeight:isToday?700:600}}>{trv(DAYS_HE[d.getDay()])}</p>
- <p style={{fontFamily:"var(--font-frank),'Frank Ruhl Libre',serif",fontSize:"var(--t-lg)",fontWeight:700,color:isToday?pc:"var(--ink)",lineHeight:1.25}}>{d.getDate()}</p>
-                          {isClosed&&<p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",fontWeight:700}}>{tr("סגור")}</p>}
-                          {hasCancel&&<p style={{fontSize:"var(--t-xs)",color:"var(--danger)",fontWeight:600}}>{tr("ביטול")}</p>}
-                          {/* Booking without hunting for empty space, and the
-                              only booking affordance on a phone. */}
- <button aria-label={tr("תור חדש ליום {0}", [dayNameOf(d.getDay())])} title={tr("תור חדש")}
-                            onClick={e=>{e.stopPropagation();handleNewApptOnDate(d);}}
-                            className="tap44" style={{marginTop:2,width:20,height:20,borderRadius:"50%",border:"none",background:"var(--pc-tint)",color:pcDeep,fontSize:"var(--t-sm)",lineHeight:1,cursor:"pointer",fontFamily:"inherit",display:"inline-flex",alignItems:"center",justifyContent:"center"}}>+</button>
- </div>
-                      );
-                    })}
- </div>
-
-                  {/* Axis + seven day columns. Same template as the header, so
-                      the columns line up. */}
- <div style={{display:"grid",gridTemplateColumns:"34px repeat(7,1fr)"}}>
-
-                    {/* Hour axis. A label on each full hour only; the half-hour
-                        rows are still there, just unlabelled. */}
- <div style={{position:"relative",height:weekAxis.rows*WK_ROW_H,borderLeft:"1px solid var(--line)"}}>
-                      {Array.from({length:weekAxis.rows}).map((_,r)=>{
-                        const m=weekAxis.lo+r*30;
-                        if(m%60!==0) return null;
-                        return(
- <div key={r} style={{position:"absolute",top:r*WK_ROW_H-1,insetInlineStart:0,insetInlineEnd:2,textAlign:"center",fontFamily:"var(--font-frank),'Frank Ruhl Libre',serif",fontSize:"var(--t-xs)",color:"var(--ink-3)",fontWeight:600}}>{fmtTime(m)}</div>
-                        );
-                      })}
- </div>
-
-                    {weekDates.map((date,di)=>{
-                      const {laid,lanes,tightGapIds}=dayLanes(date);
-                      const dh=dayHoursFrom(settings,date.getDay());
-                      return(
- <div key={di}
-                          onClick={e=>{
-                            // Empty space books at the half hour under the tap.
-                            const rect=e.currentTarget.getBoundingClientRect();
-                            const row=Math.floor((e.clientY-rect.top)/WK_ROW_H);
-                            handleSlotAtMinute(date,weekAxis.lo+Math.max(0,row)*30);
-                          }}
-                          style={{position:"relative",height:weekAxis.rows*WK_ROW_H,borderRight:di<6?"1px solid var(--line)":"none",cursor:"pointer"}}>
-
-                          {/* Half-hour rules, and shading for the hours this
-                              day is not open. The shading is informational: the
-                              slot is still bookable, because she does take the
-                              occasional appointment outside her posted hours. */}
-                          {Array.from({length:weekAxis.rows}).map((_,r)=>{
-                            const m=weekAxis.lo+r*30;
-                            const open=!!dh&&m>=dh.open*60&&m<dh.close*60;
-                            return(
- <div key={r} style={{position:"absolute",top:r*WK_ROW_H,insetInlineStart:0,insetInlineEnd:0,height:WK_ROW_H,boxSizing:"border-box",borderBottom:m%60===30?"1px dashed var(--surface-2)":"1px solid var(--line)",background:open?undefined:"repeating-linear-gradient(45deg,transparent,transparent 5px,rgba(122,90,136,0.05) 5px,rgba(122,90,136,0.05) 10px)"}}/>
-                            );
-                          })}
-
-                          {laid.map(({appt,s,e,lane})=>{
-                            const top=(s-weekAxis.lo)/30*WK_ROW_H;
-                            const h=Math.max(WK_ROW_H-2,(e-s)/30*WK_ROW_H-2);
-                            // Below ~46px there is only room for the name; the
-                            // rest would clip mid-word, which reads worse than
-                            // being absent.
-                            const compact=h<46;
-                            const cancelled=appt.confirmation_status==="cancelled";
-                            const tightGap=tightGapIds.has(appt.id);
-                            return(
- <div key={appt.id} className="appt-card" title={`${appt.name}${entrySubtitle(appt)?" · "+entrySubtitle(appt):""}${staffNameOf(appt)?" · "+staffNameOf(appt):""} · ${isAllDay(appt)?tr("כל היום"):`${fmtTime(s)}–${fmtTime(e)}`}${tightGap?" · "+tr("אין רווח מהתור הקודם"):""}`}
-                                onClick={ev=>{ev.stopPropagation();handleApptClick(appt);}}
-                                style={{position:"absolute",top,height:h,insetInlineStart:`${(lane/lanes)*100}%`,width:`calc(${100/lanes}% - 2px)`,background:getApptColor(appt),borderRadius:"var(--r-xs)",padding:"2px 4px",boxSizing:"border-box",overflow:"hidden",cursor:"pointer",opacity:cancelled?0.55:1,boxShadow:"var(--shadow-sm)",border:appt.confirmation_status==="confirmed"?"1.5px solid var(--success)":cancelled?"1.5px solid var(--danger)":"1.5px solid rgba(255,255,255,0.35)",...(staffColorOf(appt)?{borderInlineStart:`5px solid ${staffColorOf(appt)}`}:{})}}>
-                                {tightGap&&<span aria-hidden style={{position:"absolute",top:2,insetInlineEnd:2,fontSize:10,lineHeight:1,filter:"drop-shadow(0 1px 1px rgba(0,0,0,0.5))"}}>⏱</span>}
- <p style={{fontSize:"var(--t-sm)",fontWeight:700,color:"var(--surface)",textShadow:"0 1px 2px rgba(0,0,0,0.35)",lineHeight:1.2,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{appt.name}</p>
-                                {!compact&&(<>
- <p style={{fontSize:"var(--t-xs)",color:"rgba(255,255,255,0.92)",lineHeight:1.2,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{entrySubtitle(appt)}</p>
- <p style={{fontSize:"var(--t-xs)",color:"rgba(255,255,255,0.85)",lineHeight:1.2,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{isAllDay(appt)?tr("כל היום"):tr("עד {0}", [fmtTime(e)])}</p>
-                                </>)}
- </div>
-                            );
-                          })}
- </div>
-                      );
-                    })}
- </div>
- </div>
+ <WeekGrid days={weekDays} axis={weekAxis} pc={pc} pcDeep={pcDeep} scrollRef={weekScrollRef} lang={uiLang}
+                  onOpenDay={weekOnOpenDay} onNewOnDate={weekOnNewOnDate} onSlot={weekOnSlot} onAppt={weekOnAppt}/>
  </div>
               {/* MOBILE single-day agenda — mobile-only + rendered only in day view.
                   Desktop never shows this (calView stays "day" but .mobile-only hides it),
@@ -10584,7 +10616,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{display:"flex",gap:8,marginBottom:14}}>
  <button onClick={()=>setCalDay(new Date())} style={{flex:1,background:"var(--pc-tint)",border:"none",borderRadius:"var(--r-md)",padding:"11px 0",fontSize:"var(--t-md)",fontWeight:600,color:pcDeep,cursor:"pointer",fontFamily:"inherit"}}>{tr("היום")}</button>
  <button onClick={()=>openPersonalEditor(null,formatDate(calDay))} style={{flex:1,background:"var(--surface)",border:"1px solid var(--line-2)",borderRadius:"var(--r-md)",padding:"11px 0",fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink-2)",cursor:"pointer",fontFamily:"inherit"}}><Icon name="lock" size={14}/> {tr("אירוע אישי")}</button>
- <button className="primary-btn" onClick={()=>{const svc=activeServices[0];setEditingAppointmentId(null);setNewAppt({clientId:"",name:"",service:svc?.name||"",duration:svc?.duration||60,date:formatDate(calDay),hour:dh?dh.open:settings.working_hours_start,price:svc?.price||0});setApptNote("");setShowModal(true);}} style={{flex:2,background:pcGrad,color:"var(--pc-contrast)",padding:"11px 0",fontSize:"var(--t-md)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תור חדש")}</button>
+ <button className="primary-btn" onClick={()=>{const svc=activeServices[0];setEditingAppointmentId(null);setNewAppt({clientId:"",name:"",service:svc?.name||"",duration:svc?.duration||60,date:formatDate(calDay),hour:dh?dh.open:settings.working_hours_start,price:svc?.price||0});setApptNote("");setShowModal(true);}} style={{flex:2,background:actionBg,color:actionFg,padding:"11px 0",fontSize:"var(--t-md)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תור חדש")}</button>
  </div>
  <div style={{display:"flex",justifyContent:"flex-start",marginTop:-6,marginBottom:12}}>
  <button data-testid="cal-waitlist-chip-day" onClick={openWaitlist} style={{minHeight:44,background:"var(--surface)",border:"1px solid var(--line-2)",borderRadius:"var(--r-full)",padding:"0 14px",fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink-2)",cursor:"pointer",fontFamily:"inherit"}}>{waitlistChipLabel}</button>
@@ -10714,7 +10746,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{display:"flex",gap:8,flexWrap:"wrap"}}>
  {clients.length>0&&<button onClick={()=>setShowLapsed(true)} style={{background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-xl)",padding:"9px 16px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-xs)"}}>{tr("מזמן לא הגיעו")}</button>}
  <button onClick={()=>openImportFor("clients")} style={{background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-xl)",padding:"9px 16px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-xs)"}}><Icon name="upload" size={14}/> {tr("ייבוא לקוחות")}</button>
- <button className="primary-btn" onClick={()=>{setEditingClient(null);setNewClient(emptyClient);setShowClientModal(true);}} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ לקוחה חדשה")}</button>
+ <button className="primary-btn" onClick={()=>{setEditingClient(null);setNewClient(emptyClient);setShowClientModal(true);}} style={{background:actionBg,color:actionFg,padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ לקוחה חדשה")}</button>
  </div>
  </div>
  {/* Clarity pass (2026-12-02): with no clients yet there is nothing to search or filter; the empty state below has the two ways to start. */}
@@ -10745,7 +10777,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",maxWidth:340,margin:"0 auto 18px",lineHeight:1.6}}>{(searchQuery||filterStatus!=="all")?tr("נסי לשנות את החיפוש או הסינון."):tr("הוסיפי את הלקוחה הראשונה, או ייבאי רשימה שלמה בבת אחת.")}</p>
  {!(searchQuery||filterStatus!=="all")&&(
  <div style={{display:"flex",gap:8,justifyContent:"center",flexWrap:"wrap"}}>
- <button className="empty-cta primary-btn" onClick={()=>{setEditingClient(null);setNewClient(emptyClient);setShowClientModal(true);}} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"11px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ לקוחה חדשה")}</button>
+ <button className="empty-cta primary-btn" onClick={()=>{setEditingClient(null);setNewClient(emptyClient);setShowClientModal(true);}} style={{background:actionBg,color:actionFg,padding:"11px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ לקוחה חדשה")}</button>
  <button className="empty-cta" onClick={()=>openImportFor("clients")} style={{background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-xl)",padding:"11px 22px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}><Icon name="upload" size={14}/> {tr("ייבוא לקוחות")}</button>
  </div>
  )}
@@ -10803,7 +10835,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
    <Icon name="bolt" size={14}/> {tr("אירועי פייסבוק")}{fbEventFails>0&&<span style={{background:"#B3261E",color:"#fff",borderRadius:"var(--r-sm)",padding:"1px 7px",fontSize:"var(--t-xs)",fontWeight:700,marginRight:6}}>{fbEventFails} {tr("נכשלו")}</span>}
  </button>}
  <button className="primary-btn" onClick={()=>setShowLeadImport(true)} style={{background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",padding:"10px 16px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-xs)"}}><Icon name="upload" size={14}/> {tr("ייבוא פניות")}</button>
- <button className="primary-btn" onClick={()=>{setEditingLead(null);setNewLead(emptyLead);setShowLeadModal(true);}} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פנייה חדשה")}</button>
+ <button className="primary-btn" onClick={()=>{setEditingLead(null);setNewLead(emptyLead);setShowLeadModal(true);}} style={{background:actionBg,color:actionFg,padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פנייה חדשה")}</button>
  </div>
  </div>
  <div style={{display:"flex",gap:7,marginBottom:12,overflowX:"auto",WebkitOverflowScrolling:"touch",paddingBottom:2}}>
@@ -10865,7 +10897,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
    onClick={()=>openBulk(leadGroup.status,leadGroup.matched)}
    disabled={leadGroup.withPhone.length===0}
    className="primary-btn"
-   style={{flexShrink:0,padding:"11px 18px",fontSize:"var(--t-sm)",fontWeight:700,background:leadGroup.withPhone.length===0?"var(--surface-2)":pcGrad,color:leadGroup.withPhone.length===0?"var(--ink-3)":"var(--pc-contrast)",border:leadGroup.withPhone.length===0?"1px solid var(--line)":"none",cursor:leadGroup.withPhone.length===0?"not-allowed":"pointer",boxShadow:leadGroup.withPhone.length===0?"none":"var(--shadow-accent)"}}>
+   style={{flexShrink:0,padding:"11px 18px",fontSize:"var(--t-sm)",fontWeight:700,background:leadGroup.withPhone.length===0?"var(--surface-2)":actionBg,color:leadGroup.withPhone.length===0?"var(--ink-3)":actionFg,border:leadGroup.withPhone.length===0?"1px solid var(--line)":"none",cursor:leadGroup.withPhone.length===0?"not-allowed":"pointer",boxShadow:leadGroup.withPhone.length===0?"none":"var(--shadow-accent)"}}>
    {tr("שליחת וואטסאפ ל-")}{leadGroup.withPhone.length} {tr("פניות")}
  </button>
  </div>
@@ -10879,7 +10911,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  )}
  <p style={{fontSize:"var(--t-lg)",fontWeight:700,color:"var(--ink)",marginBottom:5}}>{leadSearch||leadFilter!=="all"?tr("לא נמצאו פניות"):tr("עוד אין פניות")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",maxWidth:320,margin:"0 auto 18px",lineHeight:1.6}}>{leadSearch||leadFilter!=="all"?tr("נסי לשנות את החיפוש או הסינון."):tr("פניות מהאתר ומפייסבוק יופיעו כאן. אפשר גם להוסיף פנייה ידנית.")}</p>
- {!(leadSearch||leadFilter!=="all")&&<button className="empty-cta primary-btn" onClick={()=>{setEditingLead(null);setNewLead(emptyLead);setShowLeadModal(true);}} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"11px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פנייה חדשה")}</button>}
+ {!(leadSearch||leadFilter!=="all")&&<button className="empty-cta primary-btn" onClick={()=>{setEditingLead(null);setNewLead(emptyLead);setShowLeadModal(true);}} style={{background:actionBg,color:actionFg,padding:"11px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פנייה חדשה")}</button>}
  </div>
               ):filteredLeads.slice(0,leadsShown).map(lead=>{
                 const st=leadStatusMeta(lead.status);
@@ -10917,7 +10949,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <button onClick={()=>setActiveTab("tax")} style={{marginTop:0,background:"none",border:"none",padding:"13px 0",minHeight:44,color:"var(--pc-deep)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{tr("סיכום הכנסות ודוחות ←")}</button>
  </div>
  <div style={{display:"flex",gap:8,flexWrap:"wrap"}}>
- <button className="primary-btn" onClick={()=>handleOpenCashier(null)} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תשלום חדש")}</button>
+ <button className="primary-btn" onClick={()=>handleOpenCashier(null)} style={{background:actionBg,color:actionFg,padding:"10px 18px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תשלום חדש")}</button>
  {receipts.length>0&&<button onClick={handleExportCSV} style={{background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-xl)",padding:"9px 16px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-xs)"}}><Icon name="download" size={14}/> {tr("ייצוא לאקסל")}</button>}
  </div>
  </div>
@@ -10945,7 +10977,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {/* Client memberships: her numbers, the plans she sells, every member. Renders nothing unless the flag is on and Grow is ready for it. */}
  {!isDemoTenantId(settings?.tenant_id)&&clientMembershipsEnabled()&&(
  <div role={tabs.length>1?"tabpanel":undefined} hidden={cur!=="memberships"}>
- <MembershipsPanel services={services} pc={pc} pcTint={pcTint} pcGrad={pcGrad} toast={toast} onAvailable={setMembershipsAvail}/>
+ <MembershipsPanel services={services} pc={pc} pcTint={pcTint} pcGrad={actionBg} toast={toast} onAvailable={setMembershipsAvail}/>
  </div>
  )}
  <div role={tabs.length>1?"tabpanel":undefined} hidden={cur!=="pay"}>
@@ -11007,7 +11039,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <a key={pm.key} href={waPayment(client.phone,a.name,a.price,a.service,pm.key,settings.business_phone)} target="_blank" rel="noreferrer" title={pm.key} aria-label={tr("בקשת תשלום ב{0} מ{1} בוואטסאפ", [pm.key, a.name||"הלקוחה"])}
                               style={{display:"inline-flex",alignItems:"center",justifyContent:"center",minHeight:44,minWidth:44,background:"var(--surface)",color:"var(--ink)",border:"1px solid var(--line-2)",borderRadius:"var(--r-md)",padding:"5px 11px",fontSize:"var(--t-sm)",cursor:"pointer",textDecoration:"none",fontWeight:600,boxSizing:"border-box"}}>{tr(pm.key)}</a>
                           ))}
- <button onClick={()=>handleOpenCashier(a)} style={{minHeight:44,background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-md)",padding:"5px 12px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",fontWeight:600}}>{tr("לקופה")}</button>
+ <button onClick={()=>handleOpenCashier(a)} style={{minHeight:44,background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-md)",padding:"5px 12px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",fontWeight:600}}>{tr("לקופה")}</button>
  </div>
                       }
  </div>
@@ -11035,7 +11067,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{width:60,height:60,borderRadius:"var(--r-lg)",margin:"0 auto 14px",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-3xl)",background:"var(--surface)",boxShadow:"var(--shadow-md)"}}>🧾</div>
  <p style={{fontSize:"var(--t-lg)",fontWeight:700,color:"var(--ink)",marginBottom:5}}>{receiptFilter!=="all"?tr("אין תשלומים בסינון הזה"):tr("עוד אין תשלומים")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",maxWidth:320,margin:"0 auto 18px",lineHeight:1.6}}>{receiptFilter!=="all"?tr("נסי לשנות את אופן התשלום בסינון."):tr("כל תשלום שתגבי יופיע כאן. אפשר לפתוח תשלום חדש עכשיו.")}</p>
- {receiptFilter==="all"&&<button className="empty-cta primary-btn" onClick={()=>handleOpenCashier(null)} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"11px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תשלום חדש")}</button>}
+ {receiptFilter==="all"&&<button className="empty-cta primary-btn" onClick={()=>handleOpenCashier(null)} style={{background:actionBg,color:actionFg,padding:"11px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ תשלום חדש")}</button>}
  </div>
               ):[...filteredReceipts].sort((a,b)=>(b.created_at||"").localeCompare(a.created_at||"")).slice(0,20).map(r=>{
                 const pm=PAYMENT_METHODS.find(p=>p.key===r.payment_method);
@@ -11126,8 +11158,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {/* Sub-tabs: the send tools, or the log of everything already sent. */}
  <div style={{display:"flex",justifyContent:"center",marginBottom:20}}>
  <div style={{display:"inline-flex",gap:3,background:"var(--surface)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",padding:3}}>
- <button onClick={()=>setWaView("send")} className="primary-btn" style={{padding:"8px 20px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:waView==="send"?pcGrad:"transparent",color:waView==="send"?"var(--pc-contrast)":"var(--ink-2)"}}>{tr("שליחת הודעות")}</button>
- <button onClick={()=>{setWaView("log");if(waMessages===null)loadWaMessages();}} className="primary-btn" style={{padding:"8px 20px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:waView==="log"?pcGrad:"transparent",color:waView==="log"?"var(--pc-contrast)":"var(--ink-2)"}}>{tr("יומן הודעות")}</button>
+ <button onClick={()=>setWaView("send")} className="primary-btn" style={{padding:"8px 20px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:waView==="send"?actionBg:"transparent",color:waView==="send"?actionFg:"var(--ink-2)"}}>{tr("שליחת הודעות")}</button>
+ <button onClick={()=>{setWaView("log");if(waMessages===null)loadWaMessages();}} className="primary-btn" style={{padding:"8px 20px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:waView==="log"?actionBg:"transparent",color:waView==="log"?actionFg:"var(--ink-2)"}}>{tr("יומן הודעות")}</button>
  </div>
  </div>
 
@@ -11211,7 +11243,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",fontWeight:700,color:"var(--ink)"}}>{tr("יומן הודעות")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginTop:2}}>{tr("100 ההודעות האחרונות שנשלחו מהמערכת בשמך.")}</p>
  </div>
- <button onClick={loadWaMessages} disabled={waLogLoading} className="primary-btn" style={{padding:"8px 18px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-xs)"}}>{waLogLoading?<Spinner inline label={tr("טוענת")}/>:tr("רענני")}</button>
+ <button onClick={loadWaMessages} disabled={waLogLoading} className="primary-btn" style={{padding:"8px 18px",background:actionBg,color:actionFg,fontSize:"var(--t-xs)"}}>{waLogLoading?<Spinner inline label={tr("טוענת")}/>:tr("רענני")}</button>
  </div>
 
  {waLogError&&(
@@ -11244,7 +11276,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                       {waMessages.map((m,i)=>(
  <tr key={m.id||i} style={{borderTop:"1px solid var(--line)",background:i%2===0?"var(--surface)":"var(--surface-2)"}}>
  <td style={{padding:"10px 13px",fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink)"}}>{m.recipient_name||"—"}</td>
- <td style={{padding:"10px 13px",fontSize:"var(--t-xs)",color:"var(--ink-2)",whiteSpace:"nowrap"}}>{m.recipient_phone}</td>
+ <td style={{padding:"10px 13px",fontSize:"var(--t-xs)",color:"var(--ink-2)",whiteSpace:"nowrap"}}><bdi dir="ltr">{m.recipient_phone}</bdi></td>
  <td style={{padding:"10px 13px",fontSize:"var(--t-sm)"}}><span className="pill" style={{background:"var(--pc-tint)",color:pc,padding:"3px 9px",fontWeight:600}}>{WA_TYPE_LABELS[m.message_type]||m.message_type}</span></td>
  <td style={{padding:"10px 13px",fontSize:"var(--t-sm)",fontWeight:700,whiteSpace:"nowrap",color:waDeliveryLabel(m).color}}>{trv(waDeliveryLabel(m).text)}</td>
  <td style={{padding:"10px 13px",fontSize:"var(--t-xs)",color:"var(--ink-2)",maxWidth:300}}>{m.message_body}</td>
@@ -11271,8 +11303,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
 
  {FB_ON&&<div style={{display:"inline-flex",gap:3,marginBottom:18,background:"var(--surface)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",padding:4,boxShadow:"var(--shadow-xs)"}}>
- <button onClick={()=>setMarketingView("posts")} className="primary-btn" style={{padding:"8px 18px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:marketingView==="posts"?pcGrad:"transparent",color:marketingView==="posts"?"var(--pc-contrast)":"var(--ink-2)"}}>{tr("פוסטים ותבניות")}</button>
- <button onClick={()=>setMarketingView("campaigns")} className="primary-btn" style={{padding:"8px 18px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:marketingView==="campaigns"?pcGrad:"transparent",color:marketingView==="campaigns"?"var(--pc-contrast)":"var(--ink-2)"}}>{tr("קמפיינים בפייסבוק")}</button>
+ <button onClick={()=>setMarketingView("posts")} className="primary-btn" style={{padding:"8px 18px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:marketingView==="posts"?actionBg:"transparent",color:marketingView==="posts"?actionFg:"var(--ink-2)"}}>{tr("פוסטים ותבניות")}</button>
+ <button onClick={()=>setMarketingView("campaigns")} className="primary-btn" style={{padding:"8px 18px",fontSize:"var(--t-sm)",borderRadius:"var(--r-sm)",background:marketingView==="campaigns"?actionBg:"transparent",color:marketingView==="campaigns"?actionFg:"var(--ink-2)"}}>{tr("קמפיינים בפייסבוק")}</button>
  </div>}
 
  {marketingView==="campaigns"&&(<>
@@ -11292,7 +11324,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <option value="last_30d">{tr("30 ימים")}</option>
  <option value="last_90d">{tr("90 ימים")}</option>
  </select>
- <button onClick={()=>loadFbCampaigns()} disabled={fbLoading} className="primary-btn" style={{padding:"7px 14px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-xs)"}}>{fbLoading?<Spinner inline label={tr("טוענת")}/>:fbCampaigns===null?tr("טעני קמפיינים"):tr("רענני")}</button>
+ <button onClick={()=>loadFbCampaigns()} disabled={fbLoading} className="primary-btn" style={{padding:"7px 14px",background:actionBg,color:actionFg,fontSize:"var(--t-xs)"}}>{fbLoading?<Spinner inline label={tr("טוענת")}/>:fbCampaigns===null?tr("טעני קמפיינים"):tr("רענני")}</button>
  </div>
  </div>
 
@@ -11301,9 +11333,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  )}
 
  {tplOn&&fbPage&&(
- <button data-testid="tpl-new-campaign" onClick={()=>setTplWizardOpen(true)} className="primary-btn" style={{marginBottom:12,padding:"10px 16px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("+ קמפיין חדש מתבנית")}</button>
+ <button data-testid="tpl-new-campaign" onClick={()=>setTplWizardOpen(true)} className="primary-btn" style={{marginBottom:12,padding:"10px 16px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("+ קמפיין חדש מתבנית")}</button>
  )}
- {tplOn&&<CampaignTemplateWizard open={tplWizardOpen} onClose={()=>setTplWizardOpen(false)} tenantId={settings.tenant_id} adAccountId={fbAdAccountId} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} onChanged={()=>loadFbCampaigns()} />}
+ {tplOn&&<CampaignTemplateWizard open={tplWizardOpen} onClose={()=>setTplWizardOpen(false)} tenantId={settings.tenant_id} adAccountId={fbAdAccountId} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={actionBg} onChanged={()=>loadFbCampaigns()} />}
 
  {fbAdAccounts.length>1&&(
  <label data-testid="fb-ad-account" style={{display:"flex",alignItems:"center",gap:8,flexWrap:"wrap",marginBottom:12,fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>
@@ -11420,7 +11452,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginBottom:14,lineHeight:1.6}}>
                 {tr("לקוחות רשומות, לפי מאיפה הגיעו. \"לא ידוע\" הן לקוחות שנוספו לפני שהמעקב היה קיים או שנוספו ידנית, לא ניחוש.")}
  </p>
-              {clients.length===0?<EmptyState compact icon="people" accent={pc} accentTint={pcTint}
+              {clients.length===0?<EmptyState compact icon="people" accent={pc} accentTint={pcTint} primaryBg={actionBg}
                  title={tr("אין עדיין ממי ללמוד")}
                  body={tr("הפילוח הזה מתמלא מעצמו ככל שנרשמות לקוחות. אחרי חמש-שש כבר רואים מאיפה מגיעות הכי הרבה.")}
                  actions={[{label:tr("הוספת לקוחה"),onClick:()=>{setEditingClient(null);setNewClient(emptyClient);setShowClientModal(true);}},{label:tr("ייבוא לקוחות"),onClick:()=>openImportFor("clients")}]}/>
@@ -11445,7 +11477,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 })}
  </div>
 
-  {(!historyReady||deferred.leads!=="ok")?<DeferredGate status={(deferred.leads==="error"||deferred.history==="error")?"error":"loading"} what={tr("את הפניות וההכנסות")} onRetry={loadHistory}/>:<SourceReport leads={leads} receipts={liveRcpts} sourceList={leadSourceList} pc={pc} pcGrad={pcGrad} pcTint={pcTint} toast={toast} isDemo={isDemoTenantId(settings?.tenant_id)}/>}
+  {(!historyReady||deferred.leads!=="ok")?<DeferredGate status={(deferred.leads==="error"||deferred.history==="error")?"error":"loading"} what={tr("את הפניות וההכנסות")} onRetry={loadHistory}/>:<SourceReport leads={leads} receipts={liveRcpts} sourceList={leadSourceList} pc={pc} pcGrad={actionBg} pcTint={pcTint} toast={toast} isDemo={isDemoTenantId(settings?.tenant_id)}/>}
  {historyReady&&<BookingSourceReport appointments={appointments} receipts={liveRcpts} clients={clients} pc={pc} pcTint={pcTint}/>}
  </>)}
 
@@ -11490,7 +11522,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <button key={v} type="button" onClick={()=>setReelVibe(reelVibe===v?"":v)} style={{padding:"7px 13px",borderRadius:"var(--r-full)",fontSize:"var(--t-sm)",fontWeight:600,fontFamily:"inherit",cursor:"pointer",border:reelVibe===v?"none":"1px solid var(--line-2)",background:reelVibe===v?pcGrad:"var(--surface-2)",color:reelVibe===v?"var(--pc-contrast)":"var(--ink-2)"}}>{v}</button>
  ))}
  </div>
- <button onClick={generateReel} disabled={reelLoading} className="primary-btn" style={{width:"100%",padding:"13px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)"}}>
+ <button onClick={generateReel} disabled={reelLoading} className="primary-btn" style={{width:"100%",padding:"13px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)"}}>
  {reelLoading?<Spinner inline label={tr("יוצרת רילס")}/>:<><Icon name="film" size={14}/> {tr("צרי לי רילס")}</>}
  </button>
  <UpgradeChip pack="reels" meter/>
@@ -11500,7 +11532,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{background:"var(--surface-2)",border:"1px solid rgba(242,184,75,0.16)",borderRadius:"var(--r-md)",padding:"12px 16px",marginBottom:16}}>
  <p style={{fontSize:"var(--t-sm)",color:pc,fontWeight:600}}>{reelError}</p>
  {addonPackForMessage(reelError)&&packAvailable(addonPackForMessage(reelError).key)&&(
- <button type="button" data-testid="addon-offer-reels" onClick={()=>openUpgrades(addonPackForMessage(reelError).key)} className="primary-btn" style={{marginTop:10,background:"var(--pc-grad)",color:"var(--pc-contrast)",fontSize:"var(--t-sm)",fontWeight:600,padding:"10px 16px",minHeight:44,borderRadius:"var(--r-sm)",border:"none",cursor:"pointer",fontFamily:"inherit"}}>{addonButtonHe(addonPackForMessage(reelError))}</button>
+ <button type="button" data-testid="addon-offer-reels" onClick={()=>openUpgrades(addonPackForMessage(reelError).key)} className="primary-btn" style={{marginTop:10,background:actionBg,color:actionFg,fontSize:"var(--t-sm)",fontWeight:600,padding:"10px 16px",minHeight:44,borderRadius:"var(--r-sm)",border:"none",cursor:"pointer",fontFamily:"inherit"}}>{addonButtonHe(addonPackForMessage(reelError))}</button>
  )}
  </div>
  )}
@@ -11553,7 +11585,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
 
  {reelData.call_to_action&&(<div style={{background:"var(--pc-tint)",borderRadius:"var(--r-md)",padding:"14px 18px",marginBottom:10}}><p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600,marginBottom:3}}><Icon name="megaphone" size={13}/> {tr("קריאה לפעולה (בסוף הרילס)")}</p><p style={{fontSize:"var(--t-md)",color:pcDeep,fontWeight:600}}>{reelData.call_to_action}</p></div>)}
 
- {reelData.caption&&(<div style={{background:"var(--surface)",borderRadius:"var(--r-md)",border:"1px solid var(--line)",padding:"14px 18px",marginBottom:10,boxShadow:"var(--shadow-sm)"}}><div style={{display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:6}}><p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600}}><Icon name="pen" size={13}/> {tr("תיאור לפוסט")}</p><button onClick={()=>{navigator.clipboard.writeText(`${reelData.caption}\n\n${(reelData.hashtags||[]).join(" ")}`).then(()=>toast(tr("התיאור הועתק"))).catch(()=>toast(tr("ההעתקה לא הצליחה, אפשר לסמן ולהעתיק ידנית"),"error"));}} className="primary-btn" style={{padding:"4px 12px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("העתיקי")}</button></div><p style={{fontSize:"var(--t-sm)",color:"var(--ink)",lineHeight:1.6,whiteSpace:"pre-wrap"}}>{trv(reelData.caption)}</p>{reelData.hashtags&&reelData.hashtags.length>0&&<p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",marginTop:8}}>{reelData.hashtags.join(" ")}</p>}</div>)}
+ {reelData.caption&&(<div style={{background:"var(--surface)",borderRadius:"var(--r-md)",border:"1px solid var(--line)",padding:"14px 18px",marginBottom:10,boxShadow:"var(--shadow-sm)"}}><div style={{display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:6}}><p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600}}><Icon name="pen" size={13}/> {tr("תיאור לפוסט")}</p><button onClick={()=>{navigator.clipboard.writeText(`${reelData.caption}\n\n${(reelData.hashtags||[]).join(" ")}`).then(()=>toast(tr("התיאור הועתק"))).catch(()=>toast(tr("ההעתקה לא הצליחה, אפשר לסמן ולהעתיק ידנית"),"error"));}} className="primary-btn" style={{padding:"4px 12px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("העתיקי")}</button></div><p style={{fontSize:"var(--t-sm)",color:"var(--ink)",lineHeight:1.6,whiteSpace:"pre-wrap"}}>{trv(reelData.caption)}</p>{reelData.hashtags&&reelData.hashtags.length>0&&<p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",marginTop:8}}>{reelData.hashtags.join(" ")}</p>}</div>)}
 
  {reelData.music_vibe&&(<div style={{background:"var(--surface)",borderRadius:"var(--r-md)",border:"1px solid var(--line)",padding:"12px 18px",marginBottom:10,boxShadow:"var(--shadow-sm)"}}><p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600,marginBottom:2}}><Icon name="music" size={13}/> {tr("סגנון מוזיקה מומלץ")}</p><p style={{fontSize:"var(--t-sm)",color:"var(--ink)"}}>{reelData.music_vibe}</p></div>)}
 
@@ -11589,7 +11621,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               <div className="glass-card" style={{padding:18}}>
                 <p className="serif" style={{fontSize:"var(--t-lg)",fontWeight:600,color:"var(--ink)",marginBottom:6}}>{tr("סיכום הכנסות")}</p>
                 <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.6,marginBottom:12}}>{tr("כדי לחשב את הסיכום צריך לדעת איזה סוג עוסק את: פטור, מורשה או חברה. עוד לא בחרת, ואנחנו לא מנחשים.")}</p>
-                <button onClick={()=>openSettings("general")} className="primary-btn" style={{padding:"10px 18px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("לבחירת סטטוס עוסק")}</button>
+                <button onClick={()=>openSettings("general")} className="primary-btn" style={{padding:"10px 18px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("לבחירת סטטוס עוסק")}</button>
               </div>
             );
             const status = settings.business_tax_status;
@@ -11637,7 +11669,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   XLSX.utils.book_append_sheet(wb, ws, name);
                 }
                 wb.Workbook = { Views: [{ RTL: true }] };
-                const o = await deliverFile(workbookBlob(XLSX, wb), `kalmea-accountant-${taxYear}${mode==="annual"?"":"-"+(taxPeriodIdx+1)}.xlsx`);
+                const o = await deliverFile(workbookBlob(XLSX, wb), `kalmea-accountant-${taxYear}${mode==="annual"?"-annual":taxPeriodMode==="monthly"?"-month-"+String(taxPeriodIdx+1).padStart(2,"0"):"-months-"+String(taxPeriodIdx*2+1).padStart(2,"0")+"-"+String(taxPeriodIdx*2+2).padStart(2,"0")}.xlsx`);
                 const t = deliveryToast(o, { downloaded: "הקובץ ירד" });
                 if (t) toast(t.text, t.kind);
               } catch (e) {
@@ -11698,7 +11730,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
 
                 {/* PRINT / PDF */}
  <div style={{display:"flex",justifyContent:"center",marginBottom:14}}>
- <button onClick={()=>window.print()} className="primary-btn" style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 22px",fontSize:"var(--t-sm)",display:"inline-flex",alignItems:"center",gap:8}}>
+ <button onClick={()=>window.print()} className="primary-btn" style={{background:actionBg,color:actionFg,padding:"10px 22px",fontSize:"var(--t-sm)",display:"inline-flex",alignItems:"center",gap:8}}>
  <svg viewBox="0 0 24 24" width="16" height="16" style={{fill:"none",stroke:"currentColor",strokeWidth:1.7,strokeLinecap:"round",strokeLinejoin:"round"}}><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M6 14h12v7H6z"/></svg>
                     {tr("הורדת PDF / הדפסה")}
  </button>
@@ -11778,13 +11810,13 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                           const sel=newExpense.category===cat.k;
                           return <button key={cat.k} onClick={()=>setNewExpense({...newExpense,category:cat.k})} style={{padding:"5px 12px",borderRadius:"var(--r-md)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",border:sel?`1.5px solid ${pc}`:"1px solid var(--line-2)",background:sel?"var(--pc-tint)":"var(--surface)",color:sel?pcDeep:"var(--ink-2)"}}>{trv(cat.l)}</button>;
                         })}
- <button onClick={handleAddExpense} disabled={isBusy("addExpense")} className="primary-btn" style={{marginRight:"auto",background:pcGrad,color:"var(--pc-contrast)",padding:"8px 18px",fontSize:"var(--t-sm)"}}>{isBusy("addExpense")?<Spinner inline label={tr("מוסיפה")}/>:tr("הוספת הוצאה")}</button>
+ <button onClick={handleAddExpense} disabled={isBusy("addExpense")} className="primary-btn" style={{marginRight:"auto",background:actionBg,color:actionFg,padding:"8px 18px",fontSize:"var(--t-sm)"}}>{isBusy("addExpense")?<Spinner inline label={tr("מוסיפה")}/>:tr("הוספת הוצאה")}</button>
  </div>
  </div>
 
                     {/* LIST */}
                     {periodExpenses.length===0?(
-  <EmptyState compact icon="receipt" accent={pc} accentTint={pcTint}
+  <EmptyState compact icon="receipt" accent={pc} accentTint={pcTint} primaryBg={actionBg}
      title={tr("לא רשמת הוצאות בתקופה הזו")}
      body={tr("חומרים, מכשירים, שכירות ופרסום מקטינים את המס. רישום שוטף שווה יותר מלשחזר הכל בסוף השנה.")}
      />
@@ -11839,8 +11871,11 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               ):advisorMessages.map(m=>(
  <div key={m.id} style={{alignSelf:m.role==="user"?"flex-start":"flex-end",maxWidth:"82%",background:m.role==="user"?pcGrad:"var(--surface-2)",color:m.role==="user"?"var(--pc-contrast)":"var(--ink)",border:m.role==="user"?"none":"1px solid var(--line)",borderRadius:m.role==="user"?"16px 16px 16px 4px":"16px 16px 4px 16px",padding:"12px 15px",fontSize:"var(--t-sm)",lineHeight:1.65,whiteSpace:"pre-wrap",boxShadow:m.role==="user"?"var(--shadow-accent)":"var(--shadow-xs)"}}>
                     {m.content}
-                    {m.role!=="user"&&(()=>{const a=advisorAction(m.content);return a?(
- <button onClick={a.run} className="primary-btn" style={{display:"inline-block",marginTop:10,background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-xs)",fontWeight:600,padding:"8px 15px",borderRadius:"var(--r-sm)"}}>← {trv(a.label)}</button>
+                    {m.role!=="user"&&!m.streaming&&Array.isArray(m.cards)&&m.cards.length>0&&(
+ <AdvisorActionCards cards={m.cards} onOpen={openAdvisorCard} isDemo={isDemoTenantId(settings?.tenant_id)} canOpenTab={t=>t==="settings"||(isTabVisible(settings,t)&&viewAllowsTab(settings,t))}/>
+                    )}
+                    {m.role!=="user"&&!(Array.isArray(m.cards)&&m.cards.length)&&(()=>{const a=advisorAction(m.content);return a?(
+ <button onClick={a.run} className="primary-btn" style={{display:"inline-block",marginTop:10,background:actionBg,color:actionFg,fontSize:"var(--t-xs)",fontWeight:600,padding:"8px 15px",borderRadius:"var(--r-sm)"}}>← {trv(a.label)}</button>
                     ):null;})()}
  </div>
               ))}
@@ -11854,7 +11889,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
      input itself and states why, rather than letting her type a question
      that the server would refuse with a 402. */}
  <textarea value={advisorInput} onChange={e=>setAdvisorInput(e.target.value)} disabled={readOnly} onKeyDown={e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();sendAdvisor();}}} placeholder={readOnly?readOnlyBadgeText():tr("כתבי שאלה עסקית… (Enter לשליחה)")} rows={1} style={{flex:1,border:"1px solid var(--line-2)",borderRadius:"var(--r-md)",padding:"12px 14px",fontSize:"var(--t-sm)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:readOnly?"var(--surface-2)":"var(--surface)",resize:"none",maxHeight:120,boxShadow:"var(--shadow-xs)",opacity:readOnly?0.6:1,cursor:readOnly?"not-allowed":"auto"}}/>
- <button onClick={sendAdvisor} disabled={readOnly||advisorSending||!advisorInput.trim()} title={readOnly?disabledReasonText():undefined} className="primary-btn" style={{background:pcGrad,color:"var(--pc-contrast)",padding:"12px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)",opacity:readOnly?0.5:1,cursor:readOnly?"not-allowed":"pointer"}}>{advisorSending?<Spinner inline label=""/>:tr("שליחה")}</button>
+ <button onClick={sendAdvisor} disabled={readOnly||advisorSending||!advisorInput.trim()} title={readOnly?disabledReasonText():undefined} className="primary-btn" style={{background:actionBg,color:actionFg,padding:"12px 22px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)",opacity:readOnly?0.5:1,cursor:readOnly?"not-allowed":"pointer"}}>{advisorSending?<Spinner inline label=""/>:tr("שליחה")}</button>
  </div>
  <UpgradeChip pack="advisor" meter style={{textAlign:"center"}}/>
  </div>
@@ -11871,7 +11906,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:7}}>
  <button onClick={()=>copyPublicLink("community")} style={{padding:"9px 15px",background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-xs)"}}>{tr("העתקת קישור לקהילה")}</button>
- <button onClick={()=>{setNewPost({title:"",body:"",post_type:"update",cta_label:"",image_url:""});setShowPostModal(true);}} className="primary-btn" style={{padding:"10px 16px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פוסט חדש")}</button>
+ <button onClick={()=>{setNewPost({title:"",body:"",post_type:"update",cta_label:"",image_url:""});setShowPostModal(true);}} className="primary-btn" style={{padding:"10px 16px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פוסט חדש")}</button>
  </div>
  </div>
 
@@ -11885,7 +11920,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{width:60,height:60,borderRadius:"var(--r-lg)",margin:"0 auto 14px",display:"flex",alignItems:"center",justifyContent:"center",background:"var(--surface)",color:pc,boxShadow:"var(--shadow-md)"}}><svg viewBox="0 0 24 24" width="27" height="27" aria-hidden="true" style={{fill:"none",stroke:"currentColor",strokeWidth:1.5,strokeLinecap:"round",strokeLinejoin:"round"}}><path d="M20.5 15.2a2.3 2.3 0 0 1-2.3 2.3H7.9L3.5 21V5.6a2.3 2.3 0 0 1 2.3-2.3h12.4a2.3 2.3 0 0 1 2.3 2.3z"/><path d="M8.2 8.6h7.6M8.2 12.2h5"/></svg></div>
  <p style={{fontSize:"var(--t-lg)",fontWeight:700,color:"var(--ink)",marginBottom:5}}>{tr("עוד אין פוסטים")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",maxWidth:360,margin:"0 auto",lineHeight:1.6}}>{tr("פרסמי את הפוסט הראשון (מבצע, טיפ או עדכון), והלקוחות שלך יראו אותו במרחב הלקוחות.")}</p>
- <button className="empty-cta" onClick={()=>{setNewPost({title:"",body:"",post_type:"update",cta_label:"",image_url:""});setShowPostModal(true);}} style={{marginTop:16,background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-xl)",padding:"11px 22px",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit"}}>{tr("כתיבת הפוסט הראשון")}</button>
+ <button className="empty-cta" onClick={()=>{setNewPost({title:"",body:"",post_type:"update",cta_label:"",image_url:""});setShowPostModal(true);}} style={{marginTop:16,background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-xl)",padding:"11px 22px",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit"}}>{tr("כתיבת הפוסט הראשון")}</button>
  </div>
  ):(
  <div style={{display:"flex",flexDirection:"column",gap:13,marginTop:14}}>
@@ -11920,7 +11955,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   <h2 className="serif" style={{fontSize:"var(--t-2xl)",fontWeight:600,color:"var(--ink)",letterSpacing:"-0.01em"}}>{tr("פרוטוקולי טיפול")}</h2>
                   <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",marginTop:2}}>{tr("ספריית הטיפולים שלך לפי מותג ובעיה.")}</p>
                 </div>
-                <button onClick={()=>{setNewProtocol(emptyProtocol);setShowProtocolModal(true);}} className="primary-btn" style={{padding:"10px 16px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פרוטוקול חדש")}</button>
+                <button onClick={()=>{setNewProtocol(emptyProtocol);setShowProtocolModal(true);}} className="primary-btn" style={{padding:"10px 16px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ פרוטוקול חדש")}</button>
               </div>
               {protocolsLoading?(
                 <div style={{display:"flex",flexDirection:"column",gap:10}}>{[0,1,2].map(i=><div key={i} className="skel" style={{width:"100%",height:74,borderRadius:"var(--r-md)"}}/>)}</div>
@@ -11961,7 +11996,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <h2 className="serif" style={{fontSize:"var(--t-2xl)",fontWeight:600,color:"var(--ink)",letterSpacing:"-0.01em"}}>{tr("חבילות")}</h2>
  </div>
  <div style={{display:"flex",gap:6}}>
- <button className="primary-btn" onClick={()=>setShowPackageModal(true)} style={{background:pcGrad,color:"var(--pc-contrast)",padding:"10px 16px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ מכירת חבילה ללקוחה")}</button>
+ <button className="primary-btn" onClick={()=>setShowPackageModal(true)} style={{background:actionBg,color:actionFg,padding:"10px 16px",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)"}}>{tr("+ מכירת חבילה ללקוחה")}</button>
  <button onClick={()=>setShowWaitlistModal(true)} style={{background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-xl)",padding:"10px 16px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-xs)"}}>{tr("רשימת המתנה")}</button>
  </div>
  </div>
@@ -11990,7 +12025,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                     {Number(newOffering.sessions)>0&&Number(newOffering.price)>0&&(
  <p style={{fontSize:"var(--t-sm)",color:pcDeep,fontWeight:600}}>₪{Math.round(Number(newOffering.price)/Number(newOffering.sessions))} {tr("לטיפול")}</p>
                     )}
- <button onClick={handleSaveOffering} disabled={isBusy("saveOffering")} className="primary-btn" style={{background:pcGrad,color:"var(--pc-contrast)",padding:"9px 0",fontSize:"var(--t-sm)"}}>{isBusy("saveOffering")?<Spinner inline label={tr("שומרת")}/>:tr("הוספה לקטלוג")}</button>
+ <button onClick={handleSaveOffering} disabled={isBusy("saveOffering")} className="primary-btn" style={{background:actionBg,color:actionFg,padding:"9px 0",fontSize:"var(--t-sm)"}}>{isBusy("saveOffering")?<Spinner inline label={tr("שומרת")}/>:tr("הוספה לקטלוג")}</button>
  </div>
                 )}
                 {offerings.length===0&&!showOfferingForm?(
@@ -12009,7 +12044,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
 
  <div className="glass-card" style={{padding:18,marginBottom:14}}>
  <h3 className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,color:"var(--ink)",letterSpacing:"-0.01em",marginBottom:12}}>{tr("חבילות פעילות (")}{packages.filter(p=>p.active).length})</h3>
-              {packages.filter(p=>p.active).length===0?<EmptyState compact icon="package" accent={pc} accentTint={pcTint}
+              {packages.filter(p=>p.active).length===0?<EmptyState compact icon="package" accent={pc} accentTint={pcTint} primaryBg={actionBg}
                  title={tr("אין חבילות פעילות")}
                  body={tr("חבילה היא כמה טיפולים שנמכרים מראש. היא מקבעת לקוחה לסדרה שלמה במקום תור אחד, והתשלום נכנס בהתחלה.")}
                  actions={[{label:tr("מכירת חבילה"),onClick:()=>setShowPackageModal(true)}]}/>
@@ -12025,7 +12060,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                             {tr("↩ ביטול")}
  </button>
                         )}
- <button onClick={()=>handleUsePackageSession(pkg)} style={{background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-lg)",padding:"6px 12px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",fontWeight:600}}>
+ <button onClick={()=>handleUsePackageSession(pkg)} style={{background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-lg)",padding:"6px 12px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",fontWeight:600}}>
                         {tr("✓ השתמשי")}
  </button>
  </div>
@@ -12045,7 +12080,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <BrandImage width={44} height={44} aria-hidden alt="" src={ICON_CALENDAR} style={{width:44,height:44,objectFit:"contain",flexShrink:0}}/>
  <h3 className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,color:"var(--ink)",letterSpacing:"-0.01em",margin:0}}>{tr("רשימת המתנה (")}{waitlist.filter(w=>w.status==="waiting").length})</h3>
  </div>
-              {waitlist.filter(w=>w.status==="waiting").length===0?<EmptyState icon="calendar" accent={pc} accentTint={pcTint}
+              {waitlist.filter(w=>w.status==="waiting").length===0?<EmptyState icon="calendar" accent={pc} accentTint={pcTint} primaryBg={actionBg}
                  title={tr("רשימת ההמתנה ריקה")}
                  body={tr("כשלקוחה רוצה תור ואין לך מקום, הוסיפי אותה לכאן. כשמתפנה תור, היא הראשונה שתדע.")}
                  actions={[{label:tr("הוספה לרשימה"),onClick:()=>setShowWaitlistModal(true)}]}/>
@@ -12139,7 +12174,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
         onManual={rebookNext.receiptId ? (args)=>{ setShowReceipt(null); openRebookForm(args); } : openRebookForm}
         createAppointment={rebookNext.receiptId ? async (args)=>{ const row = await insertRebookAppointment(args); if (row) setRebookDone({ receiptId: rebookNext.receiptId, appt: row }); return row; } : insertRebookAppointment}
         onQueued={refreshWaQueue} onOpened={markRebookMessageOpened} onClose={()=>setRebookNext(null)} toast={toast} bufferOf={apptBufferOf}
-        pc={pc} pcGrad={pcGrad} pcTint={pcTint} pcDeep={pcDeep}/>)}
+        pc={pc} pcGrad={actionBg} pcTint={pcTint} pcDeep={pcDeep}/>)}
       {formAnswersFor&&(<FormAnswersSheet form={formAnswersFor} tenantId={settings?.tenant_id} label={FORM_TYPES.find(ft=>ft.key===formAnswersFor.form_type)?.label} onClose={()=>setFormAnswersFor(null)} pcTint={pcTint}/>)}
       {clientPageFor&&(<ClientPageSheet client={clientPageFor} onClose={()=>setClientPageFor(null)} toast={toast} pc={pc} pcDeep={pcDeep} pcTint={pcTint}/>)}
       {depositLink&&(<DepositLinkSheet info={depositLink} onClose={()=>setDepositLink(null)} toast={toast} pc={pc} pcTint={pcTint}/>)}
@@ -12351,7 +12386,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:6,marginTop:16}}>
  <button onClick={closeApptModal} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line-2)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("סגירה")}</button>
- <button onClick={handleSave} disabled={isBusy("saveAppt")||!apptDayHours||apptSelectedTaken} className="primary-btn" style={{flex:2,padding:"11px 0",background:apptSelectedTaken?"var(--danger)":pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)",opacity:(apptDayHours&&!apptSelectedTaken)?1:0.6,cursor:(apptDayHours&&!apptSelectedTaken)?undefined:"not-allowed"}}>{isBusy("saveAppt")?<Spinner inline label={tr("שומרת")}/>:!apptDayHours?tr("סגור ביום זה"):apptSelectedTaken?tr("השעה תפוסה"):editingAppointmentId?tr("עדכון"):(apptRepeat.on&&apptRepeat.count>1)?tr("קביעת {0} תורים ✓", [apptRepeat.count]):tr("שמירה")}</button>
+ <button onClick={handleSave} disabled={isBusy("saveAppt")||!apptDayHours||apptSelectedTaken} className="primary-btn" style={{flex:2,padding:"11px 0",background:apptSelectedTaken?"var(--danger)":actionBg,color:actionFg,fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)",opacity:(apptDayHours&&!apptSelectedTaken)?1:0.6,cursor:(apptDayHours&&!apptSelectedTaken)?undefined:"not-allowed"}}>{isBusy("saveAppt")?<Spinner inline label={tr("שומרת")}/>:!apptDayHours?tr("סגור ביום זה"):apptSelectedTaken?tr("השעה תפוסה"):editingAppointmentId?tr("עדכון"):(apptRepeat.on&&apptRepeat.count>1)?tr("קביעת {0} תורים ✓", [apptRepeat.count]):tr("שמירה")}</button>
  </div>
               {/* Nothing under Save (owner decision 4): "התחלתי" and "הלקוחה לא הגיעה" moved into "עוד פעולות" at the top. */}
  </Sheet>
@@ -12367,12 +12402,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           instantly and rendering underneath it, so it only became visible once
           Settings was dismissed. Kept low enough that the confirm dialog (4000)
           and the drawers still come out on top. */}
-      {/* "סגירת יום" (stage 9): opened from "לפני שהולכים הביתה" on Today. */}
-      {showCloseDay&&<CloseDaySheet open onClose={()=>setShowCloseDay(false)} appointments={clientAppts} allAppointments={appointments} liveReceipts={liveRcpts} pending={whatsappPending} clients={clients} now={now} endMinute={endMinute}
-   onRecordPayment={(a)=>{setShowCloseDay(false);handleOpenCashier(a);}} onOpenQueue={()=>{setShowCloseDay(false);setShowWaQueue(true);}}/>}
       {showImportHub&&(
  <Sheet open onClose={()=>setShowImportHub(false)} width={440} zIndex={1050} className="pop-in" title={tr("ייבוא נתונים")}>
- <ImportFromSystem pc={pc} pcTint={pcTint} pcGrad={pcGrad} zIndex={1070} onImported={()=>{ loadAll(); }}/>
+ <ImportFromSystem pc={pc} pcTint={pcTint} pcGrad={actionBg} zIndex={1070} onImported={()=>{ loadAll(); }}/>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.7,marginBottom:16}}>{tr("יש לך רשימה באקסל, בטלפון או בתוכנה אחרת? אפשר להעביר אותה לכאן בכמה דקות, בלי להקליד הכל מחדש. בחרי מה להעביר:")}</p>
                 {renderImportChooser()}
  <button onClick={()=>setShowImportHub(false)} style={{width:"100%",marginTop:14,padding:"11px 0",background:"var(--surface)",color:"var(--ink-2)",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit"}}>{tr("אולי מאוחר יותר")}</button>
@@ -12416,7 +12448,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  );})()}
 
  <div style={{display:"flex",gap:8}}>
- <button onClick={goToImportMapping} disabled={!importText.trim()} className="primary-btn" style={{flex:2,padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",opacity:importText.trim()?1:0.5,boxShadow:"var(--shadow-accent)"}}>{tr("המשיכי להתאמת עמודות ←")}</button>
+ <button onClick={goToImportMapping} disabled={!importText.trim()} className="primary-btn" style={{flex:2,padding:"12px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)",opacity:importText.trim()?1:0.5,boxShadow:"var(--shadow-accent)"}}>{tr("המשיכי להתאמת עמודות ←")}</button>
  <button onClick={()=>{setShowImportModal(false);resetImport();}} style={{flex:1,padding:"12px 0",background:"var(--surface)",color:"var(--ink-2)",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",fontSize:"var(--t-md)",cursor:"pointer",fontFamily:"inherit"}}>{tr("ביטול")}</button>
  </div>
  </>)}
@@ -12512,7 +12544,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  )}
 
  <div style={{display:"flex",gap:8}}>
- <button onClick={importTarget==="appts"?importAppointments:importTarget==="services"?importServices:importContacts} disabled={importing||!hasName||built.rows.length-existingClientCount<=0} className="primary-btn" style={{flex:2,padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",opacity:(importing||!hasName||built.rows.length-existingClientCount<=0)?0.5:1,boxShadow:"var(--shadow-accent)"}}>{importing?<Spinner inline label={tr("מייבאת")}/>:tr("ייבוא {0} {1}", [built.rows.length-existingClientCount, importSpec.unit])}</button>
+ <button onClick={importTarget==="appts"?importAppointments:importTarget==="services"?importServices:importContacts} disabled={importing||!hasName||built.rows.length-existingClientCount<=0} className="primary-btn" style={{flex:2,padding:"12px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)",opacity:(importing||!hasName||built.rows.length-existingClientCount<=0)?0.5:1,boxShadow:"var(--shadow-accent)"}}>{importing?<Spinner inline label={tr("מייבאת")}/>:tr("ייבוא {0} {1}", [built.rows.length-existingClientCount, importSpec.unit])}</button>
  <button onClick={()=>setImportStage("paste")} style={{flex:1,padding:"12px 0",background:"var(--surface)",color:"var(--ink-2)",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",fontSize:"var(--t-md)",cursor:"pointer",fontFamily:"inherit"}}>{tr("→ חזרה")}</button>
  </div>
  </>);
@@ -12546,7 +12578,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
    )}
  </div>
  <div style={{display:"flex",gap:8}}>
- <button onClick={()=>{setShowImportModal(false);resetImport();}} className="primary-btn" style={{flex:2,padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",boxShadow:"var(--shadow-accent)"}}>{tr("סיום")}</button>
+ <button onClick={()=>{setShowImportModal(false);resetImport();}} className="primary-btn" style={{flex:2,padding:"12px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)",boxShadow:"var(--shadow-accent)"}}>{tr("סיום")}</button>
  <button onClick={resetImport} style={{flex:1,padding:"12px 0",background:"var(--surface)",color:"var(--ink-2)",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",fontSize:"var(--t-md)",cursor:"pointer",fontFamily:"inherit"}}>{tr("ייבוא נוסף")}</button>
  </div>
  </>)}
@@ -12578,7 +12610,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:6,marginTop:16}}>
  <button onClick={()=>setShowClientModal(false)} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button onClick={handleSaveClient} disabled={isBusy("saveClient")} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{isBusy("saveClient")?<Spinner inline label={tr("שומרת")}/>:tr("שמירה")}</button>
+ <button onClick={handleSaveClient} disabled={isBusy("saveClient")} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{isBusy("saveClient")?<Spinner inline label={tr("שומרת")}/>:tr("שמירה")}</button>
  </div>
  </Sheet>
       )}
@@ -12597,7 +12629,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:6,marginTop:16}}>
  <button onClick={()=>setShowLeadModal(false)} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button onClick={handleSaveLead} disabled={isBusy("saveLead")} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{isBusy("saveLead")?<Spinner inline label={tr("שומרת")}/>:tr("שמירה")}</button>
+ <button onClick={handleSaveLead} disabled={isBusy("saveLead")} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{isBusy("saveLead")?<Spinner inline label={tr("שומרת")}/>:tr("שמירה")}</button>
  </div>
  </Sheet>
       )}
@@ -12645,7 +12677,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               )}
  <div style={{display:"flex",gap:6}}>
  <button onClick={closeBulk} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button onClick={()=>setBulkStep("confirm")} disabled={!bulkMessage.trim()||withPhone===0} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("המשיכי")}</button>
+ <button onClick={()=>setBulkStep("confirm")} disabled={!bulkMessage.trim()||withPhone===0} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("המשיכי")}</button>
  </div>
             </>)}
 
@@ -12685,7 +12717,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   ))}
  </div>
               )}
- <button onClick={closeBulk} className="primary-btn" style={{width:"100%",padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("סיימתי")}</button>
+ <button onClick={closeBulk} className="primary-btn" style={{width:"100%",padding:"12px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("סיימתי")}</button>
             </>)}
  </Sheet>
         );
@@ -12703,7 +12735,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{margin:"3px 0 4px",color:"var(--ink-2)"}}>{legalAccount?.connected?tr("בלי לבחור פטור, מורשה או חברה, מורנינג לא תפיק קבלה חוקית על התשלום הזה."):tr("בלי לבחור פטור, מורשה או חברה לא נוכל להפיק קבלה חוקית כשתחברי את מורנינג, וסיכום ההכנסות לא יחושב.")} {tr("התשלום עצמו יירשם כרגיל.")}</p>
  </>):(<>
  <p style={{fontWeight:700,margin:0}}>{tr("רגע לפני שגובים: בדקי את סוג העסק")}</p>
- <p style={{margin:"3px 0 4px",color:"var(--ink-2)"}}>{tr("כרגע רשום \"")}{TAX_STATUS_HE[settings.business_tax_status]||settings.business_tax_status}{tr("\" כברירת מחדל, ועוד לא אישרת שזה נכון.")} {legalAccount?.connected?tr("אם זה לא הסוג שלך, הקבלה ממורנינג תצא מהסוג הלא נכון."):tr("זה קובע איזו קבלה תצא כשתחברי את מורנינג.")} {tr("התשלום עצמו יירשם כרגיל.")}</p>
+ <p style={{margin:"3px 0 4px",color:"var(--ink-2)"}}>{tr("כרגע רשום \"{0}\" כברירת מחדל, ועוד לא אישרת שזה נכון.", [trv(TAX_STATUS_HE[settings.business_tax_status]||settings.business_tax_status)])} {legalAccount?.connected?tr("אם זה לא הסוג שלך, הקבלה ממורנינג תצא מהסוג הלא נכון."):tr("זה קובע איזו קבלה תצא כשתחברי את מורנינג.")} {tr("התשלום עצמו יירשם כרגיל.")}</p>
  </>)}
  <button type="button" onClick={()=>{setShowCashier(false);openSetupTab("general");}} style={{background:"none",border:"none",padding:"8px 0",minHeight:40,color:"var(--k-green)",fontWeight:700,fontSize:"var(--t-sm)",textDecoration:"underline",cursor:"pointer",fontFamily:"inherit"}}>{settings.business_tax_status?tr("לאישור סוג העסק בהגדרות ←"):tr("לבחירת סוג העסק בהגדרות ←")}</button>
  </div>
@@ -12723,7 +12755,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{position:"absolute",top:"100%",right:0,left:0,background:"var(--surface)",borderRadius:"var(--r-sm)",boxShadow:"var(--shadow-md)",zIndex:99,overflow:"hidden",marginTop:3,maxHeight:160,overflowY:"auto"}}>
                   {clients.filter(c=>c.name?.includes(cashierSearch)||c.phone?.includes(cashierSearch)).slice(0,6).map(c=>(
  <button type="button" key={c.id} onClick={()=>{setCashierClient(c);setCashierSearch(c.name);}} className="client-row" style={{display:"block",width:"100%",minHeight:44,textAlign:"right",background:"none",border:"none",padding:"9px 12px",borderBottom:"1px solid var(--surface-2)",cursor:"pointer",fontFamily:"inherit"}}>
- <span style={{display:"block",fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{c.name}</span><span style={{display:"block",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{c.phone||tr("אין טלפון")}</span>
+ <span style={{display:"block",fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{c.name}</span><span style={{display:"block",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{c.phone?<bdi dir="ltr">{c.phone}</bdi>:tr("אין טלפון")}</span>
  </button>
                   ))}
  </div>
@@ -12790,7 +12822,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
             )}
  {/* A client membership: "יש לה מנוי: נשארו 1 מתוך 2", one tap to cover a treatment with a credit (app/MembershipTill.jsx). */}
- {!isDemoTenantId(settings?.tenant_id)&&cashierClient?.id&&(<MembershipTill clientId={String(cashierClient.id)} items={cashierItems} blocked={drawFromPackage&&!!cashierPackage} onChange={setMembershipAdj} pc={pc} pcGrad={pcGrad} pcDeep={pcDeep}/>)}
+ {!isDemoTenantId(settings?.tenant_id)&&cashierClient?.id&&(<MembershipTill clientId={String(cashierClient.id)} items={cashierItems} blocked={drawFromPackage&&!!cashierPackage} onChange={setMembershipAdj} pc={pc} pcGrad={actionBg} pcDeep={pcDeep}/>)}
  {giftVouchersVisible(settings)&&(<VoucherRedeemTill due={voucherDue} applied={voucherAdj} onApplied={setVoucherAdj} onCleared={()=>setVoucherAdj(null)} toast={toast} pc={pc} pcTint={pcTint} isDemo={isDemoTenantId(settings?.tenant_id)}/>)}
  <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:5}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",fontWeight:600}}>{tr("אמצעי תשלום")}</p>
@@ -12865,7 +12897,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {growWaiting&&<p id="cashier-grow-waiting" data-testid="cashier-grow-waiting" role="status" style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.5,margin:"0 0 8px"}}>{tr("דף התשלום של Grow מחכה ללקוחה. כשהיא משלמת, התשלום נרשם לבד, ולכן \"רשמי תשלום\" כבוי עד אז, כדי שלא יירשם פעמיים.")}</p>}
  <div style={{display:"flex",gap:6}}>
  <button onClick={()=>setShowCashier(false)} className="primary-btn" style={{flex:1,padding:"12px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button data-testid="cashier-save" onClick={handleSaveReceipt} disabled={isBusy("saveReceipt")||growWaiting} aria-describedby={growWaiting?"cashier-grow-waiting":undefined} className="primary-btn" style={{flex:2,padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",opacity:growWaiting?0.5:1,cursor:growWaiting?"not-allowed":"pointer"}}>{isBusy("saveReceipt")?<Spinner inline label={tr("שומרת")}/>:tr("רשמי תשלום")}</button>
+ <button data-testid="cashier-save" onClick={handleSaveReceipt} disabled={isBusy("saveReceipt")||growWaiting} aria-describedby={growWaiting?"cashier-grow-waiting":undefined} className="primary-btn" style={{flex:2,padding:"12px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)",opacity:growWaiting?0.5:1,cursor:growWaiting?"not-allowed":"pointer"}}>{isBusy("saveReceipt")?<Spinner inline label={tr("שומרת")}/>:tr("רשמי תשלום")}</button>
  </div>
  </Sheet>
       )}
@@ -12879,7 +12911,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {settings?.branding?.logo_url&&<img data-testid="receipt-logo" src={settings.branding.logo_url} alt={settings.business_name||""} style={{maxWidth:160,maxHeight:72,objectFit:"contain",margin:"0 auto 10px",display:"block"}}/>}
  <p className="serif" style={{fontSize:"var(--t-2xl)",fontWeight:600,color:"var(--ink)",letterSpacing:"-0.01em"}}>{settings.business_name}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginTop:2}}>{showReceipt.legal_status==="issued"&&showReceipt.legal_doc_number?tr("{0} מספר {1}", [trv(docLabelHe(showReceipt)), showReceipt.legal_doc_number]):trv(docLabelHe(showReceipt))}</p>
-                {settings.business_phone&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}>{settings.business_phone}</p>}
+                {settings.business_phone&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}><bdi dir="ltr">{settings.business_phone}</bdi></p>}
  </div>
  <div style={{fontSize:"var(--t-xs)",color:"var(--ink)",lineHeight:1.9}}>
  <div style={{display:"flex",justifyContent:"space-between"}}><span style={{color:"var(--ink-3)"}}>{tr("לקוחה:")}</span><span style={{fontWeight:600}}>{showReceipt.client_name}</span></div>
@@ -12953,7 +12985,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div data-testid="consent-prompt" style={{margin:"0 24px 14px",padding:"12px 14px",borderRadius:"var(--r-md)",background:"var(--surface-2)",border:"1px solid var(--line-2)"}}>
  <p style={{fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink)",lineHeight:1.5,marginBottom:9}}>{tr("שאלת אם היא מאשרת לקבל עדכונים ומבצעים?")}</p>
  <div style={{display:"flex",gap:8}}>
- <button onClick={()=>saveClientMarketing(cl,consentFields("manual"),"ההסכמה לדיוור נשמרה")} disabled={isBusy("clientMarketing")} className="primary-btn" style={{flex:1,minHeight:44,padding:"10px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("כן, אישרה")}</button>
+ <button onClick={()=>saveClientMarketing(cl,consentFields("manual"),"ההסכמה לדיוור נשמרה")} disabled={isBusy("clientMarketing")} className="primary-btn" style={{flex:1,minHeight:44,padding:"10px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("כן, אישרה")}</button>
  <button onClick={()=>setConsentAskFor(null)} style={{flex:1,minHeight:44,padding:"10px 0",border:"1px solid var(--line-2)",borderRadius:"var(--r-md)",background:"var(--surface)",color:"var(--ink-2)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{tr("לא עכשיו")}</button>
  </div>
  </div>
@@ -13039,7 +13071,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
                 )}
  <div style={{display:"flex",gap:6,marginTop:10}}>
- <button onClick={confirmRebook} disabled={isBusy("rebook")} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",fontWeight:700}}>{isBusy("rebook")?<Spinner inline label={tr("קובעת")}/>:tr("קביעת התור")}</button>
+ <button onClick={confirmRebook} disabled={isBusy("rebook")} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)",fontWeight:700}}>{isBusy("rebook")?<Spinner inline label={tr("קובעת")}/>:tr("קביעת התור")}</button>
  <button onClick={editRebook} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line-2)",background:"var(--surface)",color:"var(--ink-2)",fontSize:"var(--t-sm)"}}>{tr("שינוי")}</button>
  </div>
  {sheetButton}
@@ -13051,7 +13083,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               {(()=>{const cl=clients.find(c=>String(c.id)===String(showReceipt.client_id));return cl?.phone?(
  <button onClick={async()=>{if(isBusy("sendReceipt"))return;setBusyKey("sendReceipt",true);try{await sendReceiptToClient(showReceipt);}finally{setBusyKey("sendReceipt",false);}}} disabled={isBusy("sendReceipt")} className="primary-btn" style={{flex:1,padding:"11px 0",background:"#25D366",color:"#fff",fontSize:"var(--t-xs)",border:"none"}}>{isBusy("sendReceipt")?<Spinner inline label={tr("שולחת")}/>:tr("שליחה ללקוחה")}</button>
               ):null;})()}
- <button onClick={()=>setShowReceipt(null)} className="primary-btn" style={{flex:1,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-xs)"}}>{tr("סגירה")}</button>
+ <button onClick={()=>setShowReceipt(null)} className="primary-btn" style={{flex:1,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-xs)"}}>{tr("סגירה")}</button>
  </div>
               {/* VOID. A cancelling record, never an edit and never a delete:
                   the reason is required, the original stays exactly as it was,
@@ -13168,7 +13200,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:6,marginTop:16}}>
  <button onClick={closePersonalEditor} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button onClick={handleSavePersonal} disabled={isBusy("savePersonal")} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{isBusy("savePersonal")?<Spinner inline label={tr("שומרת")}/>:tr("שמירה")}</button>
+ <button onClick={handleSavePersonal} disabled={isBusy("savePersonal")} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{isBusy("savePersonal")?<Spinner inline label={tr("שומרת")}/>:tr("שמירה")}</button>
  </div>
                 {personalDraft.ids.length>0&&(
  <button onClick={()=>handleDeletePersonal(appointments.find(a=>a.id===personalDraft.ids[0])||{id:personalDraft.ids[0],name:personalDraft.title,series_id:personalDraft.seriesId})} style={{width:"100%",marginTop:8,background:"none",border:"none",color:"var(--danger)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",padding:"8px 0"}}>{tr("מחיקת האירוע")}</button>
@@ -13222,7 +13254,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:6,marginTop:16}}>
  <button onClick={()=>setShowPackageModal(false)} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button onClick={handleSavePackage} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("שמירה")}</button>
+ <button onClick={handleSavePackage} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("שמירה")}</button>
  </div>
  </Sheet>
       )}
@@ -13347,7 +13379,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
       )}
 
-      {showBook&&<ProtocolBook512 full={planInfo.status==="active"} onClose={()=>setShowBook(false)} onContact={()=>{setShowBook(false);setShowHelp(true);}} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad}/>}
+      {showBook&&<ProtocolBook512 full={planInfo.status==="active"} onClose={()=>setShowBook(false)} onContact={()=>{setShowBook(false);setShowHelp(true);}} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={actionBg}/>}
 
       {/* PROTOCOL MODAL */}
       {showProtocolModal&&(
@@ -13365,7 +13397,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               <textarea value={newProtocol.notes} onChange={e=>setNewProtocol({...newProtocol,notes:e.target.value})} placeholder={tr("הערות / התוויות נגד")} rows={2} style={{width:"100%",border:"1px solid var(--line)",borderRadius:"var(--r-sm)",padding:"9px 12px",fontSize:"var(--t-xs)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:pcTint,resize:"none"}}/>
               <div style={{display:"flex",gap:8,marginTop:4}}>
                 <button onClick={()=>setShowProtocolModal(false)} style={{flex:1,padding:"11px 0",background:"var(--surface)",color:"var(--ink-2)",border:"1px solid var(--line)",borderRadius:"var(--r-sm)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{tr("ביטול")}</button>
-                <button onClick={handleSaveProtocol} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("שמירה")}</button>
+                <button onClick={handleSaveProtocol} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("שמירה")}</button>
               </div>
             </div>
           </Sheet>
@@ -13384,7 +13416,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:6,marginTop:16}}>
  <button onClick={()=>setShowWaitlistModal(false)} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button onClick={handleSaveWaitlist} className="primary-btn" style={{flex:2,padding:"11px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("שמירה")}</button>
+ <button onClick={handleSaveWaitlist} className="primary-btn" style={{flex:2,padding:"11px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{tr("שמירה")}</button>
  </div>
  </Sheet>
       )}
@@ -13417,7 +13449,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </label>
 
  <div style={{display:"flex",gap:8}}>
- <button onClick={saveCommunityPost} disabled={savingPost} className="primary-btn" style={{flex:1,padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",opacity:savingPost?0.6:1}}>{savingPost?<Spinner inline label={tr("מפרסם")}/>:tr("פרסום")}</button>
+ <button onClick={saveCommunityPost} disabled={savingPost} className="primary-btn" style={{flex:1,padding:"12px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)",opacity:savingPost?0.6:1}}>{savingPost?<Spinner inline label={tr("מפרסם")}/>:tr("פרסום")}</button>
  <button onClick={()=>setShowPostModal(false)} style={{padding:"12px 18px",background:"var(--surface)",color:"var(--ink-2)",border:"1px solid var(--pc-tint)",borderRadius:"var(--r-sm)",fontSize:"var(--t-md)",cursor:"pointer",fontFamily:"inherit"}}>{tr("ביטול")}</button>
  </div>
  </Sheet>
@@ -13486,7 +13518,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {waCentralConnected===true&&(
  <div style={{border:"1px solid var(--line-2)",borderRadius:"var(--r-md)",padding:"14px",background:"var(--surface-2)"}}>
  <p style={{fontSize:"var(--t-md)",fontWeight:700,color:"var(--ink)",margin:"0 0 4px"}}>{tr("וואטסאפ")}</p>
- <p style={{fontSize:"var(--t-sm)",lineHeight:1.6,margin:0,color:waCentralConnected===true?"var(--success)":waCentralConnected===false?"var(--warning)":"var(--ink-3)"}}>{waCentralConnected===true?tr("✓ המספר המרכזי מחובר: תזכורות ואישורים יוצאים אוטומטית."):waCentralConnected===false?tr("בשלב הזה ההודעות לא יוצאות לבד: הן מחכות לך ב\"הודעות מוכנות לשליחה\", לחיצה אחת לכל הודעה."):tr("בודקת את מצב החיבור...")}</p>
+ <p style={{fontSize:"var(--t-sm)",lineHeight:1.6,margin:0,color:waCentralConnected===true?"var(--success)":waCentralConnected===false?"var(--warning)":"var(--ink-3)"}}>{waCentralConnected===true?tr("✓ המספר המרכזי מחובר: תזכורות ואישורי תורים יוצאים אוטומטית."):waCentralConnected===false?tr("בשלב הזה ההודעות לא יוצאות לבד: הן מחכות לך ב\"הודעות מוכנות לשליחה\", לחיצה אחת לכל הודעה."):tr("בודקת את מצב החיבור...")}</p>
  </div>
  )}
  </>)}
@@ -13557,7 +13589,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{borderTop:"1px solid var(--line)",paddingTop:12,marginTop:4}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginBottom:4,fontWeight:700}}>{tr("התראות דפדפן")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginBottom:8,lineHeight:1.5}}>{tr("תור חדש וביטול תור מגיעים לכאן במקום בוואטסאפ. הפעילי כדי לקבל אותם גם כשהאפליקציה סגורה.")}</p>
- <PushSubscribeButton pc={pc} pcGrad={pcGrad} />
+ <PushSubscribeButton pc={pc} pcGrad={actionBg} />
  </div>
  </>)}
  {inG("business")&&(<>
@@ -13581,7 +13613,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
      <>
        <div style={{display:"flex",gap:6,alignItems:"stretch",marginBottom:8}}>
          <input readOnly value={scanLink} onFocus={e=>e.target.select()} aria-label={tr("קישור סורק העור")} dir="ltr" style={{flex:1,minWidth:0,border:"1px solid var(--line-2)",borderRadius:"var(--r-xs)",padding:"9px 10px",fontSize:"var(--t-xs)",fontFamily:"ui-monospace, monospace",color:"var(--ink-2)",background:"var(--surface)",textOverflow:"ellipsis"}}/>
-         <button onClick={()=>copyPublicLink("scan")} className="primary-btn" style={{padding:"9px 14px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",whiteSpace:"nowrap",boxShadow:"var(--shadow-accent)"}}>{tr("העתקת קישור")}</button>
+         <button onClick={()=>copyPublicLink("scan")} className="primary-btn" style={{padding:"9px 14px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)",whiteSpace:"nowrap",boxShadow:"var(--shadow-accent)"}}>{tr("העתקת קישור")}</button>
        </div>
        {scanQr && (
          <div style={{display:"flex",gap:12,alignItems:"center"}}>
@@ -13639,7 +13671,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <input type="password" value={pwCurrent} onChange={e=>setPwCurrent(e.target.value)} placeholder={tr("סיסמה נוכחית")} autoComplete="current-password" style={{width:"100%",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",padding:"9px 12px",fontSize:"var(--t-sm)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface-2)"}}/>
  <input type="password" value={pwNew} onChange={e=>setPwNew(e.target.value)} placeholder={tr("סיסמה חדשה (לפחות 8 תווים)")} autoComplete="new-password" style={{width:"100%",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",padding:"9px 12px",fontSize:"var(--t-sm)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface-2)"}}/>
  <input type="password" value={pwConfirm} onChange={e=>setPwConfirm(e.target.value)} placeholder={tr("אימות סיסמה חדשה")} autoComplete="new-password" style={{width:"100%",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",padding:"9px 12px",fontSize:"var(--t-sm)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface-2)"}}/>
- <button onClick={handleChangePassword} disabled={isBusy("changePw")} className="primary-btn" style={{padding:"10px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",marginTop:2}}>{isBusy("changePw")?<Spinner inline label={tr("מעדכנת")}/>:tr("עדכון סיסמה")}</button>
+ <button onClick={handleChangePassword} disabled={isBusy("changePw")} className="primary-btn" style={{padding:"10px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)",marginTop:2}}>{isBusy("changePw")?<Spinner inline label={tr("מעדכנת")}/>:tr("עדכון סיסמה")}</button>
  </div>
  </div>
 
@@ -13718,7 +13750,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                           {(slugNote||slugError(slugDraft))&&<p style={{fontSize:"var(--t-xs)",color:"var(--danger)",fontWeight:600}}>{slugNote||slugError(slugDraft)}</p>}
  <div style={{display:"flex",gap:6}}>
  <button onClick={()=>{setSlugDraft(null);setSlugNote("");}} style={{flex:1,background:"var(--surface)",border:"1px solid var(--line)",borderRadius:"var(--r-sm)",padding:"8px 0",fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink-2)",cursor:"pointer",fontFamily:"inherit"}}>{tr("ביטול")}</button>
- <button onClick={saveSlug} disabled={slugBusy||!!slugError(slugDraft)} style={{flex:2,background:pcGrad,border:"none",borderRadius:"var(--r-sm)",padding:"8px 0",fontSize:"var(--t-sm)",fontWeight:700,color:"var(--pc-contrast)",cursor:"pointer",fontFamily:"inherit",opacity:(slugBusy||!!slugError(slugDraft))?0.5:1}}>{slugBusy?<Spinner inline label={tr("שומרת")}/>:tr("שמירת הכתובת")}</button>
+ <button onClick={saveSlug} disabled={slugBusy||!!slugError(slugDraft)} style={{flex:2,background:actionBg,border:"none",borderRadius:"var(--r-sm)",padding:"8px 0",fontSize:"var(--t-sm)",fontWeight:700,color:actionFg,cursor:"pointer",fontFamily:"inherit",opacity:(slugBusy||!!slugError(slugDraft))?0.5:1}}>{slugBusy?<Spinner inline label={tr("שומרת")}/>:tr("שמירת הכתובת")}</button>
  </div>
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",lineHeight:1.5}}>{tr("אפשר בעברית או באנגלית. כתובת באנגלית נשארת קצרה ונקייה כשמעתיקים אותה לאינסטגרם ולוואטסאפ. הקישור הישן ימשיך לעבוד תמיד.")}</p>
                         </>)}
@@ -13729,7 +13761,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                     {settings?.tenant_id&&(
  <div style={{background:"var(--pc-tint)",borderRadius:"var(--r-md)",padding:"12px 14px",display:"flex",flexDirection:"column",gap:6}}>
  <a href={mySlug ? `${origin}/${encodeURIComponent(mySlug)}` : `${origin}/book?t=${encodeURIComponent(settings.tenant_id)}`} target="_blank" rel="noreferrer"
-   style={{display:"inline-flex",alignItems:"center",justifyContent:"center",gap:7,textDecoration:"none",background:pcGrad,color:"var(--pc-contrast)",borderRadius:"var(--r-sm)",padding:"10px 16px",fontSize:"var(--t-sm)",fontWeight:700,boxShadow:"var(--shadow-accent)"}}>
+   style={{display:"inline-flex",alignItems:"center",justifyContent:"center",gap:7,textDecoration:"none",background:actionBg,color:actionFg,borderRadius:"var(--r-sm)",padding:"10px 16px",fontSize:"var(--t-sm)",fontWeight:700,boxShadow:"var(--shadow-accent)"}}>
                         {tr("צפייה בעמוד שלי")}
  </a>
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-2)",textAlign:"center",lineHeight:1.5}}>{tr("נפתח בלשונית חדשה. מוצגת הגרסה השמורה, שינויים שטרם נשמרו לא יופיעו.")}</p>
@@ -14119,7 +14151,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{background:"var(--pc-tint)",border:`1px solid ${pc}`,borderRadius:"var(--r-sm)",padding:"10px 12px",marginBottom:8}}>
  <p style={{fontSize:"var(--t-sm)",fontWeight:700,color:pcDeep,marginBottom:4}}>{tr("המפתח שלך, מוצג פעם אחת בלבד:")}</p>
  <p style={{fontSize:"var(--t-sm)",fontFamily:"monospace",direction:"ltr",textAlign:"left",wordBreak:"break-all",background:"var(--surface)",borderRadius:"var(--r-xs)",padding:"8px 10px",userSelect:"all"}}>{leadKeyJustGenerated}</p>
- <button onClick={()=>{copyText(leadKeyJustGenerated).then(ok=>ok?toast(tr("המפתח הועתק")):toast(tr("ההעתקה נכשלה, סמני והעתיקי ידנית"),"error"));}} className="primary-btn" style={{marginTop:8,background:pcGrad,color:"var(--pc-contrast)",padding:"7px 14px",fontSize:"var(--t-sm)"}}>{tr("העתקה")}</button>
+ <button onClick={()=>{copyText(leadKeyJustGenerated).then(ok=>ok?toast(tr("המפתח הועתק")):toast(tr("ההעתקה נכשלה, סמני והעתיקי ידנית"),"error"));}} className="primary-btn" style={{marginTop:8,background:actionBg,color:actionFg,padding:"7px 14px",fontSize:"var(--t-sm)"}}>{tr("העתקה")}</button>
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",marginTop:8,marginBottom:4,fontWeight:600}}>{tr("לבונה האתר: שליחת פנייה")}</p>
  <pre style={{fontSize:"var(--t-xs)",fontFamily:"monospace",direction:"ltr",textAlign:"left",background:"var(--surface)",borderRadius:"var(--r-xs)",padding:"8px 10px",overflowX:"auto",whiteSpace:"pre",userSelect:"all"}}>{tr("curl -X POST {0}/api/leads/intake   -H \"Content-Type: application/json\"   -H \"x-api-key: {1}\"   -d '(\"name\":\"דנה לוי\",\"phone\":\"0501234567\",\"source\":\"landing-facebook\")'", [typeof window!=="undefined"?window.location.origin:"", leadKeyJustGenerated])}</pre>
  </div>
@@ -14146,7 +14178,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {inG("messages")&&(<>
  <div style={{borderTop:"1px solid var(--line)",paddingTop:12,marginTop:4}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",fontWeight:600,marginBottom:4}}>{tr("הודעות וואטסאפ")}</p>
- <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",lineHeight:1.6}}>{waCentralConnected===true?tr("תזכורות, אישורי תורים ואישורי תשלום יוצאים אוטומטית מהמספר המרכזי של קלמיה, עם שם העסק שלך בגוף ההודעה. הודעה שלא יצאה מחכה בתור השליחה שלך, ולא נעלמת."):tr("תזכורות, אישורי תורים ואישורי תשלום מחכים לך מוכנים ב\"הודעות מוכנות לשליחה\", לחיצה אחת לכל הודעה מהוואטסאפ שלך. התזכורות לתורים של מחר מוכנות כל יום אחר הצהריים, ובמוצאי שבת בערב.")} {tr("הודעות שיווקיות (הצעות תור, חזרה ללקוחות ישנות, \"חזרנו\") תמיד ממתינות בתור, לא רק כשהמרכזי לא זמין, את שולחת אותן מהוואטסאפ האישי שלך, הודעה-הודעה. כך המספר שלך לעולם לא מחובר לשום מערכת אוטומטית.")}</p>
+ <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",lineHeight:1.6}}>{waCentralConnected===true?tr("תזכורות ואישורי תורים יוצאים אוטומטית מהמספר המרכזי של קלמיה, עם שם העסק שלך בגוף ההודעה. הודעה שלא יצאה מחכה בתור השליחה שלך, ולא נעלמת. אישור תשלום ללקוחה יוצא לבד רק אם הפעלת למטה \"שליחת אישור תשלום ללקוחה מיד אחרי הרישום\"."):tr("תזכורות ואישורי תורים מחכים לך מוכנים ב\"הודעות מוכנות לשליחה\", לחיצה אחת לכל הודעה מהוואטסאפ שלך. התזכורות לתורים של מחר מוכנות כל יום אחר הצהריים, ובמוצאי שבת בערב.")} {tr("הודעות שיווקיות (הצעות תור, חזרה ללקוחות ישנות, \"חזרנו\") תמיד ממתינות בתור, לא רק כשהמרכזי לא זמין, את שולחת אותן מהוואטסאפ האישי שלך, הודעה-הודעה. כך המספר שלך לעולם לא מחובר לשום מערכת אוטומטית.")}</p>
  </div>
 
  </>)}
@@ -14239,7 +14271,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{fontSize:"var(--t-3xl)",marginBottom:8}}>•</div>
  <p style={{fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink)",marginBottom:4}}>{tr("עדיין לא הוספת שירותים")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.6,maxWidth:280,margin:"0 auto 12px"}}>{tr("הוסיפי את הטיפולים שאת מציעה עם המחיר ומשך הטיפול, הם יופיעו בקביעת תור, בקופה ובעמוד ההזמנות שלך.")}</p>
- <button onClick={()=>setShowTemplatePicker(true)} style={{background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-sm)",padding:"11px 20px",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit"}}>{tr("בחרי מרשימת טיפולים מוכנה")}</button>
+ <button onClick={()=>setShowTemplatePicker(true)} style={{background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-sm)",padding:"11px 20px",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit"}}>{tr("בחרי מרשימת טיפולים מוכנה")}</button>
  </div>
                   )}
                   {/* Rows marked for deletion. They leave the list immediately
@@ -14316,6 +14348,12 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </label>
  {!bufferColumnReady&&<p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",margin:"3px 0 0",lineHeight:1.5}}>{tr("יופעל אחרי עדכון קטן במערכת. עד אז חל הזמן הכללי בין טיפולים מ״כללי קביעת תור״.")}</p>}
  <ServiceIntakeToggle ready={intakeColumnReady(services)} value={svc.intake} onChange={v=>patchDraftService(idx,{intake:v})}/>
+ {/* Shown to the client on the booking confirmation as "לפני הטיפול" (app/BookingPage.jsx step 4). Empty = nothing shown.
+     service_prices.prep_note, add_service_prep_note_2026-12-28.sql (applied live). */}
+ <label data-testid="service-prep-note" style={{display:"block",marginTop:7,fontSize:"var(--t-xs)",color:"var(--ink-2)"}}>
+ <span style={{display:"block",marginBottom:3}}>{tr("הנחיות לפני הטיפול (יופיעו ללקוחה באישור התור)")}</span>
+ <textarea rows={2} maxLength={600} aria-label={tr("הנחיות לפני הטיפול")} value={svc.prep_note||""} placeholder={tr("למשל: להגיע בלי איפור, לא להשתזף שבוע לפני")} onChange={e=>patchDraftService(idx,{prep_note:e.target.value||null})} style={{width:"100%",boxSizing:"border-box",border:"1px solid var(--line)",borderRadius:"var(--r-xs)",padding:"6px 8px",fontSize:"var(--t-sm)",fontFamily:"inherit",resize:"vertical",background:"var(--surface)"}}/>
+ </label>
  {/* Days after a visit of this treatment until the "time for the next one" nudge. Empty = automatic (her rhythm, else a
      suggestion by the name, shown as the placeholder); 0 = never for this treatment. */}
  {rebookShown&&(()=>{const sug=suggestedRebookDays(svc.name,svc.field);return(<>
@@ -14389,7 +14427,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  })()}
               {inG("clients")&&(
  <div>
- <ImportFromSystem pc={pc} pcTint={pcTint} pcGrad={pcGrad} zIndex={1070} onImported={()=>{ loadAll(); }}/>
+ <ImportFromSystem pc={pc} pcTint={pcTint} pcGrad={actionBg} zIndex={1070} onImported={()=>{ loadAll(); }}/>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.7,marginBottom:16}}>{tr("יש לך רשימה באקסל, בטלפון או בתוכנה אחרת? אפשר להעביר אותה לכאן בכמה דקות, בלי להקליד הכל מחדש. בחרי מה להעביר:")}</p>
                   {renderImportChooser()}
  <LeadSourcesEditor sources={resolveLeadSources(editSettings.automations)} pc={pc} pcTint={pcTint} onChange={(list)=>setEditSettings(prev=>{const a=(prev.automations&&typeof prev.automations==="object")?prev.automations:{};return {...prev,automations:{...a,lead_sources:list}};})}/>
@@ -14585,7 +14623,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                             if(r.ok&&d&&d.success){ setLegalAccount(a=>({...(a||{}),connected:true,provider:"morning",businessName:d.businessName||"",environment:d.environment,needsReconnect:false})); setLegalKeyId(""); setLegalSecret(""); toast(tr("החשבון חובר. מעכשיו כל תשלום יונפק כמסמך במורנינג")); }
                             else setLegalMsg((d&&d.error)||STUCK_HE);
                           }catch{ setLegalMsg(STUCK_HE); } finally { setBusyKey("legalConnect",false); }
-                        }} className="primary-btn" style={{padding:"10px 16px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{isBusy("legalConnect")?<Spinner inline label={tr("מתחברת")}/>:tr("חיבור החשבון")}</button>
+                        }} className="primary-btn" style={{padding:"10px 16px",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{isBusy("legalConnect")?<Spinner inline label={tr("מתחברת")}/>:tr("חיבור החשבון")}</button>
  </div>
                     )}
                     {legalMsg&&<p style={{fontSize:"var(--t-xs)",color:"var(--danger)",lineHeight:1.5,margin:0}}>{legalMsg}</p>}
@@ -14609,7 +14647,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:6,padding:"14px 24px"}}>
  <button onClick={()=>closeSettings()} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("סגירה")}</button>
- <button onClick={saveSettingsPanel} disabled={isBusy("saveSettings")||!panelDirty} className="primary-btn" style={{flex:2,padding:"11px 0",background:panelDirty?pcGrad:"var(--line-2)",color:panelDirty?"var(--pc-contrast)":"var(--ink-3)",fontSize:"var(--t-sm)",cursor:panelDirty?"pointer":"default",display:"inline-flex",alignItems:"center",justifyContent:"center",gap:6}}>{isBusy("saveSettings")?<Spinner inline label={tr("שומרת")}/>:panelDirty?(<><BrandImage width={14} height={14} aria-hidden alt="" src={FLOWER_64} style={{width:14,height:14,objectFit:"contain"}}/>{tr("שמירה")}</>):tr("אין שינויים")}</button>
+ <button onClick={saveSettingsPanel} disabled={isBusy("saveSettings")||!panelDirty} className="primary-btn" style={{flex:2,padding:"11px 0",background:panelDirty?actionBg:"var(--line-2)",color:panelDirty?actionFg:"var(--ink-3)",fontSize:"var(--t-sm)",cursor:panelDirty?"pointer":"default",display:"inline-flex",alignItems:"center",justifyContent:"center",gap:6}}>{isBusy("saveSettings")?<Spinner inline label={tr("שומרת")}/>:panelDirty?(<><BrandImage width={14} height={14} aria-hidden alt="" src={FLOWER_64} style={{width:14,height:14,objectFit:"contain"}}/>{tr("שמירה")}</>):tr("אין שינויים")}</button>
  </div>
  </div>
  </Sheet>
@@ -14620,7 +14658,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{position:"fixed",inset:0,background:"rgba(43,34,51,0.45)",backdropFilter:"blur(4px)",WebkitBackdropFilter:"blur(4px)",display:"flex",justifyContent:"flex-start",zIndex:1200}} data-overlay="client" onClick={()=>setSelectedClient(null)}>
  <div onClick={e=>e.stopPropagation()} className="client-drawer" style={{background:"var(--surface)",width:440,maxWidth:"100%",height:"100%",overflowY:"auto",boxShadow:"var(--shadow-xl)",borderLeft:"1px solid var(--line)"}}>
             {(()=>{
-              const c=selectedClient;
+              // The list row plus this one client's health fields, read when the card opened (ensureClientHealth).
+              const cHealth=clientHealth[String(selectedClient.id)]||null;
+              const c=cHealth?.status==="ok"?{...selectedClient,allergies:cHealth.allergies,medical:cHealth.medical}:selectedClient;
               const appts=getClientAppts(c.id).sort((a,b)=>(b.date||"").localeCompare(a.date||""));
               const cReceipts=getClientReceipts(c.id).sort((a,b)=>(b.created_at||"").localeCompare(a.created_at||""));
               const cForms=getClientForms(c.id);
@@ -14635,7 +14675,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{width:60,height:60,borderRadius:"50%",background:c.images?.[0]?"transparent":"rgba(255,255,255,0.25)",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-2xl)",fontWeight:700,overflow:"hidden",flexShrink:0}}>{c.images?.[0]?<SignedImage value={c.images[0]} alt={c.name} style={{width:"100%",height:"100%",objectFit:"cover"}} fallback={c.name[0]}/>:c.name[0]}</div>
  <div style={{flex:1}}>
  <h3 className="serif" style={{fontSize:"var(--t-2xl)",fontWeight:600}}>{c.name}</h3>
- <p style={{fontSize:"var(--t-xs)",opacity:0.9}}>{c.phone||tr("אין טלפון")}</p>
+ <p style={{fontSize:"var(--t-xs)",opacity:0.9}}>{c.phone?<bdi dir="ltr">{c.phone}</bdi>:tr("אין טלפון")}</p>
  <div style={{display:"flex",gap:5,marginTop:5,flexWrap:"wrap"}}>
  <span style={{fontSize:"var(--t-xs)",background:"rgba(255,255,255,0.25)",padding:"2px 8px",borderRadius:"var(--r-lg)",fontWeight:600}}>{STATUS_LABELS[c.status]||tr("פעילה")}</span>
                         {c.skinType&&<span style={{fontSize:"var(--t-xs)",background:"rgba(255,255,255,0.25)",padding:"2px 8px",borderRadius:"var(--r-lg)"}}>{c.skinType}</span>}
@@ -14672,10 +14712,30 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
      take a NEW scan, never past data. */}
  <button type="button" onClick={()=>{if(guardWrite())return;setSelectedClient(null);setPhotoPost({clientName:c.name||""});}} data-testid="photo-to-post-client" style={{display:"block",width:"100%",marginTop:8,background:"rgba(255,255,255,0.95)",color:pc,border:"none",borderRadius:"var(--r-lg)",padding:"9px 0",fontSize:"var(--t-xs)",fontWeight:700,textAlign:"center",cursor:"pointer",fontFamily:"inherit"}}>{tr("צילום אחרי טיפול")}</button>
  {skinScanVisible(settings)&&(
- <label style={{display:"block",marginTop:8,background:"rgba(255,255,255,0.95)",color:pc,borderRadius:"var(--r-lg)",padding:"9px 0",fontSize:"var(--t-xs)",fontWeight:700,textAlign:"center",cursor:scanLoading?"not-allowed":"pointer",opacity:scanLoading?0.6:1,pointerEvents:scanLoading?"none":"auto"}}>
+ scanAskFor!==c.id ? (
+ <button type="button" data-testid="skin-scan-start" disabled={scanLoading} onClick={()=>{if(guardWrite())return;setScanAskFor(c.id);setScanAgree(false);setScanKeepPhoto(false);}} style={{display:"block",width:"100%",marginTop:8,background:"rgba(255,255,255,0.95)",color:pc,border:"none",borderRadius:"var(--r-lg)",padding:"9px 0",fontSize:"var(--t-xs)",fontWeight:700,textAlign:"center",cursor:scanLoading?"not-allowed":"pointer",opacity:scanLoading?0.6:1,fontFamily:"inherit"}}>
  {scanLoading?<Spinner inline label={tr("סורקת")}/>:tr("סריקת עור AI")}
- <input type="file" accept="image/*" disabled={scanLoading} onChange={e=>{const f=e.target.files?.[0]; if(f) scanClientSkin(c,f); e.target.value="";}} style={{display:"none"}}/>
+ </button>
+ ) : (
+ <div data-testid="skin-scan-consent" style={{marginTop:8,background:"rgba(255,255,255,0.97)",borderRadius:"var(--r-lg)",padding:"10px 12px",textAlign:"right",color:"var(--ink)"}}>
+ <p style={{fontSize:"var(--t-xs)",fontWeight:700,margin:"0 0 6px"}}>{tr("לפני הסריקה")}</p>
+ <label style={{display:"flex",gap:8,alignItems:"flex-start",fontSize:"var(--t-xs)",lineHeight:1.5,cursor:"pointer",marginBottom:6}}>
+ <input type="checkbox" data-testid="skin-scan-agree" checked={scanAgree} onChange={e=>setScanAgree(e.target.checked)} style={{width:18,height:18,flexShrink:0,marginTop:1}}/>
+ <span><b>{tr("חובה:")}</b> {tr("הלקוחה בת 18 ומעלה והסכימה לניתוח התמונה. זו סריקה קוסמטית בלבד, לא אבחנה רפואית.")}</span>
  </label>
+ <label style={{display:"flex",gap:8,alignItems:"flex-start",fontSize:"var(--t-xs)",lineHeight:1.5,cursor:"pointer",marginBottom:8,color:"var(--ink-2)"}}>
+ <input type="checkbox" data-testid="skin-scan-keep-photo" checked={scanKeepPhoto} onChange={e=>setScanKeepPhoto(e.target.checked)} style={{width:18,height:18,flexShrink:0,marginTop:1}}/>
+ <span><b>{tr("לא חובה:")}</b> {tr("לשמור את התמונה בכרטיס שלה. בלי הסימון נשמר רק הדוח, והתמונה לא נשמרת.")}</span>
+ </label>
+ <div style={{display:"flex",gap:8}}>
+ <label style={{flex:1,display:"block",background:scanAgree?actionBg:"var(--surface-2)",color:scanAgree?actionFg:"var(--ink-3)",borderRadius:"var(--r-sm)",padding:"9px 0",fontSize:"var(--t-xs)",fontWeight:700,textAlign:"center",cursor:scanAgree&&!scanLoading?"pointer":"not-allowed",pointerEvents:scanAgree&&!scanLoading?"auto":"none"}}>
+ {tr("צילום או בחירת תמונה")}
+ <input type="file" accept="image/*" data-testid="skin-scan-file" disabled={!scanAgree||scanLoading} onChange={e=>{const f=e.target.files?.[0]; if(f&&scanAgree){const keep=scanKeepPhoto;setScanAskFor(null);scanClientSkin(c,f,{keepPhoto:keep});} e.target.value="";}} style={{display:"none"}}/>
+ </label>
+ <button type="button" onClick={()=>setScanAskFor(null)} style={{background:"transparent",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",padding:"9px 12px",fontSize:"var(--t-xs)",color:"var(--ink-2)",cursor:"pointer",fontFamily:"inherit"}}>{tr("ביטול")}</button>
+ </div>
+ </div>
+ )
  )}
  </>)}
  </div>
@@ -14709,11 +14769,27 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{padding:"16px 22px"}}>
                   {clientTab==="info"&&(
  <div style={{display:"flex",flexDirection:"column",gap:9,fontSize:"var(--t-sm)"}}>
+ {/* One picture of her (lib/clientOverview.js, 2026-12-28): visits by the same rule as every count, what she paid, packages
+     left, and what she agreed to. An opt-out line says reminders keep coming, so it never reads as "she gets nothing". */}
+ {(()=>{const ov=buildClientOverview({client:c,appointments:clientAppts,liveReceipts:liveRcpts,packages,vouchers:[],scans:[],now});
+   const tile={flex:"1 1 0",minWidth:0,background:"var(--surface-2)",borderRadius:"var(--r-sm)",padding:"9px 6px",textAlign:"center"};
+   const big={fontSize:"var(--t-lg)",fontWeight:700,color:"var(--ink)",margin:0};const small={fontSize:"var(--t-xs)",color:"var(--ink-3)",margin:"2px 0 0"};
+   return(
+ <div data-testid="client-overview" style={{display:"flex",flexDirection:"column",gap:7}}>
+ <div style={{display:"flex",gap:6}}>
+ <div style={tile}><p style={big}>{ov.visits}</p><p style={small}>{tr("ביקורים")}</p></div>
+ <div style={tile}><p style={big}><bdi dir="ltr">₪{Math.round(ov.paidTotal).toLocaleString("en-US")}</bdi></p><p style={small}>{tr("שולם עד היום")}</p></div>
+ <div style={tile}><p style={big}>{ov.nextVisit?<bdi dir="ltr">{fmtDateHe(ov.nextVisit.date).replace(/\.\d{4}$/,"")}</bdi>:"—"}</p><p style={small}>{tr("התור הבא")}</p></div>
+ </div>
+ {ov.noShows>0&&<p style={{margin:0,fontSize:"var(--t-xs)",color:"var(--warning)"}}>{ov.noShows===1?tr("לא הגיעה פעם אחת"):tr("לא הגיעה {0} פעמים",[ov.noShows])}</p>}
+ {ov.packages.map(p=><p key={p.id} style={{margin:0,fontSize:"var(--t-xs)",color:"var(--ink-2)"}}>{tr("חבילה: {0} · נשארו {1} מתוך {2}",[p.service||tr("טיפולים"),p.left,p.total])}</p>)}
+ <p data-testid="client-overview-marketing" style={{margin:0,fontSize:"var(--t-xs)",color:"var(--ink-3)",lineHeight:1.5}}>{trv(ov.marketing.line)}</p>
+ </div>);})()}
  {/* Her loyalty stamp card (app/LoyaltyClientCard): progress, rewards given, and a +1 / -1 correction with a reason. */}
  <LoyaltyClientCard state={loyaltyFor(c.id)} client={c} businessName={settings?.business_name} pc={pc} pcTint={pcTint} dbReady={loyaltyDb.ready} busy={isBusy("loyaltyAdjust")} onAdjust={(d,reason)=>writeLoyaltyAdjustment(c.id,d,reason)}/>
  <FeeQuestions clientId={selectedClient?.id} pc={pc} pcTint={pcTint} toast={toast} onCharged={feeCharged}/>
  {/* Her membership, or "צירוף למנוי" (app/MembershipClientCard): renders nothing unless memberships are on and ready for this business. */}
- {!isDemoTenantId(settings?.tenant_id)&&(<MembershipClientCard client={c} pc={pc} pcTint={pcTint} pcGrad={pcGrad} toast={toast}/>)}
+ {!isDemoTenantId(settings?.tenant_id)&&(<MembershipClientCard client={c} pc={pc} pcTint={pcTint} pcGrad={actionBg} toast={toast}/>)}
                       {/* Where she came from. Always shown, including when the
                           answer is "we do not know" - a blank row would read as
                           "no source", and לא ידוע is the honest version for a
@@ -14756,9 +14832,11 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                       ); })()}
  {c.birthday&&<div style={{display:"flex",justifyContent:"space-between",padding:"8px 0",borderBottom:"1px solid var(--surface-2)"}}><span style={{color:"var(--ink-2)"}}>{tr("יום הולדת")}</span><span style={{fontWeight:600}}>{c.birthday}</span></div>}
                       {c.skinType&&<div style={{display:"flex",justifyContent:"space-between",padding:"8px 0",borderBottom:"1px solid var(--surface-2)"}}><span style={{color:"var(--ink-2)"}}>{tr("סוג עור")}</span><span style={{fontWeight:600}}>{c.skinType}</span></div>}
+                      {cHealth?.status==="error"&&<div role="alert" data-testid="client-health-error" style={{padding:"8px 10px",background:"var(--surface-2)",borderRadius:"var(--r-sm)",border:"1px solid rgba(242,184,75,0.4)"}}><p style={{color:"var(--ink)",fontSize:"var(--t-sm)",marginBottom:4}}>{tr("לא הצלחנו לטעון את האלרגיות והמידע הרפואי שלה, אז אי אפשר לדעת מכאן אם יש.")}</p><button type="button" onClick={()=>ensureClientHealth(c.id,{force:true})} style={{minHeight:36,padding:"0 12px",background:"var(--surface)",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",color:"var(--ink)"}}>{tr("לנסות שוב")}</button></div>}
                       {c.allergies&&<div style={{padding:"8px 10px",background:"var(--surface-2)",borderRadius:"var(--r-sm)",border:"1px solid rgba(242,184,75,0.16)"}}><p style={{color:"var(--warning)",fontWeight:700,fontSize:"var(--t-sm)",marginBottom:2}}>{tr("אלרגיות")}</p><p>{c.allergies}</p></div>}
                       {c.medical&&<div style={{padding:"8px 10px",background:"var(--surface-2)",borderRadius:"var(--r-sm)",border:"1px solid #A7C4F4"}}><p style={{color:"#5580C4",fontWeight:700,fontSize:"var(--t-sm)",marginBottom:2}}>{tr("רפואי")}</p><p>{c.medical}</p></div>}
                       {c.notes&&<div style={{padding:"8px 10px",background:pcTint,borderRadius:"var(--r-sm)"}}><p style={{color:"var(--ink-2)",fontWeight:700,fontSize:"var(--t-sm)",marginBottom:2}}>{tr("הערות")}</p><p>{c.notes}</p></div>}
+                      <HealthAccessLogPanel clientId={c.id}/>
                       <ClientPrivacyPanel client={c} toast={toast} historyReady={historyReady} upcomingCount={appts.filter(a=>a.date>=today&&a.confirmation_status!=="cancelled").length} onErased={handleClientErased}/>
  </div>
                   )}
@@ -14808,7 +14886,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                     cPackages.length===0?<p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)"}}>{tr("אין חבילות פעילות")}</p>
                     :cPackages.map(pkg=>(
  <div key={pkg.id} style={{background:pcTint,borderRadius:"var(--r-sm)",padding:"11px 12px",marginBottom:7}}>
- <div style={{display:"flex",justifyContent:"space-between",marginBottom:6}}><p style={{fontSize:"var(--t-xs)",fontWeight:700,color:"var(--ink)"}}>{pkg.service}</p><button onClick={()=>handleUsePackageSession(pkg)} style={{background:pcGrad,color:"var(--pc-contrast)",border:"none",borderRadius:"var(--r-md)",padding:"3px 9px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit"}}>{tr("✓ השתמשי")}</button></div>
+ <div style={{display:"flex",justifyContent:"space-between",marginBottom:6}}><p style={{fontSize:"var(--t-xs)",fontWeight:700,color:"var(--ink)"}}>{pkg.service}</p><button onClick={()=>handleUsePackageSession(pkg)} style={{background:actionBg,color:actionFg,border:"none",borderRadius:"var(--r-md)",padding:"3px 9px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit"}}>{tr("✓ השתמשי")}</button></div>
  <div style={{display:"flex",gap:2}}>{Array.from({length:Number(pkg.total_sessions)},(_,i)=><div key={i} style={{flex:1,height:6,borderRadius:"var(--r-xs)",background:i<Number(pkg.used_sessions)?pc:"var(--pc-tint)"}}/>)}</div>
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-2)",marginTop:3}}>{pkg.used_sessions}/{pkg.total_sessions}</p>
  </div>
@@ -14855,7 +14933,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <input placeholder={tr("שם הטיפול (לא חובה)")} onChange={e=>{taVal=e.target.value;}} style={{width:"100%",border:"1px solid var(--line)",borderRadius:"var(--r-sm)",padding:"8px 10px",fontSize:"var(--t-xs)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface)",marginBottom:6,boxSizing:"border-box"}}/>
  <input placeholder={tr("הערה (לא חובה)")} onChange={e=>{noteVal=e.target.value;}} style={{width:"100%",border:"1px solid var(--line)",borderRadius:"var(--r-sm)",padding:"8px 10px",fontSize:"var(--t-xs)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface)",marginBottom:8,boxSizing:"border-box"}}/>
- <button disabled={photoUploading} onClick={()=>uploadClientPhoto(beforeFile,afterFile,taVal,noteVal,c.id)} className="primary-btn" style={{width:"100%",padding:"10px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{photoUploading?<Spinner inline label={tr("מעלה")}/>:tr("שמירת התמונות")}</button>
+ <button disabled={photoUploading} onClick={()=>uploadClientPhoto(beforeFile,afterFile,taVal,noteVal,c.id)} className="primary-btn" style={{width:"100%",padding:"10px 0",background:actionBg,color:actionFg,fontSize:"var(--t-sm)"}}>{photoUploading?<Spinner inline label={tr("מעלה")}/>:tr("שמירת התמונות")}</button>
  </div>
  );
  })()}
@@ -14972,9 +15050,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
      pre-filled with her + the AI-matched service). Turns the scan's best moment
      from a dead end into a booking. Primary action when a service was matched. */}
  {selectedClient&&SR.matched_service&&(()=>{const svc=activeServices.find(s=>s.name===SR.matched_service);return(
- <button onClick={()=>{const c=selectedClient;setEditingAppointmentId(null);setNewAppt({clientId:c.id,name:c.name,service:svc?.name||SR.matched_service,duration:svc?.duration||60,date:formatDate(nextOpenDay(settings)),hour:settings.working_hours_start,price:svc?.price||0});setApptNote("");closeModal();setSelectedClient(null);setShowModal(true);}} className="primary-btn" style={{width:"100%",padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",marginBottom:8}}>{tr("+ קבעי טיפול")} {SR.matched_service}</button>
+ <button onClick={()=>{const c=selectedClient;setEditingAppointmentId(null);setNewAppt({clientId:c.id,name:c.name,service:svc?.name||SR.matched_service,duration:svc?.duration||60,date:formatDate(nextOpenDay(settings)),hour:settings.working_hours_start,price:svc?.price||0});setApptNote("");closeModal();setSelectedClient(null);setShowModal(true);}} className="primary-btn" style={{width:"100%",padding:"12px 0",background:actionBg,color:actionFg,fontSize:"var(--t-md)",marginBottom:8}}>{tr("+ קבעי טיפול")} {SR.matched_service}</button>
  );})()}
- <button onClick={closeModal} className="primary-btn" style={{width:"100%",padding:"12px 0",background:(selectedClient&&SR.matched_service)?"var(--surface)":pcGrad,color:(selectedClient&&SR.matched_service)?"var(--ink-2)":"var(--pc-contrast)",border:(selectedClient&&SR.matched_service)?"1px solid var(--line-2)":"none",fontSize:"var(--t-md)"}}>{tr("סגירה")}</button>
+ <button onClick={closeModal} className="primary-btn" style={{width:"100%",padding:"12px 0",background:(selectedClient&&SR.matched_service)?"var(--surface)":actionBg,color:(selectedClient&&SR.matched_service)?"var(--ink-2)":actionFg,border:(selectedClient&&SR.matched_service)?"1px solid var(--line-2)":"none",fontSize:"var(--t-md)"}}>{tr("סגירה")}</button>
  {!viewScan&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",textAlign:"center",marginTop:8}}>{tr("הסריקה נשמרה לכרטיס הלקוחה")}</p>}
  </Sheet>
       ); })()}
@@ -14993,7 +15071,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{width:54,height:54,borderRadius:"50%",background:"rgba(255,255,255,0.25)",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-2xl)",flexShrink:0}}>{SOURCE_ICONS[l.source]||""}</div>
  <div style={{flex:1}}>
  <h3 className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600}}>{l.name}</h3>
- <p style={{fontSize:"var(--t-xs)",opacity:0.9}}>{l.phone||tr("אין טלפון")}</p>
+ <p style={{fontSize:"var(--t-xs)",opacity:0.9}}>{l.phone?<bdi dir="ltr">{l.phone}</bdi>:tr("אין טלפון")}</p>
  <span style={{fontSize:"var(--t-xs)",background:"rgba(255,255,255,0.25)",padding:"2px 8px",borderRadius:"var(--r-lg)",marginTop:4,display:"inline-block"}}>{SOURCE_ICONS[l.source]} {trv(l.source)}</span>
  </div>
  </div>

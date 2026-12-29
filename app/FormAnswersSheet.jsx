@@ -24,6 +24,7 @@ import Sheet from './Sheet';
 import Spinner from './Spinner';
 import { supabase } from './supabase';
 import { answerRows, templateFor } from '@/lib/formTemplates';
+import { logHealthAccess } from '@/lib/healthAccessLog';
 import { tr, trv } from "@/lib/i18n/tr";
 
 const fmtSigned = (iso) => {
@@ -43,7 +44,7 @@ export default function FormAnswersSheet({ form, tenantId, label, onClose, pcTin
     try {
       const { data, error } = await supabase
         .from('forms')
-        .select('id, client_name, form_type, status, form_data, signature, signed_at')
+        .select('id, client_id, client_name, form_type, status, form_data, signature, signed_at')
         .eq('id', form.id)
         .eq('tenant_id', tenantId)
         .maybeSingle();
@@ -58,6 +59,8 @@ export default function FormAnswersSheet({ form, tenantId, label, onClose, pcTin
       if (!data) { setState('notfound'); return; }
       setRow(data);
       setState('ok');
+      // The answers are health data: record who opened them (lib/healthAccessLog.js, Amendment 13). Never awaited.
+      logHealthAccess(supabase, data.client_id || form.client_id, 'health_form', data.id);
     } catch (err) {
       console.error('[forms] answers read threw:', err);
       setState('error');

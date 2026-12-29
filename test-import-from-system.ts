@@ -521,16 +521,24 @@ await ok('the rate-limit policy exists', () => {
 
 // ── 6. the flag ──────────────────────────────────────────────────────────────
 
-await ok('flag: empty is off, "1" / "true" is on', () => {
-  assert.equal(importToolEnabled({ NEXT_PUBLIC_IMPORT_TOOL: '' }), false);
-  assert.equal(importToolEnabled({ NEXT_PUBLIC_IMPORT_TOOL: undefined }), false);
+await ok('the shared demo refuses an import before reading or writing anything', () => {
+  const src = readFileSync('app/api/import-file/route.ts', 'utf8');
+  const refuse = src.indexOf('isDemoTenantId(String(tenantId))');
+  assert.ok(refuse > 0 && refuse < src.indexOf('readExisting(', refuse), 'refused before the reads');
+});
+
+await ok('flag: on by default (owner 2026-12-28); "0" / "false" / "off" is the kill switch', () => {
+  assert.equal(importToolEnabled({ NEXT_PUBLIC_IMPORT_TOOL: '' }), true);
+  assert.equal(importToolEnabled({ NEXT_PUBLIC_IMPORT_TOOL: undefined }), true);
   assert.equal(importToolEnabled({ NEXT_PUBLIC_IMPORT_TOOL: '0' }), false);
+  assert.equal(importToolEnabled({ NEXT_PUBLIC_IMPORT_TOOL: 'false' }), false);
+  assert.equal(importToolEnabled({ NEXT_PUBLIC_IMPORT_TOOL: 'off' }), false);
   assert.equal(importToolEnabled({ NEXT_PUBLIC_IMPORT_TOOL: '1' }), true);
   assert.equal(importToolEnabled({ NEXT_PUBLIC_IMPORT_TOOL: 'true' }), true);
 });
 
 await ok('flag off: the route answers 404 and touches nothing', async () => {
-  process.env.NEXT_PUBLIC_IMPORT_TOOL = '';
+  process.env.NEXT_PUBLIC_IMPORT_TOOL = '0';
   const w = makeDb({});
   (globalThis as any).__TEST_SUPABASE__ = w.db;
   const r = await call({ step: 'import', confirm: 'yes', mapping: '["name","phone"]', clients: '1' }, CLIENTS_CSV);
@@ -542,7 +550,7 @@ const { importApp, renderApp } = await import('./testkit/render.mjs');
 const { default: ImportFromSystem } = await importApp('app/ImportFromSystem.jsx');
 
 await ok('flag off: the component renders nothing at all', () => {
-  process.env.NEXT_PUBLIC_IMPORT_TOOL = '';
+  process.env.NEXT_PUBLIC_IMPORT_TOOL = '0';
   assert.equal(renderApp(ImportFromSystem, { onImported: () => {} }), '');
 });
 
