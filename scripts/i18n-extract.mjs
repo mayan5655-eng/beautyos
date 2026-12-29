@@ -220,7 +220,7 @@ export const SURFACES = {
     // ...and the lib modules whose label maps a screen shows as {trv(MAP[k])}.
     lookups: [...OWNER_FILES, 'lib/featureFlags.ts', 'lib/giftVoucherDesign.ts', 'lib/giftVouchers.ts', 'lib/goals.ts',
       'lib/grow/refundFollowups.ts', 'lib/helpSections.ts', 'lib/leads/buildRows.ts', 'lib/leads/statuses.ts', 'lib/products.ts',
-      'lib/viewMode.ts', 'lib/publicLanding.ts', 'lib/greetings/greetings.js',
+      'lib/viewMode.ts', 'lib/dashboardAccent.ts', 'lib/publicLanding.ts', 'lib/greetings/greetings.js',
       'lib/waStatusLabel.js', 'lib/memberships.ts', 'lib/monthlyFull.ts',
       // 2026-12-16 (booking walk in English): the status word on My day and the month-value lines on Today.
       'lib/apptStatus.js', 'lib/monthValue.ts'],

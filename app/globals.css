@@ -25,9 +25,9 @@
   --k-cream: #FBF8F1;
   --k-petal: #FBEDE9;
   --k-sage: #DCE4D5;
-  /* Plum: Kalmea's ACTION colour inside her dashboard only (owner decision 2026-12-28, map round 4): the main button, the
-     active tab, the keyboard focus ring. Green and cream stay the identity (text, headings, page). Never on her public
-     pages: [slug], booking, pay, review, skin scan and client pages wear HER colour (--pc-*), and none of them reads these.
+  /* Plum: was Kalmea's ACTION colour inside the dashboard (owner decision 2026-12-28, map round 4). Superseded 2026-12-29 by
+     the classic look (owner: "the purple buttons are shouting", "this is the style"): the action colour is the deep green
+     again, and she can pick another classic colour in Settings (lib/dashboardAccent.ts). Kept defined, unused by default.
      Contrast (checked): white on plum 8.8:1, plum on cream 8.3:1, plum on its tint 7.6:1, hover plum + white 11.4:1, plum on tint-2 6.6:1. */
   --k-plum: #6B3A5B;
   --k-plum-deep: #552C48;
@@ -198,14 +198,17 @@
      this is a real but occasional detail, not on every pill in the ads. */
   --brand-gold-hairline: #C2A06B;
 
-  /* — Action (dashboard only) — the semantic names screens use; values come from the --k-plum family above. */
-  --action: var(--k-plum);             /* main call to action, active tab / segment */
-  --action-hover: var(--k-plum-deep);
-  --action-contrast: #FFFFFF;          /* text ON --action (8.8:1) */
-  --action-tint: var(--k-plum-tint);   /* soft selected background */
-  --action-tint-2: var(--k-plum-tint-2);
-  --action-text: var(--k-plum);        /* action-coloured text on cream/white (8.3:1) */
-  --focus-ring: var(--k-plum);         /* keyboard focus, 3px, 8.3:1 on cream */
+  /* — Action (dashboard only) — the semantic names screens use. The classic look (2026-12-29): one solid deep-green action,
+     cream text on it, a sage wash for the selected state. Settings → "צבע המערכת" swaps the whole family at runtime on the
+     dashboard (lib/dashboardAccent.ts, which mirrors these exact values for its default). Never read by public pages.
+     Contrast (checked): cream on green 11.6:1, green on cream 11.6:1, green on the sage tint 9.5:1, on sage tint-2 8.8:1. */
+  --action: var(--k-green);            /* main call to action, active tab / segment */
+  --action-hover: var(--k-green-deep);
+  --action-contrast: var(--k-cream);   /* text ON --action (11.6:1) */
+  --action-tint: #E6ECE3;              /* soft selected background, a sage wash */
+  --action-tint-2: var(--k-sage);
+  --action-text: var(--k-green);       /* action-coloured text on cream/white */
+  --focus-ring: var(--k-green);        /* keyboard focus, 3px, 11.6:1 on cream */
 
   /* — Brand typography (aliases; the stacks live in --sans / --display) — */
   --brand-font-display: var(--display);
@@ -634,7 +637,7 @@ body:has(.sheet-backdrop, [data-overlay]) [data-install-banner] { display: none 
 /* ── Skeleton bars: the same shimmer the dashboard draws (app/beautyos.jsx), here too so a card outside it (the plan-blocked
    screen's BillingCard, app/CardLoadState.jsx) gets it as well. ── */
 @keyframes shimmer { 0% { background-position: -360px 0; } 100% { background-position: 360px 0; } }
-.skel { background: linear-gradient(90deg, #EFE7F3 25%, #F8F2FB 50%, #EFE7F3 75%); background-size: 720px 100%; animation: shimmer 1.3s infinite linear; border-radius: 10px; }
+.skel { background: linear-gradient(90deg, #F1ECE1 25%, #F8F5EE 50%, #F1ECE1 75%); background-size: 720px 100%; animation: shimmer 1.3s infinite linear; border-radius: 10px; }
 @media (prefers-reduced-motion: reduce) { .skel { animation: none; } }
 
 /* ── Tap targets: 44px on a phone, whatever the desk size ─────────────────── */
@@ -821,3 +824,21 @@ body:has(.sheet-backdrop) [role="dialog"][aria-label="פתיחה בדפדפן ש
   .lp-quotes { grid-template-columns: repeat(3, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { .lp-panel, .lp-shot-wrap { animation: none; } }
+
+/* ── The classic dashboard (owner, 2026-12-29: "looks childish", "the purple buttons are shouting", wants classic) ──────────
+   Scoped to the dashboard root (.k-classic, app/beautyos.jsx), so public pages, /login and the landing page do not change.
+   Calmer corners (cards about 12px, buttons 10px; chips stay pills) and no lifted shadows: a 1px hairline does the work.
+   Sheets keep one soft shadow, because a modal still has to read as above the page. No glow under any button. */
+.k-classic {
+  --r-md: 12px;
+  --r-lg: 12px;
+  --r-xl: 14px;
+  --r-2xl: 16px;
+  --shadow-xs: none;
+  --shadow-sm: none;
+  --shadow-md: 0 1px 2px rgba(31, 58, 48, 0.04);
+  --shadow-lg: 0 1px 2px rgba(31, 58, 48, 0.05);
+  --shadow-xl: 0 12px 32px rgba(31, 58, 48, 0.12);
+  --shadow-glow: none;
+  --shadow-accent: none;
+}

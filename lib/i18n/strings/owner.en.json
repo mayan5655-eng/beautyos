@@ -4725,5 +4725,12 @@
  "עדיין לא קבעה. הכנתי הודעה אחרונה": "Still hasn't booked. I prepared one last message",
  "פנתה ועוד לא קבעה. הכנתי לה הודעה": "Reached out and hasn't booked yet. I prepared a message for her",
  "קבעה": "Booked",
- "תזכירי לי לחזור אליה": "Remind me to get back to her"
+ "תזכירי לי לחזור אליה": "Remind me to get back to her",
+ "בורדו": "Bordeaux",
+ "הצבע של המערכת שלך בלבד. הצבע של עמוד ההזמנות נקבע בנפרד": "The colour of your own system only. Your booking page colour is set separately",
+ "ירוק יער": "Forest green",
+ "כחול לילה": "Midnight blue",
+ "מוקה": "Mocha",
+ "צבע המערכת": "System colour",
+ "שחור פחם": "Charcoal"
 }

@@ -1,4 +1,6 @@
-// Map 2026-12-28, round 4: plum as Kalmea's ACTION colour inside the dashboard only; green/cream stay the identity.
+// Map 2026-12-28, round 4: an ACTION colour inside the dashboard only; green/cream stay the identity.
+// Updated 2026-12-29 (classic look, test-classic-theme.ts): the action colour is the deep green again, not plum. Plum stays
+// defined in the palette, unused by --action. The intent is unchanged: one action family, dashboard only, AA contrast.
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
@@ -22,10 +24,10 @@ const lum = (hex: string) => {
 };
 const ratio = (a: string, b: string) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
 
-ok('tokens: plum lives in the --k-* palette, the semantic --action-* names derive from it', () => {
+ok('tokens: the semantic --action-* names derive from the --k-* palette (green since the classic look; plum kept, unused)', () => {
   assert.equal(token('k-plum'), '#6B3A5B');
-  assert.match(css, /--action: var\(--k-plum\);/);
-  assert.match(css, /--focus-ring: var\(--k-plum\);/);
+  assert.match(css, /--action: var\(--k-green\);/);
+  assert.match(css, /--focus-ring: var\(--k-green\);/);
   assert.equal(token('k-green'), '#1F3A30', 'green stays the identity');
   assert.equal(token('k-cream'), '#FBF8F1');
 });
@@ -45,7 +47,7 @@ ok('dashboard: main buttons, the active tab and the focus ring use the action co
   const app = rd('app/beautyos.jsx');
   assert.match(app, /const actionBg = "var\(--action\)";/);
   assert.match(app, /outline:3px solid var\(--focus-ring\)!important/);
-  assert.match(app, /\.nav-item\.active\{background:linear-gradient\(100deg,var\(--action-tint\),var\(--action-tint-2\)\);color:var\(--action-text\)/);
+  assert.match(app, /\.nav-item\.active\{background:var\(--action-tint-2\);color:var\(--action-text\)/);
   assert.match(app, /background:activeTab===id\?actionBg:"transparent"/);
   assert.ok(!/className="[^"]*primary-btn[^"]*" style=\{\{[^}]*background:pcGrad/.test(app), 'no primary button left on the identity green');
   assert.ok((app.match(/pcGrad=\{actionBg\}/g) || []).length >= 10, 'dashboard components get the action colour for their buttons');

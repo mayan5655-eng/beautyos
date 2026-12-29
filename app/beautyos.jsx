@@ -226,6 +226,7 @@ import CampaignTemplateWizard from "./CampaignTemplateWizard";
 // are hidden unless NEXT_PUBLIC_FB_CONNECT_ENABLED=1. Hidden, not deleted: the code, the loaders and the data stay.
 const FB_ON_FOR_ALL = fbConnectEnabled(); // the per-business switch is applied inside BeautyOS (fbConnectVisible)
 import { VIEW_MODE_KEY, VIEW_MODES, VIEW_MODE_LABELS, viewModeOf, isTillOnly, viewAllowsTab, viewAllowsSettingsGroup, bottomNavIds, moreNavIds } from "@/lib/viewMode";
+import { DASHBOARD_ACCENTS, DASHBOARD_ACCENT_KEY, dashboardAccentOf, dashboardAccentTokens } from "@/lib/dashboardAccent";
 import { HOME_ORDER } from "@/lib/homeOrder";
 import { bannerBlocked, withWant } from "@/lib/accountBanner";
 import { cancelSummary } from "@/lib/cancelSummary";
@@ -528,6 +529,13 @@ const truncatedLabel = (name) => ({ appointments: tr("התורים"), clients: t
   packages: tr("החבילות"), forms: tr("הטפסים"), expenses: tr("ההוצאות"), waitlist: tr("רשימת ההמתנה"), leads: tr("הפניות") }[name] || name);
 // "רגיל" is what the seeded and imported clients carry; the sixth option used to be a misspelt non-word (2026-10-23 pass).
 const SKIN_TYPES = ["רגיל","יבש","שמן","מעורב","רגיש","נוטה לאקנה"];
+// The classic dashboard (owner, 2026-12-29): flat cream page, white hairline cards, one solid action colour, no gradients,
+// no glow, no watercolour florals behind the working screens. A flag rather than a deletion, so the older look is one switch
+// away. The CSS half lives in app/globals.css (.k-classic) and in the "classic" block at the end of the dashboard's <style>.
+const DASH_CLASSIC = true;
+// The classic status chips (owner's reference): filled sage for a confirmed appointment, filled petal for one still waiting.
+// Text on them: green on sage 8.8:1, deep petal on petal 6.9:1. Cancelled and no-show keep their outlined tone.
+const APPT_STATUS_SOFT = { confirmed: { bg: "var(--k-sage)", fg: "var(--k-green)" }, pending: { bg: "var(--k-petal)", fg: "#8A4239" } };
 const STATUS_COLORS = {"VIP":"#C9A24B","active":"var(--success)","cold":"var(--ink-3)","hot":"#C68A5E"};
 const STATUS_LABELS = {"VIP":"VIP","active":"פעילה","cold":"לא פעילה","hot":"חמה"};
 // `only`: shown just to businesses in these fields. A nail technician is offered the nail forms, not plasma, laser or peel.
@@ -1839,10 +1847,14 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // Flat since the 2026-12-03 design pass: professional tools use one solid brand colour for the primary action.
   const pcGrad = pc;
   const pcShadow = `rgba(${pcRgb.r},${pcRgb.g},${pcRgb.b},0.28)`;
-  // The ACTION colour (owner decision 2026-12-28, map round 4): plum for the main call to action, the active tab and the
-  // focus ring; green stays the identity (text, headings). Tokens in app/globals.css (--action-*). Dashboard only.
+  // The ACTION colour: the main call to action, the active tab and the focus ring. Tokens in app/globals.css (--action-*),
+  // dashboard only. Classic look since 2026-12-29: solid deep green by default (was plum, map round 4), and "צבע המערכת" in
+  // Settings picks one of five classic colours (lib/dashboardAccent.ts). While Settings is open the draft is previewed live;
+  // closing without saving goes back to the saved colour. Never her public colour (primary_color / --pc-*).
   const actionBg = "var(--action)";
   const actionFg = "var(--action-contrast)";
+  const dashAccentChoice = dashboardAccentOf(editSettings||settings);
+  const dashAccentVars = dashboardAccentTokens(dashAccentChoice);
 
   // ── TRIAL / SUBSCRIPTION STATE ──────────────────────────────────────────
   //    Derived from the tenants row loaded in loadAll, and rendered by
@@ -2171,6 +2183,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // Shared with every other page via lib/theme.ts, which also derives
   // --pc-grad and --pc-contrast (readable text on the accent).
   applyAccentTokens(pc);
+  // Her dashboard colour on :root as well as on the dashboard root, so anything rendered outside it (a portal) matches.
+  // Public pages never read --action-* (test-map-round4), so a value left here after leaving the dashboard changes nothing.
+  if (typeof document!=="undefined") for (const [k,v] of Object.entries(dashAccentVars)) document.documentElement.style.setProperty(k,v);
   const origin = typeof window!=="undefined"?window.location.origin:"";
 
   const activeServices = useMemo(() => services.filter(s=>s.active!==false), [services]);
@@ -8470,8 +8485,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   }, []);
 
   if(loading) return (
-    <div style={{minHeight:"100dvh",background:"linear-gradient(180deg,var(--surface-2) 0%,#FFFFFF 340px)",padding:"22px 18px",fontFamily:"var(--font-heebo),'Heebo',sans-serif"}}>
-      <style>{`@keyframes shimmer{0%{background-position:-360px 0}100%{background-position:360px 0}}.skel{background:linear-gradient(90deg,var(--pc-tint) 25%,#F8F1F4 50%,var(--pc-tint) 75%);background-size:720px 100%;animation:shimmer 1.3s infinite linear;border-radius:10px}`}</style>
+    <div style={{minHeight:"100dvh",background:"var(--k-cream)",padding:"22px 18px",fontFamily:"var(--font-heebo),'Heebo',sans-serif"}}>
+      <style>{`@keyframes shimmer{0%{background-position:-360px 0}100%{background-position:360px 0}}.skel{background:linear-gradient(90deg,#F1ECE1 25%,#F8F5EE 50%,#F1ECE1 75%);background-size:720px 100%;animation:shimmer 1.3s infinite linear;border-radius:10px}`}</style>
       <div style={{maxWidth:1180,margin:"0 auto"}}>
         <div className="skel" style={{width:180,height:26,marginBottom:22}}/>
         <div style={{display:"flex",gap:12,flexWrap:"wrap",marginBottom:22}}>
@@ -8493,7 +8508,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // first thing this screen has to answer, for someone with a year of history,
   // is "have I lost everything".
   if(loadError) return (
-    <div style={{minHeight:"100dvh",background:"linear-gradient(180deg,var(--surface-2) 0%,#FFFFFF 340px)",display:"flex",alignItems:"center",justifyContent:"center",padding:"22px 18px",fontFamily:"var(--font-heebo),'Heebo','Assistant',sans-serif",direction:uiDir()}}>
+    <div style={{minHeight:"100dvh",background:"var(--k-cream)",display:"flex",alignItems:"center",justifyContent:"center",padding:"22px 18px",fontFamily:"var(--font-heebo),'Heebo','Assistant',sans-serif",direction:uiDir()}}>
       <div style={{width:"100%",maxWidth:440,background:"var(--surface,#FFFFFF)",border:"1px solid var(--line,#ECE4F0)",borderRadius:"var(--r-lg)",boxShadow:"var(--shadow-lg)",padding:"32px 26px",textAlign:"center"}}>
         <div aria-hidden style={{width:60,height:60,margin:"0 auto 18px",borderRadius:"50%",background:"var(--pc-tint,#E9EBEA)",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-3xl)"}}>{loadError.offline ? "📶" : "⚠️"}</div>
         <h1 style={{fontSize:"var(--t-2xl)",fontWeight:600,margin:"0 0 10px",color:"var(--ink,#2A2233)"}}>
@@ -8512,7 +8527,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         <button
           type="button"
           onClick={()=>{ setLoadError(null); setLoading(true); loadAll(); }}
-          style={{width:"100%",padding:"14px 20px",borderRadius:"var(--r-full)",border:"none",background:"linear-gradient(135deg,#50655E 0%,#1A3128 100%)",color:"#FFFFFF",fontSize:"var(--t-lg)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",marginBottom:10}}
+          style={{width:"100%",padding:"14px 20px",borderRadius:"10px",border:"none",background:"var(--action)",color:"var(--action-contrast)",fontSize:"var(--t-lg)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",marginBottom:10}}
         >
           {tr("נסי שוב")}
         </button>
@@ -8659,7 +8674,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // the content is full width. The gradient itself is unchanged; only the
   // attachment mode is gone, so this is a paint fix, not a visual change.
   return (
- <div dir={uiDir()} style={{position:"relative",zIndex:0,fontFamily:"var(--sans)",background:BRAND_WASH,minHeight:"100dvh",display:"flex",flexDirection:"column",color:"var(--ink)"}}>
+ <div dir={uiDir()} className={DASH_CLASSIC?"k-classic":undefined} data-dash-accent={dashAccentChoice.id} style={{...dashAccentVars,position:"relative",zIndex:0,fontFamily:"var(--sans)",background:DASH_CLASSIC?"var(--k-cream)":BRAND_WASH,minHeight:"100dvh",display:"flex",flexDirection:"column",color:"var(--ink)"}}>
                 {/* skipTop: no background blossom lands behind the header, so
                     the flowers in the Kalmea logo are the only ones there and
                     nothing competes with them. */}
@@ -8667,7 +8682,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
                     lilac - rather than one tint of the tenant accent. Two
                     distinct hues are what make the login florals read as
                     colourful watercolor instead of a single-colour wash. */}
- <FloralCorners idPrefix="app" fixed zIndex={1} blush={FLORAL_BLUSH} gold={FLORAL_LILAC} skipTop opacity={floralOpacity} />
+ {!DASH_CLASSIC&&<FloralCorners idPrefix="app" fixed zIndex={1} blush={FLORAL_BLUSH} gold={FLORAL_LILAC} skipTop opacity={floralOpacity} />}
  <style>{`
         .serif{font-family:var(--display)}
 
@@ -8706,10 +8721,10 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         .stat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--pc)!important}
         .soft-card{box-shadow:var(--shadow-md)}
         .nav-item{display:flex;align-items:center;gap:12px;width:100%;background:none;border:none;border-radius:13px;padding:10px 13px;font-size:13.5px;font-weight:500;color:var(--ink-2);cursor:pointer;font-family:inherit;text-align:right;transition:background 0.2s,color 0.2s,transform 0.12s;position:relative;letter-spacing:-0.01em}
-        .nav-item:hover{background:var(--pc-tint);color:var(--ink)}
+        .nav-item:hover{background:var(--action-tint);color:var(--ink)}
         .nav-item:active{transform:scale(0.98)}
         .nav-item .nav-ico{width:19px;height:19px;flex-shrink:0;display:flex;align-items:center;justify-content:center;opacity:0.7;transition:opacity 0.2s,color 0.2s}
-        .nav-item.active{background:linear-gradient(100deg,var(--action-tint),var(--action-tint-2));color:var(--action-text);font-weight:700}
+        .nav-item.active{background:var(--action-tint-2);color:var(--action-text);font-weight:700}
         .nav-item.active .nav-ico{opacity:1;color:var(--action)}
         .nav-item.active::before{content:"";position:absolute;right:0;top:50%;transform:translateY(-50%);width:3.5px;height:20px;border-radius:4px;background:var(--action)}
         /* 2026-10-20 design pass: WhatsApp buttons in the brand's calm language (white, WhatsApp-green text and hairline,
@@ -8769,14 +8784,14 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         @keyframes toast-in{from{transform:translateY(-12px);opacity:0}to{transform:translateY(0);opacity:1}}
         .toast{animation:toast-in 0.24s cubic-bezier(.2,.7,.3,1)}
         @keyframes shimmer{0%{background-position:-360px 0}100%{background-position:360px 0}}
-        .skel{background:linear-gradient(90deg,#EFE7F3 25%,#F8F2FB 50%,#EFE7F3 75%);background-size:720px 100%;animation:shimmer 1.3s infinite linear;border-radius:10px}
+        .skel{background:linear-gradient(90deg,#F1ECE1 25%,#F8F5EE 50%,#F1ECE1 75%);background-size:720px 100%;animation:shimmer 1.3s infinite linear;border-radius:10px}
         @keyframes fade-in-up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
         /* backwards, not both: a kept transform:translateY(0) made every tab a containing block for position:fixed, and a sheet opened
            from inside a tab (תבניות רילס, רילס מהצילומים שלי) rendered far below the screen behind a dim backdrop (2026-11-08 QA). */
         .fade-in{animation:fade-in-up 0.4s cubic-bezier(.2,.7,.3,1) backwards}
         @keyframes pop-in{0%{opacity:0;transform:scale(0.96)}100%{opacity:1;transform:none}}
         .pop-in{animation:pop-in 0.24s cubic-bezier(.2,.7,.3,1) both}
-        @keyframes voice-pulse{0%{box-shadow:0 0 0 0 var(--pc-shadow)}70%{box-shadow:0 0 0 16px rgba(122,90,136,0)}100%{box-shadow:0 0 0 0 rgba(122,90,136,0)}}
+        @keyframes voice-pulse{0%{box-shadow:0 0 0 0 var(--pc-shadow)}70%{box-shadow:0 0 0 16px rgba(31,58,48,0)}100%{box-shadow:0 0 0 0 rgba(31,58,48,0)}}
         .voice-pulse{animation:voice-pulse 1.4s infinite}
         @keyframes sheen{0%{transform:translateX(-120%)}60%,100%{transform:translateX(220%)}}
         .empty-cta{transition:transform 0.14s,box-shadow 0.2s,filter 0.2s}.empty-cta:hover{transform:translateY(-2px);box-shadow:var(--shadow-glow);filter:saturate(1.06)}
@@ -9072,6 +9087,26 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         @media (max-width:360px){
           .hdr-logo{width:118px!important}
         }
+        /* ── The classic look (DASH_CLASSIC, owner 2026-12-29: "looks childish", "the purple buttons are shouting") ──────────
+           Last on purpose, and one class louder than the rules above (.k-classic is the dashboard root), so it wins over
+           the glass, the tinted chrome and the sheen without editing their history. Flat cream chrome, white cards with
+           one hairline and no shadow, calm corners, no lift on hover, the sage wash for the selected state. The radius and
+           shadow tokens themselves are scoped in app/globals.css (.k-classic), so public pages are untouched. */
+        .k-classic .glass-card{border-radius:12px!important;box-shadow:none!important;background:var(--surface)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+        .k-classic .glass-card.card-boxed:not(.card-boxed-rose):not(.card-boxed-accent){border:1px solid var(--line)!important}
+        .k-classic .glass-card.card-boxed.card-boxed-accent{border-top-color:var(--line)!important;border-bottom-color:var(--line)!important;border-inline-end-color:var(--line)!important}
+        .k-classic .hero-card{background:var(--surface)!important;border-radius:12px!important;box-shadow:none!important}
+        .k-classic .app-header{background:var(--k-cream)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+        .k-classic .app-bottombar{background:var(--k-cream)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important}
+        .k-classic .pill{background-image:none!important}
+        .k-classic .primary-btn{border-radius:10px}
+        .k-classic .primary-btn:hover:not(:disabled){transform:none;filter:none;opacity:.94}
+        .k-classic .nav-item{border-radius:10px}
+        .k-classic .nav-item.active::before{display:none}
+        .k-classic .stat-card,.k-classic .soft-card{box-shadow:none}
+        .k-classic .stat-card:hover,.k-classic .client-row:hover,.k-classic .appt-card:hover,.k-classic .quick-action:hover{transform:none;box-shadow:none;border-color:var(--line-2)!important}
+        .k-classic .empty-cta:hover{transform:none;box-shadow:none;filter:none}
+        .k-classic .slot:hover{background:var(--action-tint)!important}
         @media print{body *{visibility:hidden}.receipt-print,.receipt-print *{visibility:visible}.receipt-print{position:fixed;top:0;left:0;width:100%;padding:40px}
           /* Tax report: print only the report card, clean A4, centered. */
           #tax-report,#tax-report *{visibility:visible}
@@ -9706,7 +9741,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
         {showMobileSidebar&&<div className="sidebar-backdrop mobile-only" onClick={()=>setShowMobileSidebar(false)}/>}
 
         {/* NAVIGATION SIDEBAR (right, RTL) */}
- <aside className={`nav-aside${showMobileSidebar?" open":""}`} style={{order:0,width:212,background:"linear-gradient(0deg, var(--pc-chrome), var(--pc-chrome)), rgba(252,250,254,0.7)",borderLeft:"1px solid var(--line)",padding:"16px 12px",display:"flex",flexDirection:"column",gap:3,flexShrink:0,overflowY:"auto"}}>
+ <aside className={`nav-aside${showMobileSidebar?" open":""}`} style={{order:0,width:212,background:"var(--k-cream)",borderLeft:"1px solid var(--line)",padding:"16px 12px",display:"flex",flexDirection:"column",gap:3,flexShrink:0,overflowY:"auto"}}>
  <button className="mobile-only" onClick={()=>setShowMobileSidebar(false)} style={{display:"none",alignSelf:"flex-start",background:"none",border:"none",fontSize:"var(--t-lg)",cursor:"pointer",color:"var(--ink-3)",marginBottom:4}}>✕</button>
           {/* Search lives here on phones. It used to take a whole second row in
               the header, which pushed the header to ~90px; the header cannot
@@ -9752,7 +9787,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
         {/* TODAY / REMINDERS PANEL (left, RTL) */}
         {/* The day's diary panel: not in "קופה, ניקובים ודוחות בלבד" (lib/viewMode.ts). Hidden, not removed. */}
         {!tillOnly&&(
- <aside className="sidebar-aside desktop-only" style={{order:2,width:195,background:"linear-gradient(0deg, var(--pc-chrome), var(--pc-chrome)), rgba(252,250,254,0.6)",borderRight:"1px solid var(--line)",padding:"14px 11px",display:"flex",flexDirection:"column",gap:11,flexShrink:0,overflowY:"auto"}}>
+ <aside className="sidebar-aside desktop-only" style={{order:2,width:195,background:"var(--k-cream)",borderRight:"1px solid var(--line)",padding:"14px 11px",display:"flex",flexDirection:"column",gap:11,flexShrink:0,overflowY:"auto"}}>
  <div>
  <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:7}}>
  <p className="serif" style={{fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{tr("היום (")}{todayActive.length})</p>
@@ -9760,7 +9795,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
             {todayEntries.length===0?<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}>{tr("אין תורים")}</p>
               :todayEntries.slice().sort((a,b)=>(startMinute(a)??0)-(startMinute(b)??0)).map(a=>(
- <div key={a.id} style={{background:"linear-gradient(90deg,var(--lavender-50),var(--surface))",borderInlineStart:`3px solid ${getApptColor(a)}`,borderRadius:"var(--r-sm)",padding:"7px 9px",marginBottom:5}}>
+ <div key={a.id} style={{background:"var(--surface)",borderInlineStart:`3px solid ${getApptColor(a)}`,borderRadius:"var(--r-sm)",padding:"7px 9px",marginBottom:5}}>
  <p style={{fontSize:"var(--t-xs)",fontWeight:600,color:"var(--ink)"}}>{a.name}</p>
                   {/* fmtApptTime, not hand-built from `hour`. This indexed
                       workingHours by (hour - working_hours_start) and fell back
@@ -9793,7 +9828,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 const client=clients.find(c=>String(c.id)===String(a.client_id));
                 const confColor=a.confirmation_status==="confirmed"?"var(--success)":(a.confirmation_status==="cancelled"||a.confirmation_status===NO_SHOW)?"var(--danger)":"var(--ink-2)";
                 return(
- <div key={a.id} style={{background:"linear-gradient(90deg,var(--surface-2),#FFFFFF)",borderInlineStart:`3px solid ${getApptColor(a)}`,borderRadius:"var(--r-sm)",padding:"6px 8px",marginBottom:5}}>
+ <div key={a.id} style={{background:"var(--surface)",borderInlineStart:`3px solid ${getApptColor(a)}`,borderRadius:"var(--r-sm)",padding:"6px 8px",marginBottom:5}}>
  <p style={{fontSize:"var(--t-xs)",fontWeight:600,color:"var(--ink)"}}>{a.name}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{entrySubtitle(a)}</p>
                     {!isPersonal(a)&&client?.phone&&!a.confirmation_sent&&a.confirmation_status!=="cancelled"&&a.confirmation_status!==NO_SHOW&&(
@@ -10454,7 +10489,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
    onKeyDown={s.onClick?onKbdActivate:undefined}
    aria-label={s.onClick?tr("{0}, {1}, פתיחת הרשימה", [s.label, s.value]):undefined}
    style={{animationDelay:`${0.05*i}s`,background:"var(--surface)",borderRadius:"var(--r-lg)",padding:"22px 22px",border:"1px solid var(--line)",textAlign:"right",position:"relative",overflow:"hidden",cursor:s.onClick?"pointer":"default"}}>
- <div aria-hidden style={{position:"absolute",top:0,right:0,width:110,height:110,background:`radial-gradient(circle at 100% 0%, ${lighten(s.accent,0.82)}, transparent 70%)`,pointerEvents:"none"}}/>
+ {!DASH_CLASSIC&&<div aria-hidden style={{position:"absolute",top:0,right:0,width:110,height:110,background:`radial-gradient(circle at 100% 0%, ${lighten(s.accent,0.82)}, transparent 70%)`,pointerEvents:"none"}}/>}
  <div style={{position:"relative",display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:16}}>
  <span style={{width:42,height:42,borderRadius:"var(--r-sm)",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-xl)",fontWeight:700,color:s.accent,background:lighten(s.accent,0.86),border:`1px solid ${lighten(s.accent,0.7)}`}}>{s.icon}</span>
                         {s.trend!=null&&(
@@ -10472,7 +10507,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 {/* REVENUE CHART */}
  <div className="fm-in"
    style={{animationDelay:"0.1s",background:"var(--surface)",borderRadius:"var(--r-xl)",padding:"26px 30px 22px",border:"1px solid var(--line)",boxShadow:"var(--shadow-md)",marginBottom:24,position:"relative",overflow:"hidden"}}>
- <div aria-hidden style={{position:"absolute",top:-70,left:-40,width:220,height:220,borderRadius:"50%",background:"radial-gradient(circle, var(--pc-soft), transparent 70%)",pointerEvents:"none"}}/>
+ {!DASH_CLASSIC&&<div aria-hidden style={{position:"absolute",top:-70,left:-40,width:220,height:220,borderRadius:"50%",background:"radial-gradient(circle, var(--pc-soft), transparent 70%)",pointerEvents:"none"}}/>}
  <div style={{position:"relative",display:"flex",alignItems:"flex-end",justifyContent:"space-between",gap:14,marginBottom:22,flexWrap:"wrap"}}>
  <div>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600,letterSpacing:"0.02em",marginBottom:5}}>{tr("סקירת הכנסות")}</p>
@@ -10492,7 +10527,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <span style={{fontSize:"var(--t-sm)",fontWeight:700,color:isCurrent?pc:"var(--ink-3)"}}>{m.revenue>0?`₪${(m.revenue/1000).toFixed(m.revenue>=10000?0:1)}k`:""}</span>
  <div className="fm-grow"
    title={`${m.month}: ₪${m.revenue.toLocaleString("en-US")}`}
-   style={{height:Math.max(h,4),animationDelay:`${0.15+0.06*i}s`,width:"100%",maxWidth:44,borderRadius:"12px 12px 5px 5px",background:isCurrent?`linear-gradient(180deg,${pc2} 0%,${pcDeep} 100%)`:`linear-gradient(180deg,${lighten(pc,0.62)} 0%,${lighten(pc,0.4)} 100%)`,boxShadow:isCurrent?"var(--shadow-accent)":"none",cursor:"default"}}/>
+   style={{height:Math.max(h,4),animationDelay:`${0.15+0.06*i}s`,width:"100%",maxWidth:44,borderRadius:"12px 12px 5px 5px",background:isCurrent?"var(--action)":"var(--action-tint-2)",boxShadow:"none",cursor:"default"}}/>
  </div>
                       );
                     })}
@@ -10675,7 +10710,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                                     clipped at phone width. Every action is the same handler as before. */}
  <div style={{display:"flex",alignItems:"flex-start",justifyContent:"space-between",gap:8}}>
  <p style={{fontSize:"var(--t-lg)",fontWeight:700,color:"var(--ink)",lineHeight:1.25,minWidth:0,overflowWrap:"anywhere",textDecoration:appt.confirmation_status==="cancelled"?"line-through":"none"}}>{isPersonal(appt)?"":""}{appt.name}</p>
- {(()=>{const s0=apptStatus(appt,{personal:isPersonal(appt)});const st={l:s0.label,c:APPT_STATUS_TONE_COLOR[s0.tone]};return <span style={{flexShrink:0,fontSize:"var(--t-xs)",fontWeight:700,color:st.c,border:`1px solid ${st.c}`,borderRadius:"var(--r-full)",padding:"2px 8px",whiteSpace:"nowrap"}}>{trv(st.l)}</span>;})()}
+ {(()=>{const s0=apptStatus(appt,{personal:isPersonal(appt)});const st={l:s0.label,c:APPT_STATUS_TONE_COLOR[s0.tone]};const soft=APPT_STATUS_SOFT[s0.key];return <span data-status={s0.key} style={{flexShrink:0,fontSize:"var(--t-xs)",fontWeight:700,color:soft?soft.fg:st.c,background:soft?soft.bg:"transparent",border:soft?`1px solid ${soft.bg}`:`1px solid ${st.c}`,borderRadius:"var(--r-full)",padding:"2px 8px",whiteSpace:"nowrap"}}>{trv(st.l)}</span>;})()}
  </div>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",marginTop:2}}>{entrySubtitle(appt)} · {isAllDay(appt)?tr("כל היום"):tr("{0}ד׳", [appt.duration])}</p>
  {teamCal&&staffNameOf(appt)&&<p data-testid="agenda-staff" style={{display:"inline-flex",alignItems:"center",gap:6,fontSize:"var(--t-xs)",fontWeight:600,color:"var(--ink-2)",marginTop:4}}><span aria-hidden style={{width:9,height:9,borderRadius:"50%",background:staffColorOf(appt)||"var(--line-2)"}}/>{staffNameOf(appt)}</p>}
@@ -10802,15 +10837,15 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 const total=getClientTotal(client.id);
                 return(
  <div key={client.id} className="client-row" role="button" tabIndex={0} onKeyDown={onKbdActivate} aria-label={tr("פתיחת כרטיס הלקוחה {0}", [client.name])} onClick={()=>{setSelectedClient(client);setClientTab("info");}} style={{background:"var(--surface)",borderRadius:"var(--r-lg)",padding:"13px 16px",border:"1px solid var(--line)",display:"flex",alignItems:"center",gap:13,marginBottom:8,boxShadow:"var(--shadow-sm)"}}>
- <div style={{width:46,height:46,borderRadius:"var(--r-md)",padding:2,background:`linear-gradient(135deg,${lighten(statusColor,0.4)},${statusColor})`,flexShrink:0,boxShadow:"var(--shadow-xs)"}}>
- <div style={{width:"100%",height:"100%",borderRadius:"var(--r-sm)",background:client.images?.[0]?"transparent":statusColor,display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-lg)",fontWeight:700,color:"var(--surface)",overflow:"hidden"}}>
+ <div style={{width:46,height:46,borderRadius:"50%",flexShrink:0}}>
+ <div style={{width:"100%",height:"100%",borderRadius:"50%",background:client.images?.[0]?"transparent":"var(--k-sage)",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-lg)",fontWeight:700,color:"var(--k-green)",overflow:"hidden"}}>
                       {client.images?.[0]?<SignedImage value={client.images[0]} alt={client.name} style={{width:"100%",height:"100%",objectFit:"cover"}} fallback={client.name[0]}/>:client.name[0]}
  </div>
  </div>
  <div style={{flex:1,minWidth:0}}>
  <div style={{display:"flex",alignItems:"center",gap:6,marginBottom:3,flexWrap:"wrap"}}>
  <p style={{fontWeight:700,fontSize:"var(--t-md)",color:"var(--ink)",letterSpacing:"-0.01em"}}>{client.name}</p>
-                        {client.status&&<span className="pill" style={{fontSize:"var(--t-sm)",background:statusColor,color:"var(--surface)",padding:"3px 8px"}}>{trv(STATUS_LABELS[client.status])}</span>}
+                        {client.status&&<span className="pill" style={{fontSize:"var(--t-sm)",background:`color-mix(in srgb, ${statusColor} 14%, #FFFFFF)`,color:"var(--ink)",padding:"3px 8px"}}>{trv(STATUS_LABELS[client.status])}</span>}
                         {days>winbackDays&&<span className="pill" style={{fontSize:"var(--t-sm)",background:"rgba(242,184,75,0.16)",color:"var(--warning)",padding:"3px 8px"}}>{tr("מזמן לא הגיעה ·")} {days}{tr("י")}</span>}
                         {total>0&&<span className="pill" style={{fontSize:"var(--t-sm)",background:"var(--pc-tint)",color:pcDeep,padding:"3px 8px"}}>₪{total.toLocaleString("en-US")}</span>}
  </div>
@@ -10848,7 +10883,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  </div>
  <div style={{display:"flex",gap:7,marginBottom:12,overflowX:"auto",WebkitOverflowScrolling:"touch",paddingBottom:2}}>
- <button onClick={()=>setLeadFilter("all")} aria-pressed={leadFilter==="all"} style={{background:leadFilter==="all"?pcGrad:"var(--surface)",borderRadius:"var(--r-xl)",padding:"8px 15px",border:`1px solid ${leadFilter==="all"?"transparent":"var(--line-2)"}`,cursor:"pointer",whiteSpace:"nowrap",flexShrink:0,fontFamily:"inherit",fontSize:"var(--t-sm)",fontWeight:600,color:leadFilter==="all"?"var(--pc-contrast)":"var(--ink-2)",boxShadow:leadFilter==="all"?"var(--shadow-accent)":"var(--shadow-xs)",transition:"transform 0.12s"}}>{tr("הכל (")}{leads.length})</button>
+ <button onClick={()=>setLeadFilter("all")} aria-pressed={leadFilter==="all"} style={{background:leadFilter==="all"?actionBg:"var(--surface)",borderRadius:"var(--r-xl)",padding:"8px 15px",border:`1px solid ${leadFilter==="all"?"transparent":"var(--line-2)"}`,cursor:"pointer",whiteSpace:"nowrap",flexShrink:0,fontFamily:"inherit",fontSize:"var(--t-sm)",fontWeight:600,color:leadFilter==="all"?actionFg:"var(--ink-2)",boxShadow:leadFilter==="all"?"var(--shadow-accent)":"var(--shadow-xs)",transition:"transform 0.12s"}}>{tr("הכל (")}{leads.length})</button>
               {/* 12.5px, matching the send pills this strip absorbed: it is now
                   the single status control on the screen rather than one of two,
                   so it carries the weight both used to share. aria-pressed
@@ -11065,7 +11100,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{display:"flex",gap:5,flexWrap:"wrap"}}>
                   {["all",...PAYMENT_METHODS.map(p=>p.key)].map(m=>(
- <button key={m} onClick={()=>setReceiptFilter(m)} style={{background:receiptFilter===m?pcGrad:"var(--surface)",color:receiptFilter===m?"var(--pc-contrast)":"var(--ink-2)",border:`1px solid ${receiptFilter===m?"transparent":"var(--line-2)"}`,borderRadius:"var(--r-lg)",padding:"5px 12px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:receiptFilter===m?"var(--shadow-accent)":"var(--shadow-xs)"}}>
+ <button key={m} onClick={()=>setReceiptFilter(m)} style={{background:receiptFilter===m?actionBg:"var(--surface)",color:receiptFilter===m?actionFg:"var(--ink-2)",border:`1px solid ${receiptFilter===m?"transparent":"var(--line-2)"}`,borderRadius:"var(--r-lg)",padding:"5px 12px",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",boxShadow:receiptFilter===m?"var(--shadow-accent)":"var(--shadow-xs)"}}>
                       {m==="all"?tr("הכל"):m}
  </button>
                   ))}
@@ -11084,7 +11119,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 const voided=voidedIds(receiptVoids).has(String(r.id));
                 return(
  <div key={r.id} onClick={()=>setShowReceipt(r)} role="button" tabIndex={0} onKeyDown={onKbdActivate} aria-label={tr("פתיחת אישור תשלום, {0}{1}", [r.client_name||"לקוחה", voided?" (מבוטלת)":""])} style={{display:"flex",alignItems:"center",gap:11,padding:"11px 13px",background:"var(--surface-2)",border:`1px solid ${voided?"rgba(224,91,111,0.45)":"var(--line)"}`,borderRadius:"var(--r-md)",marginBottom:6,cursor:"pointer",opacity:voided?0.7:1}} className="client-row">
- <div style={{width:36,height:36,borderRadius:"var(--r-sm)",background:`linear-gradient(135deg,${lighten(pmColor,0.35)},${pmColor})`,display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-md)",color:"var(--surface)",flexShrink:0,boxShadow:"var(--shadow-xs)"}}>
+ <div style={{width:36,height:36,borderRadius:"var(--r-sm)",background:pmColor,display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-md)",color:"var(--surface)",flexShrink:0,boxShadow:"var(--shadow-xs)"}}>
                       {pm?.icon||"₪"}
  </div>
  <div style={{flex:1,minWidth:0}}>
@@ -11226,7 +11261,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600,marginBottom:7}}>{tr("בחרי קהל יעד")}</p>
  <div style={{display:"flex",gap:6,marginBottom:12,flexWrap:"wrap"}}>
                   {[{k:"all",l:tr("כל הלקוחות")},{k:"vip",l:"VIP"},{k:"active",l:tr("✓ פעילות")},{k:"cold",l:tr("להתחדשות")}].map(a=>(
- <button key={a.k} disabled={!historyReady&&(a.k==="active"||a.k==="cold")} onClick={()=>setWaBroadcastAudience(a.k)} style={{padding:"7px 14px",border:`1px solid ${waBroadcastAudience===a.k?"transparent":"var(--line-2)"}`,borderRadius:"var(--r-lg)",background:waBroadcastAudience===a.k?pcGrad:"var(--surface)",color:waBroadcastAudience===a.k?"var(--pc-contrast)":"var(--ink-2)",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",fontWeight:600,boxShadow:waBroadcastAudience===a.k?"var(--shadow-accent)":"var(--shadow-xs)"}}>{trv(a.l)}</button>
+ <button key={a.k} disabled={!historyReady&&(a.k==="active"||a.k==="cold")} onClick={()=>setWaBroadcastAudience(a.k)} style={{padding:"7px 14px",border:`1px solid ${waBroadcastAudience===a.k?"transparent":"var(--line-2)"}`,borderRadius:"var(--r-lg)",background:waBroadcastAudience===a.k?actionBg:"var(--surface)",color:waBroadcastAudience===a.k?actionFg:"var(--ink-2)",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",fontWeight:600,boxShadow:waBroadcastAudience===a.k?"var(--shadow-accent)":"var(--shadow-xs)"}}>{trv(a.l)}</button>
                   ))}
  </div>
  <textarea value={waBroadcastMsg} onChange={e=>setWaBroadcastMsg(e.target.value)} rows={3}
@@ -13288,7 +13323,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           ============================================================ */}
  <nav className="mobile-only app-bottombar" aria-label={tr("ניווט תחתון")} style={{position:"fixed",insetInline:0,bottom:0,zIndex:900,
         /* Fully opaque: at 94% the cards scrolling underneath showed through behind the labels. */
-        background:"linear-gradient(0deg, var(--pc-chrome), var(--pc-chrome)), #FCFAFE",
+        background:"var(--k-cream)",
         borderTop:"1px solid var(--line)",boxShadow:"var(--shadow-md)",
         /* NO inline display here. An inline style outranks a class selector,
            so display:flex would beat .mobile-only{display:none} and the bar
@@ -13302,12 +13337,12 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           return (
  <button key={item.id} data-tour={item.id==="campaigns"?"content":item.id} onClick={()=>{setActiveTab(item.id);setShowMoreSheet(false);}}
         aria-current={on?"page":undefined} aria-label={trv(item.label)}
-        style={{flex:1,background:"none",border:"none",cursor:"pointer",fontFamily:"inherit",
+        style={{flex:1,background:on?"var(--action-tint-2)":"none",border:"none",borderRadius:"var(--r-sm)",margin:"5px 2px",cursor:"pointer",fontFamily:"inherit",
                 display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",
-                gap:3,padding:"9px 2px 7px",color:on?"var(--pc)":"var(--ink-3)",
-                transition:"color 0.18s",position:"relative",minHeight:58}}>
+                gap:3,padding:"4px 2px 3px",color:on?"var(--action-text)":"var(--ink-3)",
+                transition:"color 0.18s, background 0.18s",position:"relative",minHeight:48}}>
  <span style={{display:"inline-flex",alignItems:"center",justifyContent:"center",width:38,height:26,
-               borderRadius:"var(--r-sm)",background:on?"var(--pc-tint)":"transparent",transition:"background 0.18s"}}>
+               borderRadius:"var(--r-sm)",background:"transparent"}}>
               {navIcon(item.id)}
               {item.id==="clients"&&newLeadsCount>0&&(
  <span style={{position:"absolute",top:4,insetInlineEnd:"50%",transform:"translateX(50%) translateX(14px)",
@@ -13321,12 +13356,12 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
         })}
         {/* עוד — opens the sheet with everything that does not fit above. */}
  <button onClick={()=>setShowMoreSheet(v=>!v)} aria-expanded={showMoreSheet} aria-label={tr("עוד")}
-        style={{flex:1,background:"none",border:"none",cursor:"pointer",fontFamily:"inherit",
+        style={{flex:1,background:showMoreSheet?"var(--action-tint-2)":"none",border:"none",borderRadius:"var(--r-sm)",margin:"5px 2px",cursor:"pointer",fontFamily:"inherit",
                 display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",
-                gap:3,padding:"9px 2px 7px",color:showMoreSheet?"var(--pc)":"var(--ink-3)",
-                transition:"color 0.18s",minHeight:58}}>
+                gap:3,padding:"4px 2px 3px",color:showMoreSheet?"var(--action-text)":"var(--ink-3)",
+                transition:"color 0.18s, background 0.18s",minHeight:48}}>
  <span style={{display:"inline-flex",alignItems:"center",justifyContent:"center",width:38,height:26,
-               borderRadius:"var(--r-sm)",background:showMoreSheet?"var(--pc-tint)":"transparent",transition:"background 0.18s"}}>
+               borderRadius:"var(--r-sm)",background:"transparent"}}>
  <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
  <circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/>
  </svg>
@@ -13560,6 +13595,22 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   })}
  </div>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginTop:4,lineHeight:1.5}}>{tr("כל המערכת שלך, עמוד קביעת התורים וכל העמודים שהלקוחות שלך פותחות יוצגו בשפה הזו. הצהרת הבריאות נפתחת בה, והלקוחה יכולה להחליף שפה בטופס עצמו. ההודעות האוטומטיות בוואטסאפ נשלחות בעברית.")}</p>
+ </div>
+ )}
+ {/* צבע המערכת (lib/dashboardAccent.ts): the colour of HER dashboard's buttons, active tab and focus ring. Previewed live while
+     Settings is open, kept on save (automations.dashboard_accent). Never primary_color: her booking page has its own colour. */}
+ {inG("business")&&(
+ <div data-testid="dashboard-accent-setting"><p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600,marginBottom:6}}>{tr("צבע המערכת")}</p>
+ <div role="radiogroup" aria-label={tr("צבע המערכת")} style={{display:"flex",gap:8,flexWrap:"wrap"}}>
+                  {DASHBOARD_ACCENTS.map(acc=>{
+                    const sel=dashboardAccentOf(editSettings).id===acc.id;
+                    return <button key={acc.id} type="button" role="radio" aria-checked={sel} data-testid={`dashboard-accent-${acc.id}`} onClick={()=>setEditSettings(prev=>({...prev,automations:{...((prev.automations&&typeof prev.automations==="object")?prev.automations:{}),[DASHBOARD_ACCENT_KEY]:acc.id}}))} style={{display:"flex",flexDirection:"column",alignItems:"center",gap:5,minWidth:60,minHeight:44,padding:"6px 4px",background:"none",border:"none",cursor:"pointer",fontFamily:"inherit"}}>
+ <span aria-hidden style={{width:32,height:32,borderRadius:"50%",background:acc.hex,boxShadow:sel?"0 0 0 2px var(--surface), 0 0 0 4px "+acc.hex:"none",border:sel?"none":"1px solid var(--line-2)"}}/>
+ <span style={{fontSize:"var(--t-xs)",fontWeight:sel?700:500,color:sel?"var(--ink)":"var(--ink-2)"}}>{trv(acc.label)}</span>
+ </button>;
+                  })}
+ </div>
+ <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginTop:4,lineHeight:1.5}}>{tr("הצבע של המערכת שלך בלבד. הצבע של עמוד ההזמנות נקבע בנפרד")}</p>
  </div>
  )}
  {inG("account")&&(

@@ -39,6 +39,7 @@
 import { moveEveningSummaryOnSave } from './eveningSummarySetting.ts';
 import { leadChoiceOf } from './waCloud/autoVisible.js';
 import { VIEW_MODE_KEY, cleanViewMode } from './viewMode.ts';
+import { DASHBOARD_ACCENT_KEY, cleanDashboardAccent } from './dashboardAccent.ts';
 
 export const SETTINGS_EDITABLE_COLUMNS = [
   // Identity she shows clients
@@ -153,6 +154,10 @@ export function pickSettingsPayload(input: unknown): PickedSettings {
       if (VIEW_MODE_KEY in autos) {
         const mode = cleanViewMode(autos[VIEW_MODE_KEY]);
         if (mode === null) { delete autos[VIEW_MODE_KEY]; dropped.push(`automations.${VIEW_MODE_KEY}`); }
+      }
+      // Her dashboard colour (lib/dashboardAccent.ts): one of the five ids. Anything else is dropped, never stored.
+      if (DASHBOARD_ACCENT_KEY in autos && cleanDashboardAccent(autos[DASHBOARD_ACCENT_KEY]) === null) {
+        delete autos[DASHBOARD_ACCENT_KEY]; dropped.push(`automations.${DASHBOARD_ACCENT_KEY}`);
       }
       payload.automations = autos;
       continue;
