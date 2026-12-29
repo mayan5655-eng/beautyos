@@ -9928,7 +9928,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               onClose={()=>setFbCelebrate(false)}/>
  {myDayOn&&<MyDayCard model={myDayModel} loading={deferred.leads==="loading"||deferred.history==="loading"} brandNew={historyReady&&deferred.leads==="ok"&&clients.length===0&&appointments.length===0&&leads.length===0} noHistory={historyReady&&appointments.length===0}
               pc={pc} pcTint={pcTint} style={{order:HOME_ORDER.day}}
-              onRemind={handleSendConfirmation} onPay={handleOpenCashier} onNewAppt={openNewAppt} onOpen={handleApptClick}/>}
+              onRemind={handleSendConfirmation} onPay={handleOpenCashier} onNewAppt={openNewAppt} onOpen={handleApptClick}
+              onCloseDay={(()=>{const nowMin=now.getHours()*60+now.getMinutes();const live=todayAppts.filter(a=>a.confirmation_status!=="cancelled");const allEnded=live.length>0&&live.every(a=>{const e=endMinute(a);return e!==null&&e<=nowMin;});return (now.getHours()>=17||allEnded)?()=>setShowCloseDay(true):undefined;})()}/>}
  {/* Two opt-in automations, offered once with the exact client message (lib/automationSuggest.js). "להפעיל" stores her own switch as true;
      "לא עכשיו" hides the question for good. Nothing turns on and nothing is sent without her tap. */}
  {/* Clarity pass (2026-12-02): suggestions wait until the 3 first steps are done, like the revenue card below. */}

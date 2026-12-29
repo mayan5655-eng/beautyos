@@ -14,3 +14,11 @@ const lines = monthValueLines({ ...monthValue({ appointments: [{ id: 'a', date: 
 assert.equal(lines[0].key, 'filled', 'a cancelled slot taken again comes first');
 assert.deepEqual(monthValueLines({ bookedOnline: 0, onlineRevenue: 0, confirmed: 0, newClients: 0, filled: 0 }), []);
 console.log('7 checks passed');
+
+// With My day on (the default for every business) the evening card is hidden, so My day carries the door in the evening.
+{
+  const app = raw('app/beautyos.jsx');
+  assert.match(app, /onCloseDay=\{\(\(\)=>\{[\s\S]{0,400}?return \(now\.getHours\(\)>=17\|\|allEnded\)\?\(\)=>setShowCloseDay\(true\):undefined;\}\)\(\)\}/);
+  assert.match(raw('app/MyDayCard.jsx'), /\{onCloseDay && \([\s\S]{0,400}?data-testid="my-day-close-day"/);
+  console.log('ok - My day opens "סגירת יום" in the evening');
+}

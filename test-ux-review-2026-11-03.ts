@@ -122,7 +122,7 @@ await ok('2, 3: My Day has a new-appointment pill and rows that open the appoint
   assert.match(card, /data-testid="my-day-new-pill"/);
   assert.match(card, /data-testid="my-day-row-open" onClick=\{onOpen \? \(\) => onOpen\(r\.appt\) : undefined\}/);
   assert.match(card, /minHeight: 44, width: "100%"/);
-  assert.match(app, /onNewAppt=\{openNewAppt\} onOpen=\{handleApptClick\}\/>\}/);
+  assert.match(app, /onNewAppt=\{openNewAppt\} onOpen=\{handleApptClick\}(\s+onCloseDay=\{[\s\S]{0,400}?\}\)\(\)\})?\/>\}/);
   assert.match(app, /data-testid="today-row-open"/);
 });
 
